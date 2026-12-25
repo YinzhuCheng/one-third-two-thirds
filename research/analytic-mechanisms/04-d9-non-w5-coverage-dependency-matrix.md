@@ -2110,3 +2110,187 @@ If r=1,h0: D0=9p−30t−66; Dq=4p−9t−15; Dq+Dm=4p−5t−20. All convex t o
 Physical x≥2 is covered by §1 with every possible c position, physical x=c=1 by §2, and x=1 with c late by §3. The unique possible positive late debt occurs at actual c2 and is charged once to the legal true c1 restoration in that same exterior, with the actual original z,u cap data preserved. Every other late c position is nonpositive separately. Thus the same fixed J is nonpositive in every original exterior after actual restoration, and so in the full actual law. This contradicts all three fixed strong comparisons. No source group coefficient sign table is used.
 
 The exact original source join covers all 43 ordinary controls (37 Hsplit and 6 Hbern, 97 unique true chart/base members) and the 11 literal nested exceptions. Their union has 108 unique members, precisely the 54 true B-plus-c linear words with both allowed bases. These 54 original proof controls are disjoint from the previously retired 119 on selected slots 0,1,4,5; the new cumulative original tag27 source grade is 173/225 (76.89%). Only the distinct selected slot3 remains, with 51 ordinary +1 literal nested control. No new mother-family geometric coverage is inferred.
+
+
+# Width-four D9, A1/B6, tag4, true order 01342: fixed-path analytic proof
+## Scope and statement
+The actual source is the 40 residual obligations of 1280, tag4, canonical order 01342: part 1 indices 11–19 (9), part 2 indices 0–19 (20), part 3 indices 0–10 (11). This theorem concerns their one common literal structural guard. The nonroot B graph is `0<3,4` disjoint from `1<2`. Write A for the original opposite root, not the numerical slot variable a. Keep the fixed original comparison
+$$
+J=2S(A,0)+S(1,3)+3S(4,2)+3S(3,4),
+qquad S(u,v)=3N(u<v)-2Z.
+$$
+All four directions are actual incomparable pairs in the original fixed strong order 01342 (with A before 0). The goal is J<0 for every true external-word fiber, contradicting the hypothesis that all these original directions have probability >2/3. No pair is reselected as the external word varies.
+
+## Original-slot reduction and exact weights
+Condition on a true exterior C-word after deleting the B-side names. The source restores the five displayed nonroot names into actual slots (s_v), (1≤s_v≤K_v), with slot orders respecting the displayed edges. The original D9 and source root guard give (K_v≤U=6-m) for (m∈{0,1}), (K_0≤K_3,K_4), (K_1≤K_2). In m0 and m1 with H≥2, (min(K_0,K_1)=1); m1,H=1 does not impose this. H is the first actual zero C-minimum slot, (1≤H≤5). All weights include the original root restorations; the common external weight is not divided out differently for different comparisons.
+
+For a literal slot vector, let (e=\#\{v:s_v=1\}), and when the opposite comparison target v is initial let i be its true rank within the e initial names and (k=e-i+1). The true restore counts are
+$$
+ Z_0=e+2,quad Z_{10}=(e+1)(e+4)/2,quad
+ M=(H-1)+\#\{v:2≤s_v≤H\},quad Z_1=Z_{10}+MZ_0.
+$$
+Indeed the first-slot restoration counts for m0 have e+2 holes; the two ordered restorations for m1 give ((e+1)(e+4)/2) at H1, and each additional exterior hole contributes e+2. At a named initial target the omitted restores have respective numbers (k), (k(k+1)/2), and (Mk); a late target has none. Accordingly (S_0(A,v)=Z_0-3k), (S_{10}(A,v)=Z_{10}-3k(k+1)/2), (S_1(A,v)=S_{10}(A,v)+MS_0(A,v)), with (S(A,v)=Z) for a late target. For two B-names, (S(u,v)) is Z if u precedes v in the true literal order and −2Z otherwise. Sum all actual literal orders, keeping the same legal restoration weight.
+The proof decomposes the m1,H score into H1 and increments (I_h=\sum(1+n_h)j_0), (2≤h≤H), where (n_h=\#\{v:s_v=h\}), and (j_0) is the literal m0 price. This is exact since (M=\sum_{h=2}^H(1+n_h)). It suffices to prove ordinary m0 (U6), H1 (U5), and every increment (U5, min root cap1) strictly negative.
+
+For (s_3>s_4) the term (3S(3,4)=-6Z) and the other terms sum at most 6Z. Likewise (s_4>s_2) makes (3S(4,2)=-6Z) and the remaining sum at most 6Z. Consequently discard only the cap tails (s_4>K_2), (s_3>K_4) (after clipping, reduce (K_0) if necessary). Keep all literal reversed tuples inside the common square as possible negative contributors. We may assume (1≤K_0≤K_3≤K_4≤K_2≤U). Put (x=s_0,q=s_1,t=s_2,a=s_3,b=s_4,K=K_2), with (x≤\min(K_0,a,b),q≤t≤K,q≤K_1).
+
+Partition the actual ((s_3,s_4)) rectangle into disjoint blocks:
+- Block(1): (1,1) and (1,b) for (K_3<b≤K_4).
+- Block(a), (2≤a≤K_3): paired (1,a),(a,1), diagonal (a,a), and (a,b) for (K_3<b≤K_4).
+- Rem(a,b), (2≤a<b≤K_3): (a,b),(b,a).
+Each tuple includes all actual x,q,t and all literal orders. In what follows every block is strict except possible H1 Block(2), paid once by its disjoint Block(1). This partition is exhaustive and never duplicates a negative contribution.
+
+# I. Rem(a,b): true paired leaf slots
+A Rem block pairs the TRUE literal leaf-slot tuples (a,b) and (b,a) for fixed x,q,t. Swapping labels3,4 preserves actual B constraints, same cap validity within common square, root0's a-restoration score and complete occupancy. 
+For paired literal orders, J_pair=4S(A,0)+Z[f(3)+f(4)−3], where f(v)=S(1,v)/Z+3S(v,2)/Z on the corresponding literal order. Since 1<2, f=1 if v before1,4 if between1 and2,−5 if after2. Exact tie averages when q<t and tail at q or t are 5/2 and −1/2 when root0 not tied there (two equipossible orders); if q=t and same tail slot, average0 over three true orders. Use true multiplicities below, not unweighted actual posterior.
+## 1. x1, m0 or m1 increments (Z0)
+Because a,b≥2, both leaves late. If q≥2, only root0 initial (e1), Z0=3, S(A,0)=0. For t>b, positive q rows: q<a contributes paired raw15 each (count a−2), q=a raw21 (two true tie orders), a<q<b raw6 each, q=b raw3 (two ties); q>b negative. Sum per t≤3(3a+2b−4). For t=b only q<a positive3 each, ≤3(a−2); for t<b none. This follows from exact f averages above; q=t>b negative, q=t=b negative. 
+For q1,t1, initial 0 and1<2 three orders; e3,Z0=5, sum S(A,0)=−3. Both tails later than2, so total pair −12−13·15=−207 (actual mandatory corner). For q1,t≥2, two initial root orders, e2,Z0=4, sum S(A,0)=−1. Cases t<a,a,t∈(a,b) all negative; t=b tie gives0; t>b raw −4+2·4·5=36. Thus all positive debt ≤(U−b)(24+9a+6b)+3(a−2). Since a≤b−1, maximum bound at a=b−1 becomes (U−b)(15+15b)+3b−9. For U6,b≥3 this decreases b, max180 at b3, less than207. 
+For increments m1 U5, unweighted positive bound same formula max120 at b3. If occupied h=a or b, baseline entire block multiplied2 (tail actual label always in h); extra positive occupancy from q=h or t=h costs at most21(5−b)+3(a−2)≤48. The mandatory corner reserve doubles414, >240+48. If h differs from both tails, corner reserve207. Extra positive occupancy when h>b and t=h costs ≤3(3a+2b−4)+36≤75 (a≤3,b≤4 if t>b; q1 contribution36). If h<b and q=h, extra ≤15(5−b)+3≤33. Cannot have both q=h and t=h among positive rows because q≤b,t>b or q<a,t=b. Hence debt≤120+75=195<207. All other negative terms can be discarded. This proves whole x1 Rem under actual K0=1 (even larger K1 allowed) and gives separate spare in K1=1 case.
+## 2. x≥2 with K1=1 (m0/I_h only)
+If x≥2 allowed under min root cap1, actual q=1 fixed. t1 e2 gives both leaves after2, pair J=−9Z0=−36. For t≥2 e1,Z0=3, S(A,0)=Z0. For all t2..a each pair≤−27, with one additional −27 reserve at t=x (whether x<a or x=a). Reason if t=x<a, independent x/2 tie doubles negative; if t=x=a, actual three orders x<a-tail with t free yield f(a) average−2, other f=−5, paired total−6 per order→−54. At t=a>x, usual tie gives−27. All t∈(a,b) zero, t=b and t>b at most+27 each. Thus net≤27(U−b+1)−(36+27a)=27(U+1−a−b)−36. In m0 U6 only possibly positive a2,b3,x2, debt≤18. The SAME fixed q1 x1 block has corner−207 and late debt≤36(6−b)≤108, spare≥99; pays this one xlate exception. Other x nonpositive. 
+For I_h U5 baseline fixed x,a,b multiplier 1+[x=h]+[a=h]+[b=h] pays same net, and extra t=h can contribute at most27 (negative if t≤a). Only potentially positive a2,b3,x2, net base≤−9 and extra≤27⇒≤18. Same x1 q1 spare≥207−(36·2+36)=99 (if h a/b both base weights double; even larger spare). No reuse: only within same Rem and actual q1 cap, distinct x fibers.
+## 3. H1 actual x1
+q≥2 e1,Z1=5, S(A,0)=2, so pair J per literal order =8+5[f(a)+f(b)−3]. Positive t>b row bounds by q slots: q<a 33, q=a51 (tie), middle18, q=b21, q>b3. Sum ≤15a+15b+3t−12≤15a+15b+3 (since t≤5). At t=b only q<a21 and q=a12 positive, total≤21(a−2)+12. No other positive rows. q1,t1 e3,Z1=14, sum S(A,0)=12 (three head orders), corner 48−13·42=−498. q1,t=a real tie reserve additional−258: head sum S(A,0)=6,e2,Z=9, a tie f−.5, b after f−5 gives two tie orders each aggregate24+18(−8.5), total−258. q1 positives only t=b≤66 and t>b≤114 each. Hence total positive debt ≤(5−b)(117+15a+15b)+21a+36 ≤−30b²+69b+525≤462 (a≤b−1,b≥3). Thus x1 full reserve spare≥498+258−462=294, all actual caps K2≥b guarantee mandatory t=a,1. All cases strict without cap enumeration.
+## 4. H1 actual x≥2 and shared x1 donor
+q1,t1 e2,Z1=9 yields−81. q1,t2..a e1,Z1=5 each ≤−45 with one extra −45 at t=x, same real tie reasoning as §2. t=b and t>b at most+45 each; net q1≤189−45(a+b).
+q≥2 all late (e0,Z1=2), pair score per order 2[1+f(a)+f(b)]. For t>b, q<a raw18 each, q=a30, middle12, q=b18, q>b6. A tie with x adds at most18 extra once (if q=x<a doubles18; if q=a=x true three orders with x<tail a give f(a)=3 and total48 versus30). Thus whole row ≤6(a+b+t+3)≤6(a+b+8). At t=b analogous q<a18, q=a24, middle6, q=b12, plus ≤18 root0-tie extra (q=a=x gives42 vs24). Total ≤12a+6b+12. No other positive rows since b after2 gives f(b)=−5 and f(a)≤4. Hence combined xlate positive/net bound
+ F_x≤201−33a−39b+6(5−b)(a+b+8).
+It decreases with a,b on actual range (derivatives −3−6b<0 and −57−6a−12b<0). At a2,b3 bound174 and only one xlate; for a≥3,b≥4 bound≤36 and at most a−1≤3 such xlate, total≤108. Thus all xlate net positive at most174, paid by same mandatory true x1 spare294 in same Rem, same outer K1/K2 and C-word. Never requires K1=1 in H1. 
+Every Rem is strictly negative under ordinary m0, H1 and all increments.
+
+---
+
+# II. Block(1): first-row reserve
+Block1 actual a=s3=1, b=s4=1 or each b>K3 up to K4≤K2, root0 actual x=1. Freeze K=K2 and q=s1,t=s2, q≤t≤K. U=6 m0,5 m1. No cap/source table.
+## 1. Literal (1,1) and (1,b) coefficients
+At a=b=1, q=t1 all five initial: 20 true B words (interleave 3 fork labels and 2 chain labels, two leaf orders). root0 position0/1/2 has 12/6/2 orders; exact sum S(A,0) Z0=−130, Z1 H1=−216. S13 sum8 (16 order wins), S42 sum−7 (11 wins), S34 sum−10, hence full raw −561 or−1593. At q1,t≥2, initial 0<3,4 and free1, eight words, root0 first6/second2; exact S(A,0) sums−42 (Z0),−56(H1); S13 sum−1,S42 positive8,S34 sum−4 gives −18 or+108 per t. q≥2, both 1,2 late, initial fork two orders, S(A,0)−4 per order in either mode, combined other score sum−1×Z(e3), yields −21 or−30 per q,t. Thus F11 raw =−561−18(K−1)−21∑_{q=2}^{K1}(K−q+1) m0, or −1593+108(K−1)−30 same sum H1. Under increments multiply each contribution by1+n_h; all m0 F11 terms negative, so reserve at least561+18(K−1).
+At a1,b≥2, q=t1 initial two chains 0<3,1<2 six orders, exact S(A,0) sums−24/−15, S13 sum3,S42−12,S34+6, gives −138/−330. q1,t≥2 initial 0<3 and free1, three true orders, S(A,0) sum−9/−3 (Z0/H1); a/3 score independent later tie. For t<b, t=b, t>b respectively exact raw −63,+9,+72 (Z0), or−132,+114,+246 (H1). Thus q1 sum at K≥b exactly72K−135b−3 (m0), 246K−378b+48(H1).
+q≥2 initial two-name chain0<3, e2, S(A,0)−2(Z0) or0(H1); S13=−2, S34=+1, all true rank coefficient determined by comparison of t and b. If t<b coefficient−24/−45; if t>b coefficient+12/+36, doubled only q=b<t tie with true leaf4; if t=b,q<t two literal orders net−12/−9; if q=t=b all 1<2 plus free4 tie gives0/+27.
+## 2. Common q-late sum and ordinary mode Block1
+At fixed b,K, d=K−b≥0, the q≥2 row sums for q<b are 12(d−2(b−q)−1) m0, or36d−45(b−q)−9 H1; increasing in q. q=b gives24d or27+72d, nonnegative; q>b gives12(K−q+1) or36(K−q+1). Thus prefix q cap maximum at K1=1 (empty) or K1=K (full), by actual sign progression. Full sums exactly
+ m0: 12bd−12b(b−2)+6d(d+1),
+ H1: 36bd+18d(d+1)+27−9(b−2)−(45/2)(b−2)(b−1).
+For b≥4 in m0 U6, d≤6−b. Max at b4,d2 gives36. Proof with b≥4: substitute d=6−b (increasing d); resulting polynomial decreases in b≥4, at b4=36. q1 max72·6−135·4−3=−111. Thus total≤−75. H1 U5 analogous d≤5−b; full q-late max54 at b4,d1, q1 max−234, total≤−180. All b≥4 genuinely negative and discard. 
+For m0 b2 maximal full layer at K6 gives159+216=375, b3 gives24+144=168 (q1 and q-late increasing in d, b fixed; negative-empty endpoint cannot exceed these). Mandatory (1,1) corner−561 alone pays both≤543, all other base terms negative. Strict same Block1 for any actual included band.
+For H1 K3≥2, no b2 band, only possible positive b3≤144+297=441. F11≤−1593+108·4=−1161 ignoring other negatives. Thus Block1≤−720 for this whole guard, a simple strict analytic reserve; this reserve pays Block(2) as established in §III.
+For H1 K3=1, if both b2,b3 included, bound q1 total ≤−1593+432+522+144=−495. For q≥2 combined F11+f12+f13 per actual row: q2,t2 −48, t3 +33, t>3 +78; q3,t3 +33, later +78; q≥4 each +42. Prefix maximum either empty or all q (q2 sum may negative if K small, later nonnegative). At K5 full sum141+189+84+42=456, monotone upper for smaller K. Thus total≤−39. If only b2 included, q1≤−639, q≥2 combined max≤159 (q2 initial−3, later≤3×42, q≥3 total≤6×6), strict. If only b3, q1≤−1017, q≥2 bound≤102 (drop negative q2, q3 up to84, q≥4 ≤18). None obvious. These are shared true row formulas, not maxima of unnamed caps.
+## 3. H increments I_h (m1,U5, m0 literal score)
+For each b≥2 fixed leaf4, factor basic c=1+[h=b] multiplies its m0 base whole layer; extra occupancy when q=h or t=h (both counted when tied). For b≥4, q1 base≤−183 at U5 and full q-late base≤0 (polynomial above d≤1; max either none or negative). Extra q1 at most72 if t=h. q>=2: if h=b, q=b,t>b at most24, t=b negative/zero; if h>b, possible only b4,h5, t=h positive total≤60 (12 per q plus extra12 at q=b), q=h positive≤12, total72; if h<b, q=h positive t>b≤12, t=h negative. Thus ≤−183+72+72<0 even dropping extra negative terms, all b≥4 discard.
+For b2,b3 base m0 U5 maxima 231,24 (q1 respectively87,−48; q-late144,72, b3 positive count bound). If h=b, extra q1 t=b +9, q>=2 q=b,t>b 24 each at most5−b; t=b,q<t negative, tie q=t=b zero. Hence h2/b2 upper2·231+81=543; h3/b3 upper2·24+57=105. If h<b, extra q1 t=h negative, q=h positive later at most12(5−b); for h2/b3 ≤24. If h>b: q1 t=h +72; q>=2 t=h positive total≤12h≤60 (q2..h each12 plus q=b tie12), q=h positive 12(6−h)≤36 for h≥3. For h3/b2 more exact t3 sum36,q3 total36 so extra≤144. For h≥4, q=h ≤24, hence extra≤156 total. If h>K no extra.
+Combine actual positive debt:
+- h2: b2≤543,b3≤24+24=48, total591; F11 reserve≥561+18(K−1)≥597 if K≥3. If K=2 only b2, exact base q1−129+ qlate0 negative (multiplying occupancy only worsens negative apart t=b +9 already dominated).
+- h3: b3≤105,b2≤231+144=375, total480<561.
+- h≥4≤K: total≤231+24+2·156=567, F11 reserve≥615 since K≥4. If h>K, no extra, total≤255.
+Thus every original I_h Block1 negative, respecting actual included band subset (only positive parts charged; b≥4 individually negative). All F11 negative slots genuine. No implicit per-cap sign controls; ordinary row sums and three h structural intervals suffice. 
+Block(1) is strictly negative and has H1 reserve at least 720 if K3≥2.
+
+---
+
+# III. H1 Block(2): exceptional joint payment
+Under the same original slot reduction. Here H1= m1,H=1, U5, a=s3=2, K3≥2. We prove the only potentially positive block is ≤708, which is strictly paid by the separately proved Block1≤−720. No finite cap maximum remains here. 
+
+## 1. Two leaf-pair and diagonal
+Write q=s1,t=s2, K=K2. For the paired (s3,s4)=(1,2),(2,1), x=s0=1; for diagonal (2,2), x≤K0' = min(K0,2). Sum the actual literal orders. For x1 or x2 at diagonal, the fixed S34 is −Z/2 after averaging leaf exchange; this exchange preserves true 0<3,4 and 1<2 and the slot multiplicity. The remaining named comparisons are obtained by comparing q with 2 and t with 2. In particular, when q=t=2 the chain 1<2 interleaves with the free leaves and (if x2) their predecessor 0.
+
+Here are local coefficients (not sign tables): the five structural order patterns (q,t)=(1,1),(1,2),(1,>2),(2,2),(2,>2), then q>2. For pair: −1140,−66,156,−54,9,−9. Diagonal x1: −498,−144,114,−42,54,3. Diagonal x2: −81,−45,45,−6,54,6. These follow by literal interleavings of two chains/fork, using e actual head count and S(A,0)=Z1−3k(k+1)/2 where root0 initial, Z1 otherwise. For pair specifically f(1,b) was derived in Block1 §1; f(2,1) is its literal reverse leaf layer (q=t1: 6 interleavings of 0<4 and1<2; q1<t: 3 initial words 0<4 and free1, and q,t≥2: root0<4 fixed initial, with only 1,2,3 late; S34=−2 in every word). Direct sum gives f(2,1)=−810,−180,−90,−81,−63,−45. No slot degree parameter is checked per profile.
+Adding both x lines gives paired + diagonal coefficients −1719,−255,+315,−102,+117,0. At K=5 and q-prefix, q1 sum −1719−255+3·315=−1029; q2 increment −102+3·117=249; all later 0. Thus ≤−780. If x2 absent, its standalone q1 sum −81−45+3·45=9; q2 sum −6+3·54>0; all later nonnegative; adding it after extending K to5 is conservative.
+
+## 2. True band (2,b), b≥3
+For each fixed x=1,2, exact per (q,t) raw totals are obtained as follows. In q1,t1, slot1 is the chain1<2 + free0 when x1 (three true head words with k=3,2,1), or only chain1<2 when x2. The coefficient is −60 or0. In q1,t2, head0,1 when x1; actual tied 2 and3 produce two orders; coefficient −48 or0. For q1,t>2, cases t<b,=b,>b give x1 (−24,114,138) or x2 (0,45,45). In q2,t2, late 1<2 with free3 gives three orders if x1, or two chains 0<3 and1<2 give six if x2; coefficient −33 or−6. For q2,t>2, slot2 contains 1,3 (two orders) or 0<3 and free1 (three), hence t<b,=b,>b coefficients x1 (−27,36,63), x2 (−6,42,48).
+For q>2, S13=−2,S34=+1. The actual score before multiplying independent tie multiplicities is 9+15S42/Z if x1 or 6+6S42/Z if x2. Thus for t<b, t=b with q<b, t>b and q≠b, respectively summed x1+x2 are −27,9,36; for q=b<t doubled to72; and for q=t=b, interleave 1<2 with4 giving three true orders and net45. The only x2 negatives are −6 for q2,t<b or q>2,t<b, with at most six such entries at K5,b≤5. Its q1 contains at least +45 (t=b), so adding x2 to each band after extending K is safe.
+
+Extending K to5 with K1,K4 and K0' fixed adds only t>K≥K4≥b≥2, i.e. nonnegative coefficients in every band and in the paired+diagonal with both x lines. If x2 is absent, the paired + x1 diagonal has deficit −6 for each q>2,t>K; all other added coefficients are nonnegative. The total extension loss is at most 6(K−2)(5−K)≤12 (integer 2≤K≤5). Therefore we can upper bound at K=5 and by x2 added, with a reserve correction +12 if necessary. For each actually included b, full q1 sum is 1038−207b; q2 sum is 693−144b; for 3≤q<b the row sums are 189−63b+27q (increasing in q); q=b gives 45+72(5−b), q>b gives36(6−q). This is a common rank-prefix polynomial. For b3 and b4 the q2 and later row sums are positive (if b4 the sole pre-b q3 is +18), so prefix bounded by full sum, respectively 975 and498. For b5 q2≤−27 and q3,q4 negative, q5=45 positive; prefix maximum at q1 or full. The full suffix q2..5 is −45, so max q1=3. They are explicit extremal structural band values, not hidden per-cap sign maxima. Any subband possibly absent: adding these nonnegative upper bounds can only enlarge.
+
+Thus Block(2) ≤ −780+975+498+3+12=708<720 (696 if K0' =2). Together with the disjoint Block1 reserve, total ≤−12. Strict analytic coefficients come from actual head-order multiplicities and actual pair leaf exchange; no profile sign enumeration.
+
+---
+
+# IV. H1 Block(a), a≥3
+Same fixed J and H1 actual raw weights as prior Block1/2 and Rem. Write a=s3 (3≤a≤K3), b=s4≥a in diagonal or band b>K3, q=s1≤t=s2≤K, x=s0≤a, U5. Paired (1,a),(a,1) use only x1. Separate these from diagonal and the band at each x; band negative portions can always be dropped, never reused elsewhere.
+
+## True coefficient derivation
+For q1, head contains 0 only when x1, plus 1 and also 2 if t1. If a>1, both leaves are late. In q=t1, x1 head has exactly three words (interleave0 with chain1<2), sum S(A,0)=−4+5+11=12, Z=14; x>1 head only chain1<2 Z9, S(A,0)=9. For q1<t, x1 two head orders of 0,1, S(A,0) sum6, Z9; x>1 only1, Z5, S(A,0)=5. For q≥2 head x1 only0, Z5, S(A,0)=2; x>1 head empty, Z2, S(A,0)=2. This gives all raw coefficients by multiplying late tie orders: 3,4 tied diagonal averaged S34=−Z/2; 1,2 chain and 0<3,4 imposed independently within each actual slot. In particular for a diagonal t<a, all comparisons S42=−2Z; S13=Z if q<a, so nonpositive; for t=a the literal tie with 4 and (when q=a) 1<2 yields the special q=t=a case, x1 negative, x=a negative, 1<x<a gives +12 (all 1<2 and free3,4 interleavings; 12 orders with means S13=0,S42=0,S34=−Z/2, e=0 gives 12·(2−3/2)·2=12). For a<b, t≤a ensures S42=−2Z, S34=Z, S13≤Z; J≤0 pointwise throughout, including actual ties with 0. 
+Pair layer q1 totals for (t=1,1<t<a,t=a,t>a) = (−1140,−222,−66,156); q≥2 with q≤t<a gives−63; q<a=t gives−45; q<a<t gives18; q=t=a gives−54; q=a<t gives9; q>a gives−9. To check, use f(1,a) from Block1; on reverse f(a,1), S34=−2Z; q1/t1 has six initial interleavings of the two chains, q1/t>1 three head orders of 0<4 and free1. q≥2 head 0<4 fixed, then S13 from actual comparison q/a (tie factor 2, or 1<2 tied with3 factor3) and S42=Z. Substitution gives precisely the listed structural weights.
+
+## a≥4
+For t≤a, the pair never positive, diagonal only q=t=a and 1<x<a could be positive +12 each, ≤36 overall (actual x1 and x=a negative), bands nonpositive. Retain just q=t=1 mandatory pair+diagonal x1 raw −1140−498=−1638. If a=5 there is no t>a. If a=4, t>a implies t=5, band only b=5 (potentially absent). Sum positive contributions per q by retaining all x≤4 as upper bound because all positive actual t=5 cells: q1 pair156, diagonal sum114+3·45=249, band same249; q=2,3 pair18, diagonal sum33+36+2·18=105, band same105; q4 pair9, diagonal54+2·36+54=180, band36+2·24+42=126; q5 pair≤0 but can retain −9 only when q5 included, diagonal21, band81. Their combined upper for each q1, q2/3, q4, q5 is 654,228,315,93. These follow directly from head formulas and actual tie orders: q1 leaves tied with each other (diagonal), or only 2 and4 tied (band); q=2,3<a with x=q gives doubled row, all other late x give half, except x1 formula; q=a<t gives two orders of 1 with tied leaves (diagonal six orders total; if x=a impose 0<3,4); band at b=t with both 1,3 and2,4 tied, or 0<3 with 1 when x=a; q5=t=b gives three orders interleaving1<2 and4. Thus total positive t>a at most 654+2·228+315+93=1518. With possible +36 earlier, still strictly <1638.
+
+## a=3
+Fix actual x1,2,3 and q. Drop only negative band contributions (b=4 or5), upper by all positive bands. Extend K to5 at fixed K1,K4: added t>K≥K4≥a, all nonnegative except pair+diagonal x1 alone for q>a (−9+3=−6). Overall extension costs at most 6(K−3)(5−K)≤6. We give rank sums in q1,q2,q3,q≥4 using the preceding head formulas. The following are literal contributions grouped by structural t class rather than profile signs; to make each equality independently replayable, the positive band term at t4, t5 includes only actually nonnegative b=4,5 coefficients.
+- x1 including pair: q1,t≤3 sum (−1140−498)+(−222−210)+(−66−144)=−2280. t4 gives156+114+114=384, t5 gives156+114+138+114=522. Hence q1≤−1374. q2,t≤3: (−63−57)+(−45−36)=−201; t4:18+33+33=84; t5:18+33+39+33=123. Thus q2≤6. q3,t3:−54−42=−96; t4:9+54+36=99; t5:9+54+63+36=162. Thus q3≤165. q≥4 the paired+diagonal base −6; at q=t each of b<q gives24, b=q gives27; at q<t, b=q gives48 and b=t gives3, b<t different q gives24. For q4,t4,5 the upper is21+45=66; q5,t5 gives45. All upper prefix increments after q1 nonnegative, so x1 contribution ≤−1374+6+165+66+45=−1092.
+- x2 alone: q1,t≤3 diagonal −81−90+0=−171 (root0 and2 tied t2; root0 before leaves t3). t4/t5 diagonal45 each; b4,t4 +45; t5 both b4 and b5 +45. Thus q1≤54. q2,t≤3 diagonal −54+0=−54 (root0 tied q2 with1, or both1<2 when t2); t4:36+36=72,t5:36+36+36=108. Thus q2≤126. q3,t3:12; t4:36+24=60; t5:36+30+24=90; hence q3≤162. q≥4 diagonal6 each, b<q +12, b=q=t +18, b=q<t +24, b=t>q +6. Thus q4≤24+36=60, q5≤36. Each bound nonnegative, full optional x2 ≤438.
+- x3 alone: q1,t≤3 diagonal −81−45−45=−171, same t4/5 as x2, q1≤54. q2,t≤3 diagonal−18−18=−36; t4:18+18=36; t5:18+18+18=54, q2≤54. q3,t3:−6 (all five late, full 20 actual words, initial empty); t4:54+42=96, t5:54+48+42=144; q3≤234. q≥4 same as x2 gives60,36. Thus x3≤438. 
+These fixed rank sums are obtainable from actual ties without cap tables: at x1, q<t<a no ties to leaves and root initial; at x2,q2 the actual tie with1 doubles independent words unless t2 where 1<2 shares slot and three orders; at x3 and q3,t≥3 the actual tie 0<3,4 with1 (and2 if t3) preserves original edges, not an unconstrained factorial. Each local coefficient above uses the explicit Z,S(A,0) and fixed literal comparisons, with no profile-specific max. Actual K1 prefix (or band omissions) cannot exceed these grouped bounds.
+Combine actual x1 with optional x2,x3 and extension cost ≤6: −1092+2·438+6=−210<0. 
+Hence all H1 blocks are covered.
+
+---
+
+# V. Ordinary m0 Block(a), a≥2
+Same source, fixed original J. In m0, U6 and min(K0,K1)=1. Let a=s3≥2, b=s4, q=s1,t=s2, x=s0, K=K2. Use actual disjoint pair (1,a),(a,1), diagonal (a,a), optional b>K3 band.
+
+## 1. x1 and arbitrary q-prefix
+Raw coefficients follow from same literal slot order counting as H1 late-block proof but Z0=e+2 and S(A,0)=Z0−3k for x1 (if x>1 then S(A,0)=Z0). For diagonal, true leaf exchange gives mean S34=−Z/2. For pair reverse (a,1), S34=−2Z; actual 0<4 initial and 1,2 chain. Substitution gives paired+diagonal x1:
+q1: at t1 −627, 1<t<a −219, t=a −195, t>a +60.
+2≤q<a: q≤t<a −75, t=a −72, t>a +15.
+q=a: t=a −102, t>a +6.
+q>a: each −15.
+Indeed q1 pair weights (−420,−111,−87,24), diagonal (−207,−108,−108,36) follow from initial two chains for (1,a) q=t1 and reverse, or three orders of 0<3 and free1 for q1<t (head Z5 and k actual); diagonal q=t1 has three head orders 0 and chain1<2, late tied leaves, etc. For q≥2 initial fixed root0, with a=1 or b=1 head has two names and S(A,0)=−2; actual 1,2 tie and late leaf exchange give pair (−36,−36,0), (−48,−12), then −12; diagonal (−39,−36,15),(−54,18), then −3. These are exact structural slot constants, not profile sign estimates.
+As K≤6, every q≥2 full t row is negative (q<a at least one −75 and t=a−72, ≤4 positive t; q=a −102+4·6<0; others immediate). Thus arbitrary q-prefix paired+diag ≤ q1 sum
+ −627−219(a−2)−195+60(K−a) ≤ −582−279(a−2).
+
+For x1 optional band b>a, exact q1 full t row is 54K+18−72b. For q≥2 the true row sums are
+ q<a: 21K+9−27b+6q;
+ q=a: 33K+6+21a−54b;
+ a<q<b: 12K−3−27b+15q;
+ q=b: 9+24(K−b);
+ q>b: 12(K−q+1).
+Derivation: q1,t1 head0 plus1<2 gives −36; later t<b −18 except t=a actual double−36; t=b +36; t>b +54. q<a,q≥2: before b −6, except t=a double−12; at b +15, after +21. q=a,t=a three late orders of chain1<2 plus3 yield −27, a<t<b −21, t=b +12, t>b +33 (both actual ties counted). q>a: S13=−2; before b −15, t=b q<b −3, after b +12; q=b=t has three orders and +9, q=b<t doubles +24. All follow from the actual e1 or e2/3 head and S34=+Z, with the stated independent ties. No profile enumeration.
+
+All these row sums are increasing in K for K≥b; extending K to6 can only increase q-prefix upper (additional q rows can be dropped when negative). At a2, b3/4 rows all nonnegative beyond q1; summing these common arithmetic progressions gives upper363 and183. At b5, q=a and q∈(a,b) are negative, q=b,>b total45; q1−18 gives at most27. At b6, q<a≤6 first row type ≤135−162+24<0 (q≤a−1≤4), q=a ≤204+21·5−324<0, a<q<b ≤69−162+75<0; sole q=b positive9, q1−90, hence band≤−81. This last argument works every a. At a≥3, b4 only a3; upper from arithmetic progressions237; b5 q<a upper6q for q≤3, q=a upper18, a<q<b upper18, q=b and later45, q1−18, gives conservative ≤30+18+18+45−18=93 even if these maxima coexist (actual ≤75). Thus for a2 all bands≤363+183+27=573 <582; for a≥3 all bands≤237+93=330<861. Along with paired+diag this proves strict for K0=1.
+ 
+## 2. q1 and optional xlate (K1=1)
+Already-known x1 q1 pair+diag ≤−582−279(a−2). Positive band q1 upper at K6 is (126,54,0,0) for b=3,4,5,6 from 342−72b, hence at most180 for a2,54 for a3, zero a≥4.
+Now each x∈2..min(K0,a) gives diagonal q1,t1−36; at 1<t<a −27 (doubled when t=x), at t=a zero if x<a, −27 if x=a; at t>a +27. Explanation: S(A,0)=Z, S13=Z; actual diagonal leaf exchange S34=−Z/2. t<a no tie to leaf4, S42=−2Z; if t=a and x<a all 2,3,4 free, sum0; if x=a impose0<3,4 giving actual true zero-order restoration score−27. Hence diagonal sum ≤27K−54a−9 (both x<a and x=a have one extra−27 at t≤a). For optional band b>a, t<b contributes exactly zero even with ties (2+1−6+3=0); t=b, t>b contribute +27, the first has doubled order and averaged S42. Thus each xlate adds at most
+max(0,27·6−54a−9+27(6−a)(7−a)/2).
+At a2 this is315, a3 153, a4 18, a≥5 zero, decreasing. At a2 one optional xlate: total≤−582+180+315=−87; at a3 at most two optional xlate: ≤−861+54+306<0; at a≥4 at most five optional xlate each≤18, and x1 ≤−1140, so strict. 
+This closes the ordinary m0 blocks under the actual root-cap OR.
+
+---
+
+# VI. Increment I_h Block(a), a≥2
+Same fixed original J, ordinary raw m0 score, U5, min(K0,K1)=1; actual factor 1+n_h with h=2..5. We use exact unweighted rank coefficients derived in ordinary Block proof, with occupancy counted on each literal slot vector (not on restored auxiliary words). No cap maxima; all bounds below come from row formulas and actual relative h position.
+
+## 1. Paired/diagonal x1
+Denote by P(q,t) the raw pair of leaf slots (1,a),(a,1) and by D(q,t) the diagonal (a,a). Let C=P+D. Increment value exactly (1+[q=h]+[t=h]+[a=h])C+[a=h]D, since diagonal has two leaf occupants at a. Ordinary proof gives C(q1,t) = −627 at t1, −219 for 1<t<a, −195 t=a, +60 t>a. For every q≥2 full t row C<0 as in ordinary proof; adding the q-h copy preserves negativity. If t=h alone contributes positive, then h>a, that extra is ≤15 for q<a, ≤6 q=a, while the respective row starts with −75 and −102; q>a entirely negative. If h=a, the extra t=a term is negative and D full row also negative: q<a starts with −39 and −36, later +15 at most three terms; q=a −54+3·18 (at most equality), q>a negative. Thus weighted q≥2 rows all ≤0. For q1, C sum≤−642−279(a−2) because K≤5. If h≠a, extra at most+60 (or absent), so ≤−582−279(a−2). If h=a, q1 value =2Csum+Dsum−195, with Dsum≤−207−108+3·36=−207, therefore ≤−1686−558(a−2). Mandatory first q1 row always exists. 
+ 
+For optional band b>a, use raw row functions F(q) of ordinary proof evaluated at K=5, and literal coefficient v(q,t). With c=1+[h=a]+[h=b], weighted q row is exactly cF(q)+[q=h]F(q)+[q≤h]v(q,h). Any actual K≤5 can be extended in this band at fixed q-prefix: added t>K≥b strictly positive or zero; new q rows can be included only if positive for upper bound. Thus upper=weighted q1+sum positive parts of the other q rows.
+
+## 2. x1, a2
+If h=a2, in any positive band cell q=t=a impossible and t=a<b negative, so positive weight ≤3 even when q=a. Ordinary positive contributions at U5 for b=3,4,5 are respectively ≤315,192,57, directly sum of t=b and t>b from common v(q,t) formula (q1 t=b36 then54 per later; q=a t=b12 then33 per later; a<q<b t=b negative then12 per later; q=b=t9, then24 per later, q>b12). Total ≤3·564=1692. Every included band has mandatory q=t1 negative −36, doubled to −72. If no band, no debt; else ≤1620<1686.
+
+If h>a2, b3 has all raw q-row sums positive: common F gives q1=72, q2=51, q=b=3 gives57, later24,12; sum216. Weighted contributions at q2...5 remain nonnegative (only if t=h cell negative, impossible h≥3=b here); full extension upper c·216+F(h)+column h. For h=b3 the column 36+12+9=57, hence 546; for h>b3, column 54+33+24+12(h−3), while F(h)=12(6−h), their sum147, hence upper363.
+
+For b4 the exact F rows are q1=0, q2=−3, a<q<b (q3)=−6, q4=33,q5=12. Three **relative h cases** from row formula:
+- h<b (h3): q1−18; q2,q3 become negative (−3−21 and 2·(−6)−15); later unchanged sum45. Hence ≤27.
+- h=b (h4): q1=36; q2≤6, q3 negative, q4=3·33+9=108, later24. Hence ≤174.
+- h>b (h5): q1=54; q2≤−3+33=30,q3≤−6+12=6,q4≤33+24=57,q5=2·12+12=36. Hence ≤183.
+
+For b5, q1 base−72. If h<b, extra q1−18, all q2..4 nonpositive (F negative, t=h<b or tied to a impossible h>2, all v≤0), q5≤9. If h=b, q1 2·(−72)+36=−108, q2..4 negative even adding their t=b coefficients ≤12 to doubled negative rows, q5=36. Thus always negative. Combine actual included bands by nonnegative upper bounds: h3≤546+27=573; h4≤363+174=537; h5≤363+183=546. All under paired+diag reserve582. These are three actual relative occupancy branches with explicit row sums, not finite cap extrema.
+
+## 3. x1, a≥3
+For a3 the b4,b5 positive ordinary portions at U5 are at most216,72, respectively (same direct common v sums: q<a positive t=b or >b are15,21; q=a12,33; q1 36,54; q=b 9,24; etc). For h=a, weight ≤4, total debt≤1152<1686. If h≠a, paired+diag reserve≥861. For h<a, positive cells have t≥b>h, occupancy can only hit q, factor≤2, debt≤576. If h=4: b4 factor≤3 except q=t=h with weight4 and base9, debt≤3·216+9; b5 h<b, t=h negative, q=h only t=b tie with q<b gives negative, so positive cells no extra occupancy, debt≤72; total729. If h=5: b4 no leaf at h, weight≤2 except q=t=h base12, debt≤2·216+12; b5 h=b factor≤3 except q=t=h base9, debt≤3·72+9; total669. All <861.
+a4 has only possible band b5; positive ordinary portion≤93, weight≤4 thus≤372<1140. a5 has none. This proves all weighted x1 blocks when K0=1.
+
+## 4. q1-only and optional late x (K1=1)
+At q1, paired/diag x1 reserve as §1. For x1 bands, ordinary q1 F≤54·5+18−72b; t=h additional counts produce only v(1,h). For a2, b3 base72,b4 base0,b5−72. If h=a, weighted b3 ≤2·72−36=108, later bands negative. If h3: b3 2·72+36=180, later negative; if h4: b3 72+54=126,b4 36,b5 negative; if h5: b3 126,b4 54,b5 negative. Thus x1 band debt≤180. For a≥3 and h≠a, only b4 may give positive (base0, extra≤54), b5 always negative; if h=a, upper all positive q1 band contributions ≤4·(90+36)=504 since a≥3,b≥4, t=b coefficient36, t>b54. 
+
+For optional x≥2, q1, exact unweighted diagonal and band coefficients from ordinary proof: diagonal −36 at t1, −27 before a (one extra−27 at t=x if x<a), t=a zero or−27 (if x=a), t>a +27. Band exactly0 at t<b, +27 at t≥b. Weight actual 1+[h=x]+[h=a]+[h=b]+[t=h] (diagonal b=a).
+For a2 only optional x=a2: unweighted diagonal at K5=−36−27+3·27=18. If h=a, weighted diagonal =4·18−27=45, because x,a,b all equal2, t=a adds negative; if h>a, weighted diagonal≤18+27=45. Band if h=a weight3, positive total ≤81·(3+2+1)=486. If h>a, basic total27·(3+2+1)=162; additional leaf contribution ≤27(6−h) and extra actual t=h at most27(h−2), hence combined≤270. Thus h=a very safe (x1 reserve1686, debts≤180+45+486); h>a total x1 plus xlate debt ≤180+45+270=495<582.
+For a≥3 and h=a, simply drop all negative optional xlate coefficients. At most a−1 optional x's, each positive diagonal and band weight≤4 (t≥a equality only nonpositive diagonal; band t≥b>a), total per x≤4·27[(5−a)+(5−a)(6−a)/2]. At a3 at most2·540=1080; a4≤3·216=648,a5 zero. With x1 bands≤504, comfortably below paired/diag reserve≥1686+558(a−2). If h≠a, each actual xlate positive diagonal weight≤2 (h=x<a or t=h>a, never both), each positive band weight≤3 (h=b gives possible t=h; h=x<a cannot also t=h). Thus per x debt≤54(5−a)+81(5−a)(6−a)/2. At a3 two x ≤2(108+243)=702, a4 three x ≤405,a5 zero. With x1 band≤54 these <861. 
+
+This closes all increment blocks.
+
+# Conclusion
+Every original fiber has strictly negative price, because all disjoint blocks are negative except the single H1 Block(2), whose possible positive contribution ≤708 is covered exactly once by Block(1)≤−720. The increments restore the full actual m1,H score without changing the original comparison directions. Summing the true external fibers preserves negativity and contradicts simultaneous >2/3 original strong probabilities. The argument uses only actual slot/rank restoration, exact tie multiplicities, explicit polynomial sums, and the original structural guard; it is independent of historical keys and has no finite cap-profile sign maximum. 
