@@ -5444,3 +5444,243 @@ Let a=min(K0,L0)−4, b=|K0−L0| (a+b≤4). The only two actual v ranks2 and3 b
 Both negative coefficient-wise. All actual initial B orders and zero tie orders are counted by the same two literal rank groups; no other v slots before u.
 
 This covers every true initial-z x1 branch by rank-cut arithmetic and elementary scalar inequalities, contingent on independently verifying displayed shared polynomial identities (common symbolic rank sums, not finite sign tables). Combined with1862–64, 1868–71, this completes author candidate for full original joint62 true OR. No source count until independent full audit and curator.
+
+---
+
+## Tag47 selected slot3: entire true full-C-word OR under a single fixed original price
+
+The actual graph is two chains 0<1<4 and 2<3<4 with common top, a incomparable all private B, b below B, C above both a,b, true selected zero c and all actual optional spectators retained. Original literal active score is S02+S21+S1c+Sc3; actual q0 gives a→0. Use one fixed alternate score J*=S02+S21+2S1c+3Sc3+2Sa0 throughout all genuine exterior words, no conditional choice. Actual r≤5, lower deadlines≤7, top≤9, K_i≠r. Original a restoration is n1+2 and favorable a<0 rank positions exactly counted. The six disjoint cutoff guards are B-tail<c (literal nonpositive), B-tail after and A-tail<c (all early A), both tails after with neither, only A, only B, or both heads before c. The following complete common rank-polynomial proofs and actual convex endpoint payments establish the same J*≤0 in every original exterior word. Independently checked source part0 i0..26, m1=16/m2=11 controls, 72 distinct physical chart/base (36 each) with no missing or extra; whole 27 retired, disjoint old slot2 and slot5 44. Current original selected tally 71/83, remaining slot4 12. Prior localized S02 six-control guard is not separately counted.
+
+
+### Tag47 slot3 unified J*: true equal-early A-arm cap guard
+Same actual full C word including selected c and any second zero; same global fixed price J*=S02+S21+2S1c+3Sc3+2Sa0. This proves a genuine partial same-price pointwise guard, not independently chosen comparisons. Let physical slot deadlines K0=K1=ℓ, selected c actual exterior index r>ℓ, and K2≥ℓ. All lower caps ≤7, top≤9, r≤5, so ℓ is actual integer in 1..4. K2≤K3 true. Keep real top4 slot t, then clip each lower cap by t. Use direct original weighted rank word count (a has n1+2 actual restores). For price J*/3=I_middle+2I(1<c)+3I(c<3)+2I(a<0)−5, since both A names before c, this reduces to I_middle−3I(3<c)+2I(a<0). This is the SAME unified price; any exterior outside this guard still needs equivalent same-price proof.
+
+## Exact counting before ℓ when t>ℓ
+Let h=min(K2,t)−ℓ, d=min(K3,t)−ℓ (0≤h≤d), z=r−ℓ≥1. Split by m∈{0,1,2} number of B-arm names 2,3 placed in first ℓ actual slots. Both A names there by cap. For M=2+m total labels in first ℓ slots, their relative arm orders are exactly binom(M,2), all equally permitted since B caps≥ℓ. Number of unlabelled rank slot-vectors N_M=binom(ℓ+M−1,M). Weighted sum with actual a positions for each fixed arm-order word is W_M=(2+M/ℓ) N_M, because n1 has average M/ℓ by symmetric slots and top t>ℓ≥1 is not in initial slot. Every a restore counted once, including before b.
+
+Let A_M be total weight of a<0 over all binom(M,2) arm orders and unlabelled slot vectors. If a is before b or immediately after b there are two always favorable holes. If a after q≥1 of the n1 initial lower names, favorable A allocations count binom(M−q,2), so
+A_M=2 binom(M,2)N_M + Σ_{q=1}^{M−2} binom(M−q,2) N_{M−q}.
+This uses exact # slot vectors with n1≥q = N_{M−q} by deleting q first-slot tokens. Hence
+A2=2N2, A3=6N3+N2, A4=12N4+3N3+N2.
+Middle event 0<2<1 impossible if m=0. For m=1 exactly one of three arm orders; for m=2 exactly two of six orders. Thus middle weight W3 or 2W4, no effect from actual slot ties because arm-order sequences are counted literally. 
+
+After ℓ, for m=0 both B restore in weak holes with caps h,d, T(h,d)=h(2d−h+1)/2; both before c count T(min(h,z),min(d,z)). For m=1 only tail B3 remains, d choices, min(d,z) before c; for m=2 both before c. All upper/within-slot constraints unchanged since top fixed and B ordering true. Consequently exact original unnormalized J*/3 in slot t>ℓ is
+2A2 T(h,d)−3W2 T(min(h,z),min(d,z))
+ +(W3+2A3)d−9W3 min(d,z)+2A4−16W4.
+This follows directly from same weighted original price, not a conditional choice of comparisons.
+
+For fixed caps increasing z only enlarges the two negative counts, so replace z by1 (conservative even when a cap cannot equal actual c slot). If actual K2>ℓ then h,d≥1 in all t>ℓ; negative clipped counts T(1,1)=1 and min(d,1)=1 fixed. Increasing K2,K3 to7 only increases remaining positive terms. If K2=ℓ and K3>ℓ, h=0 and d≥1; enlarge tail cap to7 likewise. If both B caps≤ℓ then 3<c always and literal J*≤0, no need further. Hence only two universal bounds, both arms after ℓ maximally wide or B-head cap ℓ. For each, the resulting sequence of t>ℓ prices is nondecreasing with t because h,d=min(7,t)−ℓ rise together (or h=0); thus cumulative price as function of top deadline is discrete convex, maximum at t=ℓ (no extra slots) or t=9. Extending top upper to9 only as this convex endpoint bound, not monotone per-slot assertion.
+
+## Before ℓ and outer sum
+If top t≤ℓ, all lower caps clip to t because original B root cap≥ℓ, all lower names before c. Same M4 counting with ℓ replaced t gives 2A4(t)−16W4(t), strictly negative. (For t=1 top itself is in initial gap, adding one a hole; true six-order calculation gives −80 instead of −64, so an additional −16. To check: all initial full projection has n1=5, common a options7; sum over all 6 true lower orders of J*/3 is −80.) Let S0=−16+Σ_{t=1}^ℓ(2A4(t)−16W4(t)). This is negative. Endpoint top=t≤ℓ also negative by same per-slot argument.
+
+Set m=7−ℓ; n=9−ℓ; H1=Σ_{t=ℓ+1}^9 min(7−ℓ,t−ℓ)=m(m+5)/2; H2=Σ h(h+1)=m(m+1)(m+8)/3. At endpoint9, full upper price J*/3 bounded by
+P=S0+A2 H2+(W3+2A3)H1+n(2A4−16W4−3W2−9W3)
+when both B caps >ℓ, or
+Q=S0+(W3+2A3)H1+n(2A4−16W4−9W3)
+for B root cap=ℓ.
+These are ordinary one-variable binomial/power-sum identities. Substitute N2=ℓ(ℓ+1)/2, N3=ℓ(ℓ+1)(ℓ+2)/6, N4=ℓ(ℓ+1)(ℓ+2)(ℓ+3)/24 and W/A above. The exact common polynomials are
+360P=−81360+29604ℓ+78180ℓ²−35220ℓ³−2040ℓ⁴+396ℓ⁵,
+360Q=−71640−52836ℓ+18660ℓ²−6180ℓ³−5520ℓ⁴+516ℓ⁵.
+For explicit algebra replay S0=−16−(983/30)ℓ−(275/12)ℓ²−(43/6)ℓ³−(13/12)ℓ⁴−ℓ⁵/15 follows the displayed ordinary sums; no arbitrary cap profiles tested.
+
+At actual integer ℓ=1 (just first hole), P=−29,Q=−325. For ℓ≥2 put u=ℓ−2∈[0,2]:
+360P=−11160−113916u−150420u²−35700u³+1920u⁴+396u⁵ <0 since positive higher terms ≤5424u³. For Q, put v=ℓ−1∈[0,3]:
+360Q=−117000−53556v−27840v²−23100v³−2940v⁴+516v⁵ <0 since final term≤1548v⁴. Hence entire guard strict without finite cap-table. Note actual integer first-hole case matters; no assertion for fictitious fractional ℓ between1 and2.
+
+This includes the difficult true profiles with K0=K1=1,r=2 or K0=K1=2,r=3 and B caps late, but does not cover unequal A caps or A tail cap after c. No source-group retirement claimed until unified J* proven over all actual exterior guards.
+
+## Unequal A head cap k≤ℓ extension (same true J*, A tail cap before c)
+Actually the whole guard only requires K0=k≤K1=ℓ<r, B root cap≥ℓ. The prior top endpoint and B-cap upper reasoning is unchanged; before ℓ there is now an exact truncation of A root. Write v=ℓ−k≥0, actual integers k≥1,k+v≤4. For M=2,3,4 total lower labels placed before ℓ, specify actual A root rank i within that M-token prefix (1≤i≤M−1), then choose tail rank in M−i ways. Let U_i^M be unweighted slot-count with root rank i in first k holes:
+U_i^M=Σ_{p=i}^M binom(k+p−1,p)binom(v+M−p−1,M−p).
+Here p is actual number of prefix tokens in first k holes (thus bounds i). For v=0 use binom(v+j−1,j)=(v)_j/j!, including j0=1. Weighted count with actual a restores is
+Z_i^M=Σ_{p=i}^M [2 binom(k+p−1,p)+binom(k+p−1,p−1)]binom(v+M−p−1,M−p),
+because sum n1 over first k slot distributions equals p/k times their count. Actual a<0 favorable weight is
+F_i^M=2U_i^M+Σ_{q=1}^{i−1} U_{i−q}^{M−q},
+by deleting q true first-slot tokens for each extra favorable a hole. Consequently define
+Z_M=Σ_i(M−i)Z_i^M, A_M=Σ_i(M−i)F_i^M, M_M=(M−2)Z_1^M.
+The latter is exact middle event count: among A-rank pairs, middle occurs only if i=1 and A tail rank>2, giving M−2 choices. All true B-arm prefix/tail placements, a restores, and same-slot order multiplicities accounted once.
+
+For t>ℓ the exact earlier J*/3 formula therefore becomes
+2A2 T(h,d)−3Z2 T(min(h,z),min(d,z)) +(M3+2A3)d−3Z3 min(d,z)+M4+2A4−3Z4.
+As before replace z by1, maximize B caps to7 (separate K2=ℓ), and bound top cumulative by endpoints ℓ and9. For top t≤k all arms equal clipped t so previous negative S0(k) applies (extra t1 correction). For k<t≤ℓ use the same counts with v'=t−k, M=4 and all lower before c, giving V(k,v')=M4+2A4−3Z4; this quantity is nonpositive directly from literal 3<c and I1c true. Thus ℓ endpoint negative. The full endpoint at9 has two polynomial upper bounds
+P(k,v)=S0(k)+Σ_{j=1}^v V(k,j)+A2 H2+(M3+2A3)H1+(9−ℓ)(V(k,v)−3Z2−3Z3),
+Q(k,v)=same without A2 H2 and −3Z2.
+Here H1,H2 same as prior with ℓ=k+v. Substitution of the displayed low-rank binomial sums and ordinary Faulhaber gives the following **grouped** polynomial identities (multiply360):
+P(k,v)=P(k,0)+v[-110550+194400k−103860k²−8580k³+1980k⁴]+v²[-31545−62250k−11700k²+3540k³]+v³[-1950−4020k+2700k²]+v⁴[405+750k].
+Q(k,v)=Q(k,0)+v[-101910+42720k−13140k²−22620k³+2580k⁴]+v²[-32625−570k−29340k²+4620k³]+v³[-1950−11100k+3540k²]+v⁴[405+990k].
+Constants are precisely prior equal-arm polynomials (with same ×360 scaling). These formulas are one common actual-rank convolution, not a per-cap sign table. Bounds:
+P_v coeff ≤−110550+194400k−103860k²−660k³<0 by k≤4 and a single square (194400²/(4·103860)<110550).
+P_v² coeff≤−31545−52410k (use k≤4 twice). Positive parts of remaining v³,v⁴ after factoring v² are ≤3·2700k²+9(405+750k)≤39150k+3645, since v≤3, k≤4; paid by that v² coefficient.
+Q_v coeff≤−101910+42720k−13140k²−12300k³<0 by square. Q_v² coeff≤−32625−570k−10860k². For v>0 the actual integer k≤3, hence Q_v³ coeff<0 (3540k≤10620<11100); positive v⁴ factored ≤9(405+990k), paid by Q_v² via elementary quadratic. At v=0 prior equal-cap proof applies. Thus P(k,v),Q(k,v)<0 over actual entire guard.
+
+This expands same original fixed-price proof from equal A caps to every K0≤K1<r and K2≥K1. It does not yet cover a B head cap earlier than A tail, nor cases K1>r. No chart-specific price or source net grade change.
+
+## Remaining early-A case: B head cap h<ℓ (same J*)
+Let A head cap k≤A tail cap ℓ<r, B head cap h<ℓ. If B tail deadline before c, J* literal≤0; otherwise freeze actual top t>ℓ and set d=min(K3,t)−ℓ≥1. (t≤ℓ all four lower before c, literal≤0.) B head always before ℓ, so only m=1 (B tail late) or m=2 (both before ℓ) occur. Use original weight n1+2 precisely, and let Z_M, A_M, I_M be original total weight, favorable a<0 count, and middle 0<2<1 count among first M=2+m lower names before ℓ, with both actual head caps k,h imposed. Same J*/3 conditional top price:
+(M3+2A3)d−3Z3 min(d,r−ℓ)+I4+2A4−3Z4,
+where M3 denotes I3. Since r−ℓ≥1 and d≥1, it is bounded by
+U=(7−ℓ)(I3+2A3)−3Z3+I4+2A4−3Z4.
+No top accumulation needed if U<0.
+
+Exact common rank count of these first-ℓ prefixes: set p=min(k,h), q=|k−h|, s=ℓ−max(k,h). Let N(x,j)=(x)_j/j! count slot occupancy, with N(0,0)=1. For each true M-token arm word (M3: 012,021,201; M4: the six actual lower orders), define i,j as 1-based ranks of A head0,B head2. Split token counts n,b,c in first p, next q, remaining s slots, n+b+c=M. Include the term exactly when the rank of earlier-deadline head is ≤n and other head rank≤n+b. The true total weight contributed by this word/segment occupancy is
+[2N(p,n)+N(p+1,n−1)] N(q,b)N(s,c),
+where N(p+1,n−1)=0 if n=0 (same n1 expectation argument). Actual a<0 favorable weight is
+[2N(p,n)+Σ_{j'=1}^{min(i−1,n)}N(p,n−j')] N(q,b)N(s,c),
+deleting true first-slot tokens as before. For middle count include total weight exactly for words 0<2<1. Summing these single common formulas gives Z,A,I; no arbitrary physical cap profile is tested.
+
+The polynomial 24U has a particularly simple sign after mandatory true head-hole shifts:
+- if k≤h<ℓ then p≥1,s≥1; put x=p−1,y=q,z=s−1;
+- if h<k≤ℓ then p≥1,q≥1; put x=p−1,y=q−1,z=s.
+In both x,y,z nonnegative and x+y+z≤2. Direct substitution into the rank count just given yields the following **two factored nonpositive remainders** (all variables x,y,z):
+Case k≤h:
+24U=−864+136x
+−(1560z+576z²+864y+1368yz+216yz²+840y²+408y²z+168y³)
+−x(1412z+576z²+600y+1320yz+144yz²+780y²+288y²z+128y³)
+−x²(452+852z+144z²+1128y+504yz+324y²)
+−x³(436+208z+256y)−64x⁴.
+Case h<k:
+24U=−672+88x
+−(1584z+792z²+1488y+1500yz+216yz²+804y²+324y²z+108y³)
+−x(1604z+720z²+1628y+1560yz+144yz²+816y²+216y²z+72y³)
+−x²(572+972z+144z²+1032y+408yz+204y²)
+−x³(436+208z+208y)−64x⁴.
+The only potentially positive terms are 136x and88x, each paid by its negative constant using x≤2. These are uniform exact common polynomial identities with explicitly factored negative remainder; not a coefficient envelope or arbitrary per-chart inequality. Thus U<0, and all actual top slots have J*≤0 in this guard (sum t>ℓ negative unless absent, t≤ℓ literal already).
+
+This completes **every A tail cutoff before actual c**, K1<r, including all unequal A and B head earlier/later cap possibilities, with same single original J*. Remaining domain K1>r (equality disallowed because true c has no B predecessor). No source net count until full same-price closure.
+
+
+---
+
+### Tag47 slot3 same J*: all lower actual caps after selected c
+True fixed original price J*=S02+S21+2S1c+3Sc3+2Sa0 (no chart-dependent direction). Actual full C word including selected c index r, all lower physical deadlines >r. Thus r≤6 by cap≤7 and actual r≤5. Common top slot t≤9. If t≤r all lower before c, score literal nonpositive. For t>r use suffix cap after c (clipped by actual top): a= min(K0,t)−r ≤ b=min(K1,t)−r, h=min(K2,t)−r ≤ d=min(K3,t)−r, each ≥1, ≤s=min(7−r,t−r). Write N_j=(r)_j/j! number of nondecreasing prefix tuples in first r holes.
+
+## Common prefix-suffix identity and bound
+For each true lower word w and m lower names in first r slots, prefix unconstrained (all actual caps >r). Actual n1+2 weight sum over unlabelled prefix is 2N_m+Σ_{q=1}^m N_{m−q}. If original root0 has 0-based full lower-word rank i0, favorable a-before0 weight is 2N_m+Σ_{q=1}^{min(m,i0)} N_{m−q}. Exact by deleting q first-slot tokens, including when 0 suffix (all a before it). Thus original prefix weighted J* price factor is
+(3I_middle−1+2S1c+3Sc3−4)(2N_m+Σ N_{m−q})+6(2N_m+Σ_{q≤i0}N_{m−q}),
+where c comparisons fixed by actual m and lower ranks. Multiply by true suffix word counts. Combining the six actual lower words by remaining suffix labels yields the following exact aggregate:
+- m0: 6 times suffix orders 0213 and0231; other four zero.
+- m1: (6r−3) times suffix orders 213 and231, minus6 times suffix 123; B-first prefixes zero.
+- m2: +12N2 times true suffix B-chain2<3, −(18N2+9r+9) times A-chain0<1, +(6N2−3r−9) times the two independent tail orders1,3.
+- m3: +(42N3+9N2+3r+3) times d (Btail suffix), −(48N3+30N2+36r+42) times b (Atail suffix).
+- m4: −24N4−30N3−42N2−48r−48.
+These are simple actual prefix insertion identities, not cap-profile sign controls.
+
+For fixed B suffix tuple 1≤i≤h, i≤j≤d, number ways to place actual A tail after B head is (b−i+1)_++1(j≤b), while before B head it is min(b,i). If A root additionally before B head (middle orders), it has min(a,i) actual legal positions. Set
+Y_i=(b−i+1)_+(d−i+1)+(min(b,d)−i+1)_+,
+Y=Σ_{i=1}^hY_i, e=Σ iY_i, X=Σ (d−i+1)min(b,i).
+Then m0 positive count ≤ min(aY,e), m1 exact Y,X. Combining all pieces gives pointwise true top-slot price upper (units J*, NOT J*/3):
+G=(6r−3)Y+6min(aY,e)−6X+12N2 T(h,d)
+ +(6N2−3r−9)(bd+min(b,d))−(18N2+9r+9)T(a,b)
+ +(42N3+9N2+3r+3)d−(48N3+30N2+36r+42)b
+ −24N4−30N3−42N2−48r−48,
+where T(u,v)=u(2v−u+1)/2. The upper min(aY,e) is only elementary true sum min(a,i)≤a,i, not profile envelope.
+
+## r≥2: single-Gamma/rank convexity envelope
+G nondecreasing in h,d. For h→h+1=i, min term and Y increase, negative X increment ≤b(d−i+1), T increment d−i+1; since 12N2≥36, b≤5, net≥0. For d increment, negative X increase ≤bh; T increase h pays it since 12N2≥36≥6b, other terms d nondecreasing (6N2−3r−9≥0). Thus replace h=d=s, both clipped by actual t. For this case Y=b(b+1)(3s−b+4)/6 and weighted e/Y≤(b+2)/3: Y_i=(b−i+1)(s−i+2), a decreasing tilt of the triangular weights b−i+1 (mean (b+2)/3). X=b s(s+1)/2−b(b−1)(3s−b+2)/6. Use min(aY,e)≤(b+2)Y/3 and T(a,b)≥b. Call resulting upper Gbar(b). Collecting its difference from b=1 gives
+6[Gbar(b)−Gbar(1)]/(b−1)=
+−474r+12rb−6rb²+36rs+18rsb−270r²+18r²s−48r³−54s+33sb+6sb²−342+26b−3b²−2b³−18s².
+At b=1 equality; otherwise this is negative: 12rb−6rb²≤6r; 36rs+18rsb≤630r since s≤5; −270r²+18r²s≤−180r²; −54s+26b≤−28s; 33sb−18s²≤15s²; 6sb²−2b³≤4s³ by monotonic in b≤s. Last scalar 15s²+4s³−28s≤735 on 1≤s≤5. Overall ≤162r−180r²−48r³−342+735<0 for r≥2. Thus Gbar(b)≤Gbar(1), with a single analytic inequality independent all suffix cap ordering.
+
+At b=1 the bound is
+Gbase(s)=(12N2−6)s(s+1)/2 +(6r+3+6N2−3r−9)(s+1)
+ +(42N3+9N2+3r+3)s
+ −(18N2+9r+9)−(48N3+30N2+36r+42)−24N4−30N3−42N2−48r−48.
+It increases with s=min(7−r,t−r). Therefore cumulative late top contribution has max at top deadline r (no late top slots) or9; this is a discrete convex upper sequence with caps clipped at actual t. Actual early top t≤r all lower clip at t, all before c; full early sum S0(r) in J units equals 3 times S0 from earlier early-A proof: −48−(983/10)r−(275/4)r²−(43/2)r³−(13/4)r⁴−r⁵/5. At outer9, sum Gbase over s=1..7−r then constant twice more. Ordinary power sums give
+60[S0+ΣGbase]=−117540+50112r+43830r²−18810r³−990r⁴+198r⁵.
+Let u=r−2∈[0,3]; this equals −1980−16128u−76950u²−18810u³+990u⁴+198u⁵ <0 (positive high terms ≤4752u³). Thus entire r≥2 guard strict.
+
+## r=1: actual first-hole branch
+Now N2=N3=N4=1. G=3Y+6min(aY,e)−6X+12T(h,d)−6(bd+min(b,d))−36T(a,b)+57d−156b−192.
+Increasing d never decreases this upper: min(aY,e) increments at least ΔY since a≥1 and e increments weighted i≥1. ΔY≥Σ_{i≤min(h,b)}(b−i+1); ΔX=Σ_{i≤h}min(b,i); ΔT=h. If h≤b, total increase ≥h(9b+21)−(15/2)h(h+1)+51−6b>0 using h≤b≤6. If h>b, lower increase is 7.5b²−4.5b+h(12−6b)+51; for b≥2 use h≤6 giving 7.5b²−40.5b+123>0 by square, b=1 obvious. Replace d=s.
+If b≤2, increasing h gives nonnegative increments (for i>b, 12−6b≥0 times tail allowance; for i≤b lower coeff 9(b−i+1)+12−6i>0). Thus h=s. For b=1 exact G=U(s)=3s²+63s−381. For b=2 actual integer a=1 or2, min bound yields 78s−570 or84s−606, respectively; both ≤U(s) by a single quadratic (U≥ the larger, s≤6). No physical chart case list.
+If b≥3, for h>b each extra root row changes G by (12−6b)(s−i+1)<0, so restrict h≤b for an upper. Replace min(aY,e) by e and T(a,b) by b; in this upper adding i≤b increases because (3+6i)(b−i+1)−6i+12≥15. Thus set h=b. The coarse envelope then equals
+P(s,b)=57s−192+(3.5s−3s²−189)b+(7.5s+2)b²+(s−1.5)b³−b⁴/2.
+It is convex in b on 3≤b≤s since second derivative=15s+4+6b(s-b)−9b≥6s+4. At b=3, P=−822+162s−9s²≤U(s) by positive difference 441−99s+12s². At b=s, P=−192−132s+5.5s²+3s³+.5s⁴; for 3≤s≤5, difference U−P=−189+195s−2.5s²−3s³−.5s⁴ is concave and positive at endpoints3,5. Thus for s≤5 all b have same upper U(s).
+For s=6 and b≤5, convexity b endpoints3,5 gives P≤225 (with b1/2 already≤U(6)=105). If b=6 and actual integer a≥2, omitted negative 36[T(a,b)−b]≥180, so P(6,6)=510 reduced to≤330. If a=1, retain min=aY: G≤9Y+12T−6b(s+1)−36b+57s−156b−192, dropping −6X; Y≤112,T≤21 gives ≤6. Hence s6 upper330. These are shared budget boundaries, not sign tables.
+
+For r1 actual t=1 early sum −240. Late upper sequence s=1,2,3,4,5 gives U(s) sum −795 (arithmetic series), s6 repeats thrice up to top9 and each ≤330; total≤−240−795+990=−45<0. Sequence bounds increasing, so smaller top deadline has cumulative max either early endpoint or9, both negative. This completes all lower caps after c strict using **one fixed original J*** and true top clipping. Remaining only mixed head-cap domains with A tail afterc and at least one lower head cap beforec. No source whole-grade claimed until unified proof complete.
+
+
+---
+
+### Tag47 slot3 unified J*: A-head cap before c, both tails and B-head after c
+Same one global J*=S02+S21+2S1c+3Sc3+2Sa0; true A head cap k=K0<r (selected actual c slot), A tail and B root/tail caps >r, r≤5. Put L=r−k≥1, k≥1. Actual top slots t≤r all lower before c have literal nonpositive J*. We use true early sum only for t≤k where all lower clipped caps=t: S0(k)=−48−(983/10)k−(275/4)k²−(43/2)k³−(13/4)k⁴−k⁵/5 in J units from preceding equal-cap proof. Drop other true top slots k<t≤r (all negative). For t>r use actual suffix caps b=min(K1,t)−r, h=min(K2,t)−r, d=min(K3,t)−r, each ≥1, h≤d, max≤s=min(7−r,t−r).
+
+## Exact prefix rank formula
+A head necessarily in prefix r. For each actual lower-word w and m prefix tokens (m≥rank of A0), use U_i^m,Z_i^m,F_i^m from unequal early-A manuscript with cutoff k and remaining prefix L=r−k (rank i of A0 is 1-based), other prefix names unrestricted. Prefix J price is (base−4) Z_i + 6F_i, base=3I_middle−1+2S1c+3Sc3 with c comparisons read from actual m/word. This is exact full a weight. Summing common suffix label types gives:
+suffix Bhead then Atail/Btail (orders213,231) each CY=6k−3; suffix Atail then Bchain (123) CX=−6.
+suffix only Bchain23 CT=6k+12kL+6k²;
+suffix independent tails13/31 each CI=6kL+3k²−3L−9;
+suffix Btail3 Cd=3+21.5k+4.5L+25.5k²+45kL+1.5L²+7k³+21k²L+15kL²;
+suffix Atail1 Cb=−42−67k−33L−39k²−42kL−6L²−8k³−15k²L−6kL²;
+empty suffix C0=−48−85k−74.5L−47k²−85kL−30L²−11k³−31.5k²L−21kL²−3.5L³−k⁴−4k³L−4.5k²L²−kL³.
+These common actual prefix-rank convolutions are explicit identities, not physical cap sign rows (verify by binomial sums in prior note if desired).
+
+For true suffix B tuple i≤j with i≤h,j≤d and actual A-tail cap b, counts Y_i,X as in all-after-c proof: Y=Σ_{i≤h}[(b−i+1)_+(d−i+1)+(min(b,d)−i+1)_+], X=Σ_{i≤h}(d−i+1)min(b,i). Then exact price is CY Y−6X+CT T(h,d)+CI(bd+min(b,d))+Cd d+Cb b+C0 (no all-four-late middle term because A0 prefix mandatory).
+
+## Bound true late price
+Enlarging d to s increases this upper. For r≥3, CT≥36≥6b and CI≥0 (the only negative CI case is k=L=1); ΔX≤bh, ΔT=h, ΔY≥0, Cd positive. For r2,k=L=1, CT=24,CI=−3,Cd=144 and Δd loss ≤6h+3(b+1)≤48, so still increases. For h increment i=h+1, the price change is CY ΔY+(CT−6min(b,i))(d−i+1). If r≥3 or b≤4, nonnegative. Exceptional r2,b=5,s=5, only final i=5 could lower; after enlarging d to5, Δh≥3−6=−3 using ΔY≥1. Thus enlarge h to s with possible +3 upper correction only at r2,b5. When h=d=s, Y=b(b+1)(3s−b+4)/6, X=b s(s+1)/2−b(b−1)(3s−b+2)/6, independent-tail count b(s+1).
+
+This upper, without exceptional correction, maximized at b=1: divide its difference from b1 by b−1, multiply6; identity equals
+−366k+12kb−6kb²+36ks+18ksb−216kL+36kLs−36kL²−216k²+18k²s−90k²L−48k³−90s+9sb−324+6b−3b²−18s²−18Ls−216L−36L².
+Use s,b≤5: 12kb−6kb²≤6k; 36ks+18ksb≤630k; −216k²+18k²s≤−126k²; −216kL+36kLs≤−36kL; 9sb−18s²≤−9s² and −90s+6b≤−84s. Hence ≤270k−126k²−48k³−36kL−324−216L, which is <−3·6 even at k=1 (and decreasing beyond k≥2). Thus pays the +3 exception before division (b=5 gives b−1≥1). Overall bound b1 valid.
+
+At b=1, bound G(s)=(CY+CI)(s+1)+(CT−6)s(s+1)/2+Cd s+Cb+C0, strictly increasing s because CY+CI positive and CT−6≥18,Cd>0. Thus late-top sequence increasing; bound cumulative at endpoint t=r (no late terms) or9. The actual earlier sum S0(k) negative as used (other k<t≤r dropped). At 9 sum s=1..7−r plus twice final s, and add S0(k). Ordinary power sums produce one polynomial; let x=k−1,y=L−1, actual integers x,y≥0,x+y≤3. Multiply total by60:
+P=−24300+97632x−69090x²−19170x³+1050x⁴+198x⁵
++y(−27900−30510x−51720x²+4050x³+1050x⁴)
++y²(−43485−29280x+4230x²+1890x³)
++y³(1440+2340x+1440x²)+y⁴(645+390x).
+For y>0 actual x≤2. y coeff negative by x≤3 (higher terms≤21600x²). y² coeff ≤−43485−13260x; y³,y⁴ after factoring y² ≤19170x+10125, so joint remainder≤−33360+5910x<0. For x=0 or1 the x-only core is respectively −24300 or−13680; for integer x≥2≤3, high terms ≤4932x³, and 97632x−69090x²<0, so strict. No profile signs. Therefore whole bound <0.
+
+This completes mixed-head guard K0<r<K1,K2,K3 for same fixed global J*. Remaining after-tail guard with B head beforec (A head either side) pending. No count until all same-price exterior domains closed.
+
+Minor wording: CY+CI≥0 (equals zero at k=L=1), not strictly positive. CT−6 and Cd are positive, so G(s) still strictly increases. The optional +3 exception is absorbed by b>1 difference as stated; actual exceptional h final increment may in fact be zero.
+
+---
+
+### Tag47 slot3 unified J*: B-head cap before c, all other lower caps afterc
+Same original global J*=S02+S21+2S1c+3Sc3+2Sa0, same full actual C word including selected c. Actual K2=k<r<K0,K1,K3, let L=r−k≥1. At actual top t≤r literal 3<c gives J*≤0. Retain negative S0(k) from t≤k all caps clip to t; drop other early top slots. At t>r suffix A head/tail caps a≤b and B tail cap d all ≥1, ≤s=min(7−r,t−r).
+
+Prefix B-head mandatory beforec. For true lower word w, m prefix tokens, B head rank j≤m (1-based); A head rank i may be beyond m. Use actual binomial U_j^m,Z_j^m with first k upper restriction as prior mixed-A proof. Actual a-before0 count
+F=2U_j^m+Σ_{q=1}^{min(i−1,m)} U_{j−q}^{m−q},
+with negative/zero root threshold interpreted as unrestricted. This deletes q actual first-slot tokens and keeps B head constraint; if A head in suffix, all a favorable. Prefix J price=(base−4)Z_j+6F, base=3I_middle−1+2S1c+3Sc3. Summing exact suffix label types yields only:
+suffix Achain01 coefficient C_A=−18k−18kL−9k²−9L−9,
+suffix independent tails13/31 each CI=3k²−9,
+suffix Btail3 Cd=3+21.5k+6L+25.5k²+30kL+3L²+7k³+15k²L+6kL²,
+suffix Atail1 Cb=−42−67k−45L−39k²−72kL−9L²−8k³−24k²L−18kL²,
+empty C0=−48−85k−67.5L−47k²−86kL−21L²−11k³−31.5k²L−24kL²−1.5L³−k⁴−4k³L−4.5k²L²−3kL³.
+All suffix-three words have zero aggregate price. Thus exact top-slot price CI(bd+min(b,d))+C_A T(a,b)+Cd d+Cb b+C0.
+Since C_A<0 replace T(a,b)≥b. Increase d to s: CI≥0 if k≥2; if k=1, CI=−6 and Cd≥117 pays −6(b+1) since b≤5. Now min(b,d)=b; coefficient of b is CI(s+1)+C_A+Cb<0, because positive part CI(s+1)≤18k² while C_A+Cb includes −48k² and all other terms negative. Thus b1 gives upper G(s)=(CI+Cd)s+CI+C_A+Cb+C0 increasing with s. Same discrete convex top accumulation, endpoints r/9.
+
+Sum late bound up to9 (s=1..7−r then twice final s) and add true S0(k) early negative. Ordinary power sums and prefix formulas give one polynomial, 60 times the bound with x=k−1,y=L−1 actual nonnegative integers x+y≤3:
+P=−195660−93438x−32940x²−13470x³−270x⁴+258x⁵
++y(−116640−85575x−20835x²+660x³+1170x⁴)
++y²(−20610−13545x+3375x²+1800x³)
++y³(1530+2610x+1260x²)+y⁴(540+360x).
+For y>0, x≤2 and y≤3−x. The positive x y³ and x y⁴ terms ≤33210xy, paid by −85575xy. The x² y² and x² y³ positive terms ≤(6750+5040)x y² using y≤2 when x≥1, are paid by −13545xy² (when x=0 vanish). Remaining y³,y⁴ constants ≤9450y², paid by −20610y². Terms 660x³y+1800x³y²+1170x⁴y+258x⁵, when x≥1 use y≤2 and actual integer xy≤2: ≤(1320+7200+2340+2322)x³=13182x³, paid by −13470x³. If y=0, x⁵ term ≤2322x³. All remaining terms negative. (For x²y³ charging use x≤2 and y≤2, hence 3375x²y²≤6750xy²,1260x²y³≤5040xy²; no unaccounted term.) Therefore bound strict. No grade count until same-price final both-head-before domain is complete.
+
+
+---
+
+### Tag47 slot3 final actual guard: both head caps beforec, both tail caps afterc
+Same one original fixed J*=S02+S21+2S1c+3Sc3+2Sa0. Actual K0=k<r,K2=h<r<K1,K3, let p=min(k,h)≥1,q=|k−h|≥0,u=r−max(k,h)≥1. Then r=p+q+u≤5. Actual top t≤r all lower beforec so J* literal nonpositive; retain true sum S0(p) from t≤p all clipped same, drop other early tops.
+
+For t>r actual suffix tails caps b=min(K1,t)−r,d=min(K3,t)−r both≥1, ≤s=min(7−r,t−r). Prefix exact rank counts by same two-head cutoff segment formula as previous early-A B-head-earlier manuscript, with p,q,u slots and true arm order. For prefix containing M=2,3,4 lower names with both heads included, assign n,j,l tokens to first p,next q,remaining u slots. Include only when true earlier-head rank≤n and other head rank≤n+j. Common true weight [2N(p,n)+N(p+1,n−1)]N(q,j)N(u,l); true a-before0 favorable count [2N(p,n)+Σ_{v=1}^{min(i0−1,n)}N(p,n−v)]N(q,j)N(u,l); use original prefix J coefficients (base−4) weighted total+6 favorable. This is exact finite rank formula at at most four names, not arbitrary cap-profile sign. Suffix only independent tails (both head prefix), or one tail or empty. Thus exact fixed top price is CI(bd+min(b,d))+Cd d+Cb b+C0, with the following common prefix identities (multiply all by2):
+k≤h: 2CI=−18−6q+12pq+6p^2, 2Cd=+6+6u+9q+6qu+3q^2+43p+48pu+90pq+36pqu+30pq^2+51p^2+30p^2u+42p^2q+14p^3, 2Cb=−84−54u−66q−24qu−12q^2−134p−72pu−84pq−24pqu−12pq^2−78p^2−30p^2u−30p^2q−16p^3, 2C0=−96−126u−30u^2−149q−111qu−12qu^2−60q^2−21q^2u−7q^3−170p−154pu−24pu^2−170pq−78pqu−42pq^2−6pq^2u−2pq^3−94p^2−60p^2u−6p^2u^2−63p^2q−18p^2qu−9p^2q^2−22p^3−8p^3u−8p^3q−2p^4.
+h<k: 2CI=−18+6p^2, 2Cd=+6+6u+12q+12qu+6q^2+43p+48pu+60pq+24pqu+12pq^2+51p^2+30p^2u+30p^2q+14p^3, 2Cb=−84−54u−90q−18qu−18q^2−134p−72pu−144pq−36pqu−36pq^2−78p^2−30p^2u−48p^2q−16p^3, 2C0=−96−126u−30u^2−135q−81qu−6qu^2−42q^2−9q^2u−3q^3−170p−154pu−24pu^2−172pq−90pqu−12pqu^2−48pq^2−18pq^2u−6pq^3−94p^2−60p^2u−6p^2u^2−63p^2q−18p^2qu−9p^2q^2−22p^3−8p^3u−8p^3q−2p^4.
+All same actual prefix weights, suffix independent tails actual coincident-hole multiplicity gives bd+min (there are two orders in each shared hole).
+
+Since CI≥−6 and Cd≥ the positive constant plus p-mandatory contributions (at p=u=1,q=0, Cd≥99), increasing d to s can only increase price (if CI negative, loss≤6(b+1)≤36). Now min(b,d)=b. Coefficient of b = CI(s+1)+Cb<0: if CI positive, s+1≤6, upper 36pq+18p² in k≤h case and18p² in h<k; Cb includes −42pq−39p² or −72pq−39p² respectively, plus negative terms. Thus replace b by1, yielding increasing late-slot bound G(s)=(CI+Cd)s+CI+Cb+C0 (CI+Cd>0). With true top clipping, sum sequence increasing; cumulative max at early endpoint r or at9. At9 ordinary power sum over s=1..7−r then last twice, plus retained S0(p), gives one polynomial in mandatory shifted x=p−1,y=q,z=u−1, nonnegative and S=x+y+z≤3.
+
+For k≤h, multiplying bound by60, exact positive/negative parts are
+3060z^3+3555yz^2+990yz^3+2925y^2z^2+2700y^3z+765y^4+2700xz^3+5310xyz^2+540xyz^3+1710xy^2z+1710xy^2z^2+1680xy^3z+510xy^4+2025x^2z^2+630x^2z^3+3330x^2yz^2+4680x^2y^2z+1860x^2y^3+1530x^3z^2+4140x^3yz+2430x^3y^2+1170x^4z+1350x^4y+258x^5
+ minus
+142020+71730z+9990z^2+36450y+39285yz+24075y^2+2385y^2z+1620y^3+49338x+51375xz+7875xz^2+1770xy+27150xyz+18420xy^2+240xy^3+28620x^2+19395x^2z+33720x^2y+1710x^2yz+2610x^2y^2+15090x^3+690x^3z+1410x^3y+270x^4.
+For h<k, analogous exact parts
+3060z^3+2880yz^2+1080yz^3+1350y^2z+2700y^2z^2+1530y^3+2160y^3z+540y^4+2700xz^3+5760xyz^2+720xyz^3+5670xy^2z+1800xy^2z^2+2610xy^3+1440xy^3z+360xy^4+2025x^2z^2+630x^2z^3+3240x^2yz+3150x^2yz^2+3375x^2y^2+3780x^2y^2z+1260x^2y^3+1530x^3z^2+660x^3y+3600x^3yz+1800x^3y^2+1170x^4z+1170x^4y+258x^5
+ minus
+142020+71730z+9990z^2+93600y+29610yz+24930y^2+49338x+51375xz+7875xz^2+76755xy+24480xyz+16425xy^2+28620x^2+19395x^2z+25335x^2y+15090x^3+690x^3z+270x^4.
+Both are direct expansions of the displayed common rank formulas and s ordinary sums (no max over cap profiles). To bound either, compare each displayed positive monomial term with the multinomial expansion: all degree3 positive terms paid by 3060 S³, all degree4 by 765 S⁴, all degree5 by 270 S⁵ (compare binomial/multinomial coefficients on each distinct monomial; all are included in the displayed powers). Thus positive part ≤(3060·9+765·27+270·81) S =70065 S. Negative part dominates 142020+36450 S (constant and three linear terms alone; all other negative monomials discarded). Therefore entire bound ≤−142020+33615 S≤−41175<0. This single total-budget inequality replaces any cap-profile checking. At smaller actual top deadline either early negative endpoint or convex late bound, so strict always.
+
+**Unified completion tag47 slot3:** all actual full C exterior words now covered by the SAME J*: Btail cap<c literal; A-tail cap<c early-arm proof; all lower caps>c all-after proof; A-head beforec, other lower caps afterc mixed-A proof; B-head beforec, other lower caps afterc mixed-B proof; both heads beforec both tails afterc this proof. Equality of any cap with selected c position impossible because true c has no B predecessor. Hence no different-price local mixture. Full true extension sum of J*≤0 contradicts fixed original four strong directions and q0 a→0. Exact original source27 groups/72 chart membership independently mapped previously; the complete OR and exact source join have now been independently accepted.
