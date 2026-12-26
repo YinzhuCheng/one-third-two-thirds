@@ -3332,3 +3332,48 @@ Only e-cap0 moving both c,d grid with m≤5,n≤6; if s_p≥1 actual p≥2, ≤6
 
 ### Five exact C3 star U3 transfers (10:53 JST)
 Original U3 six actual ordered supports, five distinct from all original U2: (∅,pq,p),(p,pq,∅) use U2 multiset p,pq,empty fixed4E_pq+4E_qr+E_rc; (p,q,∅) use U2 p,q,empty fixed19E_pq+21E_qr+4E_rc; (p,q,q) use U2 singleton p,two q fixed E_pq; (p,pq,q) use U2 p,q,pq fixed E_pq+2E_ap. These prior signed proofs never used any C-min strong-order comparison (actual c label determined by support p-only), so true support-multiset relabel preserves every original compared pair and exact whole C-deletion weights. Gate3 r→p-only still follows actual p-omitting min. Root+curator exact original source list and proof transfer verified; residual U3 (p,q,p) cannot use earlier q,p,p symmetric C arrows, remains structured. **U2 15/15 and U3 5/6, total20/205 C3 star surviving logical triples strict**, all205 mathematical. No whole size/old count.
+
+
+## NEON4-009: C3 edge+isolated disjoint common-intersection target COMPLETE mathematical STRUCTURED (10:56 JST)
+Actual width5 Δ≤9 two minima a,b, A={a}, B={b,p,q,s}, b<p<s,b<q, q incomparable p,s, all A/B cross incomparable. True common C exactly three incomparable minima c,d,e; S_t actual head support, downsets of p<s and independent q (0,p,q,pq,ps,pqs); triple intersection empty, **not pairwise disjoint**. Under NB true a deletion/restore forces b→a and a→p,q,s (original probability≥1/2 and≥2/5 respectively), fixed global strong order transitive, choose c→d→e once. 133 ordered support triples, 60 orders preserving p<s,c<d<e, exactly1764 compatible logical pairs. If all three have common head, separate prior actual one-zero gate, not counted here.
+Actual complete support inequalities and literal two-stage restore: freeze true σ=C\{c,d,e}. k_t≤4+|S_t|,min k=0; head caps sp≤ss≤7,sq≤6 and s_h≤k_t for h∈S_t. Restore all weak min gaps g_t≤k_t, every actual tied permutation, 0-based idx_t=g_t+#earlier min. True head cap u_h=min(s_h+#g_t≤s_h,idx_t over supported t). Reject entire *candidate* cap profile iff any legitimate W degree cap up≤us≤7,uq≤6 fails; actual true source cannot have such profile. 252 literal W cap triples. For each gp≤up,gs≥gp≤us,gq≤uq, genuine follower orders pqs,psq,qps admitted iff weak gaps nondecreasing. a actual weight w=2+#initial followers, b before follower, N_ba=w−1, N_ah=rank(h)+2 if initial (0-based follower rank), else w. Count N_pq,N_qs by real order; N_(h<t) cumulative actual gap count through idx_t, reverse complement. Min order count literal. Thus raw Z and E=3N−2Z exact, no artificially equalized exterior words. Branch selected once by original global strong order and support t_p/t_q (first actual min omitting p/q), and s-support bits. All priced pairs verified genuinely incomparable (especially head/min arrow only if omitted by true support). No branch selected by σ profile.
+Root independently rebuilt R1–16, curator R17–28 with separate exact raw restore, independent fifth reviewer R29–34, structural specialist independently all 34 source partition counts. Every listed maximum exactly matches integer cross multiplication; all <0. Rows below (logical pairs, distinct triple/price legal overcover fibres, fixed price, exact max ratio). These are branch-wise counts, NOT unique posets or sum of independent shape keys.
+|R|logical pairs|legal profiles|fixed original branch price|maximum|
+|---|---:|---:|---|---:|
+|1|498|249057|3E_sq+2E_ap|−52/1453|
+|2|401|126931|E_cp|−56/433|
+|3|165|123901|20E_ba+E_de+7E_qs+11E_cq|−63/3692|
+|4|98|76834|E_cd+2E_qp|−544/1159|
+|5|56|45292|E_qp|−41/425|
+|6|28|61084|E_cd+E_de+E_qp+E_pc+E_es|−106/563|
+|7|63|126931|E_qp+E_sc|−2/125|
+|8|24|60316|3E_cd+E_de+5E_qp+4E_pc+E_ds|−213/593|
+|9|12|20947|9E_cd+3E_de+24E_qp+15E_pc+5E_ds|−68/1801|
+|10|2|1596|5E_aq+E_cd+E_pc+E_ds|−35/164|
+|11|4|6196|E_qp+E_se|−2/55|
+|12|36|88567|3E_cd+2E_de+7E_qp+5E_pc|−1265/5771|
+|13|6|7454|E_cd+6E_qp+3E_pc|−1/26|
+|14|12|19136|2E_qp+E_se|−31/945|
+|15|3|2171|3E_aq+E_qp|−121/755|
+|16|6|9603|E_qp+E_se|−2/55|
+|17|49|100746|4E_ba+2E_cd+3E_de+E_pq+4E_es|−134/833|
+|18|7|12265|3E_ap+E_se|−13/779|
+|19|21|38958|E_ap+7E_cd+10E_ds|−7/874|
+|20|24|60316|5E_cd+E_de+9E_pq+7E_qc+3E_ds|−23/499|
+|21|12|20947|E_cd+2E_pq+E_ds|−757/1190|
+|22|6|7792|2E_pq+E_ds|−783/2294|
+|23|14|23826|3E_ap+E_se|−13/779|
+|24|21|38958|11E_ap+2E_de+4E_sd+2E_cs|−3/328|
+|25|18|26590|E_cd+E_de+4E_pq+E_cs|−2422/3239|
+|26|9|11774|2E_pq+E_cs|−1437/3850|
+|27|12|28251|E_de+3E_pq+2E_qc+2E_cs|−1/5|
+|28|24|60316|E_de+6E_pq+5E_qc+2E_sd+4E_cs|−171/1301|
+|29|63|126931|8E_ap+5E_cd+3E_de+6E_pq+4E_qs+8E_sc|−31/8621|
+|30|28|45292|3E_ap+E_se|−13/779|
+|31|12|29581|E_ap+E_cd+E_pq|−117/464|
+|32|6|7652|E_ap+E_de+2E_pq|−127/576|
+|33|8|11370|3E_ap+E_sd|−106/1449|
+|34|16|28231|8E_ap+E_cd+2E_de+3E_sd|−142/1785|
+
+Independent exact rule partition: R1 s→q; remaining R2 c→p; then R3 p→c→q; remaining q,p before c and before s. If q→p, R4/R5 first p-omitted min d/e; otherwise first c. R6 qpcdes,R7 qpscde; qpcdse R8/R9 first q-omitted c/d, R10/R11 otherwise e according s∈S_e yes/no; qpcsde R12 first q-omitted c, R13/R14 d and s∈S_e yes/no, R15/R16 e and s∈S_e yes/no. If p→q, R17 pqcdes; pqcdse R18/R19 first p-omitted e/d, else c and R20/R21/R22 first q-omitted c/d/e. pqcsde R23/R24 first p-omitted e/d, else c and R25/R26 first q-omitted d/e, R27/R28 first q-omitted c and s∈S_d yes/no. pqscde R29/R30 first p-omitted c/e, else d and R31/R32 first q-omitted d/e; R33/R34 first q-omitted c and s∈S_e yes/no. Each real support arrow used incomparable by branch condition (e.g. r→min requires omitted r; p→min when first missing p is that min; q→min likewise; min→head from global order implies head absent support; other chosen head-head/root/min-min genuine). This is exact structural partition and original fixed price, not arbitrary chosen over local cap states.
+Curator R17–28 independent replay enumerated all real min placements from six relative orders, used raw cap cache generated by three valid B order permutations and a weight, calculated all local E directly, summed integer numerators and denominators on actual guard shapes, exact cross multiplication. No author cached extrema. Arithmetic still BEARS the sign, including R1 outer orbit and all other34; **COMPLETE 1764/1764 mathematical structured finite only**, 0 strict newly credited. No whole A1/B4 or W5 size, no old key count. Goal proof under original law: each actual P belongs exactly one fixed branch, each actual σ included in verified overcover, exact fixed total strict negative after true aggregation contradicts all strong arrows.
