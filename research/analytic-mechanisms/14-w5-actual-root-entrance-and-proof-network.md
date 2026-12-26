@@ -11776,3 +11776,22 @@ B. Sc=p,Sd=empty,Se=empty/p (two groups).
 - Se p: retain actual c p-only, restore target d empty, other e p. Fixed E_sd+E_de, exact /agent_notes/W5_A1B4_edge_C3_R29_both_p_unit_sc_ct_full_actual_orbits_1755.md.
 C. Sd=q, Sc=p/ps, Se=empty/p (four groups): retain actual c, restore d q-only and e empty/p. Fixed E_ap+E_de+2E_pq. Exact C10a minzero root0927. Extra actual retained c first forces raw P0,Q≥1,S≥1 if p, else P=S0 if ps. Signed 2126 /agent_notes/W5_A1B4_edge_C3_R29_Sc_q_both_later_no_q_retain_p_square_rank_donor_2126.md for c=p, signed2125 /agent_notes/W5_A1B4_edge_C3_R29_Sc_q_both_later_no_q_retain_ps_square_polynomial_donor_2125.md for c=ps. Same selected actual supports and cap limits, no prior price uses retained label.
 Exactly ten disjoint supports, one dependent on2128 cross sign. Remaining six: Sc=p,Sd empty,Se=q/pq; Sc=p/ps,Sd=q,Se=q/pq. No source number before curator.
+
+
+## R34 next four actual strict net +4
+
+Root independent strict math and curator exact source PASS. Actual pqscde tp=d,tq=c, Se omits s. Four complementary supports Sc=p/ps,Sd=q,Se=q/pq, excluded prior R34 ten. Original fixed 2E_ap+E_pq, true common minimum rank polynomial and literal tie multiplicities; no native sign table. Net+4 to1762/1764 edge C3 strict=99.89%, R34 14/16. Only actual Sc=p,Sd=empty,Se=q/pq remaining. No whole W5 dimension grade increment.
+
+
+### W5_C3_R34_final_four_2135_root_independent_strict_math_1852.md
+# R34 four Sd=q,Se=q/pq independent root strict review
+Author2135 W5_A1B4_edge_C3_R34_Sd_q_Se_q_or_pq_four_actual_fixed_2Eap_Epq_common_minimum_rank_COMPLETE_2135.md. Checked exact fixed original J=2Eap+Epq=3Z−6N(p<a)−3N(q<p). If actual d/e first both support q, true q0 cancels T exactly giving −18−6s independent p. Extra first actual retained c=p/ps forces raw P0, q≤min(i,j), common real s in [S,S+2], positive raw price J=−18+(3q−6)s+3min(q,s). True min gap count incl both tie orders N−2k+2; distinct q0 borders/corner exact. Summed S coefficient [3l(l−3)/2−6]N−2l(l−1)(l−2)−12 strictly negative (l5 9N−132), only constant positive k4/5 debt≤75, base reserve≥108; no reused donors or invented slots. Independent strict math PASS four support groups actual Sc=p/ps,Sd=q,Se=q/pq, source curator dedup pending. Note fixed global path same for all actual words.
+
+### W5_A1B4_edge_C3_R34_Sd_q_Se_q_or_pq_four_actual_fixed_2Eap_Epq_common_minimum_rank_COMPLETE_2135.md
+# 2135 — R34 Sd=q,Se=q/pq, Sc=p/ps, four strict actual supports
+Original pqscde, retain actual c p/ps, restore d=q-only and e=q/pq. Fixed J=2E_ap+E_pq on all words, both actual original forward incomparable. Actual raw m≤5,n≤6,P≤S≤5; true cap p≤s≤7,q≤6. No C comparison in price.
+Whenever d or e physically first, actual q cap0 because both support q. Exact q0 head identities Z=15+8s+3T, N(p<a)=8+3s, Nqp=5+4s+3T, so 2E_ap+E_pq=−18−6s<0 independently p and T. Thus every actual minzero selected raw case is pointwise strict (first selected raw0 physically before retained word). 
+Extra both selected raw positive forces actual retained c first. Since both Sc options support p, raw P0 (S≥0,Q arbitrary). Both selected positive weak gaps i,j then physical p0; actual q clipped by earlier supported min, so q≤min(i,j) (true tie orders included) and s=S+[i≤S]+[j≤S] with S≤s≤S+2 because both selected omit s. At p0 exact head identities Z=15+4q+(8+3q)s+3min(q,s), L=8+2q+(3+q)s+min(q,s), Nqp=5+4s give J=−18+(3q−6)s+3min(q,s). Put k=min(i,j). Common bound J≤−18+3k+(3k−6)S+2(3k−6)_+. This handles both signs of s coefficient by actual shared S. All true one-initial borders have q0 and s≥S+1, each J≤−24−6S; actual two initial tie words q0,s=S+2 each J=−30−6S.
+Let l=min(m,n)≤5, N=m+n≤11. In positive actual rectangle + literal tie multiplicity, exactly N−2k+2 words have min raw gap k (k from1..l). Hence total upper
+Σ_{k=1}^l (N−2k+2)[−18+3k+2(3k−6)_+ +(3k−6)S]−24N−60−(6N+12)S.
+Its coefficient of S simplifies by arithmetic sums to [3l(l−3)/2−6]N−2l(l−1)(l−2)−12. For l≤4 this is negative (first coefficient≤0), for l5 it is9N−132≤−33. Thus sufficient constant at S0. Positive constant terms in positive-grid sum only k4 (6 each) and k5 (15 each); total ≤6(11−6)+15(11−8)=75, while distinct border/corner reserve≥24N+60≥108 (N≥2). All remaining constant terms nonpositive. Strict upper independent of raw Q, actual head shape or profile. Hence every real retained word signs SAME fixed original price. Exactly four actual R34 support groups Sc=p/ps,Sd=q,Se=q/pq; no native scan, no formal count until independent.
