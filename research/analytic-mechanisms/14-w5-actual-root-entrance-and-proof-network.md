@@ -7240,3 +7240,191 @@ All actual joint weak-arm words counted once by their true retained order. Compl
 # Independent audit 2105
 Same actual paired guard and fixed30-price; every K≥4 B ancestors, arbitrary exact4 support. True projection deleting y,s separates first active K after all four retained B or before at least one. First latter case k5 b,H,y,v or b,H,y,s, k6 both y,s and three retained B, k7 impossible; literal2104 groups preserve reduced class, exact4 omits-y impossible in it. New after-all-four class genuine reduced prefix b,H,v,w then q actual K q1..3, before first full C R. Actual caps2≤Y≤S≤7 as2104, genuine y≤s weak gaps j≤l, includes exact first successor constraints. k=5+[j≤4]+[l≤4], r=q+[4<j≤4+q]+[4<l≤4+q], i2 if j>1, i3 j1<l else i4. All actually possible affine C coefficients nonpositive: k5 i2; k6 i2/3; k7 i2/3/4. Thus C0 legitimate algebraic upper on already weighted rows; no actual C weights equalized. All i2 C0 nonnegative; expand Y to S adds only i2 rows. S2..4 both active before K, P(S)=S4+(S−1)S3+C(S,2)S2, convex, endpoint−186−90q,−504−308q. For d=S−4, m=min(d,q), extra j1/l>4 H3 d(−160−60q)−60m; j2..4/l>4 H2 3d(44+9q)+27m; both late ordered weak pairs C(d+1,2)(35+15q)+15m(d+1), since each of m good gaps has d+1 occurrences across ordered multiset pair with ties twice. Sum exact P(4+d)=P4+d(−28−33q)+C(d+1,2)(35+15q)+m(15d−18). d≤3 gives additional ≤126+81, P4≤−812. Strict bound−605. Inactive and outside projection classes signed by same price2104. No double use and no actual weight alteration. Entire paired all K≥4 guard STRICT PASS. Singleton2102 separate actual arm size permits own fixed price; no whole B6.
 Source original 2105 note named by author. Prior outer1962/1964 and signed2100–2102 dependencies retained. No source count, no full B6.
+
+### A1/B3 h1 at least three actual winning X_R minima entire STRICT conditional (unique ALL actual zero)
+Root and independent1205rn FULL PASS. Curator exact source sx defines h1 one actual zero label in entire C, not merely one minimal zero; all other bare support x or y or both. True X_R predecessor remains X_R by support and z-upper relation, so actual induced minimum has full strict lower {a,b,x}. Four such +y,z true antichain impossible width5; >=3 means exactly3. uu stopping after last a,b,x preserves original fixed path, all r unplaced, if z unplaced actual four minima fixed-path1961 applies, if placed genuine inversion. z globally first C. vi sorted cap assignment preserves actual literal orders, true degree cap<=5; vj/vk/vl shared analytic orbits all retained F/R first and cap increments, corrected H>=−Z as independently signed, one original path H_yz+H_zr+2H_rs+2H_st. No finite bearing profile scan. Entire >=3 actual X_R minima true singleton-ALL-zero source excluded, not exactly2 with descendants nor full h1, no size increment.
+
+# 1437uu — three actual X_R minima force fixed z first (conditional scope)
+
+Author structural lemma pending root review. True h1 D9 A1/B3, fixed x→y, both waists strongly before every C from qr/sx; sz proves every bare label earlier than z in fixed original strong tournament belongs to pure winning X_R. Assume at least three actual minimal labels of X_R. Each is an actual bare minimum with full strict lower exactly {a,b,x}: any bare predecessor of a pure X_R would also be X_R. They are pairwise incomparable and incomparable z. z has full lower {a,b}.
+
+Suppose any such actual minimum r1→z. Choose two other fixed actual X_R minima r2,r3. On four-label antichain K={r1,r2,r3,z}, fixed original no-balance strong order is transitive, with first label one of the r's (largest actual lower set {a,b,x}), since at least r1 earlier than z. Stop the full uniform original LE at the last of {a,b,x}. None of the r's has yet been placed. If z also unplaced, all four are genuine minima in the true uniform suffix; degree cannot increase, so 1961 fixed path inverse-sum theorem applies to the ORIGINAL fixed order on these labels, giving expected adjacent inversions >1 in that conditional suffix (not a reselected pair). If z was already placed, then in the original fixed path there is at least one adjacent inversion: predecessor of z in the path is one of the still unplaced r's. Thus the full actual inversion mean ≥1, and strictly >1 because at least one positive-probability prefix keeps z unplaced (a,b,x can all be placed first, using actual lower relations). But all three fixed original strong path inverses <1/3 give sum<1, contradiction.
+
+Consequently z→all actual X_R minima. Every X_R name is above some such actual minimum, hence z→all X_R names by inclusion of the event z<minimum in z<descendant. By signed sz all other bare labels are also globally after z. This gives z as global first C label in the original strong/comparable ordering. It does not exclude that remaining all-z-first guard, and is not whole h1 coverage. The largest-lower-set stopping proof is included here explicitly, without relying on a conditional balance-pair selection.
+
+# 1437vi — three true X_R minima fixed path, sorted-cap lower envelope
+
+Author exact combinatorial mechanism. Actual h1 A1/B3, choose three fixed pairwise incomparable actual X_R minima r,s,t. In all-z-first original strong path y→z→r→s→t, consider fixed J=H_yz+H_zr+2H_rs+2H_st. This note proves a genuine per-sorted-weak-rank label-cap alignment inequality; NOT positivity of the entire J or whole h1. Diagnostic broad random orbits positive but no finite sign evidence used here.
+
+Delete actual r,s,t,z, retain any genuine exterior bare word W. All three actual bare minima have identical pure X/R type, with actual independent weak caps (true consecutive ranges) and literal ties. Fix sorted weak ranks i≤j≤k. Physical pure marks ranks p1=i,p2=j+1,p3=k+2. Within any legal assignment of the actual labels r,s,t to these physical ranks, the physical m,K and full raw Z=Σ Z_l and H=Σ H_yz are identical, because all restored names same type X/R, actual caps already determine assignment legality. Let A1≤A2≤A3≤Z be the actual Z prefixes at p1,p2,p3. Then H_zr=2Z−3A_(position of r). Pair scores H_rs,H_st are −Z if literal forward, +2Z if reversed. Thus group price across allowed assignments is N·H + c Z −3(n1 A1+n2 A2+n3 A3), where N allowed assignments, n_j occurrences r at position j, c sum of 2 plus weighted pair coefficients.
+
+Sort numeric actual caps α≤β≤γ. For a feasible sorted rank triple i≤α; j fits at least two caps; k fits at least one. Five Ferrers shapes, determined by counts e2=#caps reaching j, e1=#caps reaching k. Claim the group price is always at least the value for auxiliary cap alignment r=α,s=β,t=γ, while ORIGINAL fixed comparisons unchanged. This only provides a conservative lower envelope; does not assert label swaps legal in actual poset. Proof by the following small exact permutation identities (six permutations of three names, literal ties always counted independently). The forms below describe ALL possibilities for c;(n1,n2,n3), with count N:
+(e2,e1)=(3,3), N6: always 24;(2,2,2).
+(3,2), N4: sorted alignment 10;(2,2,0). Others 16;(1,1,2) or22;(1,1,2). Difference to first at least 6Z−3(2A3−A1−A2)≥0.
+(3,1), N2: sorted 2;(1,1,0). Others 8;(1,1,0) or14;(0,0,2). Difference≥0 since 12Z−3(2A3−A1−A2)≥0.
+(2,2), N2: sorted 2;(2,0,0). Others 8;(0,1,1) or14;(0,1,1); difference≥6Z−3(A2+A3−2A1)≥0.
+(2,1), N1: sorted −2;(1,0,0). Others 4 with r at any physical rank, or10 with r at rank3. Difference≥6Z−3(Aj−A1)≥0.
+These follow by listing r/s/t order sign coefficients (both path edges forward coefficient−4, one reversal +2, two reversals +8) and assigning shortest/longest cap to the permitted physical positions. No source sign extrema.
+
+Consequently true total over any cap order bounded below by common sorted-cap rank group formulas:
+all i≤j≤k≤α: 6H+24Z−6(A1+A2+A3);
+i≤j≤α<k≤β: 4H+10Z−6(A1+A2);
+i≤j≤α, k>β: 2H+2Z−3(A1+A2);
+i≤α<j≤k≤β: 2H+2Z−6A1;
+i≤α<j≤β<k≤γ: H−2Z−3A1.
+Every feasible sorted weak triple occurs exactly once in this partition. This eliminates cap-label permutations analytically, preserving fixed original r→s→t price. Further integrate actual rank triples; current note does NOT prove their summed positivity. No source grade.
+
+# 1437vj — three X_R minima all-after, actual weak cap zero entire rank family
+
+Author conditional extension of 1437vi sorted-cap envelope. Actual fixed path y→z→r→s→t, three actual X_R minima (other descendants allowed). J=H_yz+H_zr+2H_rs+2H_st fixed. Delete these three minima and z; actual weak caps each≤5 (each misses y,z,other two minima). Let sorted numeric caps α≤β≤γ. Here prove full positive raw J on ANY retained bare word with α=0; e.g. if first retained label is any further actual X_R descendant, must have some minimum ancestor, giving true zero cap. This is a conditional orbit theorem, not entire all-after until other caps covered.
+
+Apply vi exact five group lower formulas without changing original named path. Since α0, every sorted rank triple has i0, hence physical first pure winning X. Let n be retained initial pure X run (0 if first non-X), T actual initial R cutoff of retained word. When all three slots0 actual m0=n+3,K0=T+3 (each≥3), largest possible m,K on this fixed retained word. For other triples actual m≤m0,K≤K0, positive m,K because at least one R pure min restored first.
+
+For any actual winning first word, exact tc totals
+H=3+10m+K(−8+6m)+6min(K,m)−9S,
+Z=18+5m+K(8+3m)+3min(K,m),
+S=Σ_{l1..K}min(l,m).
+A0=18+5m, A1=29+8m when K≥1.
+For all-three0 m,K≥3, A2=40+11m. Substitute vi group identities:
+all6 at triple000: J0=−72+36m0+K0(144+108m0)+108min(K0,m0)−54S0.
+j0,0<k≤β (4 perms, m,K≥2): −90+12m+K(48+54m)+54min−36S.
+j0,k>β (2 perms, m,K≥2): −99−9m+18mK+18min−18S.
+i0<j≤k≤β (2 perms): −66+18mK+18min−18S.
+i0<j≤β<k≤γ (forced): −87−15m−24K−9S.
+No hidden rank table; these are exact common group sums from fixed price.
+
+Define D0=87+15m0+24K0+9S0≥258 (m0,K0≥3) bounding each forced debt magnitude by monotonicity of S in m,K. All6 donor satisfies J0≥6D0−108: if K0≤m0, difference=54[−11−m0+2m0K0+K0−K0²], concave in K0≥3, endpoints K3 gives5m0−17≥−2 and K=m0 gives m0²−11≥−2; if K0>m0 difference=54(m0²−11)≥−108. Thus exact top donor.
+
+Other bounds:
+4-perm with two zero marks: if K≤m its polynomial is −90+12m+K(84+54m)−18K²; concavity endpoints K2 or m, m≥2, yield ≥246 (at m2 K2). If K>m slope48+18m>0, no smaller.
+2-perm j0,k>β: K≤m polynomial −99−9m+9K(2m+1−K), increasing for K≤m. K≥2,m≥2 gives lower at K2 =−117+27m≥−63; K>m constant −99+9m²≥−63.
+2-perm positive j,k≤β: K≤m −66+9K(2m+1−K)≥−48 for K,m≥1; K>m constant−66+9m(m+1)≥−48.
+Counts at α0: one all6; β four-perm; γ−β≤5−β two-perm with j0; β(β+1)/2 two-perm positive j,k; β(γ−β)≤β(5−β) forced. Therefore full orbit lower
+(6−β(5−β))D0−108+246β−63(5−β)−24β(β+1).
+Since integer 0≤β≤5 gives 6−β(5−β)≥0 and D0≥258, this is ≥1125−1005β+234β²>0 (discriminant −42975). All ranks and legal multiplicities exact/conservative, fixed original path unchanged. No cap-profile scans.
+
+Thus all actual α0 retained words strictly positive for this one fixed J. Remaining α≥1 retained first types unresolved. No full three-minima/h1 proof or source count.
+
+# 1437vk — three actual X_R minima all-after: retained first F (T0) all caps
+
+Author proof, same fixed J=H_yz+H_zr+2H_rs+2H_st and vi exact sorted-cap alignment. Actual deleted-z,r,s,t exterior bare W starts F (or empty; sentinel cutoff T0). All numeric caps α≤β≤γ≤5. Prove strict positive with all caps, independent actual retained F type. No assertion of remaining T>0,α≥1 branches.
+
+K = number of restored pure R minima in weak rank0 (0..3). If K≥1 physical first winning X, m≥K, m≤6; so H=3+10m+K(6m−2)−9K(K+1)/2 and Z=18+5m+K(11+3m). Prefix A_p=Z0+min(p,K)Z1. In vi sorted group order (full6, four, two with j≤α, two with j>α, forced), substitute these exact values. K3 only full6 donor ≥1440 as vj (m≥3,K3). 
+K2: full6=270+252m≥774, four=6+120m≥246, two j≤α=−117+27m≥−63. Other shapes impossible with two zero slots.
+K1: full6=192+162m≥354; four=−24+66m≥42; two j≤α=−99+9m≥−90; two j>α=−66+18m≥−48; forced=−120−15m≥−210.
+These are direct fixed raw linear forms, not per-cap signs.
+
+K0 all marks at positive weak ranks, physical first F as retained. A1=A2=A3=Z. If winning X initial run m≤6, H=3+10m; if losing Y initial run m≤i (smallest mark weak slot i, which cuts losing run), H=3+m; U m0. Z=18+5m. Thus conservative group lower in same order:
+full6 ≥126;
+four ≥−24−6i;
+both sorts of two ≥−66−18i;
+forced ≥−87−max(90,24i).
+(For winning first, forced=−87−15m≥−177; losing first uses m≤i; all other group lowers from same H,Z and vi.)
+
+Define lower-sum polynomial/combinatorial envelope using above bounds on every sorted rank triple. We prove this envelope positive as α increases, for arbitrary fixed β,γ. This is a monotonicity of the explicit conservative envelope, not asserting actual score monotonicity in a physical graph under relabeling.
+
+Base α0: counts from vj, now K3 top donor1440, K2 β×246 and (γ−β) debt63, K1 β(β+1)/2 debt48 and β(γ−β) forced debt210. Total ≥1440+246β−63(5−β)−24β(β+1)−210β(5−β)=1125−765β+186β²>0 (negative discr).
+
+Increase α from a−1 to a, integer1≤a≤β≤γ≤5. Set b=β−a,c=γ−β,d=b+c≤5−a. Old sorted triples i≤a−1 keep their physical types. Whenever admissible assignment class expands, their lower bounds above are nondecreasing:
+four→full; either two→four/full; forced→two. For K0, check differences directly (forced→two at least21+max(90,24i)−18i≥0); K1/K2 constants immediate. We keep just old i0 improvements:
+j0,k=a (K2) four→full gives528;
+j=1..a−1,k=a (K1) four→full gives312 each;
+j=k=a (K1) two j>α→full gives402;
+j=a,k>a≤β (K1) two j>α→four gives90 each (b);
+j=a,k>β (K1) forced→two j≤α gives120 each (c).
+Their total ≥618+312a+90b+120c; all other old upgrades nonnegative and discarded. New sorted triples have i=a>0, thus K0. Count one all6 (j=k=a); b four (j=a,k>a≤β); c two j=a,k>β; b(b+1)/2 two j>a≤k≤β; bc forced. New lower ≥
+126−(24+6a)b−(66+18a)[c+b(b+1)/2]−(87+max(90,24a))bc.
+Combined increment lower
+744+312a+(66−6a)b+(54−18a)c−(33+9a)b(b+1)−(87+max(90,24a))bc.
+If a≤3, positive leading part≥1056 and other linear terms nonnegative. Debt ≤(78−9d)b(b+1)+177b(d−b) since a≤5−d. For bc>0 necessarily a≤3; if bc0 this coefficient irrelevant. For fixed b≤4 this expression increases in d≤4, so ≤42b(b+1)+177b(4−b)=−135b²+750b≤750²/540<1056. Strict increment. If a≥4 then d≤1, bc0, b≤1, debt≤156, negative c linear magnitude≤36, leading part≥1992; positive. Thus full lower envelope strict for every α.
+
+All bounds are elementary common rank-group estimates and explicit increments; no cap-profile sign table. Therefore every actual retained-first F word positive for the fixed original J, including α>0. Combined vj covers any α0 and any T0. Only retained first R (necessarily U/Y if α>0) with α≥1 remains. No whole three-minima/h1 proof or source count.
+
+# 1437vl — THREE actual X_R minima all-after: remaining R-first positive caps, full strict path
+
+Author theorem pending root and independent audit. Actual three selected X_R minima r,s,t, fixed original y→z→r→s→t (from uu for ≥3 minima); J=H_yz+H_zr+2H_rs+2H_st. vi exact sorted-cap lower envelope; vj proves α0; vk proves retained first F (T0) all caps. Here remaining actual retained first R with α≥1. It must be U or losing Y, because first retained pure X_R descendant would have some chosen actual minimum ancestor (all minima chosen if exactly3), forcing cap0. Width5 excludes ≥4 actual X_R minima because together with y,z they form six-antichain. Thus combined proof excludes every actual h1 with ≥3 X_R minima. No whole h1 count: exactly2 minima other topology remains.
+
+Sort numeric actual weak caps α≤β≤γ≤5 via vi LOWER envelope only, original named comparisons unchanged. True retained first F cutoff T=1..4 (three R minima removed from at most7 R). Use α-increment in common lower envelope / sorted aggregate; prove each increment from a−1 to a, a≥1, positive. Let b=β−a,c=γ−β,d=b+c≤5−a. At base α0 use vj.
+Old triples i≤a−1 that expand permitted assignment shape: their exact lower group formula upgrades are
+four→full: Δ=2H+8Z+6(Z−A3)≥0;
+two j>oldα→full: Δ=4H+10Z+6[(Z−A2)+(Z−A3)]≥0;
+two j>oldα→four: Δ=2H+2Z+6(Z−A2)≥0;
+forced→two j≤a: Δ=H+Z+3(Z−A2)≥0.
+Here H=ΣH_yz actual, |H|≤Z, A_i true rank prefixes. Thus discard all old upgrades except those with i0; these always have at least one winning X mark physically first, irrespective retained U/Y. New triples i=a>0 physical first retained U/Y. We lower them explicitly.
+
+I. Old i0 increment credits shared U/Y.
+Winning initial run m=number of zero weak marks, since retained first non-X. For m1 and K≥2, H=19−11K, Z=26+11K; m2 and K≥3 H=44−14K,Z=34+14K. 
+Old i0,j0,k=a: four→full Δ≥360+84K≥528+84T (K≥T+2).
+Old i0,1≤j≤a−1,k=a: four→full Δ≥246+66K≥312+66T (K≥T+1), a−1 terms.
+Old i0,j=k=a: two→full Δ≥336+66K≥402+66T.
+Old i0,j=a,k>a≤β: two→four Δ≥90 (b terms).
+Old i0,j=a,k>β: forced→two Δ≥45 (c terms).
+Thus conservative total old reserve ≥618+312a+(84+66a)T+90b+45c.
+
+At a1 sharpen using actual a≤T (always). First old j0,k1 K=T+3,m2,p3=3, actual tail after p3 length T with each Z_i=14; Δ=612+168T. Old j=k1 K=T+3,m1,p2=2,p3=3, tail lengths T+1,T each Z_i=11; Δ=600+198T. Old j1,k>1 K≥T+2,m1,p2=2, tail≥T: Δ≥90+66T or ≥45+33T respectively. Total old a1 credit ≥1212+366T+b(90+66T)+c(45+33T).
+
+At a2,T≥2 (so a≤T), first old j0,k2 K=T+3,m2,p3=4 tail length T−1 →Δ=528+168T. Old j1,k2 K=T+3,m1,p3=4 tail length T−1 →Δ=378+132T. Old j=k2 K=T+3,m1,p2=3,p3=4 tail lengths T,T−1 →Δ=468+198T. j2,k>2 K≥T+2,p2=3 tail≥T−1 →Δ≥24+66T or≥12+33T. Total ≥1374+498T+b(24+66T)+c(12+33T). 
+All these are actual raw tails, no independent worst-case mixture.
+
+II. New all-positive U-first (m0).
+H=3−8K, Z=18+8K, A_p=18+8min(p,K); K≤T+3.
+For new i=a, group counts: one full6 (j=k=a), b four (j=a,k>a≤β), c two j=a,k>β, b(b+1)/2 two j>a,k≤β, bc forced. From vi exact forms lower values respectively:
+126; −24−48a; −90−48a; −66−48a; −159−24T−24a.
+At a1 use sharpened I, yielding increment lower
+1338+366T+(18+66T)b+(−93+33T)c−57b(b+1)−(183+24T)bc.
+T≥1,d≤4. At T1 quadratic debt≤57b(b+1)+207b(4−b)=−150b²+885b≤885²/600<1306. Negative c term ≥−240; leading1704 (b coefficient≥0). Strict >158. Increasing T adds366 to leading, improves linear terms, debt increases at most24bc≤96 per unit, so positive.
+
+At a≥2 use conservative I and loosen last forced debt by24. Total lower
+744+312a+(84+66a)T+(66−48a)b+(−45−48a)c−(33+24a)b(b+1)−(183+24T+24a)bc.
+Since d≤3, bc≤2, minimum T1: leading slope≥216, adverse increase≤48. At T1 leading828+378a≥1584. Quadratic debt with d≤5−a:
+(33+24a)b(b+1)+(207+24a)b(d−b)
+=−174b²+[33+24a+(207+24a)d]b ≤−174b²+846b ≤846²/696<1029 (coefficient max at a2,d3). Negative linear debt at most(45+48a)d≤(45+48a)(5−a)≤424. Strict ≥1584−1029−424>0. Thus all U-first α increments positive.
+
+III. New all-positive losing-Y-first.
+Actual losing initial run m satisfies1≤m≤a (first inserted pure X at weak rank a cuts the run). Actual H=21+6m−Z (z0 H3+m and later H=−Z_i). Let C0=21+6m. New full6 J=6C0+6Σ_{j=1..3}(Z−A_j)≥162; if a≤T all three at weak a before first F, K=T+3,p_j=a,a+1,a+2, each positive tail gap≥11, so stronger ≥162+198(T+2−a).
+Always A1≤18+8a+m(8+3a), and A2 (in j=a) ≤18+8(a+1)+m[8+3(a+1)]. Z≤18+8K+m(8+3K), K≤T+3. Substitute vi:
+four ≥4C0−6A1≥−24−48a−m(24+18a);
+two j=a ≥2C0−3(A1+A2)≥−90−48a−m(45+18a);
+two j>a ≥2C0−6A1≥−66−48a−m(36+18a);
+forced ≥C0−3Z−3A1≥−87−24(K+a)−m[42+9(K+a)].
+If a>T, all new marks after actual first F, K=T and A1=A2=Z, so bounds improve by replacing a with T in four/two, using same two j>a bound for both types, and forced≥−87−48T−m(42+18T). 
+These are direct genuine root sums, no loss on old i0.
+
+IV. Complete losing-Y increment estimates.
+a1 necessarily≤T, m1 exact. New all6≥360+198T. New four≥−114, j=a two≥−201, j>a two≥−168, forced≥−162−33K≥−261−33T (A1=37,A2≤48,Z≤26+11K). With sharpened old a1 I total lower
+1572+564T+(−24+66T)b+(−156+33T)c−84b(b+1)−(261+33T)bc.
+T increase improves: leading+564, linear improve, adverse≤33bc≤132. At T1, use c≤4−b, negative terms decrease with c; lower 2136+42b−123(4−b)−84b(b+1)−294b(4−b)=1644−1095b+210b²>0 by discriminant.
+
+a2,T≥2: sharpened I + new full6≥162+198T. Since m≤2, new four≥−240, j=a two≥−348, j>a two≥−306, forced≥−381−42T. Thus increment≥
+1536+696T+(−216+66T)b+(−336+33T)c−153b(b+1)−(381+42T)bc.
+T increase improves leading696 and linear, adverse≤42bc≤84. At T2 leading2928, negative linear ≤810 (d≤3), quadratic debt ≤153b(b+1)+465b(3−b)=−312b²+1548b≤1548²/1248<1921. Strict ≥2928−810−1921>0.
+a2,T1 (a>T): m≤2, improved bounds four≥−156, both two≥−222, forced≥−255. Conservative I + new full6≥1620, plus90b+45c. Lower≥1620−66b−177c−111b(b+1)−255bc. Replace c by3−b, giving1089−765b+144b²>0 by discr.
+
+a3: d≤2. If T≤2 (a>T), bounds four≥−300,two≥−378,forced≥−417, m≤3. Conservative old I + all6≥1998, discard old positive90b+45c. Total debt≤300b+378c+189b(b+1)+417bc, substitute c≤2−b gives756+945b−228b²≤1734 on 0≤b≤2 (increasing). If T≥3 (a≤T), m≤3,K≤7 give four≥−402,two j=a≥−531,two j>a≥−480,forced≥−723. I+new all6≥2958 (actual T3 leading2400+558). Debt≤402b+531c+240b(b+1)+723bc ≤1062+1557b−483b²≤1062+1557²/1932<2317. Positive.
+a4: d≤1, bc0, m≤4,K≤7; four≥−600,j>a two≥−690,j=a two≥−750, so total debt≤1290. I+all6≥2376. a5 d0, all positive. All branches strict.
+
+Thus every α increment in R-first U/Y retained word strictly increases its conservative/actual lower score, starting α0 vj positive. Together with vk (all first F) and vi exact cap-label alignment, J is strictly positive for every actual retained word after deleting r,s,t,z. Same named original strong path all negative J under NB, contradiction. For three actual X_R minima uu gives z strongly before all; ≥4 impossible because y,z and X_R minima form antichain size ≥6. Therefore entire ≥3 actual X_R minima guard excluded in W5 D9. No profile counts or local pair choice; root independent audit needed. Exactly two actual X_R minima with no genuine pure F_X bare minimum and one/both early remains separate.
+
+# Independent full triple-minimum h1 audit 1205rn
+Sources 1437uu,vi,vj,vk,vl exact author notes; true source 1437tc,sx,sz and previously signed qr/1961. Scope actual A1/B3 fork, unique actual zero label z (not merely unique zero minimum), all bare labels support x or y or both. D9 W5 and NB. Whole at least three actual minima of pure winning X_R (X supported x, misses y; R misses z). No whole h1 count.
+
+## Actual labels, original laws, and stopping
+sx gives both waists globally before all C; sz says any bare before z is pure winning X_R. Their raw formulas are exact and the scalar bounds independently read: sx upper −75+9K(K+1)/2−24K≤0 through K7 with truncation m≤6; sz quadratic54−39k+9k² positive by discr, losing wing signs as stated. Any X_R predecessor of an X_R lies also in X_R, since C support monotone and z not predecessor. A true X_R minimum has full lower {a,b,x}, incomparable y,z and other X_R minima. Four such minima plus y,z width≥6 impossible. Thus ≥3 means exactly3. uu stop actual uniform LE after last a,b,x, all r unplaced. If z before stop and r before z in *original strong path*, predecessor of z in path is still unplaced, giving inverse≥1. If z unplaced, genuine suffix has all4 minimal, D≤9 unchanged or smaller, signed1961 fixed path inverse sum>1. Positive probability prefix a,b,x before z. Global path under original strong tournament has each inverse<1/3, contradiction. Hence z before all X_R minima and descendants; other bare after z by sz. Named y→z→r→s→t fixed globally, J=H_yz+H_zr+2H_rs+2H_st, H_uv=2Z−3N(u<v), original strong means negative.
+
+Raw true model independently reconstructed: fixed full C word, x,y weak gaps bounded actual first successor caps u,v. a,b gap0 and b before x,y, both tied gap0 count8, one positive3, both positive distinct2 or tied4. Total Z=8+3(u+v)+2uv+2min(u,v). For deleted-z bare word initial winning X run m, actual z weak gap l=0 gives caps(1,m+1), Z0=18+5m, N(y<z)=11,H0=3+10m. l≥1 caps(0,m+[l≤m]); Z_l=8+3m+3[l≤m], N(y<z)=8+3min(l,m) (valid l≤m; l>m gives all Z with same expression). Hence H_l=−8+6m+6[l≤m]−9min(l,m). Losing pure Y swaps caps; H0=3+m and H_l=−Z_l for l>0. Both-supported U m0. Sum over actual z legal weak gap l≤K before first z successor (terminal sentinel allowed), K≤7 since misses x,y. These reproduce tc and all later cumulative formulas. Actual m≤6 since opposite waist misses a,other waist,z, plus pure run. R total≤7, after removing3 actual R marks retained initial T≤4.
+
+## vi true sorted-cap assignment mechanism
+Delete r,s,t,z, freeze complete genuine bare word W. The three removed pure X_R minima have actual lower exactly a,b,x, no mutual or z relations. True legal slots independently 0..cap, cap≤5 (each misses y,z and other two minima). Actual successor constraints alone determine cap, no virtual support changes. For each sorted triple i≤j≤k physical positions i,j+1,k+2, all allowed literal assignments have identical full bare type pattern and R prefix; z true successors all retained and z incomparable selected marks, so exact K and m, raw cumulative Z,H weights identical. Prefix A_j=Σ Z_l for z before mark physically j. H_zr=2Z−3A_position(r). Literal pair H_rs,H_st each −Z forward or2Z reversed. Independent enumeration of 6 literal permutations confirms all five Ferrers expressions c;(n1,n2,n3), exactly author's table. Sorted caps r≤s≤t minimizes group by monotonic A1≤A2≤A3≤Z: each extra cZ pays maximal prefix difference as stated. This is a conservative algebraic envelope, not a changed actual label law. Exact group formulas verified N=6/4/2/2/1. Covers every feasible sorted weak triple once including ties.
+
+## vj cap0 base
+At α0 each triple i0, winning X first. m,K positive, monotone ≤m0,K0 of triple000. True m0,K0≥3. Summing tc raw gives H,Z,A0,A1,A2 and all five displayed group polynomials exactly. D0=87+15m0+24K0+9Σmin(l,m0)≥258; forced debt≤D0. All6 donor difference J0−6D0 equals 54(−11−m0+2m0K0+K0−K0²) for K0≤m0 and54(m0²−11) else, ≥−108 by concavity endpoints. Other lower246,−63,−48 follow quadratic endpoints K2,m or linear tail, exact signs checked. Counts β,γ−β,C(β+1,2),β(γ−β) literal each shape; all6 one. Coefficient6−β(5−β)≥0 for integer β0..5, final lower1125−1005β+234β² discriminant−42975. Strict.
+
+## vk retained first F
+True T0 includes empty sentinel. K=#zero assigned marks. For K≥1 winning X first, K≤m≤6 and actual A_p=Z0+min(p,K)Z1. All K=1/2/3 group polynomials verified by substitution; min donors1440,774,354 and stated lower debts. For K0 all selected marks after actual z cutoff, all A_j=Z, H=3+10m (winning),3+m(losing), or3 for U; losing m≤i, winning m≤6. Group lower126,−24−6i,−66−18i,−66−18i,−87−max(90,24i) verified. Base α0 gives1125−765β+186β², discr−251775. α increasing a1..5 with b=β−a,c=γ−β,d=b+c≤5−a: all old upgrades nondecreasing conservative envelope. Exact selected i0 upgrades528,312,402,90,120 give618+312a+90b+120c. New i=a K0 counts1,b,c,b(b+1)/2,bc. Increment formula as source; a≤3 leading≥1056, debt quadratic in b,d increases d when b≤4, max ≤−135b²+750b≤750²/540<1056; a≥4 d≤1 debt≤156 and adverse linear≤36 vs leading≥1992. Strict, no profile sign table.
+
+## vl R-first remaining
+For α>0 all three minima removed, first retained R cannot a pure X_R (would have selected predecessor and cap0), so true U or losing Y. True T1..4. Correct source assertion '|H|≤Z' to H≥−Z (pair score H can reach2Z): all four old class upgrades need only lower bound H≥−Z and nonnegative prefix tails. Algebra for old upgrades exact vi subtraction. i0 winning initial run m=#zero marks, since retained first U/Y. m1 H=19−11K,Z=26+11K; m2 H=44−14K,Z=34+14K. Exact old credits from baseline/prefix tails as source: 360+84K,246+66K,336+66K,90,45. Hence618+312a+(84+66a)T+90b+45c. For a1≤T exact old p3=3 (m2 gap14), p2=2,p3=3 (m1 gap11); K=T+3 for all marks≤T. Sharpened1212+366T+b(90+66T)+c(45+33T) verifies. For a2≤T actual p3=4,p2=3, same gap11/14, gives1374+498T+b(24+66T)+c(12+33T). No independent-weight substitutions.
+
+U-first new H=3−8K,Z=18+8K,A_p=18+8min(p,K); all five group lower formulas direct. a1 T1 debt max885²/600<1306, linear≥−240 vs leading1704; increase T improves net. a≥2 d≤3,bc≤2, minimum T1 by slope, leading≥1584, quadratic ≤846²/696<1029, adverse linear≤424; positive. Losing Y first m1..a true, H=21+6m−Z; positive gap weight≥11 for m≥1. All group lower formulas using A_p≤18+8p+m(8+3p), Z≤18+8K+m(8+3K) verified from tc. If a>T, all new marks after actual z cap K=T and all prefixes Z, improved expressions true. a≤T new all6 tail improvement ≥162+198(T+2−a) counts three physical tails from K=T+3 exactly. a1 m1 actual A1=37,A2≤48,Z≤26+11K, forced debt≤261+33T; T increases improve net, at T1 substitute c≤4−b gives1644−1095b+210b², discr−181935. a2 T≥2 all stated debts correct, at T2 quadratic ≤1548²/1248<1921 plus linear≤810 vs lead2928; larger T improves. a2 T1 gives1089−765b+144b² discr−42039. a3 T≤2 debt≤756+945b−228b²≤1734 vs lead1998; T≥3 debt≤1062+1557b−483b²≤1062+1557²/1932<2317 vs lead2958. a4 debt≤1290 vs lead2376; a5 d0. Each exact scalar bound checked without cap sign table. All α increments strict, base vj strict.
+
+Thus uu+vi/vj/vk/vl fully mathematical STRICT PASS under exact actual h1 unique-zero and width5, D9, ≥3 actual X_R minima (necessarily exactly3), same original named J in all fibers and raw true weights. No local comparison choice, no finite bearing extrema. Does not address exactly2 minima, unique minima, other h1, or whole A1/B3. Curator controls final source audit/count.
