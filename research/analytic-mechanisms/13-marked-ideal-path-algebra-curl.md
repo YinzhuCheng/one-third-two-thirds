@@ -8188,3 +8188,18 @@ Actual ratio g_M/g_{M−1} is reference ratio times E[h(Beta(M+d+1,1))]/E[h(Beta
 ## Effective active predecessor size
 The compression exponent r may be replaced by any structural upper h on the number of D coordinates above C in a feasible T configuration, under the actual D-floor guard. D labels with actual upper cap≤C are always inactive and untouched by compression; for all remaining, piecewise Jacobian λ^K with K≤h gives lower λ^h. Then V(t)/t^h nonincreasing and endpoint criterion h+1≤M. More generally if this active count bound depends on the actual fixed exterior/sector, use it there and require h≤M−e in each positive-volume conditioning. This is true support/window count, not all T size. Actual spectator may be arbitrarily large with many inactive predecessor labels. No assertion merely from total |T| or width.
 
+
+
+### Single zero all true omissions winning pure wing (degree-free conditional)
+Independent scalar/source audit PASS: actual R subset winning X forces entire initial pre-F prefix pure winning, so K≤m; fixed original F+2H price has common concave polynomial, endpoint min15+3m>0. No degree or width bound, but original direction and root restoration hypotheses essential. No full h1 or W5 count.
+# 1437vb — singleton zero, all actual R winning pure X: one width/degree-free price
+
+Actual A1/B3 h1 root restoration tc, assume fixed original x→y and y→z (true signed under NB in D9; theorem conditional on those directions generally). R actual bare ideal of labels incomparable z, F actual z-successor filter, X actual pure x-only wing. Suppose R⊆X (all actual missed bare labels winning pure). No requirement on count, minima, F supports, or comparability within R.
+
+Freeze genuine deleted-z bare word. If first label belongs F, actual zero cutoff K=0. If first is not F, all labels before first F belong R⊆X, so first pure winning run length m≥K. Any losing-Y or U first is necessarily F and K0.
+
+Fixed price F_w+2H_yz, both original terms negative under stated directions. Winning-run exact tc per-slot formulas: z slot0 price (9−5m)+2(3+10m)=15+15m. For each later slot i=1,…,K≤m, M=m+1 and price (4−3M)+2(−8+6M−9i)=9m−3−18i. Total
+15+15m+K(9m−12−9K),
+concave in K∈[0,m], lower bound by endpoint min(15+15m,15+3m)>0. If K0 with winning first same positive. Losing-Y K0 price (9+10m)+2(3+m)=15+12m>0; U m0 gives15. Thus every actual full original bare fiber strictly positive with the same fixed comparison weights, contradiction.
+
+No degree or width bound needed in these actual scalar inequalities. Direct general h1 guard, may overlap earlier special proof; no new count. Non-winning R labels (including other pure or both-supported) are not covered.
