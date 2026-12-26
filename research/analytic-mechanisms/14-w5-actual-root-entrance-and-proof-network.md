@@ -18765,3 +18765,173 @@ Canonical source: every H8 poset is obtained by adjoining a maximal point over a
 Z0 actual no zero C-min forces first common supported by H, min cutoff0, empty C also all0. Z2 at most two genuine zero minima (each already misses 8 H); if two, each misses other and all other C must lie above both, same complete lower {a,b}, same upper → actual automorphism. Z1 exactly one actual c chosen globally, c has ≤1 incomparable C name and hence σ cutoff k≤1. Removing c reduces H cutoff budget by one. Inserting c first gives u=v+1; if second eligible, first σ element incomparable c hence genuine nonzero C-min, min v=0; second cutoff vector is u with all1 coordinates reset0. Prefix/code uses position0 mark i<c iff g_i≤0, position1 iff g_i≤1. Every two-position owner summed completely before sign tests; allowing additional singleton owners conservative. No arbitrary minimum selection or per-word pricing.
 Two-price test feasible λ>0: x>0 requires y<0 and finite strictly positive upper bound −y/x; y>0 requires x<0 and positive lower y/−x; other rows impose none. Initial lower0 upper∞, intersection checked via signed 128-bit exact cross products; if nonempty, positive finite choice always exists (finite upper strictly positive; equality positive). Single-direction nonpositive maxima exclude that original direction. DFS initializes forced directions, branches both on every remaining pair, examines each new pair with all already fixed, and prunes only by common validated price clauses. Terminal failure when an assignment not excluded; true independent coverage includes even nontransitive assignments. No accidental selection by realized row. Auxiliary template columns out-of-range rejected; all coeffs positive; raw bound <5.19e9 or twice that combined and weights ≤33 guarantees signed64 safety, ratio uses int128. R size56 covers n+16≤54, code base9 valid cap0..8, p/z tie counts ≤40320. 
 Original early-set lemma follows actual fixed total strong orientation and ≤10 root slots; h1/h4 analytic exits optional since finite H8 cover exhaustive. Whole A1/B9 mathematical structured, not pure paper; no Δ10 or historical-key conclusion. No new prospective mechanism use count for independent replay.
+
+## A1/B8 complete actual size and all 45 two-root size families mathematically closed
+Root full independent exact math and curator actual source OR PASS, 2026-12-26. A1/B8 all actual h routes mathematical STRUCTURED, final +1 yields **45/45 actual W5 TWO-ROOT SIZE families mathematical**, strict whole-size count remains **28/45**. This is not a statement that all independent maximum-antichain incidence M branches or non-two-root entrance obligations have thereby been proved; those have separate actual source audits. No strict paper claim for complete W5/D9, no native-poset or historic-key denominator.
+
+Actual B=b-rooted eight-name private ideal, A singleton root a incomparable to all B, C above both roots; h=1..4 genuine secondary B minima because adjoin a to their antichain. h1 entire actual unique-second/tertiary source pin 76da68e0acafcfa070551850edb1f5bbbfa6e52f (strict subbranches separate), h3 complete pin 40a69f45938f6dfbc0b1bf1c5ef0a8c6ef5a3d9e, h4 true same-complete-lower quartet strict signed1961 and stopping. h2 full OR below: b→a, a→all actual followers via actual rank≥3/T≤9; p→q original chosen once, p/q early/late all actual first follower s strong merges with nonempty true support. Second actual follower t has head support mask and possible s<t only with containment. Remaining seven exact original orders a→p→q→s→t: sm1 five true t types, sm2/3 with tm3 waits1. sm2 direct third all six guards, sm3 direct third four plus actual all-head chain third and 2144 six true fourth follower guards. The corrected 1940 sm2/tm3/um2 waits1 ws=wt0 charge is 10H_pq (zero-based6), 5236 rows min910; rejected typo 10H_ps is not used. For five sm1 classes, zero critical C-min means **every** actual C-min missing q has a retained B follower ancestor or there is none; then e0 first actual C-min necessarily q-supported (not merely existence of a noncritical c). e≥1 true first follower head support forces min0. Unique critical selected c0/1: actual first retained C at e0 waits c or original noncritical minimum waits removed q/s/t, hence min(K,D,E,F)=0. The 1956 final correction supersedes one guard's unnecessary uniqueness: b-only c in original q→c→s, sm1/tm1 waits1 has unrestricted exact fixed 7H_pq+6H_qc+7H_cs, 4872 rows min353. Thus every three formerly missing pair keys (0,2)/(0,2), (0,2)/(0,3), (0,2)/(1,3) already covered by selecting that actual c alone (other true minima retained). Remaining multi-critical c1→c2 original supports and slots exhaust all five sm1 residuals: same true physical cap and exact ancestor floors; exactly2 mixed special first retained e0 min(D,E,F,K,L)=0 from actual critical uniqueness after deletion; ≥3 select two same-support by pigeonhole, all such actual pairs have valid price. No source omitted. Root total138 listed vectors (one corrected transcription) plus new unrestricted actual c all independently exact. No false local comparison choice. h1/h2/h3/h4 exhaust all actual B topologies. All 45 true A/B size families mathematical accepted; independent separate outer entrance OR to be reviewed at theorem level.
+
+# A1/B8 actual two secondary heads: first genuine follower partial fixed-price source
+Actual A1 singleton a, B size8 with exactly two actual secondary heads p,q, original p→q fixed by NB. b→a fixed; a→all actual B followers since rank≥3 and total private size8 gives pointwise original bound≥3/9. Choose actual original first among five B followers s (true follower-min, no follower strict predecessor), complete B nonroot strict lower nonempty subset Hs⊆{p,q}, mask1/2/3. Delete a,p,q,s and freeze full true W after b, e=#remaining B followers before first actual C (0..4). True head caps C≤6+I(p supports s),D≤6+I(q supports s): each misses a, other head, s if unsupported; s actual cap E≤6+popcount(Hs) (misses a and unsupported heads), E≥ each supported head cap, e>0⇒min(C,D)=0 (first actual retained B follower descends some head). Restore p k0..C,q l0..D+[k≤D], positions p0=k+1+[l≤k],q0=l+1; B prefix a'=e+[k≤e]+[l≤e+[k≤e]], s cap E'=E+[k≤E]+[l≤E+[k≤E]]. Restore actual s weak t=max(positions of supported heads)..E', final positions p'=p0+[t<p0],q'=q0+[t<q0],s'=t+1. Literal a slots T=2+a'+[t≤a']; N(a<head/follower)=min(position+1,T), N(a<b)=1. Original ordered scores: (3−T,H_ap,H_aq,F_as,H_pq), then each H of actual unsupported head vs s, p then q. H=2T−3N_forward signed by fixed actual original order; F_as=2T−3N(a<s). Original orders p→q,a→s and actual Head<s if support. Exact widened scalar box e0..4,C0..6+Sp,D0..6+Sq,E=max(supported caps)..6+popcount(mask), e>0 min cap0. 
+Passed original slots (mask | scalar tuple count | original full a,p,q,s order | fixed vector | exact min):
+1|588|p,a,s,q|0,4,0,3,0,3|16
+1|588|p,q,a,s|0,0,6,1,3,0|18
+2|588|p,a,q,s|0,6,4,0,0,0|108
+2|588|p,q,a,s|0,0,6,0,4,0|72
+3|584|p,a,q,s|0,11,9,0,0|100
+3|584|p,q,a,s|0,0,6,0,4|18.
+Other true original orders not closed by this kernel. All exact integer fixed global prices, common scalar arithmetic bearing. New actual h2 conditional proof, STRUCTURED FINITE pending independent. Mechanism Notion 44105a5b7caa8162b07cf4806ae4fd62 §07 actual root-private rank (a→all followers), L0 fixed strong order, L1 actual ancestor support, L2 exact marks, L5 fixed price; not old replay.
+## Second genuine follower t partial
+Inherit above fixed s. Select t next in original follower order, complete actual B nonroot ancestors among p,q,s; its head mask tm nonempty; waits=I(s<t), then tm includes sm. Original a→s→t fixed. Delete a,p,q,s,t; e actual remaining B prefix size0..3. Let SP,SQ,TP,TQ be actual head support indicators for s,t, hs/ht respective sums. True caps C≤5+SP+TP,D≤5+SQ+TQ,E≤5+hs+waits for s,F≤5+ht+waits for t. Each supported head cap≤E/F; if s<t then E≤F. e>0 min head caps0. Restore p,q exactly as previous; update e,E,F by +[weak slot≤current]. Restore s actual weak z=max(supported head positions)..updated E, update head positions and actual B prefix and t cap; restore t weak ≥max(its actual supported head positions, s position if waits) up to updated F. All actual marked words distinct; final T=2+updated B prefix. F_ap etc same exact root rank counts. Fixed coordinates (3−T,H_ap,H_aq,F_as,F_at,H_pq), then each unsupported head/s signed pair in p,q order; unsupported head/t similarly; H_st if s∥t (original s→t). For all previous unproved s orders, exact scalar loop and 2nd follower merge gives following passed rows (sm,tm,waits | original full order | integer price | exact min):
+1,1,0 (1995) a,p,s,t,q|0,6,0,0,0,0,0,4,0|420
+same a,p,s,q,t|0,6,0,0,0,0,4,0,0|420
+same p,a,q,s,t|0,3,4,0,0,0,2,0,2|105
+1,1,1 (1620) a,p,s,t,q|0,6,0,0,0,0,0,4|246
+same a,p,s,q,t|0,4,0,0,0,0,6,0|56
+same p,a,q,s,t|0,3,3,0,0,0,4,0|40
+1,2,0 (1813) a,p,s,q,t|0,0,0,0,0,0,10,0,0|540
+same p,a,q,s,t|0,5,5,0,0,0,0,0,0|180
+1,3,0 (1925) a,p,s,q,t|0,0,0,0,0,0,10,0|270
+same p,a,q,s,t|0,4,5,0,0,0,0,0|42
+1,3,1 (2058) a,p,s,q,t|0,1,0,0,0,0,9|177
+same p,a,q,s,t|0,7,8,0,0,0,5|93
+2,1,0 (1813) a,p,q,s,t|0,4,0,0,0,4,0,0,2|204
+2,2,0 (1995) a,p,q,s,t|0,1,1,0,0,18,0,0,0|1134
+2,2,1 (1620) a,p,q,s,t|0,4,0,0,0,6,0,0|190
+2,3,0 (1925) a,p,q,s,t|0,7,0,0,0,12,0,1|420
+3,1,0 (1925) a,p,q,s,t|0,3,0,0,0,3,0,3|144
+3,2,0 (1925) a,p,q,s,t|0,0,0,0,0,7,0,3|186
+3,3,0 (1908) a,p,q,s,t|0,3,0,0,0,5,2|78.
+All exact scalar minima, fixed global prices, structured finite. Remaining only original a→p→q→s→t with s support p-only (all5 lawful t supports: p-only with/without s, q-only incomparable s, both with/without s); or s q-only/t both actual s<t; or s both/t both actual s<t. This is seven actual support/order guards, not whole h2. No old-key increment.
+## Stronger initial support gate in the remaining a→p→q regime
+Delete a,p,q, freeze actual W after b; e=#B followers before first C (0..5), C,D true head caps≤7. Restore p k0..C,q l0..D+[k≤D], positions p'=k+1+[l≤k],q'=l+1, a slots T=2+e+[k≤e]+[l≤e+[k≤e]]. Fixed original price J=6F_ap+4H_pq, F_ap=2T−3min(p'+1,T), H_pq=(−1 if p'<q' else2)T. Exact common box e≥1 ⇒min(C,D)=0, e0 requires D=0. 83 scalar tuples min22. Thus if any actual C-min without q support has a B follower ancestor, all possible e0 actual first C must wait q and proof done. Complement choose once true C-min c whose complete B lower is {b} or {b,p}, no B follower ancestor. This new actual h2 support gate allows arbitrary B follower topology; same Notion §07/L1/L2/L5 true rank and fixed original comparisons. Structured finite pending review.
+## Third follower full sm2/tm3 waits s guard and nearly complete sm3/tm3 waits s
+Actual original residual a→p→q→s→t, sm/tm support as above; select actual third original follower u after t, hence complete B nonroot ancestor subset {p,q,s,t}. Nonempty head mask um, ws=I(s<u),wt=I(t<u); if ws then um includes sm, if wt then includes tm, if wt and s<t then ws. Delete a,p,q,s,t,u; e actual remaining B prefix size0..2. True head caps C≤4+SP+TP+UP,D≤4+SQ+TQ+UQ (miss a,other head,unsupported followers), follower caps E≤4+hs+waitt+ws,F≤4+ht+waitt+wt,G≤4+hu+ws+wt (miss a,unsupported heads,marked incomparable followers), with head caps≤supported follower caps, E≤F if waitt, E/F≤G if ws/wt. e>0 min head caps0. Restore p,q independently, update e and all pending caps by +[slot≤current]. Restore s,t,u sequentially in true weak slots after max positions of their actual predecessor marks, through updated caps. Each prior insert shifts later physical positions and relevant caps, and increments B prefix if inserted before first C. a restores T=2+final B prefix; F_ah=2T−3min(physical h+1,T), H=(−1 if physically forward else2)T. Fixed coordinates (3−T,F_ap,F_aq,F_as,F_at,F_au,H_pq), then unsupported head/s, unsupported head/t, H_st if incomparable, unsupported head/u, H_su/H_tu if incomparable. Original global a→p→q→s→t→u all fixed. All literal same-slot orders preserved.
+sm2,tm3,waitt1: all six actual um,ws,wt guards pass:
+1,0,0|4480|0,0,5,0,0,0,0,0,0,0,5|525
+2,0,0|5236|0,0,0,0,0,0,10,0,0,0,0|910
+2,1,0|4242|0,0,0,0,0,0,10,0,0,0|560
+3,0,0|4928|0,0,7,0,0,0,2,0,0,2|581
+3,1,0|5054|0,0,6,0,0,0,4,0,0|168
+3,1,1|4858|0,0,1,0,0,0,9,0|210.
+sm3,tm3,waitt1 passes first four of5:
+1,0,0|4069|0,6,0,0,0,0,0,0,0,4|506
+2,0,0|4069|0,0,6,0,0,0,0,0,0,4|506
+3,0,0|4158|0,0,5,0,0,0,0,0,4|213
+3,1,0|3720|0,9,0,0,0,0,9,2|262
+3,1,1 residual (u waits both heads and s,t actual chain). All fixed exact scalar signs, structured finite. This closes the entire sm2/tm3 s<t original current residual and reduces sm3/tm3 to actual first three follower chain with full head supports. Other sm1 branches partial (not needed to repeat if critical C proof later closes). No whole h2 claim.
+20:56 JST correction (root independent exact replay, author independently rescores): third-follower sm2,tm3,waitt1, um2,ws0,wt0 (5236 scalar tuples) fixed true single margin 10H_pq, coordinate index6 zero-based, vector 0,0,0,0,0,0,10,0,0,0,0, exact min910 at tuple e=C=D=E=F=G=0. Earlier index7 transcription would use 10H_p,s and gives −54320; explicitly withdrawn. No source guard changed; original p→q fixed. All other root 137/138 guard replays exact.
+
+# A1/B8 actual two heads, critical C-min and first two followers — partial fixed-price source
+Inherit 1940 h2 first/second follower guard and new direct q-support gate: only seven residual s/t supports with actual original a→p→q→s→t, s,t genuine first two original followers. If no genuine C-min with complete B strict lower {b} or {b,p} (no follower ancestor), 83-row direct q-support gate covers all. Else choose one such actual c once, sup=0 or1. c above a,b and p if sup1, no other B/C ancestors, c∥q and every B follower (and p if sup0). Original c insertion into fixed p→q→s→t allowed positions0..4 or1..4 (sup1). 
+Actual support masks sm,tm nonempty, waits=I(s<t); residual seven classes listed in 1940. Delete a,p,q,s,t,c and freeze actual W after b; e actual #3 remaining B followers before first remaining C (0..3, sentinel if none). Let SP,SQ,TP,TQ actual support indicators; hs=SP+SQ,ht=TP+TQ. True weak caps C≤4+sup+SP+TP,D≤4+SQ+TQ,E≤4+hs+waits,F≤4+ht+waits,K≤5+sup for p,q,s,t,c; follows actual misses a/other head/c/unsupported followers, or actual c missing q,s,t,p if sup0. Head caps≤corresponding supported follower cap, E≤F if s<t, K≥e and ≥C if sup1. e>0 min head caps0 by actual ancestor.
+Restore p weak k0..C,q l0..D+[k≤D]; positions p0,q0 after these two. Update actual B-prefix e and s/t/c caps +[slot≤current] sequentially. Restore s weak z≥max its supported head positions ≤updated cap E; update positions and prefix/t/c caps. Restore t weak u≥max its supported heads, s if waits, ≤updated F; update positions and prefix/c cap. Restore c weak v≥p position if sup1 else0, ≤updated K; original a slots T=2+min(actual B prefix after p/q/s/t,v). Each literal restore exact and unique. F_ah=2T−3min(physical h position+1,T). H=2T−3N_forward for actual fixed original directions, with literal head/s/t/c order events; comparable edges omitted. 
+Coordinates (3−T,F_ap,F_aq,F_as,F_at,H_pq), then unsupported head/s in p,q order, unsupported head/t in p,q order, H_st if s∥t, then H of p/c if sup0, q/c,s/c,t/c (sign by actual c insertion). Scope all fixed a→p,q,s,t, p→q→s→t original. Exact box above e0..3 with all integer caps. Price table grouped sup,sm,tm,waits (scalar rows), original c insertion pos | vector | min:
+0,1,1,0 (5550) pos0|0,0,0,0,0,0,0,0,0,10,0,0,0|2540
+pos1|0,0,0,0,0,0,3,0,2,1,4,0,0|343
+pos2|0,3,0,0,0,5,0,0,3,0,5,3,0|236
+pos3|0,4,0,0,0,0,0,0,0,0,0,4,2|698
+pos4|0,3,0,0,0,0,0,0,4,0,0,0,3|719
+0,1,1,1 (4872) pos0|0,0,0,0,0,0,0,0,10,0,0,0|1270
+pos1|0,0,0,0,0,0,3,0,2,5,0,0|363
+pos4|0,2,0,0,0,0,4,0,0,0,0,4|134
+0,1,2,0 (5238) pos0|0,0,0,0,0,0,0,0,0,10,0,0,0|1650
+pos1|0,0,0,0,0,0,0,0,0,0,10,0,0|1650
+pos3|0,4,0,0,0,6,4,0,0,0,0,4,3|216
+pos4|0,1,0,0,0,5,0,0,0,0,0,0,3|531
+0,1,3,0 (5766) pos0|0,0,0,0,0,0,0,0,10,0,0,0|1520
+pos1|0,0,0,0,0,0,0,0,2,8,0,0|932
+pos4|0,11,0,0,0,0,0,1,0,0,0,9|1026
+0,1,3,1 (6636) pos0|0,0,0,0,0,0,0,10,0,0,0|930
+pos1|9,0,0,0,0,0,4,1,7,0,0|321
+pos4|0,5,0,0,0,0,0,0,0,0,5|345
+0,2,3,1 (6636) pos0/1|0,0,0,0,0,0,0,0,10,0,0|930
+pos2|0,12,0,0,0,83,0,0,0,5,0|521
+pos3|0,4,0,0,0,25,0,0,0,1,0|918
+pos4|0,0,0,0,0,5,0,0,0,0,5|630
+0,3,3,1 (5574) pos0/1|0,0,0,0,0,2,0,8,0,0|512
+pos3|0,6,0,0,0,35,0,0,10,0|888
+pos4|0,0,0,0,0,7,0,0,0,3|272
+1,1,1,0 (6109) pos1|0,5,0,0,0,0,0,0,0,4,1,0|910
+pos2|0,4,0,0,0,0,0,0,2,0,3,0|654
+pos3|0,12,0,0,0,0,0,0,0,0,3,5|1560
+pos4|0,9,0,0,0,0,1,0,6,0,0,4|1272
+1,1,1,1 (5130) pos1|0,0,0,0,0,0,3,0,3,4,0|681
+pos2|0,5,0,0,0,0,0,0,0,5,0|380
+pos4|0,5,0,0,0,0,0,0,0,0,5|360
+1,1,2,0 (5388) pos1|0,0,0,0,0,0,0,0,0,10,0,0|1510
+pos4|0,3,0,0,0,2,0,0,2,0,0,3|250
+1,1,3,0 (6142) pos1|0,0,0,0,0,0,0,0,10,0,0|1290
+pos4|0,8,0,0,0,3,0,3,0,0,7|480
+1,1,3,1 (6773) pos1|0,0,0,0,0,0,0,10,0,0|720
+pos4|0,5,0,0,0,0,0,0,0,5|285
+1,2,3,1 (6257) pos1|0,0,0,0,0,0,0,10,0,0|790
+pos3|0,1,0,0,0,7,0,0,2,0|2
+pos4|0,0,0,0,0,17,0,0,0,3|680
+1,3,3,1 (5390) pos1|0,0,0,0,0,0,10,0,0|570
+pos3|0,8,0,0,0,16,0,7,0|312
+pos4|0,5,0,0,0,0,0,0,4|93.
+All fixed prices exact after literal restores, no adaptive orientation. Remaining unpassed 17 combinations (sup,sm,tm,waits,pos): (0,1,1,1,2/3);(0,1,2,0,2);(0,1,3,0,2/3);(0,1,3,1,2/3);(0,3,3,1,2);(1,1,1,1,3);(1,1,2,0,2/3);(1,1,3,0,2/3);(1,1,3,1,2/3);(1,2,3,1,2);(1,3,3,1,2). These complement true c insertion before heads or after second follower; no whole h2.
+Author STRUCTURED FINITE pending independent review; actual mechanism Notion 44105a5b7caa8162b07cf4806ae4fd62 L1 true critical C support, §07 actual rank transfer, L0/L2/L5 fixed original marked restore price; new true 46 guard subset, not old replay.
+## Unique genuine critical C-min, all 17 residual slots closed by actual first-support selector
+Assume c is unique actual C-min with complete B strict lower {b} or {b,p} (i.e. omits q and all B followers). In p,q,s,t,c deleted W, if e=0 the very first retained C name either waits c (true K=0) or is actual C-min (no retained C predecessor), in which latter case uniqueness forces it to wait q or some B follower. Since e=0 no retained B follower prior, must wait q/s/t among removed labels, hence D/E/F=0. Thus actual e=0 implies min(K,D,E,F)=0, a real structural guard on entire retained-word restoration box; no per-fiber original direction changes. Other caps/e≥1 unchanged. Exact scalar loop same as earlier note; all residual original c slots positive. Rows sup,sm,tm,waits (restricted scalar count), pos|fixed vector|min:
+0,1,1,1 (3332) pos2|0,0,0,0,0,7,0,0,0,6,7,0|353; pos3|0,35,0,0,0,5,0,0,0,0,11,0|924
+0,1,2,0 (3738) pos2|0,2,0,0,0,4,0,0,1,0,2,1,0|24
+0,1,3,0 (3941) pos2|0,7,0,0,0,6,0,1,0,5,2,0|261; pos3|0,6,0,0,0,0,0,0,0,0,4,0|368
+0,1,3,1 (4311) pos2|0,4,0,0,0,10,0,0,8,7,0|246; pos3|0,21,0,0,0,3,0,0,0,7,0|441
+0,3,3,1 (3544) pos2|0,4,0,0,0,5,0,2,0,0|94
+1,1,1,1 (3562) pos3|0,44,0,0,0,6,0,0,0,0,0|1572
+1,1,2,0 (3888) pos2|0,7,0,0,0,0,0,0,1,0,2,0|432; pos3|0,7,0,0,0,0,0,0,0,0,1,2|421
+1,1,3,0 (4254) pos2|0,8,0,0,0,0,0,0,0,2,0|462; pos3|0,8,0,0,0,0,0,0,0,1,2|429
+1,1,3,1 (4487) pos2|0,5,0,0,0,0,0,1,4,0|318; pos3|0,17,0,0,0,3,0,0,0,0|441
+1,2,3,1 (4304) pos2|0,6,0,0,0,4,0,0,0,0|176
+1,3,3,1 (3527) pos2|0,8,0,0,0,1,0,1,0|52.
+All exact fixed integer minima over restricted real source box. Unique actual critical C-min case entirely complete mathematical candidate through source OR; zero critical C-min previous direct gate; multiple actual critical C-min remains. Structured finite; actual Notion L1 critical first retained C support selector added to L2/L5 true restore and fixed price, new genuine source guard not old replay.
+## 20:56 JST explicit unrestricted guard removing three apparent two-critical merge omissions
+For sup0,sm1,tm1,waits1, original c position2 (p→q→c→s→t), a later aggregate search produced a price none of whose aggregate coefficients are needed. Unrestricted original box e0..3 and C,D,E,F,K caps exactly as first 1956 theorem (NO unique-critical min(K,D,E,F) condition), 4872 true scalar tuples. Fixed vector 0,0,0,0,0,7,0,0,0,6,7,0, i.e. 7H_pq + 6H_qc + 7H_cs under original p→q→c→s, exact integer minimum353 at tuple (e,C,D,E,F,K)=(0,0,0,6,6,0). Independent direct integer rescore without aggregate dimensions reproduced 353. Therefore any actual critical b-only c at this original pos2 already closes by this single selected genuine c regardless number of other critical minima. The apparent 2002 two-critical omissions sup0 pos2/sup0 pos2, sup0 pos2/sup0 pos3, sup0 pos2/sup1 pos3 are all covered by choosing this c; no pair kernel needed. This is structured finite fixed same true marked counts, genuine new source guard, not exact2-only selector.
+
+# A1/B8 actual two heads, ≥2 true critical C-min — complete sm1 residual candidate
+Inherit 1940 h2 actual p,q heads, first/second original followers s,t, residual original a→p→q→s→t and support masks sm,tm,waits. Critical C-min means complete actual B lower {b} or {b,p}, no B-follower ancestor, hence incomparable q and all five followers. Zero critical prior direct q-support gate; unique critical complete via 1956 selector refined exact proof. For ≥2 choose actual c1,c2 once, rename by original c1→c2, support bits s1,s2 (0=b-only,1=p-only). If either selected c has original slot previously solved in 1956 unrestricted single-c table, done; only positions2/3 (2 after q before s,3 after s before t) as specified in that residual table. Since c1→c2 original, pos1≤pos2; actual comparable p<cj if support. No per-fiber label selection. 
+Delete a,p,q,s,t,c1,c2, freeze full actual W after b. e=#3 retained B followers before first remaining C0..3. SP,SQ,TP,TQ actual head support indicators of s,t; hs,ht sums. True caps C,D,E,F,K,L for p,q,s,t,c1,c2: C≤3+s1+s2+SP+TP, D≤3+SQ+TQ, E≤3+hs+waits, F≤3+ht+waits, K≤4+s1,L≤4+s2. Each subtracts actual removed incomparable labels (a,other head,unsupported c/follower; followers miss a,c1,c2,unsupported heads,other follower if incomparable; cj misses q,p if b-only,s,t,other cj). Head caps≤corresponding supported follower cap; E≤F if waits=s<t; K≥e and ≥C if s1, L≥e and ≥C if s2. e>0⇒min(C,D)=0 (first retained B follower descends actual p or q). All removed labels except a have no retained predecessor, only listed true internal ancestor floors.
+Restore p weak k0..C,q l0..D+[k≤D], positions p=k+1+[l≤k],q=l+1. Update actual first C prefix e and s/t/c1/c2 caps by +[slot≤current] for each preceding p/q insertion. Restore s at floor=max supported p,q positions through current E; update positions/prefix/t/c caps. Restore t at floor max supported head positions and s position if waits, through updated F; update positions/prefix/c caps. Restore c1 weak c at lower p position if s1 else0 through updated K; actual prefix before first C now b2=min(previous B prefix,c), c2 cap shifts if c≤cap; p,q,s,t positions shift by +[c<position], c1 position c+1. Restore c2 weak d at lower updated p position if s2 else0 through updated L. All original literal restores incl same-slot orders distinct. Final T=2+min(b2,d), N(a<h)=min(final position h+1,T). Fixed scores (3−T,F_ap,F_aq,F_as,F_at,H_pq), then actual unsupported head/s in p,q order, unsupported head/t, H_st if s∥t, then H_p,c1 if s1=0, H_q,c1,H_s,c1,H_t,c1; H_p,c2 if s2=0,H_q,c2,H_s,c2,H_t,c2; H_c1,c2. F=2T−3N, each H signed by original direction, N_forward=T·actual event. c1,c2 original after q/before t, H of s/cj signed by pos. 
+Exact scalar box e0..3,C0..3+s1+s2+SP+TP,D0..3+SQ+TQ,E=max(supported head caps)..3+hs+waits,F=max(supported head caps,E if waits)..3+ht+waits,K=max(e,C if s1)..4+s1,L=max(e,C if s2)..4+s2; e>0 min(C,D)=0. Sum all true marked restore tuples. Integer fixed price and exact minima for all 35 sm1 possible residual combinations (grouped sm,tm,waits,s1,s2 | scalar tuple count then pos1,pos2|vector|min):
+1,1,1,0,0 (9051) 3,3|0,2,0,0,0,0,3,0,0,0,5,0,0,0,0,2,7|2202
+1,1,1,0,1 (9647) 3,3|0,10,0,0,0,0,6,0,0,0,12,0,0,0,8,14|1116
+1,1,1,1,0 (9647) 3,3|0,4,0,0,0,0,2,0,0,1,0,0,0,0,0,3|785
+1,1,1,1,1 (10993) 3,3|0,10,0,0,0,0,2,0,0,3,0,0,0,0,6|2013
+1,2,0,0,0 (9250) 2,2|0,0,0,0,0,5,0,0,1,0,1,0,0,0,0,2,0,2|2222
+1,2,0,0,1 (9730) 2,2|0,0,0,0,0,1,0,0,2,0,2,0,0,0,3,0,3|1093
+same 2,3|0,0,0,0,0,1,0,0,0,0,2,3,0,0,2,2,0|1167
+1,2,0,1,0 (9730) 2,2|0,0,0,0,0,0,0,0,2,0,0,0,0,0,4,0,5|2754
+1,2,0,1,1 (10945) 2,2|0,2,0,0,0,0,0,0,2,0,0,0,0,4,0,2|1546
+same 2,3|0,2,0,0,0,0,0,0,0,0,4,0,0,2,2,0|660
+same 3,3|0,2,0,0,0,0,0,0,0,0,3,0,0,0,2,3|1055
+1,3,0,0,0 (10685) 2,2|0,0,0,0,0,2,0,1,0,2,0,0,0,0,2,0,4|1422
+same 2,3|0,0,0,0,0,1,0,0,0,1,3,0,0,0,4,1,0|473
+same 3,3|0,2,0,0,0,0,0,0,0,0,4,0,0,0,0,1,4|1520
+1,3,0,0,1 (11606) 2,2|0,0,0,0,0,5,0,2,0,5,0,0,0,4,0,4|1191
+same 2,3|0,0,0,0,0,13,0,0,0,11,13,0,0,8,6,0|2991
+same 3,3|0,3,0,0,0,0,0,0,0,0,4,0,0,0,1,2|97
+1,3,0,1,0 (11606) 2,2|0,0,0,0,0,0,0,1,0,0,0,0,0,4,0,5|36
+same 2,3|0,1,0,0,0,0,0,0,0,4,0,0,0,4,1,0|1211
+same 3,3|0,3,0,0,0,0,0,0,0,2,0,0,0,0,1,4|1333
+1,3,0,1,1 (13286) 2,2|0,4,0,0,0,0,0,0,0,0,0,0,3,0,3|1552
+same 2,3|0,7,0,0,0,0,0,0,0,6,0,0,4,3,0|3115
+same 3,3|0,9,0,0,0,0,0,0,0,3,0,0,0,1,7|1572
+1,3,1,0,0 (13535) 2,2|0,0,0,0,0,1,0,0,2,0,0,0,0,4,0,4|1398
+same 2,3|0,0,0,0,0,1,0,0,2,4,0,0,0,3,0,0|983
+same 3,3|0,1,0,0,0,0,1,0,0,3,0,0,0,0,1,3|357
+1,3,1,0,1 (13937) 2,2|0,0,0,0,0,0,0,0,1,0,0,0,6,0,3|1713
+same 2,3: only exactly2 critical selector below
+same 3,3|0,6,0,0,0,0,1,0,0,7,0,0,0,1,5|467
+1,3,1,1,0 (13937) 2,2|0,0,0,0,0,0,0,0,2,0,0,0,4,0,3|1866
+same 2,3|0,0,0,0,0,0,0,1,6,0,0,0,3,0,0|1637
+same 3,3|0,5,0,0,0,0,0,0,1,0,0,0,0,0,3|648
+1,3,1,1,1 (15585) 2,2|0,0,0,0,0,0,0,0,0,0,0,7,0,3|1983
+same 2,3|0,7,0,0,0,0,0,2,11,0,0,0,0,0|1834
+same 3,3|0,8,0,0,0,0,1,0,4,0,0,0,1,6|780.
+Last mixed actual pair 1,3,1,0,1,2,3: if exactly two critical actual C-min, e0 first retained C either waits c1/c2 (K/L=0) or true C-min waits q/s/t (D/E/F=0). Add e0 min(D,E,F,K,L)=0 to scalar box, exact 9693 tuples; fixed vector 0,4,0,0,0,10,0,0,8,7,0,0,1,0,0 min717. If ≥3 critical, choose two actual critical of same support by pigeonhole, and all same-support sm1 rows above pass. Thus full actual sm1 residual closed regardless count of critical actual minima.
+sm3/tm3 waits1 residual pos2,2: b-only both (12077) vector 0,0,0,0,0,8,0,3,0,0,0,0,5,0,5 min831; p-only then b-only (11692) 0,0,0,0,0,0,9,0,0,0,0,19,0,22 min40. Other mixed/both p-only exact2 selector works: sup0,1 (7964) 0,11,0,0,0,33,0,26,0,0,0,14,0,16 min2146; sup1,1 (8661) 0,7,0,0,0,0,0,0,0,0,2,0,1 min611. ≥3 critical sm3 branch additionally handled by 0359 direct whole residual (sm3/tm3 full chain last guard) once independently signed. sm2/tm3 direct third follower guard already frozen 1940 (all six supports). With these explicit ORs h2 actual entire math candidate, pending independent source/price review.
+Mechanism receipt actual Notion 44105a5b7caa8162b07cf4806ae4fd62 L1 saturation by actual second critical C-min, actual count dichotomy 0/1/exact2/≥3 and same-support pigeonhole, §07 true root-rank F, L2 exact marked true weight restore, L5 fixed same original score; T1 true mark ideal-chain. New whole sm1 actual support residual mathematical success, not old proof replay, STRUCTURED FINITE common scalar bearing. No whole A1/B8 count until independent OR.
+
+Root independent simultaneous literal topological mark permutations, recursive weak physical gaps, direct a restoration true first C rank, multidimensional inclusive prefix sums. All 138 originally listed guard vectors from 1940 initial (six), second (19), direct zero selector1, third(10), 1956 one-critical unrestricted + restricted(63), 2002 two-critical(39) independently replayed. 137/138 exactly matched; sole table transcription 1940 third sm2 tm3 waits1, um2 ws=wt0, correction 10H_pq at coordinate6 (not10H_ps coordinate7), independently exactly 5236 rows min910. Source OR separately enumerated first initial original order, extension by second actual follower, seven exact residual p/q before s/t. sm2 direct third six, sm3 third four and last genuine first-three common chain 2144 six already independently passed. sm1 remaining five classes, zero critical 83 rows, unique all 17 selected, multiple critical pair source OR originally three apparently absent because 1956 table mistakenly put b-only c,pos2 in restricted group. Author confirmed unrestricted same fixed 7H_pq+6H_qc+7H_cs (c actual before s) valid. Root independently direct replay with unrestricted cap box **4872 rows min353** exactly. Therefore all three absent candidate pairs containing that c already close by one fixed actual selected c theorem; remaining 35 sm1 paired guards exact incl restricted exactly2 mixed and ≥3 same-support pigeonhole. Root source OR now complete h2. Notes author /agent_notes/W5_D9_A1B8_two_heads_actual_first_follower_partial_1940.md, /agent_notes/W5_D9_A1B8_h2_critical_Cmin_two_followers_partial_1956.md, /agent_notes/W5_D9_A1B8_h2_two_critical_Cmin_s_t_complete_sm1_2002.md, /agent_notes/W5_D9_A1B8_h2_first_three_common_chain_fourth_actual_follower_complete_structured_2144.md. Structured mathematical. Combined previous h1/h3 root/source archived and h≥4 true same-predecessor quartet (W5 true h≤4) permits full size after curator source/archival. Not strict.
