@@ -8513,3 +8513,23 @@ Expand in q-binomial basis S_d=S0(x)+q S1(x)+B(q,2)S2(x). Exact algebra from abo
 All d1 coefficients negative. d2 S1=−16+x(x−1)(4−x)/2<0 (x≥4 direct; x≤3 positive term≤3). d2 S0 if x≤3, 6B(x,2)≤6x hence negative. If x≥4, multiply8: −x⁴+6x³+13x²−98x−176. Put z=x−5≥−1, expression −216−18z−47z²−14z³−z⁴. For z≥0 negative directly; for −1≤z<0 upper−216+18+14<0. Thus S_d<0 uniformly. These common polynomial identities arise just from the above closed block sums and can be expanded directly, not profile maxima.
 
 Therefore every genuine retained V and every actual true cap P signs W−2R≤0 with actual restoration weights preserved. Averaging gives original P(T<L)≤2r (indeed strict here); root NB r<1/3 forces L→T. No assumption of L upper equality or absence of actual K successors; they remain in P, only universal actual degree truncation used. Any q1 K set contains one with no K predecessor, since B-support inclusion preserves q1 downward, so such a fixed named L can be selected once by actual minimality. No whole B6 count, no lower balance claim.
+
+
+## 2119 actual depth2 common-tail lower clearance; same named 2118 balance, strict conditional
+
+Root and curator independently checked: W0=Σ_{j=0}^{g−1}min(k,j+1)(g−j), M=kg−C(k,2). k increments have single positive-to-negative sign, exact endpoint polynomials positive; r' coefficient nonpositive at both endpoints. As 2118 upper uses same actual fixed minimal b-only depth2 L, it combines on original posterior with 2119 lower to balance T,L under r<1/3. No whole B6 or numerical source-count credit.
+
+# 2119 — universal actual A3 depth2 common-tail lower clearance
+
+Actual A3 private chain a<A2<T, exactly two roots a,b, T incomparability degree≤9. L any true common mark above A2 but omitting T (depth2 K), arbitrary B support and all actual K predecessors/successors. Then whole original fixed
+ P(a<b)+P(T<L)>2/3.
+Thus NB original r<1/3 forces T→L strong. This is complementary to depth1 middle clearance2117. If same actual fixed L is minimal b-only (no K predecessor), upper2118 gives P(T<L)≤2r<2/3, so the SAME T,L pair is balanced. In particular every actual A3/B6 with a minimal b-only depth2 K closes strictly, even if other K depth1. No upper equality or same-lower guard required.
+
+Proof: freeze literal V exterior and true first full C cut length ell≤9. As2117 k first actual common rank≥2, g first depth2 rank≥k, both sentinel ell+1 when absent. L physical rank lambda≥g (if inactive lambda=ell+1); true A restoration ordered weak gaps a_g≤A2_g≤T_g, a_g<k,A2_g<g,T_g≤ell. Let Z actual total, R=a_g0 count, W=T_g<lambda. W≥W0, number all A gaps before g. Put r'=ell−g+1∈[0,10−g]. R=R0+r'g with R0=binom(g+1,2); Z=W0+r'M with M=k g−binom(k,2) (number legal a,A2 ordered pairs, a<k,A2<g), since each pair has r' extra T gaps at/after g. Exact W0=binom(g+2,3)−binom(g−k+2,3). Hence
+ 3(R+W)−2Z≥3R0+W0+r'(3g−2M).
+For fixed g,r', as k increases from2 to g, forward increment of this lower is
+ (g−k)[(g−k+1)/2−2r'].
+Its sign is initially positive and then negative (possibly one sign absent), so minimum over actual integer k endpoints k2 or g. Both endpoints have r' coefficient nonpositive for g≥2, so minimum at r'=10−g.
+ k2: W0=g²,M=2g−1, lower = (7g²−21g+40)/2>0 by negative discriminant.
+ kg: W0=binom(g+2,3),M=binom(g+1,2), lower multiplied6 =g(7g²−60g+131)>0 since discr3600−3668<0.
+All genuine 2≤k≤g≤ell+1≤10 and r' exact; no assumed actual endpoint equivalence. Thus every actual row strictly positive, weighted averaging gives lower. Under original NB r<1/3, the same fixed T,L direction probability>1/3. With2118 upper for actual minimal b-only L gives strictly balanced pair, no need to assert strong first. If L not minimal b-only, lower alone only direction. No whole B6 increment.
