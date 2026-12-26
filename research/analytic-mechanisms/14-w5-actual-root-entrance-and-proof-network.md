@@ -9569,3 +9569,76 @@ PASS W5_A1B4_edge_C3_R28_d_q_e_pq_retain_e_fixed_2Epq_Eap_Eqc_true_head_cutoff_1
 PASS W5_A1B4_edge_C3_R28_d_q_e_empty_retain_c_unit_Epq_Ede_full_donor_1755.md: true q_F≤q_R, same p/s, common pair p1 negative, matched border reserve2+82s_B, common affine uppers independently produce residual38/104/120/24, corner≤−225. Actual minzero R24.
 PASS W5_A1B4_edge_C3_R28_d_q_e_p_literal_selected_retained_exchange_transfer_1755.md: literal relabel selected p-only second marker d→e, retained q-only e→d, all true original arrows remain forward.
 All basenames under /agent_notes/. Eleven mathematical support groups in eight notes. No source grade/count without curator exact dedup. Excludes my 2121–23 and unfinished DpEp. Literal diagnostic replay only algebra cross-check, not bearing proof.
+
+
+## R28 whole real 24/24 STRICT, final (Sc=∅,Sd=p,Se=p)
+
+Root formal +1 after independent0359 final strict mathematical PASS. Original pqcsde and first p- and q-omitting c, Sd not s-supporting; exact final (p,p) pair is sole residual of previous 23/24, unique across all24 source map and not R27. Same original fixed four-path price on actual full three-minimum square, all disjoint donor structure. Net+1 strict1659/1764, R28 complete24/24; other edge C3 math1764 unchanged; no whole size. Remaining strict local source R29 63 and R31–34 42 =105 logical pairs.
+
+# R28 final empty,p,p fixed unit four-path
+Original pqcsde, c empty,d/e p-only. All three true C minima restored with all actual exterior retained. Fixed Eqc+Ecs+Esd+Ede, raw J=3Fq(c)−3Fs(c)+3Fs(d)+(3I_de−5)Z. Actual raw c≤4,d/e≤5,P≤S≤4,Q≤3, final p/s≤7,q≤6. Min raw selected cap0 by real C-min ancestor of first retained. Head Z exact prior formula, L=Z(p,0,s)=15+8s+3T, T=p(2s−p+1)/2; Fs(t)=Z(min(p,s,t),q,min(s,t)).
+## Corner/borders
+All-initial actual six orders cde,ced,dce,dec,ecd,edc have q=Q+3,s=S+3,b=min(q,s), p=min(d,e rank). Raw scores in order:
+69+7q+(7−10q)s−10b;
+78+10q−(32+25q)s−25b;
+3−17q+(17−6q)s−6b;
+−9−26q+(26−6q)s−6b;
+24−11q−(7+15q)s−15b;
+−21−29q+(2−15q)s−15b.
+Sum 144−66q+(13−77q)s−77b, reserve≥939+218S+297Q. Actual c,d initial/e positive paired orders p1/p0,q,s≥2: raw sum72−10q+(24−16q)s−16min≤4. Actual c,e initial/d positive p1/p0, e<d: first ≤3L1−3Fs0−2Z1≤−90−13s at q2; second ≤3Fq1−3Fs1−2Z0≤5s−112 at q2; larger q decrease. Sum≤−202−8s. Matched same gap border pairs have equal q,s and reserve≥198+8s≥214; unmatched d0/e≤4, unmatched e0/d negative.
+## d0 or e0 forced
+d0,c/e positive: d first,p0; J≤Z−3(Fs(c)−Fs0). If s≤h=c cutoff, 3Fs0−2Z<0 (s1 gives−7−2q). If s≥h≥3 upper15+4q+(8+3q)(s−3h)+3min(q,s)−9min(q,h)≤−1−2q. h2 upper23+10q−9min(q,2)≤65, only actual c positive gap1 with e later; at most5 e cells. d/e initially,c positive: physical d,e,c h≥3 negative, reverse e,d,c ≤−2Z−3(Fs(c)−Fs(d))<0. c,d initial/e positive border≤4 each. Corner pays325+20. e0,c/d positive: e first,p0,e<d, J≤Z−3Fs(c), h≥2. If s≤2 negative, else 3Fs2−Z≥30+8q+(8+3q)(6−s)+9min(q,2)−3min(q,s)≥22+5q>0. Other borders/corner already negative. Thus both raw forced guards strict.
+## c0 square
+Positive d/e gaps a≤b, h=a+1,k=b+2. Same p=min(unclipped cap,h),q,s in true swap including tie. Pair 6L−6Fs0+3Fs(h)+3Fs(k)−7Z. Each added q rank beyond1 decreases (L fixed, Fs0 increment4, each Fs≤ΔZ), reduce q1. Z=A+Bs with A=24+(5/2)p−(5/2)p²,B=13+5p. Three actual zones:
+Both a,b>S: s=S+1<h, pair=6L−114−Z=−48+(35+13p)s−(13/2)p(p−1), increases p≤s, upper W=−48+(83/2)s+(13/2)s². S0..4 values0,61,135,222,322. Common square length l=min(m,n), count≤(l−S)_+((l−S)_++1)/2.
+Mixed a≤S<b: s=S+2,h<s≤k. Pair=−48−(13/2)p²+(13/2)p−(4+2p)s+(39+15p)h; integer p increment at h≥13+2h−2s>0, max p=h. Upper M=−48−4s+(91/2−2s)h+(17/2)h². At h2..S+1 S1..4 common positive sums53,170,362,640 (values [53],[45,125],[37,115,210],[29,105,198,308]); multiply (l−S)_+.
+Both a,b≤S: s=S+3,h,k<s, r=2s−h−k=2S+3−a−b≥3. Pair=−48+35s−39r+(13s−15r+13/2)p−(13/2)p². r≥6 negative by square (constant≤−37, coeff≤7.5). r3 one a=b=S,r4 one,r5 at most2. Common real-square bounds at S1 none; S2 r3≤38, others0; S3 r3≤106,r4≤30,r5 negative; S4 r3≤187,r4≤96,r5≤22 each. Thus full square gross S0..4≤0,822,1358,1526,1289. Restricted l1 zero,l2≤114 all S; l3 S1≤289,S2≤343,S≥3≤136 (S4 only r5 at a=b3≤22); l4 S1..4≤525,783,720,327. Direct row/diagonal sums, no native sign table.
+## c0 excess and full
+Reverse e<d raw ≤3L−3Fs0−2Z<0 for p,q≥1 because first q rank addition9+5s+2T>L/2. Excess e later b>m=d cap: p≤h=a+1, forward J=3L−3Fs0+3Fs(h)−2Z. For fixed p,q, decreasing s≥h (slope≤8−6q+(3−4q)p−4min(p,q)<0), increasing s≤h. Thus upper at s=h,p=h, or h_eff=min(h,s_upper) if known smaller actual s. At s=h, Z(h,q,h)≤L(h,h)+q(9+6h+h²) by true q rank increments, so J≤4L(h,h)−45+q(h²+6h−3). h2/3/4/5 gives115+13q,183+24q,263+37q,355+52q. Actual q≤Q+3. 
+If n≤m no excess e later, full square gross strictly below corner, matched/unused borders negative. If n>m (m≤4), deduct distinct matched border reserve214m, add unmatched d0≤4(5−m), then square:
+m0 debt≤20.
+m1 excess≤4(115+13(Q+3))−214+16=418+52Q,l1 square0.
+m2 excess≤3(298+37(Q+3))−428+12=811+111Q, plus114→925+111Q.
+m3 S≤1,b>m>S, a1 h2,others actual s≤2, all h_eff≤2: excess≤6(115+13(Q+3))−642+8=290+78Q, plus289→579+78Q. S2 b>S, h_eff≤2,3,3, excess≤2(481+61(Q+3))−642+8=694+122Q, plus343→1037+122Q. S≥3 generic excess≤2(561+74(Q+3))−642+8=932+148Q, plus136→1068+148Q.
+m4 generic excess≤916+126(Q+3)−856+4=442+126Q. Add l4 square for S0..4: totals442,967,1225,1162,769 +126Q.
+All strictly below actual corner939+218S+297Q. All three forced raw guards covered, same globally fixed original unit path, actual donor ownership disjoint. Final R28 group strict author candidate; no per-native sign table or ledger count.
+
+# R28 DpEp independent strict mathematical PASS
+Source /agent_notes/W5_A1B4_edge_C3_R28_d_p_e_p_final_unit_four_path_full_three_minimum_square_1755.md. Actual pqcsde, Sc empty, Sd=Se=p; all original fixed arrows q→c,c→s,s→d,d→e genuine incomparable. Restore all three real minima, physical caps and actual original head+root ordering multiplicities, min raw cap0 due first retained ancestor. Raw c≤4,d/e≤5,P≤S≤4,Q≤3 from true degree; q/s final≤6/7. No per-profile sign certificate.
+
+Independent exact literal Z/F algebra reproduces all six corner polynomials, sum144−66q+(13−77q)s−77min(q,s); actual q=Q+3,s=S+3 gives reserve≥939+218S+297Q by expansion and min≥3. c,d initial/e positive pair exact72−10q+(24−16q)s−16min≤4. c,e initial/d positive pair upper−202−8s, verified at q2 and monotone q increment; matched true q/s reserve≥198+8s≥214. Actual d0 or e0 forced: former h2 only c raw1 before e (≤5 cells debt≤65 each); true h≥3 negative and all other borders either negative or ≤4; latter 3Fs2−Z≥22+5q>0, true e<d. Corner pays forced d0 whole, e0 whole.
+
+c0 common positive square: true p clipped at earlier d/e cutoff, same p/q/s under swap, both tie orientations counted. Pair expression 6L−6Fs0+3Fs(h)+3Fs(k)−7Z; every extra q rank decreases by −7ΔZ+6ΔZ−24<0, so q1 scalar envelope. Direct expansion W/M/r polynomials agrees. Mixed p increase≥13+2h−2s>0; both-early r≥6 strict by completing square (const≤−37, linear≤7.5); r3/4/5 have respectively ≤1/1/2 diagonals, all stated small common bounds valid from quadratic. All square sums for l=1..5 agree ordinary row/diagonal counts, not native geometry table.
+
+Unmatched e earlier negative since first q increment>L/2; unmatched e later true p≤h, q≥1. At fixed p/q slope for s≥h ≤8−6q+(3−4q)p−4min(p,q)<0, while for s≤h increasing; optimize p at h_eff. q increment≤9+6h+h²; upper4L(h,h)−45+q(h²+6h−3), explicit h2..5 affine values correct. Actual q≤Q+3. Subtract each true matched border once, add at most4 per unmatched d0. All m0..4 residual budgets in author note strictly below corner, using actual S in low m3 branches and actual l square sizes. In particular m2 worst925+111Q<939+218S+297Q. m3 S≤1, S2, S≥3 use579+78Q,1037+122Q,1068+148Q respectively; m4 S0..4 residual442/967/1225/1162/769+126Q. No reserve reused. Thus same globally fixed original four-path signs entire genuine actual scope. Final author theorem strict PASS, curator exact source grade/dedup separately. This is independent from my D0 extra proofs.
+
+
+# R28 all24 actual logical support tuples: complete author OR index
+Original NEON4-009 R28 pqcsde, Sc=empty, Sd in empty,p,q,pq (s absent), Se any empty,p,q,pq,ps,pqs. Four by six =24 disjoint actual logical source tuples. All weights and fixed comparison directions chosen by actual support tuple, retained actual C minima kept in full exterior. No per-word price selection. All24 author proof candidates; independent/source/ledger separate. This index includes 0359's three first-retained extra proofs and does not duplicate R27/R24 counts.
+
+## Sd empty (six)
+- Se empty: literal R17 all-empty fixed Eqc+Ecd+Ede, via W5_A1B4_edge_C3_R28_eight_literal_prior_same_price_transfers_1755.md.
+- Se p/q/pq: common minzero W5_A1B4_edge_C3_R28_both_cd_empty_unit_qc_cs_2sd_common_minzero_partial_1755.md plus respective actual first-retained e extra notes by0359 W5_A1B4_edge_C3_R28_D0_extra_p_fixed_price_raw_q_increment_donor_COMPLETE_2123.md, W5_A1B4_edge_C3_R28_D0_extra_q_fixed_price_raw_p_increment_donor_COMPLETE_2122.md, W5_A1B4_edge_C3_R28_D0_extra_pq_and_Dpq_Eempty_fixed_price_paper_donor_2121.md. Same globally fixed Eqc+Ecs+2Esd.
+- Se ps/pqs: literal R27 Eempty retaining actual e, fixed Eqc+Ecs+Esd, via eight-transfer index.
+
+## Sd p (six)
+- Se empty: literal R20 ∅p∅ Eqc+Ecd+Ede, eight-transfer index.
+- Se p: final full three-minimum W5_A1B4_edge_C3_R28_d_p_e_p_final_unit_four_path_full_three_minimum_square_1755.md, fixed Eqc+Ecs+Esd+Ede.
+- Se q: W5_A1B4_edge_C3_R28_d_p_e_q_retain_e_C11_same_price_extra_first_column_polynomial_1755.md, same old C11 3Epq+3Eqc+2Ecs+Esd.
+- Se pq: W5_A1B4_edge_C3_R28_p_pq_exchange_retain_pq_fixed_6_4_3_2_full_actual_orbit_1755.md including appended t7 repair, retain pq, select p, fixed6Epq+4Eqc+3Ecs+2Esd.
+- Se ps/pqs: literal R27 E=p retaining actual e, fixed3Epq+3Eqc+2Ecs+Esd, eight-transfer index.
+
+## Sd q (six)
+- Se empty: W5_A1B4_edge_C3_R28_d_q_e_empty_retain_c_unit_Epq_Ede_full_donor_1755.md, retain actual c, fixed Epq+Ede.
+- Se p: W5_A1B4_edge_C3_R28_d_q_e_p_literal_selected_retained_exchange_transfer_1755.md, retain d q-only, same C11 3Epq+3Eqc+2Ecs+Ese relabel of Sd=p,Se=q proof.
+- Se q: W5_A1B4_edge_C3_R28_d_q_e_q_retain_e_C11_same_price_extra_first_donor_1755.md, fixed2Epq+Eqc.
+- Se pq: W5_A1B4_edge_C3_R28_d_q_e_pq_retain_e_fixed_2Epq_Eap_Eqc_true_head_cutoff_1755.md, fixed2Epq+Eap+Eqc.
+- Se ps/pqs: W5_A1B4_edge_C3_R28_d_q_e_s_supported_retain_d_C12_same_price_extra_first_donor_1755.md, fixed Epq+Eqc+Ecs.
+
+## Sd pq (six)
+- Se empty: retain actual d pq, selected c/e both empty; common minzero proof W5_A1B4_edge_C3_R28_both_cd_empty_unit_qc_cs_2sd_common_minzero_partial_1755.md plus 0359 2121 shared extra-first p=q0 proof, literal relabel fixed Eqc+Ecs+2Ese.
+- Se p: shared retain pq note W5_A1B4_edge_C3_R28_p_pq_exchange_retain_pq_fixed_6_4_3_2_full_actual_orbit_1755.md including appended t7 correction, active price6Epq+4Eqc+3Ecs+2Ese.
+- Se q/pq: W5_A1B4_edge_C3_R28_d_pq_e_q_or_pq_retain_e_C11_same_price_column_donor_1755.md, fixed3Epq+2Eqc+Ecs.
+- Se ps/pqs: literal R27 Epq respective proofs, eight-transfer index; fixed5Epq+3Eqc+2Ecs for retained ps, fixed3Epq+2Eqc+Ecs for retained pqs.
+
+All 24 listed once. 0359 independent audit of non-D0 prior eleven true groups W5_R28_non_D0_1755_last_eleven_independent_math_audit_0359.md; final DpEp audit was separately requested. Actual source reconciliation and root grades govern, no author ledger operation.
