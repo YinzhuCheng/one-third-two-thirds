@@ -3918,3 +3918,51 @@ Both true inversions: y'<x' Y1/Y2 before y',V after, score−1. y<x all odd lowe
 In true S, Y1 and Y2 share actual lower. If Y2 upper≤V upper then Y1/Y2 windows identical and score = −m(Y1,V)≤1. Else Y1 shares upper V, Y2 extends right by R≤3 (two w and y). If V lower later or equal to Y1, use same previous ordinary rank3 monomial lemma: H=WV, A Y1/Y2 left extension before V, slack U X H(H+2A)(H+A−R), U/X support w's so no bias R, H+A at least one raw primitive +two internal factors→mean≥3. 
 Only new case V lower earlier than Y1/Y2: necessarily z latest actual lower. Then u,x-mark X,Y1,Y2 all start z, while V extends left by A. Let H=Y1 window, V=H+A,Y2=H+R. Exact signs m(Y1,V)=−A/(H+A), m(V,Y2)=1−H²/[(H+A)(H+R)] by opposite tails. Therefore full genuine weighted slack exactly W_U W_X H²(H−R), left A cancels. Here U=X width K true core (both support z and earliest actual upper y/w, since y' after w in this branch); H=K or K plus one actual y-right primitive. R disjoint, rank≤3. All four remaining factors K² H² wholly inside H, so each genuine positive monomial biases H by four units and H raw≥1, giving E H≥5≥E R. Thus true score≤1. No fake equalization of V or c weights.
 All original orders and actual dual pass. Combined prior third lower at U,X,Y2 (direct) and Y1 (true donor) proves all five possible third-lower locations under this narrow odd interleaved center2 upper-Y2 guard. Third-upper other locations, coomission possibilities, center1+two leaves and other odd patterns remain open.
+
+
+## Edge-isolated C3 R17 +43 and R18–26 exact +92 strict — 1549/1764
+
+Independent actual source and common analytic sign PASS, root approved. Previous strict1414 plus 42+1+92=1549/1764 (87.81%). Existing mathematical1764 unchanged. Remaining R17 six q-absent nonempty and other uncovered R18–34 groups; no whole A1/B4 size promotion.
+
+# R17 any q-supported actual min: pointwise fixed E_pq+E_ts (42/49)
+Actual NEON4-009 R17 original p→q→c→d→e→s, true p<s and q incomparable p,s. None of C-min supports s (all before s strong). Each support ideal ∅,p,q,pq; triple intersection empty. If any actual q-supported min t, choose it once globally by its support. Then original p→q and t→s both strong incomparable; actual q<t. Fixed J=E_pq+E_ts=3[N(p<q)−N(s<t)]−Z. Every actual C word t zero-based index i has q cap≤i, and p cap≤s cap≤7, genuine 2+n0 head weights. We prove J≤0 pointwise (nonpositive suffices against strict original price).
+
+Let p,q,s denote actual caps. Increase i only decreases price, so use i=q algebraic upper. If q≥s then N(s<t)=Z and J≤−Z. Suppose q≤s. Let Nqp=N(q<p), L=weighted mass with s gap>q, so J=3(L−Nqp)−Z. For each late s gap k>q, p0 q0 tie p before q gives4; each positive q after p0 gives3; positive p gap r≤min(p,q) yields q=r one p-before-q order weight2 and q>r each2. No p-before-q if r>q. Hence Npq in each late gap equals B=4+3q+a(2q−a+1), a=min(p,q), independent k. Early s gaps k≤q: Nqp at s0=5; positive k has p0/q0 tie before p4, each p positive r≤m=min(p,k), q0 before p weight3 and q positive≤r gives2r (q=p tie one, even triple q/p/s tie one before p). Thus total early Nqp=5+4q+Σ_{k=1}^q(m²+4m).
+Consequently J=3(s−q)B−3Nqp_early−Z exact for artificial index q. If p>q, B and early Nqp constant, Z strictly increases with p, so reduce to p=q. For p≤q, exact true head total (from signed common rank identity)
+Z=15+4q+s(8+3q)+3q+(3+2q)T+p(2s−p+1)+p(2q−p+1),
+T=p(2s−p+1)/2.
+Also Σ(m²+4m)=p(p+4)q−p(p−1)(4p+13)/6 by ordinary integer sums. Hence J affine in s, coefficient 4+6q+4pq−3p²−2p>0 when 0≤p≤q (if q≤1 immediate, otherwise p(q−2)≥0). Max s7.
+Direct expansion of the displayed common exact formula gives
+2J≤4p³−26p²−48p−4 +(22+20p+2p²)q −(18+12p)q².
+If p0 this is−2(9q−2)(q−1)≤0 for integer q≥0 (q0−4,q1 zero,q≥2 negative). If p≥1 and q≥p, derivative in q at q=p is22−16p−22p²<0 and decreases further. Thus q=p scalar maximum yields −6p³−24p²−26p−4<0. Every actual W nonpositive; only scalar zero possible p0,q1,s7,i1, which still excludes simultaneous strict original arrows. No cap-sign enumeration.
+
+Exact source R17 49 logical supports: each of3 arbitrary ∅,p,q,pq and empty triple intersection, 4³−2·2³+1=49. q absent all gives ∅/p only, exclude all p ⇒7. Therefore exactly 42 actual original groups with some q support close by this same fixed selected-min price; true label selection by actual support, no word selection. Remaining7 q-absent not claimed. Root and curator PASS. This is reusable dual-side view of the earlier chain-sandwich price, with q's actual successor deadline rather than p's clipping.
+
+
+# R17 all-empty support: strict fixed E_qc+E_cd+E_de
+Actual NEON4-009 R17 p→q→c→d→e→s, Sc=Sd=Se=∅. All actual q→c,c→d,d→e strong incomparable. Fixed J=E_qc+E_cd+E_de. On each true W with c zero-based rank r, J/3=N(q<c)+(I_cd+I_de−2)Z. Thus +N(q<c) if chronology c<d<e, −(Z−N(q<c)) if one descent, −(2Z−N(q<c)) if both; all nonchronological nonpositive. Fix σ, min actual caps0 and each≤4. If c weak gap positive and c cap>0, another mandatory initial min before c ⇒nonchronological. Suffices strict genuine c0 slice.
+
+All heads unsupported all minima, actual head caps depend only multiset of weak gaps, unchanged on permutations of c,d,e occupying those same gaps. For true p≤s caps and q cap, write L=Z(p,0,s)=15+8s+3T(p,s), exact q initial gap mass. Added q positive gap j≤p count A_j=9+5s+2T(p,s) (true literal tie formula from sole-q independent audit). Thus A_j>(3/5)L because 5A_j−3L=s+T>0 whenever p,s≥1. In c0 slice qcap≥1,p/s≥1. In actual initial ties with two minima before σ, all three head caps≥2, so first two positive q slots admitted and ≤p. In actual six-word corner caps≥3, first three q slots admitted and ≤p. Let L_* denote actual q0 mass with all three minima initial (p,s raw+3). Any other c0 word's p/s caps weakly smaller, so L≤L_* by actual positive placements.
+
+Positive d/e grid m,n≤4: c first. In square l=min(m,n), swap actual d,e weak gaps or two true equal-gap orders, preserving all p/s/q caps and same original weights. One chronology J/3=L, one descent J/3=L−Z. Pair J≤3(2L−Z)≤3(L−A1)<6L/5≤6L_*/5. There are l(l+1)/2 pairs. If m>n excess d later negative. If n>m excess e later chronological, score≤3L_* each, m(n−m) cells. Overall grid upper≤(81/5)L_*: when n≥m common quadratic (3/5)m(m+1)+3m(n−m)≤(63/5)m−(12/5)m² =81/5−(9/5)(m−3)−(12/5)(m−3)^2 ≤81/5 at integer m; if n≤m square≤12.
+d0,e positive border: two real c/d initial orders, same caps≥2. c first chronological J/3=L; d first c second one descent J/3=N_qprefix1−Z=L+A1−Z. Sum≤L−A2<2L/5, hence J debt≤6L_*/5 each, at most n4 gives24/5 L_*. e0,d positive both one-descent or nonchronological negative. 
+Actual corner: all three mins initially, all six actual permutations share same p/s/q caps≥3 and same true q gap masses L_*,A1,A2,A3,... . Two c-first words one chronology and one descent; two c-middle one descent each; c-last one one-descent and one both descents. Sum J/3=2L+2(L+A1)+2(L+A1+A2)−6Z=−2A1−4A2−6A3−6Σ_{j≥4}A_j. Thus actual total strictly less than −36*(3/5)L_* =−108/5 L_*; grid+border ≤105/5 L_*, strictly paid. All genuine donors distinct and exact same weight. Therefore every true σ score strict. One actual all-empty R17 source pair closed; no broader support claim, root and curator PASS.
+
+
+# Exact 92 R18–26 source transfers of pointwise q-supported t before s
+Source NEON4-009 original p→q and respective C orders. Use W5_A1B4_edge_C3_R17_any_q_support_fixed_Epq_Ets_pointwise_rank_polynomial_1755.md. Any actual C min t before s in original strong order with q∈S_t gives actual q<t, q cap≤idx(t), and t→s actual incomparable (s∈S_t impossible because true s<t would contradict original order). Fixed E_pq+E_ts, t chosen once from actual supports among before-s marks. Genuine head p<s and caps p,s≤7,q≤6 hold; theorem pointwise nonpositive every W with original a weights. No other C order or support assumption, entire true exterior retained. All source groups disjoint.
+
+For q→ not here, original p→q is essential; these are exactly R18–26 as below. R18–22 order pqcdse, so c,d before s:
+- R18 first p-omitted e: Sc,Sd p/pq, Se∅/q with triple intersection empty. 7 source, q-supported before s iff Sc or Sd=pq; complement both p gives2, hence5.
+- R19 first p-omitted d: Sc p/pq, Sd∅/q, Se any6 with triple intersection empty. 21 source; compliment Sc=p,Sd∅ all6 Se, hence15.
+- R20 first p/q-omitted c: Sc∅, Sd∅/p/q/pq, Se any6 =24. Sd q/pq gives12.
+- R21 first p-omitted c, q-omitted d: Sc=q, Sd∅/p, Se any6 =12; c supported q, all12.
+- R22 first p-omitted c, q-omitted e: Sc=q,Sd q/pq,Se∅/p/ps =6; all6.
+For R23–28 order pqcsde, only c before s:
+- R23 first p-omitted e: Sc p/pq, Sd p/pq/ps/pqs, Se∅/q with triple intersection empty; 14 source. Sc=pq: Se∅ always4 possibilities, Se=q only Sd p/ps 2, hence6.
+- R24 first p-omitted d: Sc p/pq,Sd∅/q,Se any6 respecting triple intersection;21. Sc=pq with Sd∅ six and Sd=q Se∅/p/ps three, hence9.
+- R25 first p-omitted c,q-omitted d: Sc=q,Sd∅/p/ps,Se any6 =18, all18.
+- R26 first p-omitted c,q-omitted e: Sc=q,Sd q/pq/pqs,Se∅/p/ps =9, all9.
+- R27/R28 Sc∅ and c sole before-s min: no transfer by this mechanism.
+Exactly 5+15+12+12+6+6+9+18+9=92 original support/order pairs, beyond R17 42/49 itself. R18/23 remaining p-omitted-e branches assigned root, no overlap. Other residual not claimed. Independent source and curator PASS; no old-key movement or actual-poset percentages implied.
+
