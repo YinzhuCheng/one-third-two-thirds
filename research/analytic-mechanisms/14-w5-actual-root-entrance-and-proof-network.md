@@ -16088,3 +16088,507 @@ for rel,slist in [({(0,3),(1,2)},[(3,4)]),({(0,2),(1,3)},[(3,4),(3,5),(3,6)])]:
 Independent literal C++ integer enumeration used actual A weak ordered pairs and the three restored marks H,y,K0, no author's LP. 288 logical records, 2,436,161 profile-row evaluations (not posets), 277 successful fixed signed certificates, all raw row counts and all exact maxima reproduced.
 mask6 stage1 15/20, 112,299 profile rows, max −17; stage2 109/109, 1,279,519, max −20. mask24 stage1 20/20, 117,475, max −36. mask12 stage1 18/19, 94,279, max −12; stage2 29/30, 230,495, max −60. mask18 stage1 16/19, 94,102, max −24; stage2 70/71, 507,992, max −52. Independent actual support/slot enumeration exactly 20+20+19+19 and 109+30+71 with no omissions or duplicate profiles. Nine first-stage failures refine further; two final second-stage failures are the parent-audited double-K restoration.
 True source: b first exterior; p before first retained common, r before first retained full C. Only active non-follower is the genuine K1; if inactive the stage1 high K0→K1 count Z conservatively upper-bounds it. Head cap 7−[not supporting K0] follows true incomparable-degree budget; K0 cap 7+|S| follows real predecessor count and remaining budget. Correct a cap min(first retained common shifted, K0 actual rank, alpha cutoff+1); alpha cap shifted r. Literal ties restore exactly once, fixed original b,a,H,y,x,F,G order and fixed K slots, never per-word directions. Optional H support shortens cap, covered by the flexible overcover; extra follower relation restricts actual support ideals and retained words; new comparable forward score E=Z. Notion M0/M2/M3 used for audit, no additional prospective usage target credited. Scope only h2 xcut2 N2 high/high; prior N2 low exclusion and other h/xcut cases are separate dependencies. Structured finite, not strict paper. Parent has separately audited the final 2 profiles. No whole-size promotion here.
+
+## A2/B5 N3 unique original low actual protected SLOT and full fork bank
+Root independent complete math and curator actual source PASS. Strict two-fixed-K clearance gives at most one original low. Actual L low is true minimal K, D(α)={a}⊆D(L), true exclusive successors U(L)−U(α) are only K above L; protected least/exclusive SLOT excludes empty or genuine least with size≤4. Therefore N3 low gives actual fork L<E0,E1, E0∥E1; N4 same guard only as necessity, not full probability proof. When y terminal B, if no y-supported K then U(y)⊆U(α), dual actual exclusive lower {a} excludes y→α by signed one-blocker. Thus actual support OR with mask6/38 safe; other three y support bases optional H guards complete. Final exact 9 residuals L={H}, E0 both H/y support before F,G in actual strong order so no B follower predecessor, E1 H-only with possible other real follower ancestors kept in overcover. Actual H<L<E0 and y<E0 ties, retained E1 incomparable E0, true Q/L/E deadline bounds, distinct late physical ranks10,11,12 preserve all comparisons; safe inactive sign-specific upper/lower counts. 285 independent exact records 2,051,550 evaluations, zero mismatch. Whole N3 unique-low h2 αcut2 mathematical STRUCTURED; other αcut3 prior, ≥2 low excluded, N3 high and N4 remain. No whole A2/B5 or strict grade.
+
+# A2 unique-low common omission forces genuine successor fork (structural M1 transfer)
+
+Mechanism tracking 19:15 JST: Notion D9 机制证明地图｜当前主入口 43305a5b7caa8149abd1f0ff79a74cc6, M1「直接出口：全局固定对的可逆换位」, exact protected SLOT theorem recorded in same Notion page A2 entry: for actual x∥y, complete D(y)⊆D(x), actual exclusive upper set E=U(x)\U(y) empty excludes strong x→y; if E has genuine least o and |E|≤4, then the true strong x→y together with true protected-slot bound gives fixed (o,y) balanced. Also general one-blocker theorem/actual exclusive-chain route. This is application of a signed earlier mechanism to a new actual support guard, not rerun of its old proof.
+
+Actual two roots a,b, A={a<α}, B≥5, K=C\up(α), max incomparable degree α≤9, so |K|≤4. Assume NB and r=P(a<b)<1/3. By new true two-fixed K clearance (general_true_A2_two_K_tail_root_clearance_Bge5_1834.md) at most one actual K can strongly precede α. If there is one, L, globally fixed by original strong order, then:
+1. L actual minimal in K, since any K predecessor would strongly precede L→α and hence also be low. Every other K strongly after α.
+2. D(α)={a}⊂D(L); exclusive U(L)\U(α) is EXACTLY E={M∈K:L<M}, since common full C are actual successors α, and no private A/B-name can succeed common L. E≤3. Strong L→α cannot have E empty or singleton (one-blocker/least) and cannot have actual least E element due protected SLOT theorem (|E|≤4). Thus E has at least two actual minimal elements. No need to infer from cap data.
+3. If |K|=3, E is exactly the other two names, actually incomparable (otherwise would have least), namely genuine fork L<M1,M2, M1∥M2. If |K|=4, E has size2 or3: size2 exactly actual incomparable pair; size3 actual antichain or one edge+isolated or two-min common top (all have ≥2 actual minima; no least). Any high name outside E is incomparable L by true minimality and by not succeeding L. The actual high relation to E is arbitrary consistent with complete poset.
+4. Along each actual L<M, true B ancestor support of L is subset of M. All true original strong y/x/B relations retained.
+
+New source target: actual A2/B5 residual t=1 and N=3/4. Success structural CONDITIONAL (needed 2-tail and SLOT audits). Cross-width: arbitrary width and any B≥5 under D9; local least exclusion only needs |E|≤4 and real nested D regardless Δ. Tightening: not arbitrary K3/4 low orientations; exact forced fork E true min count≥2, enables joint selected-low restorations. No new size or profile credit until probabilities signed. For |K|≤2 no low by independent strict direct d≤2 theorem, so no redundant verification.
+
+
+# A2/B5 exact y-terminal B pattern6, N3 unique-low true fork: conditional COMPLETE structured (author)
+
+Mechanism use (19:23 JST): Notion D9 机制证明地图｜当前主入口 43305a5b7caa8149abd1f0ff79a74cc6, M0 true structural support/order, M1 one-blocker/least-exclusive successor SLOT, M2 joint true rank restore, M3 fixed original signed score. New true target actual B mask6 or same head supports with true extra F<G (mask38), αcut2, |K|=3 and exactly one original low. Success author STRUCTURED, pending independent audit; not duplicate prior 136/112 partial. Cross-width D9 actual source and n3 low fork; no Δ10.
+
+Actual H=0,y=1, followers F=2,G=3 both H-only; y terminal in B. Original strong a→H→y→α→F→G with low L inserted before α, after a, respecting actual B ancestors. Actual unique low L true K minimum and E0,E1 are both true distinct incomparable successors in K, by /agent_notes/general_true_A2_unique_low_K_successor_fork_1834.md (uses at-most-one low theorem and protected SLOT). E0→E1 original strong globally fixed, both after α, so H,y→both E strong. Since all B followers after α and L before α, actual full nonroot B ancestor set of L is subset of {H,y}; encode mask S bits. True E_i head support masks m_i each contain S by real descendant support. Moreover at least one K actual y-supported because y→α original strong, D(α)\D(y)={a} and U(y)\U(α) consists solely y-supported K (y terminal B); if none, one-blocker swap excludes. This is an exact original structural gate, not an assumption of uniform support. Any needed actual E follower ancestors are relaxed (no invented constraints).
+
+Delete only H,y,L from actual exterior, freeze complete retained true B follower+E0/E1+full C order. Retained p≤3 before first common, r≤6 before first full C, true active E ranks all retained non-B positions in2..r, exact full retained E permutation (both literal relative orders). Actual follower positions retained, actual base head support exact; true extra F<G only restricts retained order, does not change head upper successor sets. Restore weak j_H,j_y with cap ≤7−[head not in S] from true degree, exact active first true successor (actual B follower or E supported by head); if none active Y≥r up to actual true cap (any later true E/full C can shorten). Restore L weak e=m..Q, m=1 as no true follower ancestor, Q≤c_B+6+|S| as prior K0 proof. If any E active, because L before BOTH actual E successors, Q exact rank(first E)−1 (no full C before cut); otherwise Q≥r. Enforce actual H/y<L when S supports them by true gap/actual tie order, y/L or H/L incomparable if unsupported; all literal compatible tie permutations counted once. A weak pair restored exactly using first actual K rank k=min(shifted first retained common,rank L,ell+1) and ell=r+inserted-before-cut count. True α<E_i numerator exact if active, Z if inactive. B-before-α→E class sum: active E exact, inactive upper Z allowed since positive fixed high coefficient. Relative E0/E1 exact from entire retained permutation. Fixed original low α<L sign and fixed B/L slots; no per-word binding of L/E. Every complete actual head/L rectangle counted once under exact original A restore weights.
+
+Stage1 fixed integer bank from /agent_notes/W5_A2_B5_N3_true_low_fork_joint_rank_candidate_code_1834.md: logical full support/order profiles 47; 46 pass, sole failure S={H}, both E heads dual support (3,3), L after y (slot2) before α. Refine remaining actual original six merges of E0,E1 (fixed E0→E1) among F,G fixed order after α. Add fixed individual F/G vs E_j comparisons with safe sign-specific bounds: if E active exact; if E inactive and follower active then F/G before E certain; if both inactive forward N upper Z when original follower→E high, lower0 when original E→follower high. This raises only the signed price, not actual mass or orientation. /agent_notes/W5_A2_B5_N3_true_low_fork_mask6_final_global_E_slots_candidate_1834.md exact six original merge profiles, 6460 raw vectors each, all six pass max−25,−25,−25,−328,−328,−290. Stage2 original fixed price uses separate upper/lower column for each comparison; column indexes append 8 entries (upper then lower for each (F,E0),(F,E1),(G,E0),(G,E1)), select once from actual global merge. No per-word direction change.
+
+Stage1 receipt [S mask, E head masks pair, L original slot, unique count,[sparse index/coef,max]]; stage2 global late merge + coefficient. Exact:
+```json
+[[[1,[3,3],2,6460]],[[0,[0,2],0,5022,[[[0,56],[6,3],[9,13],[16,24],[20,4]],-2582]],[0,[0,2],1,5022,[[[6,32],[16,8],[17,47],[20,13]],-2528]],[0,[0,2],2,5022,[[[9,7],[15,35],[17,52],[26,5]],-2475]],[0,[0,3],0,5002,[[[0,60],[6,3],[9,9],[16,24],[20,4]],-2522]],[0,[0,3],1,5002,[[[6,32],[16,8],[17,47],[20,13]],-2285]],[0,[0,3],2,5002,[[[9,1],[15,37],[17,55],[26,7]],-2273]],[0,[1,2],0,4940,[[[6,25],[9,31],[16,44]],-4010]],[0,[1,2],1,4940,[[[0,29],[6,24],[17,37],[20,11]],-2356]],[0,[1,2],2,4940,[[[9,7],[15,35],[17,52],[26,5]],-2475]],[0,[1,3],0,4932,[[[6,28],[9,25],[16,47]],-4037]],[0,[1,3],1,4932,[[[0,30],[6,23],[17,36],[20,10]],-2205]],[0,[1,3],2,4932,[[[9,3],[15,36],[17,54],[26,6]],-2349]],[0,[2,0],0,5022,[[[0,12],[6,19],[9,33],[16,29],[26,6]],-2976]],[0,[2,0],1,5022,[[[6,33],[16,6],[17,52],[26,9]],-3047]],[0,[2,0],2,5022,[[[9,6],[15,30],[17,65]],-2388]],[0,[2,1],0,4940,[[[6,25],[9,31],[16,44]],-4010]],[0,[2,1],1,4940,[[[6,33],[16,6],[17,52],[26,9]],-3047]],[0,[2,1],2,4940,[[[9,6],[15,30],[17,65]],-2388]],[0,[2,2],0,4896,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,2],1,4896,[[[6,36],[16,7],[17,57]],-4034]],[0,[2,2],2,4896,[[[9,6],[15,30],[17,65]],-2388]],[0,[2,3],0,4876,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,3],1,4876,[[[6,37],[16,3],[17,60]],-4133]],[0,[2,3],2,4876,[[[9,8],[15,29],[17,63]],-1772]],[0,[3,0],0,5002,[[[0,17],[6,20],[9,21],[16,37],[26,5]],-3155]],[0,[3,0],1,5002,[[[6,32],[16,9],[17,51],[26,8]],-3098]],[0,[3,0],2,5002,[[[9,8],[15,29],[17,63]],-1772]],[0,[3,1],0,4932,[[[6,29],[9,26],[16,44],[26,1]],-3881]],[0,[3,1],1,4932,[[[6,32],[16,7],[17,52],[26,8]],-3108]],[0,[3,1],2,4932,[[[9,8],[15,29],[17,63]],-1772]],[0,[3,2],0,4876,[[[6,26],[9,41],[16,33]],-3839]],[0,[3,2],1,4876,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,2],2,4876,[[[9,8],[15,29],[17,63]],-1772]],[0,[3,3],0,4868,[[[6,28],[9,29],[16,42]],-3927]],[0,[3,3],1,4868,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,3],2,4868,[[[9,8],[15,29],[17,63]],-1772]],[1,[1,3],1,6524,[[[6,36],[17,47],[20,17]],-1892]],[1,[1,3],2,6524,[[[15,36],[17,44],[21,15],[26,4]],-432]],[1,[3,1],1,6524,[[[6,38],[17,52],[26,10]],-2420]],[1,[3,1],2,6524,[[[15,40],[17,37],[20,24]],-412]],[1,[3,3],1,6460,[[[6,36],[15,7],[17,56]],-3234]],[2,[2,2],2,6144,[[[7,8],[8,8],[9,56],[15,29]],-2590]],[2,[2,3],2,6124,[[[7,8],[8,8],[9,56],[15,29]],-2590]],[2,[3,2],2,6124,[[[7,8],[8,8],[9,56],[15,29]],-2590]],[2,[3,3],2,6116,[[[7,8],[8,8],[9,56],[15,29]],-2590]],[3,[3,3],2,9552,[[[7,10],[8,3],[9,54],[14,4],[15,29]],-904]]]]
+```
+```json
+[[["E0","E1",2,3],[[[9,29],[15,44],[20,19],[26,3],[28,3],[32,3]],-25]],[["E0",2,"E1",3],[[[9,29],[15,44],[20,19],[26,3],[28,3],[32,3]],-25]],[["E0",2,3,"E1"],[[[9,29],[15,44],[20,19],[26,3],[28,3],[32,3]],-25]],[[2,"E0","E1",3],[[[7,23],[14,3],[15,56],[26,6],[27,9],[29,4]],-328]],[[2,"E0",3,"E1"],[[[7,23],[14,3],[15,56],[26,6],[27,9],[29,4]],-328]],[[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[26,8],[27,8],[29,3],[31,3]],-290]]]
+```
+Stage1 max -412. Whole exact B mask6/38 N3 one-low conditional structure author complete. Other y follower supports and all-high N3/N4 separate.
+
+
+# A2/B5 |K|=3 unique original low: complete remaining true B h2 αcut2 y-support OR (author structured)
+
+Mechanism usage19:27 JST: Notion D9 机制证明地图｜当前主入口 43305a5b7caa8149abd1f0ff79a74cc6; M0「入口：决定保留哪些真实关系」 true K fork and exact y follower support; M1 direct reversible swap/protected SLOT gives unique low L actual up-fork; M2「计数：同一余词上恢复真实重数」 joint true head/L/E0 caps and same physical restore; M3「符号：用同一份真实权重比较」 fixed original price, independent global E/follower merges, no per-word sign. New target N3 t1 h2 αcut2 all true y support classes; author structured success pending independent review. Arbitrary width D9, not Δ10; no duplicate credit of earlier xcut3/other profiles.
+
+Same actual source as /agent_notes/W5_A2_B5_N3_true_low_fork_mask6_complete_1834.md, L unique low and actual K-min; E0,E1 exact two true incomparable K successors of L (actual true minimum fork via SLOT). H,y both original before α, F,G after α; original strong H→y,F→G, E0→E1 fixed. L before α thus actual full B nonroot ancestors S⊂{H,y}, no F/G ancestor. E head support masks each contain S, actual extra follower ancestors not assumed. Exact actual y follower support canonical base same N2:
+- y none, H supports both, exact mask6/38 source already saved.
+- y both base24; y only F base12; y only G base18. H may optionally support other actual follower(s), true extra F<G may exist. Actual head y upper relation exact; optional earlier H cap at any actual follower rank allowed, not assuming unsupported base edge absent. True H active supported E upper bound enforced; H cap cannot hit active retained E if E not H-supported. True y cap exact earliest active actual y-supported follower/E, else ≥r. Every stronger actual B relation represented (actual order/downideals subset, optional H shorter caps included, newly comparable original forward E=Z>0). No changes to true L/E relations.
+
+Stage1/2 actual same joint H,y,L restore as base6, L cap exact first retained actual E successor if active, otherwise true Q≥r and degree bound; literal ties and original A weak counts. All mask tuples monotone S, all original L slots before α. First rank bank exact raw vectors with both late comparison bound columns, price selection uses only base original comparisons if possible; if fails refine all six actual global merges E0,E1 and F,G, adding signed fixed individual pairs with true inactive bounds as base6. Source /agent_notes/W5_A2_B5_N3_true_low_fork_other_y_support_optional_H_candidate_code_1834.md. Base12 first58 and15 late profiles pass, residual three; base18 first59 and9 late pass, residual three; base24 first58 and15 late pass, residual three. All nine final original slots identical real support pattern S_L={H}, E0 both-head supported, E1 H-only, L after y before α, E0 original before both actual followers (E1 in any of three positions after E0). Hence E0 NO actual B follower predecessor (would contradict global order). Complete actual lower E0 in K has precisely L (fork) and both true H,y plus roots a,b; actual E1 H-only may have H-supported follower ancestors still unknown, relaxed. 
+
+## Final three per base: restore actual H,y,L,E0 together
+Delete those four actual labels from literal V; retain true b,F,G,E1 and all full C. True retained r≤4 because |B|+|K|=8 is actual number x-incomparables and four deleted among them, p≤3. Active retained non-B rank iff E1 active; if inactive it is physically after first full C (or impossible if terminal). Three retained label ranks late beyond max cap9 are clipped to DISTINCT ranks10,11,12 in actual relative order, never lose a true rank comparison. (This corrects earlier exploratory generator max11; final independent integer receipt here uses enlarged max12.) True head caps: H≤7 (misses actual A2 and y, deleted L,E0 true successors), y≤6 (misses A2,H,L, E0 successor). H true first retained supported follower/E1 gives upper cap; H earlier optional actual follower cap allowed. y exact known earliest supported actual follower among true y-supported F/G, since E1 H-only; if inactive actual cap≥r. True L retained lower only b (H removed and a restored; no follower ancestor, L original before α/F/G), cap≤8 (misses x and y removed, remaining at most7 retained incomparable before first retained successor +b), exact Q=rank(E1)−1 if E1 active, otherwise Q≥r up to min(8,rank(E1)−1) because E1 true successor even if late. True E0 retained lower only b (H,y,L removed, a restored, no follower ancestor), degree cap≤9 (misses α removed, at most8 retained incomps +b), true E0 cap≥r since E1 incomparable, no retained B successor, all true retained successors full C. 
+
+Joint weak gap rectangles of H,y,L,E0 with actual order H<L<E0 and y<E0, other pairs incomparable (H∥y, y∥L). Restore all literal ties respecting this actual partial order; each true original restore once. Exact A weak cutoff k=min(shifted first retained common, actual L/E0/E1 ranks, ell+1), α ell=r+#marked active. Raw exact B,L,E0,E1 comparisons from physical retained/inserted positions (including late). Original late E0 before followers, E1 three slots fixed, actual global original H,y,L,α order fixed. All nonnegative signed coefficients fixed by actual global support/order; comparable forward E=Z still strictly positive. Actual E1 additional H-only B follower ancestors or actual extra B relation only restrict real retained orders; overcover safe. No arbitrary cap equality or artificial full-C weight.
+
+Corrected code /agent_notes/W5_A2_B5_N3_low_fork_mixed_base_last_joint_E0_candidate_code_1834.md (base12/18, enlarged rank max12) and /agent_notes/W5_A2_B5_N3_low_fork_base24_last_joint_E0_candidate_code_1834.md (base24, true earliest y successor min of both). Exact corrected rank count73089 for base12/18 and70468 for base24. All nine exact final slot prices pass, maxima by base −828,−828,−855. Together all four actual y-support classes now complete conditional N3 unique-low h2 αcut2 author STRUCTURED. αcut3 N3 t1 prior class bank covered; other α slots and h1/h3/h4 prior covered; N3 ≥2 low strictly impossible by new two-tail theorem. Thus only all-high N3 remains; N4 high/one-low separate. No whole A2/B5 official count.
+
+Frozen receipts first/late bank each [base,[fail,initial_success,late_success]]; final corrected rank counts/prices as printed.
+```json
+[[12,[[[1,[3,1],2,5520,["E0","E1",2,3]],[1,[3,1],2,5520,["E0",2,"E1",3]],[1,[3,1],2,5520,["E0",2,3,"E1"]]],[[0,[0,0],0,4330,[[[0,60],[6,4],[9,16],[14,1],[16,20]],-2806]],[0,[0,0],1,4330,[[[6,25],[14,8],[16,29],[17,38]],-2645]],[0,[0,0],2,4330,[[[7,1],[8,1],[9,47],[14,5],[15,22],[17,24]],-2603]],[0,[0,1],0,4167,[[[0,55],[6,4],[9,15],[16,22],[20,3]],-2631]],[0,[0,1],1,4167,[[[0,64],[6,7],[14,4],[17,21],[20,3],[26,2]],-1903]],[0,[0,1],2,4167,[[[7,8],[8,2],[9,34],[14,4],[15,22],[17,30]],-1778]],[0,[0,2],0,4176,[[[0,45],[6,8],[9,20],[14,1],[16,22],[20,3]],-2652]],[0,[0,2],1,4176,[[[6,24],[14,5],[16,25],[17,46]],-3146]],[0,[0,2],2,4176,[[[9,51],[14,7],[15,23],[17,19]],-2352]],[0,[0,3],0,4117,[[[0,47],[6,7],[9,18],[14,1],[16,23],[20,4]],-2573]],[0,[0,3],1,4117,[[[6,24],[14,5],[16,25],[17,46]],-3146]],[0,[0,3],2,4117,[[[9,51],[14,7],[15,23],[17,19]],-2352]],[0,[1,0],0,4167,[[[0,13],[6,20],[9,23],[16,40],[26,4]],-3365]],[0,[1,0],1,4167,[[[0,41],[6,17],[14,1],[17,32],[20,4],[21,4]],-2283]],[0,[1,0],2,4167,[[[7,8],[8,2],[9,34],[14,4],[15,22],[17,30]],-1778]],[0,[1,1],0,4090,[[[5,5],[6,24],[9,23],[16,48]],-4046]],[0,[1,1],1,4090,[[[0,41],[6,17],[14,1],[17,32],[20,4],[21,4]],-2283]],[0,[1,1],2,4090,[[[7,8],[8,2],[9,34],[14,4],[15,22],[17,30]],-1778]],[0,[1,2],0,4065,[[[6,23],[9,34],[16,43]],-4007]],[0,[1,2],1,4065,[[[0,24],[6,23],[14,2],[16,4],[17,39],[20,9]],-2407]],[0,[1,2],2,4065,[[[8,2],[9,48],[14,5],[15,21],[17,25]],-2254]],[0,[1,3],0,4040,[[[6,27],[9,27],[16,45]],-3978]],[0,[1,3],1,4040,[[[0,37],[6,19],[14,1],[17,36],[20,7]],-2531]],[0,[1,3],2,4040,[[[8,2],[9,48],[14,5],[15,21],[17,25]],-2254]],[0,[2,0],0,4176,[[[0,40],[6,9],[9,24],[14,1],[16,24],[26,2]],-2891]],[0,[2,0],1,4176,[[[6,30],[14,2],[16,17],[17,48],[26,4]],-3190]],[0,[2,0],2,4176,[[[9,51],[14,7],[15,23],[17,19],[26,1]],-2202]],[0,[2,1],0,4065,[[[6,23],[9,34],[16,43]],-4007]],[0,[2,1],1,4065,[[[6,32],[14,2],[16,13],[17,48],[26,6]],-3028]],[0,[2,1],2,4065,[[[8,2],[9,48],[14,5],[15,21],[17,25]],-2254]],[0,[2,2],0,4104,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,2],1,4104,[[[6,36],[16,7],[17,57]],-4034]],[0,[2,2],2,4104,[[[7,2],[9,49],[14,7],[15,24],[17,18]],-2061]],[0,[2,3],0,4045,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,3],1,4045,[[[6,37],[16,3],[17,60]],-4133]],[0,[2,3],2,4045,[[[7,2],[9,49],[14,7],[15,24],[17,18]],-2061]],[0,[3,0],0,4117,[[[0,47],[6,6],[9,18],[14,1],[16,26],[26,2]],-2834]],[0,[3,0],1,4117,[[[6,29],[14,2],[16,18],[17,48],[26,3]],-3251]],[0,[3,0],2,4117,[[[9,51],[14,7],[15,23],[17,19]],-2352]],[0,[3,1],0,4040,[[[6,28],[9,29],[16,42],[26,2]],-3787]],[0,[3,1],1,4040,[[[6,34],[14,3],[16,3],[17,55],[26,5]],-3236]],[0,[3,1],2,4040,[[[8,2],[9,48],[14,5],[15,21],[17,25]],-2254]],[0,[3,2],0,4045,[[[6,26],[9,41],[16,33]],-3839]],[0,[3,2],1,4045,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,2],2,4045,[[[7,2],[9,49],[14,7],[15,24],[17,18]],-2061]],[0,[3,3],0,4020,[[[6,28],[9,29],[16,42]],-3927]],[0,[3,3],1,4020,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,3],2,4020,[[[7,2],[9,49],[14,7],[15,24],[17,18]],-2061]],[1,[1,1],1,5570,[[[6,35],[14,2],[17,48],[20,7],[21,7]],-1962]],[1,[1,1],2,5570,[[[7,20],[14,1],[15,50],[17,28]],-534]],[1,[1,3],1,5520,[[[6,37],[14,3],[17,49],[20,11]],-2114]],[1,[3,1],1,5520,[[[6,38],[14,3],[17,53],[26,6]],-2504]],[1,[3,3],1,5500,[[[6,36],[15,7],[17,56]],-3234]],[2,[2,2],2,5584,[[[7,3],[9,58],[14,7],[15,32]],-3020]],[2,[2,3],2,5525,[[[7,3],[9,58],[14,7],[15,32]],-3020]],[2,[3,2],2,5525,[[[7,3],[9,58],[14,7],[15,32]],-3020]],[2,[3,3],2,5500,[[[7,3],[9,58],[14,7],[15,32]],-3020]],[3,[3,3],2,8602,[[[9,68],[14,6],[15,27]],-1648]]],[[1,[1,3],2,5520,["E0","E1",2,3],[[[15,530],[17,134],[20,224],[26,74],[28,34],[32,4]],-1084]],[1,[1,3],2,5520,["E0",2,"E1",3],[[[15,530],[17,134],[20,224],[26,74],[28,34],[32,4]],-1084]],[1,[1,3],2,5520,["E0",2,3,"E1"],[[[15,530],[17,134],[20,224],[26,32],[28,34],[29,10],[32,4],[33,33]],-1208]],[1,[1,3],2,5520,[2,"E0","E1",3],[[[7,22],[14,3],[15,58],[26,5],[27,9],[29,3]],-287]],[1,[1,3],2,5520,[2,"E0",3,"E1"],[[[7,22],[14,3],[15,58],[26,1],[27,9],[29,3],[33,3]],-150]],[1,[1,3],2,5520,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[26,8],[27,8],[29,3],[31,3]],-290]],[1,[3,1],2,5520,[2,"E0","E1",3],[[[7,22],[14,3],[15,58],[26,6],[27,8],[29,3]],-290]],[1,[3,1],2,5520,[2,"E0",3,"E1"],[[[7,22],[14,3],[15,58],[27,8],[29,6],[33,4]],-234]],[1,[3,1],2,5520,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[27,7],[29,8],[31,3],[33,3]],-330]],[1,[3,3],2,5500,["E0","E1",2,3],[[[9,29],[15,44],[20,19],[26,2],[28,3],[32,3]],-27]],[1,[3,3],2,5500,["E0",2,"E1",3],[[[9,29],[15,44],[20,19],[28,3],[29,3],[32,3]],-25]],[1,[3,3],2,5500,["E0",2,3,"E1"],[[[9,29],[15,44],[20,19],[28,3],[29,2],[32,3]],-27]],[1,[3,3],2,5500,[2,"E0","E1",3],[[[7,22],[9,8],[14,3],[15,52],[26,5],[27,8],[29,3]],-352]],[1,[3,3],2,5500,[2,"E0",3,"E1"],[[[7,22],[9,8],[14,3],[15,52],[27,8],[29,8]],-352]],[1,[3,3],2,5500,[2,3,"E0","E1"],[[[7,21],[14,3],[15,55],[27,8],[29,8],[31,3],[33,3]],-250]]]]],[18,[[[1,[3,1],2,5520,["E0","E1",2,3]],[1,[3,1],2,5520,["E0",2,"E1",3]],[1,[3,1],2,5520,["E0",2,3,"E1"]]],[[0,[0,0],0,4330,[[[0,63],[6,2],[9,14],[16,20]],-2808]],[0,[0,0],1,4330,[[[6,26],[7,11],[14,1],[16,21],[17,41]],-2384]],[0,[0,0],2,4330,[[[7,12],[8,4],[9,33],[14,3],[15,25],[17,24]],-1405]],[0,[0,1],0,4167,[[[0,52],[6,4],[9,15],[16,24],[20,4]],-2601]],[0,[0,1],1,4167,[[[0,46],[6,15],[7,4],[17,28],[20,4],[21,4]],-1915]],[0,[0,1],2,4167,[[[7,7],[8,8],[9,32],[15,22],[17,30]],-1638]],[0,[0,2],0,4176,[[[0,45],[6,7],[9,19],[16,23],[20,5]],-2568]],[0,[0,2],1,4176,[[[6,31],[7,4],[16,14],[17,42],[20,8]],-2439]],[0,[0,2],2,4176,[[[7,12],[9,42],[14,2],[15,23],[17,21]],-1922]],[0,[0,3],0,4117,[[[0,44],[6,7],[9,18],[16,25],[20,6]],-2543]],[0,[0,3],1,4117,[[[6,30],[7,5],[16,16],[17,43],[20,6]],-2480]],[0,[0,3],2,4117,[[[7,12],[9,42],[14,2],[15,23],[17,21]],-1472]],[0,[1,0],0,4167,[[[0,13],[6,20],[9,23],[16,40],[26,4]],-3365]],[0,[1,0],1,4167,[[[0,48],[6,14],[7,4],[17,26],[20,4],[21,3]],-1896]],[0,[1,0],2,4167,[[[7,7],[8,8],[9,32],[15,22],[17,30]],-1638]],[0,[1,1],0,4090,[[[5,5],[6,24],[9,23],[16,48]],-4046]],[0,[1,1],1,4090,[[[0,50],[6,14],[7,3],[17,26],[20,3],[21,3]],-2076]],[0,[1,1],2,4090,[[[7,7],[8,8],[9,32],[15,22],[17,30]],-1638]],[0,[1,2],0,4065,[[[6,23],[9,34],[16,43]],-4007]],[0,[1,2],1,4065,[[[0,38],[6,19],[7,2],[17,33],[20,8]],-2261]],[0,[1,2],2,4065,[[[7,10],[8,2],[9,40],[14,1],[15,22],[17,25]],-1387]],[0,[1,3],0,4040,[[[5,5],[6,24],[9,23],[16,48]],-4046]],[0,[1,3],1,4040,[[[0,30],[6,22],[17,38],[20,10]],-2420]],[0,[1,3],2,4040,[[[7,10],[8,2],[9,40],[14,1],[15,22],[17,25]],-1387]],[0,[2,0],0,4176,[[[6,25],[9,38],[16,31],[26,6]],-3185]],[0,[2,0],1,4176,[[[6,33],[16,7],[17,52],[26,8]],-3137]],[0,[2,0],2,4176,[[[7,12],[9,42],[14,2],[15,23],[17,21]],-1922]],[0,[2,1],0,4065,[[[6,23],[9,34],[16,43]],-4007]],[0,[2,1],1,4065,[[[6,33],[16,6],[17,53],[26,8]],-3167]],[0,[2,1],2,4065,[[[7,10],[8,2],[9,40],[14,1],[15,22],[17,25]],-1387]],[0,[2,2],0,4104,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,2],1,4104,[[[6,36],[16,7],[17,57]],-4034]],[0,[2,2],2,4104,[[[7,11],[9,47],[15,25],[17,17]],-1770]],[0,[2,3],0,4045,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,3],1,4045,[[[6,37],[16,3],[17,60]],-4133]],[0,[2,3],2,4045,[[[7,11],[9,47],[15,25],[17,17]],-1770]],[0,[3,0],0,4117,[[[0,45],[6,7],[9,18],[16,27],[26,3]],-2873]],[0,[3,0],1,4117,[[[6,32],[16,9],[17,52],[26,7]],-3218]],[0,[3,0],2,4117,[[[7,12],[9,42],[14,2],[15,23],[17,21]],-1472]],[0,[3,1],0,4040,[[[6,28],[9,29],[16,42],[26,2]],-3787]],[0,[3,1],1,4040,[[[6,34],[16,3],[17,55],[26,8]],-3236]],[0,[3,1],2,4040,[[[7,10],[8,2],[9,40],[14,1],[15,22],[17,25]],-1387]],[0,[3,2],0,4045,[[[6,26],[9,41],[16,33]],-3839]],[0,[3,2],1,4045,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,2],2,4045,[[[7,11],[9,47],[15,25],[17,17]],-1770]],[0,[3,3],0,4020,[[[6,28],[9,29],[16,42]],-3927]],[0,[3,3],1,4020,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,3],2,4020,[[[7,11],[9,47],[15,25],[17,17]],-1770]],[1,[1,1],1,5570,[[[6,32],[17,53],[20,11],[26,3]],-2085]],[1,[1,1],2,5570,[[[8,17],[14,2],[15,50],[17,31]],-812]],[1,[1,3],1,5520,[[[6,37],[17,48],[20,16]],-1990]],[1,[3,1],1,5520,[[[6,38],[17,53],[26,9]],-2504]],[1,[3,3],1,5500,[[[6,36],[15,7],[17,56]],-3234]],[1,[3,3],2,5500,[[[7,69],[9,386],[14,10],[15,410],[20,90],[21,10],[26,25]],-20]],[2,[2,2],2,5584,[[[7,12],[8,1],[9,56],[15,32]],-2824]],[2,[2,3],2,5525,[[[7,12],[8,1],[9,56],[15,32]],-2824]],[2,[3,2],2,5525,[[[7,12],[8,1],[9,56],[15,32]],-2824]],[2,[3,3],2,5500,[[[7,12],[8,1],[9,56],[15,32]],-2824]],[3,[3,3],2,8602,[[[7,9],[9,63],[15,27]],-1386]]],[[1,[1,3],2,5520,["E0","E1",2,3],[[[15,530],[17,134],[20,224],[26,74],[28,4],[32,34]],-1084]],[1,[1,3],2,5520,["E0",2,"E1",3],[[[15,52],[17,13],[20,22],[26,4],[28,1],[29,3],[32,3],[34,1]],-57]],[1,[1,3],2,5520,["E0",2,3,"E1"],[[[14,1],[15,52],[17,13],[20,22],[26,4],[28,1],[29,3],[32,3]],-57]],[1,[1,3],2,5520,[2,"E0","E1",3],[[[7,20],[14,3],[15,50],[17,10],[26,6],[27,7],[29,4],[34,1]],-220]],[1,[1,3],2,5520,[2,"E0",3,"E1"],[[[7,20],[14,4],[15,50],[17,10],[26,6],[27,7],[29,4]],-220]],[1,[1,3],2,5520,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[26,8],[27,7],[29,3],[31,4]],-290]],[1,[3,1],2,5520,[2,"E0","E1",3],[[[7,20],[14,3],[15,49],[17,12],[26,3],[27,8],[29,3],[32,1]],-294]],[1,[3,1],2,5520,[2,"E0",3,"E1"],[[[7,20],[14,4],[15,49],[17,12],[27,8],[29,6]],-294]],[1,[3,1],2,5520,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[26,9],[27,8],[29,3],[31,2]],-290]]]]],[24,[[[1,[3,1],2,6296,["E0","E1",2,3]],[1,[3,1],2,6296,["E0",2,"E1",3]],[1,[3,1],2,6296,["E0",2,3,"E1"]]],[[0,[0,0],0,5488,[[[0,27],[6,19],[9,40],[16,14]],-3191]],[0,[0,0],1,5488,[[[6,27],[16,32],[17,41]],-3473]],[0,[0,0],2,5488,[[[9,55],[15,25],[17,20]],-3425]],[0,[0,1],0,5180,[[[0,43],[6,7],[9,19],[16,26],[20,5]],-2678]],[0,[0,1],1,5180,[[[6,24],[16,33],[17,38],[26,5]],-2906]],[0,[0,1],2,5180,[[[9,52],[15,20],[17,28]],-3260]],[0,[0,2],0,5350,[[[6,29],[9,43],[16,21],[20,8]],-2836]],[0,[0,2],1,5350,[[[6,27],[16,32],[17,41]],-3473]],[0,[0,2],2,5350,[[[9,55],[15,25],[17,20]],-3425]],[0,[0,3],0,5160,[[[0,53],[6,6],[9,20],[16,19],[20,2]],-2744]],[0,[0,3],1,5160,[[[6,27],[16,31],[17,42]],-3503]],[0,[0,3],2,5160,[[[9,55],[15,25],[17,20]],-3425]],[0,[1,0],0,5180,[[[0,38],[6,9],[9,19],[16,32],[26,3]],-3076]],[0,[1,0],1,5180,[[[0,33],[6,14],[16,16],[17,30],[20,8]],-2326]],[0,[1,0],2,5180,[[[9,52],[15,20],[17,28]],-3260]],[0,[1,1],0,5036,[[[5,5],[6,24],[9,23],[16,48]],-4046]],[0,[1,1],1,5036,[[[0,75],[6,3],[17,19],[20,3]],-2327]],[0,[1,1],2,5036,[[[9,52],[15,20],[17,28]],-3260]],[0,[1,2],0,5098,[[[6,23],[9,37],[16,40]],-3962]],[0,[1,2],1,5098,[[[0,19],[6,20],[16,18],[17,34],[20,8]],-2460]],[0,[1,2],2,5098,[[[9,53],[15,22],[17,25]],-3323]],[0,[1,3],0,5016,[[[6,27],[9,27],[16,45]],-3978]],[0,[1,3],1,5016,[[[0,4],[6,25],[16,21],[17,41],[20,9]],-2645]],[0,[1,3],2,5016,[[[9,53],[15,22],[17,25]],-3323]],[0,[2,0],0,5350,[[[6,28],[9,46],[16,22],[26,4]],-3242]],[0,[2,0],1,5350,[[[6,30],[16,23],[17,44],[26,3]],-3320]],[0,[2,0],2,5350,[[[9,55],[15,25],[17,20]],-3425]],[0,[2,1],0,5098,[[[6,24],[9,37],[16,39]],-3941]],[0,[2,1],1,5098,[[[6,31],[16,19],[17,44],[26,6]],-3059]],[0,[2,1],2,5098,[[[9,53],[15,22],[17,25]],-3323]],[0,[2,2],0,5280,[[[6,30],[9,48],[16,23]],-3700]],[0,[2,2],1,5280,[[[6,33],[16,21],[17,47]],-3727]],[0,[2,2],2,5280,[[[9,55],[15,26],[17,19]],-3449]],[0,[2,3],0,5090,[[[6,26],[9,41],[16,33]],-3839]],[0,[2,3],1,5090,[[[6,37],[16,3],[17,60]],-4133]],[0,[2,3],2,5090,[[[9,55],[15,26],[17,19]],-3449]],[0,[3,0],0,5160,[[[6,25],[9,41],[16,30],[26,3]],-3450]],[0,[3,0],1,5160,[[[6,27],[16,31],[17,42]],-3503]],[0,[3,0],2,5160,[[[9,55],[15,25],[17,20]],-3425]],[0,[3,1],0,5016,[[[6,28],[9,29],[16,42],[26,2]],-3787]],[0,[3,1],1,5016,[[[6,35],[16,3],[17,57],[26,5]],-3575]],[0,[3,1],2,5016,[[[9,53],[15,22],[17,25]],-3323]],[0,[3,2],0,5090,[[[6,26],[9,41],[16,33]],-3839]],[0,[3,2],1,5090,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,2],2,5090,[[[9,55],[15,26],[17,19]],-3449]],[0,[3,3],0,5008,[[[6,28],[9,29],[16,42]],-3927]],[0,[3,3],1,5008,[[[6,37],[16,3],[17,60]],-4133]],[0,[3,3],2,5008,[[[9,55],[15,26],[17,19]],-3449]],[1,[1,1],1,6316,[[[6,35],[17,52],[20,10],[21,1],[26,1]],-2298]],[1,[1,3],1,6296,[[[6,37],[17,63]],-3290]],[1,[3,1],1,6296,[[[6,40],[17,54],[26,6]],-2696]],[1,[3,3],1,6288,[[[6,42],[17,58]],-3140]],[1,[3,3],2,6288,[[[9,37],[15,43],[20,15],[26,6]],-180]],[2,[2,2],2,6904,[[[9,67],[15,33]],-3800]],[2,[2,3],2,6714,[[[9,67],[15,33]],-3800]],[2,[3,2],2,6714,[[[9,67],[15,33]],-3800]],[2,[3,3],2,6632,[[[9,67],[15,33]],-3800]],[3,[3,3],2,9760,[[[9,72],[15,28]],-1904]]],[[1,[1,1],2,6316,["E0","E1",2,3],[[[15,54],[17,14],[20,22],[26,3],[28,3],[32,3]],-180]],[1,[1,1],2,6316,["E0",2,"E1",3],[[[15,54],[17,14],[20,22],[26,3],[28,3],[32,3]],-180]],[1,[1,1],2,6316,["E0",2,3,"E1"],[[[15,54],[17,14],[20,22],[26,3],[28,3],[32,3]],-180]],[1,[1,1],2,6316,[2,"E0","E1",3],[[[7,22],[14,3],[15,53],[17,13],[26,1],[27,4],[29,3]],-240]],[1,[1,1],2,6316,[2,"E0",3,"E1"],[[[7,22],[14,3],[15,53],[17,13],[26,1],[27,4],[29,3]],-240]],[1,[1,1],2,6316,[2,3,"E0","E1"],[[[7,21],[14,3],[15,53],[17,3],[27,7],[29,7],[31,3],[33,3]],-242]],[1,[1,3],2,6296,["E0","E1",2,3],[[[15,52],[17,13],[20,23],[26,5],[28,3],[32,3]],-57]],[1,[1,3],2,6296,["E0",2,"E1",3],[[[15,52],[17,13],[20,23],[26,5],[28,3],[32,3]],-57]],[1,[1,3],2,6296,["E0",2,3,"E1"],[[[15,524],[17,127],[20,233],[26,32],[28,33],[32,33],[33,17]],-1044]],[1,[1,3],2,6296,[2,"E0","E1",3],[[[7,20],[9,10],[14,3],[15,50],[27,9],[29,8]],-320]],[1,[1,3],2,6296,[2,"E0",3,"E1"],[[[7,20],[9,10],[14,3],[15,50],[26,5],[27,9],[29,3]],-320]],[1,[1,3],2,6296,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[27,8],[29,7],[31,3],[33,3]],-330]],[1,[3,1],2,6296,[2,"E0","E1",3],[[[7,20],[9,10],[14,3],[15,50],[26,6],[27,8],[29,3]],-320]],[1,[3,1],2,6296,[2,"E0",3,"E1"],[[[7,20],[9,10],[14,3],[15,50],[26,6],[27,8],[29,3]],-320]],[1,[3,1],2,6296,[2,3,"E0","E1"],[[[7,20],[14,3],[15,55],[27,7],[29,7],[31,3],[33,4]],-330]]]]]]
+```
+```json
+[[[[0,3],[1,2]],73089,[[["E0","E1",2,3],[[[15,77],[23,4],[24,3],[30,16]],-906]],[["E0",2,"E1",3],[[[15,76],[23,5],[24,4],[28,3],[30,12]],-828]],[["E0",2,3,"E1"],[[[15,77],[23,5],[24,4],[28,4],[29,3],[30,7]],-906]]]],[[[0,2],[1,3]],73089,[[["E0","E1",2,3],[[[15,77],[23,3],[24,4],[30,16]],-906]],[["E0",2,"E1",3],[[[15,76],[23,4],[24,5],[28,3],[30,12]],-828]],[["E0",2,3,"E1"],[[[15,77],[23,4],[24,5],[28,3],[29,5],[30,7]],-855]]]],[[[1,2],[1,3]],70468,[[["E0","E1",2,3],[[[15,78],[23,3],[24,3],[30,16]],-984]],[["E0",2,"E1",3],[[[15,78],[23,3],[24,3],[28,2],[30,13]],-1035]],[["E0",2,3,"E1"],[[[15,77],[23,5],[24,5],[28,5],[29,4],[30,5]],-855]]]]]
+```
+
+
+# Candidate N3 low-L H-only, first E0 dual support before followers, E1 H-only, original L after y. Joint restore H,y,L,E0 true relation. Not proof receipt.
+Suffix-rank compression corrected: far ranks>9 represented by distinct physical surrogates10,11,12 in literal order (three retained labels).
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+P += [(a,k) for k in ['L','E0','E1'] for a in ['x',0,1,2,3]]+[('E0','E1')]
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js):
+ return [p for p in it.permutations(range(4)) if all(js[p[i]]<=js[p[i+1]] for i in range(3)) and p.index(0)<p.index(2)<p.index(3) and p.index(1)<p.index(3)]
+def bank(rel):
+ rows=set()
+ for p in range(1,4):
+  for r in range(p,5): # retained b,F/G,E1, α misses deleted H,y,L,E0 with B+K total8
+   for ranks in it.permutations(range(2,13),3):
+    fr=ranks[:2];q1=ranks[2]
+    if any(q in [p+1,r+1] for q in fr) or q1<=p or q1==r+1:continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr]
+    if ks!=([q1] if q1<=r else []):continue
+    f0={2:fr[0],3:fr[1]}
+    Hcap=min([f0[b]-1 for a,b in rel if a==0]+[q1-1,7]);ycap=min([f0[b]-1 for a,b in rel if a==1]+[6])
+    yf=next(f0[b] for a,b in rel if a==1)
+    ystart=yf-1 if yf<=r else r
+    Lcap=min(8,q1-1);Lstart=q1-1 if q1<=r else r
+    Ecap=9;Estart=r
+    if ystart>ycap or Lstart>Lcap:continue
+    shape=(Hcap+1,ycap+1,Lcap+1,Ecap+1,len(P)+1)
+    grid=np.zeros(shape,dtype=np.int64)
+    for js in it.product(range(1,Hcap+1),range(1,ycap+1),range(1,Lcap+1),range(1,Ecap+1)):
+     if js[0]>js[2] or js[2]>js[3] or js[1]>js[3]:continue
+     ell=r+sum(j<=r for j in js);raw=grid[js]
+     for perm in orders(js):
+      rr=[js[i]+1+perm.index(i) for i in range(4)]
+      L,E=rr[2:];J=q1+sum(j<q1 for j in js)
+      first=p+1+sum(j<=p for j in js);k=min(first,L,E,J,ell+1)
+      z,A,M=moments(k,ell)
+      Bpos={0:rr[0],1:rr[1],2:fr[0]+sum(j<fr[0] for j in js),3:fr[1]+sum(j<fr[1] for j in js)}
+      ns=[A]+[M[a][min(Bpos[b],ell+1)] for a in range(2) for b in B]+[z*(Bpos[a]<Bpos[b]) for a,b in bp]
+      for Q in [L,E,J]:ns += [M[1][min(Q,ell+1)]]+[z*(Bpos[i]<Q) for i in B]
+      ns += [z*(E<J)]
+      raw[0]+=z;raw[1:]+=ns
+    for ax in range(4):grid=grid.cumsum(axis=ax)
+    for Y in it.product(range(1,Hcap+1),range(ystart,ycap+1),range(Lstart,Lcap+1),range(Estart,Ecap+1)):
+     row=tuple(grid[Y])
+     if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def price(arr,rel,late):
+ z=arr[:,0];perm=['b','a',0,1,'L','x']+late
+ cols=[i for i,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel) and not((a,b) in [(0,'L'),(0,'E0'),(1,'E0'),(0,'E1')])]
+ signs=[1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1 for i in cols]
+ E=np.array([3*arr[:,i+1]-2*z if s==1 else z-3*arr[:,i+1] for i,s in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(E@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+for rel in [{(0,3),(1,2)},{(0,2),(1,3)},{(1,2),(1,3)}]:
+ arr=bank(rel) if len([b for a,b in rel if a==1])==1 else None
+ if arr is None:continue
+ res=[]
+ for late in [['E0','E1',2,3],['E0',2,'E1',3],['E0',2,3,'E1']]:
+  res.append([late,price(arr,rel,late)])
+ print(__import__('json').dumps([sorted(rel),len(arr),res],separators=(',',':')),flush=True)
+
+```
+
+
+# Base24 exact y supports both, H optional; last true N3 low fork joint E0 restore candidate.
+Suffix-rank compression corrected: far ranks>9 represented by distinct physical surrogates10,11,12 in literal order (three retained labels).
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+P += [(a,k) for k in ['L','E0','E1'] for a in ['x',0,1,2,3]]+[('E0','E1')]
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js):
+ return [p for p in it.permutations(range(4)) if all(js[p[i]]<=js[p[i+1]] for i in range(3)) and p.index(0)<p.index(2)<p.index(3) and p.index(1)<p.index(3)]
+def bank(rel):
+ rows=set()
+ for p in range(1,4):
+  for r in range(p,5): # retained b,F/G,E1, α misses deleted H,y,L,E0 with B+K total8
+   for ranks in it.permutations(range(2,13),3):
+    fr=ranks[:2];q1=ranks[2]
+    if any(q in [p+1,r+1] for q in fr) or q1<=p or q1==r+1:continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr]
+    if ks!=([q1] if q1<=r else []):continue
+    f0={2:fr[0],3:fr[1]}
+    Hcap=min([f0[b]-1 for a,b in rel if a==0]+[q1-1,7]);ycap=min([f0[b]-1 for a,b in rel if a==1]+[6])
+    yf=min(f0[b] for a,b in rel if a==1)
+    ystart=yf-1 if yf<=r else r
+    Lcap=min(8,q1-1);Lstart=q1-1 if q1<=r else r
+    Ecap=9;Estart=r
+    if ystart>ycap or Lstart>Lcap:continue
+    shape=(Hcap+1,ycap+1,Lcap+1,Ecap+1,len(P)+1)
+    grid=np.zeros(shape,dtype=np.int64)
+    for js in it.product(range(1,Hcap+1),range(1,ycap+1),range(1,Lcap+1),range(1,Ecap+1)):
+     if js[0]>js[2] or js[2]>js[3] or js[1]>js[3]:continue
+     ell=r+sum(j<=r for j in js);raw=grid[js]
+     for perm in orders(js):
+      rr=[js[i]+1+perm.index(i) for i in range(4)]
+      L,E=rr[2:];J=q1+sum(j<q1 for j in js)
+      first=p+1+sum(j<=p for j in js);k=min(first,L,E,J,ell+1)
+      z,A,M=moments(k,ell)
+      Bpos={0:rr[0],1:rr[1],2:fr[0]+sum(j<fr[0] for j in js),3:fr[1]+sum(j<fr[1] for j in js)}
+      ns=[A]+[M[a][min(Bpos[b],ell+1)] for a in range(2) for b in B]+[z*(Bpos[a]<Bpos[b]) for a,b in bp]
+      for Q in [L,E,J]:ns += [M[1][min(Q,ell+1)]]+[z*(Bpos[i]<Q) for i in B]
+      ns += [z*(E<J)]
+      raw[0]+=z;raw[1:]+=ns
+    for ax in range(4):grid=grid.cumsum(axis=ax)
+    for Y in it.product(range(1,Hcap+1),range(ystart,ycap+1),range(Lstart,Lcap+1),range(Estart,Ecap+1)):
+     row=tuple(grid[Y])
+     if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def price(arr,rel,late):
+ z=arr[:,0];perm=['b','a',0,1,'L','x']+late
+ cols=[i for i,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel) and not((a,b) in [(0,'L'),(0,'E0'),(1,'E0'),(0,'E1')])]
+ signs=[1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1 for i in cols]
+ E=np.array([3*arr[:,i+1]-2*z if s==1 else z-3*arr[:,i+1] for i,s in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(E@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+for rel in [{(1,2),(1,3)}]:
+ arr=bank(rel)
+ res=[]
+ for late in [['E0','E1',2,3],['E0',2,'E1',3],['E0',2,3,'E1']]:
+  res.append([late,price(arr,rel,late)])
+ print(__import__('json').dumps([sorted(rel),len(arr),res],separators=(',',':')),flush=True)
+
+```
+
+
+# Candidate last N3 low-fork exact base6 S_L=H, both E dual support, L after y, fixed original six E/follower slot merges. Not yet proof receipt.
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));base=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+P=base+[('x','L')]+[(i,'L') for i in B]+[('x','E0'),('x','E1')]+[(i,'EH') for i in B]+[('E0','E1')]
+rel={(0,2),(0,3)};heads=[0,1];followers=[2,3];x=2
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js,e,S):
+ g=list(js)+[e]
+ return [p for p in it.permutations(range(3)) if all(g[p[i]]<=g[p[i+1]] for i in range(2)) and all(p.index(h)<p.index(2) for h in S if h<2)]
+def bank(S,ms):
+ rows=set();hs=[i for i in heads if i in S];fs=[i for i in followers if i in S]
+ for p in range(1,4):
+  for r in range(p,7):
+   for fr in it.permutations(range(2,14),2):
+    if any(q in (p+1,r+1) for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr];d=len(ks)
+    if d>2:continue
+    f0=dict(zip(followers,fr));m=max([f0[i] for i in fs]+[1]);Qmax=1+len(fs)+6+len(hs)
+    if d:Qmax=min(Qmax,ks[0]-1);Qlo=ks[0]-1
+    else:Qlo=max(m,r)
+    if m>Qmax or Qlo>Qmax:continue
+    for eperm in [(0,1),(1,0)]:
+     er=dict(zip(eperm,ks));caps=[];starts=[]
+     for h in heads:
+      ac=min([f0[b] for a,b in rel if a==h]+[er[i] for i in er if ms[i]>>h&1]+[100])
+      cap=min(ac-1,7-(h not in hs))
+      caps.append(cap);starts.append(ac-1 if ac<=r else r)
+     if any(s>c for s,c in zip(starts,caps)):continue
+     # heads + L restore complete rectangle; exact active E ranks, unknown inactive EH upper.
+     grid=np.zeros(tuple(c+1 for c in caps)+(Qmax+1,len(P)+1+8),dtype=np.int64)
+     for js in it.product(*(range(1,c+1) for c in caps)):
+      for e in range(m,Qmax+1):
+       if any(js[i]>e for i in hs):continue
+       ell=r+sum(j<=r for j in js)+(e<=r);raw=grid[js+(e,)]
+       eq={i:q+sum(j<q for j in js)+(e<q) for i,q in er.items()}
+       for perm in orders(js,e,tuple(sorted(S))):
+        lr=e+1+perm.index(2);first=p+1+sum(j<=p for j in js)+(e<=p);k=min(first,lr,ell+1)
+        z,A,M=moments(k,ell)
+        rr={i:js[i]+1+perm.index(i) for i in heads};rr.update({q:f0[q]+sum(j<f0[q] for j in js)+(e<f0[q]) for q in followers})
+        ns=[A]+[M[a][min(rr[b],ell+1)] for a in range(2) for b in B]+[z*(rr[a]<rr[b]) for a,b in bp]
+        ns += [M[1][min(lr,ell+1)]]+[z*(rr[i]<lr) for i in B]
+        ns += [M[1][eq[i]] if i in eq else z for i in range(2)]
+        ns += [(sum(rr[i]<q for q in eq.values())+2-d)*z for i in B]+[z*(eperm[0]==0)]
+        for i in followers:
+         for j in range(2):
+          if j in eq: val=(rr[i]<eq[j])*z;ns += [val,val]
+          elif rr[i]<=ell: ns += [z,z]
+          else: ns += [z,0]
+        raw[0]+=z;raw[1:]+=ns
+     for axis in range(3):grid=grid.cumsum(axis=axis)
+     for Y in it.product(*(range(s,c+1) for s,c in zip(starts,caps))):
+      for Q in range(Qlo,Qmax+1):
+       row=tuple(grid[Y+(Q,)])
+       if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def solve(a,S,v,late):
+ if not len(a):return 'empty'
+ z=a[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(P) if not(i in B and k in B and (i,k) in rel) and not(k=='L' and i in S) and not(k=='EH' and i>=x)]
+ signs=[(2,1) if P[i][1]=='EH' else (1,1) if P[i][1] in ('E0','E1') else (1,1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1) for i in cols]
+ # E0,E1 α high, E0<E1 fixed original strong
+ for j,(i,k) in enumerate(it.product(followers,range(2))):
+  sg=1 if late.index(i)<late.index('E'+str(k)) else -1
+  cols.append(len(P)+2*j+(sg==-1));signs.append((1,sg))
+ E=np.array([3*a[:,i+1]-2*c*z if sg==1 else c*z-3*a[:,i+1] for i,(c,sg) in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);mx=(E@co).max()
+   if co.sum() and mx<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(mx)
+ return None
+
+if __name__=='__main__':
+ a=bank({0},(3,3));res=[]
+ for j,k in it.combinations(range(4),2):
+  v=[2,3];v.insert(j,'E0');v.insert(k,'E1')
+  ans=solve(a,{0},[0,1,'L','x',2,3],v);res.append([v,ans])
+ print(len(a),__import__('json').dumps(res,separators=(',',':')))
+
+```
+
+
+# Candidate N3 true unique-low fork, exact B mask6 and αcut2. Mechanism M0 true fork, M1 blocker, M2 joint restore, M3 fixed prices. Not yet receipt.
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));base=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+P=base+[('x','L')]+[(i,'L') for i in B]+[('x','E0'),('x','E1')]+[(i,'EH') for i in B]+[('E0','E1')]
+rel={(0,2),(0,3)};heads=[0,1];followers=[2,3];x=2
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js,e,S):
+ g=list(js)+[e]
+ return [p for p in it.permutations(range(3)) if all(g[p[i]]<=g[p[i+1]] for i in range(2)) and all(p.index(h)<p.index(2) for h in S if h<2)]
+def bank(S,ms):
+ rows=set();hs=[i for i in heads if i in S];fs=[i for i in followers if i in S]
+ for p in range(1,4):
+  for r in range(p,7):
+   for fr in it.permutations(range(2,14),2):
+    if any(q in (p+1,r+1) for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr];d=len(ks)
+    if d>2:continue
+    f0=dict(zip(followers,fr));m=max([f0[i] for i in fs]+[1]);Qmax=1+len(fs)+6+len(hs)
+    if d:Qmax=min(Qmax,ks[0]-1);Qlo=ks[0]-1
+    else:Qlo=max(m,r)
+    if m>Qmax or Qlo>Qmax:continue
+    for eperm in [(0,1),(1,0)]:
+     er=dict(zip(eperm,ks));caps=[];starts=[]
+     for h in heads:
+      ac=min([f0[b] for a,b in rel if a==h]+[er[i] for i in er if ms[i]>>h&1]+[100])
+      cap=min(ac-1,7-(h not in hs))
+      caps.append(cap);starts.append(ac-1 if ac<=r else r)
+     if any(s>c for s,c in zip(starts,caps)):continue
+     # heads + L restore complete rectangle; exact active E ranks, unknown inactive EH upper.
+     grid=np.zeros(tuple(c+1 for c in caps)+(Qmax+1,len(P)+1),dtype=np.int64)
+     for js in it.product(*(range(1,c+1) for c in caps)):
+      for e in range(m,Qmax+1):
+       if any(js[i]>e for i in hs):continue
+       ell=r+sum(j<=r for j in js)+(e<=r);raw=grid[js+(e,)]
+       eq={i:q+sum(j<q for j in js)+(e<q) for i,q in er.items()}
+       for perm in orders(js,e,tuple(sorted(S))):
+        lr=e+1+perm.index(2);first=p+1+sum(j<=p for j in js)+(e<=p);k=min(first,lr,ell+1)
+        z,A,M=moments(k,ell)
+        rr={i:js[i]+1+perm.index(i) for i in heads};rr.update({q:f0[q]+sum(j<f0[q] for j in js)+(e<f0[q]) for q in followers})
+        ns=[A]+[M[a][min(rr[b],ell+1)] for a in range(2) for b in B]+[z*(rr[a]<rr[b]) for a,b in bp]
+        ns += [M[1][min(lr,ell+1)]]+[z*(rr[i]<lr) for i in B]
+        ns += [M[1][eq[i]] if i in eq else z for i in range(2)]
+        ns += [(sum(rr[i]<q for q in eq.values())+2-d)*z for i in B]+[z*(eperm[0]==0)]
+        raw[0]+=z;raw[1:]+=ns
+     for axis in range(3):grid=grid.cumsum(axis=axis)
+     for Y in it.product(*(range(s,c+1) for s,c in zip(starts,caps))):
+      for Q in range(Qlo,Qmax+1):
+       row=tuple(grid[Y+(Q,)])
+       if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def solve(a,S,v):
+ if not len(a):return 'empty'
+ z=a[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(P) if not(i in B and k in B and (i,k) in rel) and not(k=='L' and i in S) and not(k=='EH' and i>=x)]
+ signs=[(2,1) if P[i][1]=='EH' else (1,1) if P[i][1] in ('E0','E1') else (1,1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1) for i in cols]
+ # E0,E1 α high, E0<E1 fixed original strong
+ E=np.array([3*a[:,i+1]-2*c*z if sg==1 else c*z-3*a[:,i+1] for i,(c,sg) in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);mx=(E@co).max()
+   if co.sum() and mx<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(mx)
+ return None
+if __name__=='__main__':
+ fs=[];ps=[]
+ for mask in range(16):
+  S={i for i in B if mask>>i&1}
+  if any(b in S and a not in S for a,b in rel):continue
+  slots=[s for s in range(x+1) if all(([0,1,'x',2,3][:s].count(i)) for i in S)]
+  if not slots:continue
+  for ms in it.product(range(4),repeat=2):
+   if any(mask&3&m!=mask&3 for m in ms):continue
+   if not (mask&2 or any(m&2 for m in ms)):continue # true y->α requires ≥one upper exclusive because no B y-successor, one blocker a
+   a=bank(S,ms)
+   for s in slots:
+    v=[0,1,'x',2,3];v.insert(s,'L')
+    ret=solve(a,S,v);entry=[mask,list(ms),s,len(a)]
+    if ret:ps.append(entry+[ret])
+    else:fs.append(entry)
+  print('progress',mask,len(ps),len(fs),flush=True)
+ print('FINAL',__import__('json').dumps([fs,ps],separators=(',',':')),flush=True)
+
+```
+
+
+# Candidate N3 true low-fork, base12/18/24 actual y support exact, optional H support. M0/M1/M2/M3. Not yet proof receipt.
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));base=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+P=base+[('x','L')]+[(i,'L') for i in B]+[('x','E0'),('x','E1')]+[(i,'EH') for i in B]+[('E0','E1')]
+rel=set();heads=[0,1];followers=[2,3];x=2
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js,e,S):
+ g=list(js)+[e]
+ return [p for p in it.permutations(range(3)) if all(g[p[i]]<=g[p[i+1]] for i in range(2)) and all(p.index(h)<p.index(2) for h in S if h<2)]
+def bank(S,ms):
+ rows=set();hs=[i for i in heads if i in S];fs=[i for i in followers if i in S]
+ for p in range(1,4):
+  for r in range(p,7):
+   for fr in it.permutations(range(2,14),2):
+    if any(q in (p+1,r+1) for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr];d=len(ks)
+    if d>2:continue
+    f0=dict(zip(followers,fr));m=max([f0[i] for i in fs]+[1]);Qmax=1+len(fs)+6+len(hs)
+    if d:Qmax=min(Qmax,ks[0]-1);Qlo=ks[0]-1
+    else:Qlo=max(m,r)
+    if m>Qmax or Qlo>Qmax:continue
+    for eperm in [(0,1),(1,0)]:
+     er=dict(zip(eperm,ks));caps=[];starts=[]
+     for h in heads:
+      ac=min([f0[b] for a,b in rel if a==h]+[er[i] for i in er if ms[i]>>h&1]+[100])
+      cap=min(ac-1,7-(h not in hs))
+      caps.append(cap);starts.append((ac-1 if ac<=r else r) if h==1 else 1)
+     if any(s>c for s,c in zip(starts,caps)):continue
+     # heads + L restore complete rectangle; exact active E ranks, unknown inactive EH upper.
+     grid=np.zeros(tuple(c+1 for c in caps)+(Qmax+1,len(P)+1+8),dtype=np.int64)
+     for js in it.product(*(range(1,c+1) for c in caps)):
+      for e in range(m,Qmax+1):
+       if any(js[i]>e for i in hs):continue
+       ell=r+sum(j<=r for j in js)+(e<=r);raw=grid[js+(e,)]
+       eq={i:q+sum(j<q for j in js)+(e<q) for i,q in er.items()}
+       for perm in orders(js,e,tuple(sorted(S))):
+        lr=e+1+perm.index(2);first=p+1+sum(j<=p for j in js)+(e<=p);k=min(first,lr,ell+1)
+        z,A,M=moments(k,ell)
+        rr={i:js[i]+1+perm.index(i) for i in heads};rr.update({q:f0[q]+sum(j<f0[q] for j in js)+(e<f0[q]) for q in followers})
+        ns=[A]+[M[a][min(rr[b],ell+1)] for a in range(2) for b in B]+[z*(rr[a]<rr[b]) for a,b in bp]
+        ns += [M[1][min(lr,ell+1)]]+[z*(rr[i]<lr) for i in B]
+        ns += [M[1][eq[i]] if i in eq else z for i in range(2)]
+        ns += [(sum(rr[i]<q for q in eq.values())+2-d)*z for i in B]+[z*(eperm[0]==0)]
+        for i in followers:
+         for j in range(2):
+          if j in eq: val=(rr[i]<eq[j])*z;ns += [val,val]
+          elif rr[i]<=ell: ns += [z,z]
+          else: ns += [z,0]
+        raw[0]+=z;raw[1:]+=ns
+     for axis in range(3):grid=grid.cumsum(axis=axis)
+     for Y in it.product(*(range(s,c+1) for s,c in zip(starts,caps))):
+      if any(Y[0]+1==q and not(ms[i]&1) for i,q in er.items()):continue
+      for Q in range(Qlo,Qmax+1):
+       row=tuple(grid[Y+(Q,)])
+       if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def solve(a,S,v,late):
+ if not len(a):return 'empty'
+ z=a[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(P) if not(i in B and k in B and (i,k) in rel) and not(k=='L' and i in S) and not(k=='EH' and i>=x)]
+ signs=[(2,1) if P[i][1]=='EH' else (1,1) if P[i][1] in ('E0','E1') else (1,1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1) for i in cols]
+ # E0,E1 α high, E0<E1 fixed original strong
+ for j,(i,k) in enumerate(it.product(followers,range(2))) if late else []:
+  sg=1 if late.index(i)<late.index('E'+str(k)) else -1
+  cols.append(len(P)+2*j+(sg==-1));signs.append((1,sg))
+ E=np.array([3*a[:,i+1]-2*c*z if sg==1 else c*z-3*a[:,i+1] for i,(c,sg) in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);mx=(E@co).max()
+   if co.sum() and mx<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(mx)
+ return None
+
+
+if __name__=='__main__':
+ for bid in [12,18,24]:
+  rel={p for j,p in enumerate(bp) if bid>>j&1};fs=[];ps=[];ps2=[]
+  for mask in range(4):
+   S={i for i in B if mask>>i&1};slots=[s for s in range(3) if all(i in [0,1,'x',2,3][:s] for i in S)]
+   if not slots:continue
+   for ms in it.product(range(4),repeat=2):
+    if any(mask&m!=mask for m in ms):continue
+    a=bank(S,ms)
+    for s in slots:
+     v=[0,1,'x',2,3];v.insert(s,'L');ret=solve(a,S,v,None);entry=[mask,list(ms),s,len(a)]
+     if ret:ps.append(entry+[ret])
+     else:
+      for j,k in it.combinations(range(4),2):
+       late=[2,3];late.insert(j,'E0');late.insert(k,'E1')
+       ret2=solve(a,S,v,late)
+       if ret2:ps2.append(entry+[late,ret2])
+       else:fs.append(entry+[late])
+   print('PROGRESS',bid,mask,len(ps),len(ps2),len(fs),flush=True)
+  print('FINAL',bid,__import__('json').dumps([fs,ps,ps2],separators=(',',':')),flush=True)
+
+```
+
+
+# N3 unique-low independent review, 19:45 JST
+Independent literal C++ reconstruction (explicit weak A ordered pairs, literal 3/4 marked permutations, integer sums only, no LP) matches every supplied count and maximum in 285 records. Mask6 initial 46/47, 251,000 profile-row sums, max −412; late 6/6, 38,760, max −25. Mask12 initial 58/61 (successful records 255,708 profile rows, max −534); late 15/18 (99,240 including residuals, max −25); final 3/3 73,089 distinct raw rows per merge, 219,267 profile evaluations, max −828. Mask18 initial 59/61 (261,208, max −20); late 9/12 (66,240, max −57); final 3/3 73,089 each, 219,267 profile evaluations, max −828. Mask24 initial 58/61 (316,008, max −180); late 15/18 (113,448, max −57); final 3/3 70,468 each, 211,404, max −855. Counts are rank-vector evaluations, not distinct posets.
+Independent source selection exactly 47+61+61+61 initial source profiles and 6+18+12+18 late merges, no missing/extra/duplicate. Nine final residuals all S={H}, E0 dual head-supported, E1 H-only, E0 before both F,G, hence genuinely no follower predecessor in E0.
+Actual fork from strict two-fixed K clearance (algebra and genuine monotone donor recipe checked): at most one K original low; L actual K-min because its predecessor would also be below x in fixed original strong order. Strict D(x)={a}⊂D(L); U(L)∖U(x) exactly actual K successors. Notion M1 protected least-exclusive-SLOT theorem forces this set neither empty nor with least; N3 therefore exactly two incomparable successors. For mask6 y terminal, if no K supported y, U(y)⊆U(x), and D(x)∖D(y)={a}; dual protected SLOT excludes strong y→x, giving true y-support OR. Other bases overcover optional H follower support correctly by allowing earlier cap except unsupported active E. Extra actual follower edges restrict true orders; newly comparable original forward score E=Z positive.
+First-stage true frozen retained word b,F,G,E0,E1 and full C, p/r actual first common/full cut, L cap exact earliest active E successor rank−1 or ≥r when both inactive, and degree budget ≤7+|S|. All true j_H,j_y,L rectangles and literal ties counted once, restoring a,x with actual cuts. Upper E scores for inactive E safe for fixed original positive direction. Late merge adds separate signed numerator upper/lower for each E/follower comparison: active exact; inactive E with active follower exact forward; both inactive upper Z/lower 0, no row-dependent orientation. Final stage actual H<L<E0 and y<E0; corrected all three late retained ranks compressed distinctly 10,11,12 beyond every cap≤9. L cap≤8 and E0≤9 by actual incomparable budget; E0 no retained B successor or E1 comparable, so its cap≥r. All 9 fixed global merges strictly signed. Scoped mathematical structured coverage of N3 unique-low h2 xcut2, no claim of N3 all-high or entire A2/B5; no new mechanism counting event for audit replay. M0/M1/M2/M3 checked.
