@@ -4689,3 +4689,78 @@ Symbolic sign via degree budgets only:
 These are signs of shared symbolic coefficient envelopes; no per-cap signs or old geometry certificates. Every active true arm group has strict negative score, with all original fixed probabilities and actual suffix/restoration multiplicities preserved.
 
 Thus fixed global inequality holds across all m. Combined2073 and2077, all genuine paired earlier b-only depth1 comparable later strict Hdesc supports, both depths and arbitrary weak support, are now root and curator accepted complete conditional. Together2067/2070/2071 and prior both-b-only/winner-only later branches, this completes entire earlier b-only comparable d1 low-support subfamily (not earlier winner-only d1; not whole B7).
+
+
+## M13 matching00 adjacent odd duplicate Y1,Y2,V complete actual residual source OR and dual
+Root and independent curator PASS. Prior same-profile deficit p→c requires two blocking incidences. Three total residual incidences: upper c≥2 or lower p≥2 covered previously; p-before-U transfers to interleaved. Remaining U-first one lower p and one upper c: extra upper p (prior), U/X (distinct/coomit), q (distinct/coomit), plus dual/pair exchange covers every extra lower. Thus whole adjacent Y1,Y2,V odd type strict, all true merges; original price fixed by true source topology, actual weighted swap donor where needed. No entire matching00/M13/size grade. No finite native word signs.
+
+# M13 (0,0) adjacent odd Y1,Y2,V, one lower p + one upper c + third upper U or X
+Source root1136 and one-one U-first OR. p=Y1,c=Y2,q=V. Residual lower z omits p only; residual upper w omits c; third upper omission at U or X. Either distinct actual upper t missing only that mark, or w coomits c and U/X (w must still support p, true deficit). Both patterns valid necessary source; no other residue. U first, X before q; three original merges. Actual odd supporters p lower x upper y',w (and t if distinct); c lower x,z upper y' (and t if distinct); q lower x,x',z upper w (and t if distinct). U lower z, upper y,y',w,t except its omitted upper; X lower x',z, upper y,w,t except its omitted upper. Other exterior names full support, actual bounds. Same fixed original class price 2m(p,c)+m(c,q)≤1 with true global donor.
+
+Inversion y<x: all odd lower x, p upper=min(c,q), previous direct endpoint identity score≤1. Opposite inversion y'<x': p,c before y', q after; if L=p extra left before c=0, score1. Otherwise true adjacent swap y',x' gives its unique S donor, same exact prior raw formula:
+U=C unit c left, P=C+L,L unit, H inversion unit, Q=q right, X actual X right.
+Paired true slack = E[(C+H)(X+H){(C+L+H)H²−2L(C+H)(Q+H)}−2LC²QX].
+U always equals C because y' earlier than all residual uppers and y, regardless U omission. If X≤Q right endpoint, X unit and Q=X+T with T rank≤1 (y only before earliest q upper), prior exact 98−40t≥58. If Q earlier than X (X omitted first q-support upper t or w), Q unit and X=Q+D, D one actual primitive to next y/remaining supported upper/neutral; exact same polynomial moment 98+8d≥98, d≤1. Derived by E C^j,Q^j,H^j,L^j=j!, E D^j=(d)_j; no changed normalization. Each Y donor actual adjacent incomparable swap, injective unique inverse. All positive true pair sum.
+
+Ordinary S: p earlier/equal c, q later/equal c. p upper=min(c,q) exact. If p/c same lower direct class endpoint proof unaffected by U/X weights. Else L=p extra left before c, actual latest lower z or x', A=c left before q unit or0, l≤2−a. Use prior third-lower-p true S algebra, but check actual affected U/X upper extension due its omission.
+c upper≥q: H common p/q interval to q upper (K+optional actual y-gap), P=H+A+L,C=H+A+R,Q=H. True slack exactly U X H[(H+A)H−L(H+2A)], R cancels. If affected U or X has no later endpoint than prior earliest upper, this is exactly previous S shell proof. If omitted t/w is earliest (before y and all other relevant uppers), H=K true core, ordinary baseline U=K+A,X=K. Affected U or X extends further by actual D after this omitted upper (independent left and K, nonnegative raw rank, no cap needed since linear). Prior baseline slack positive. Additional D on U contributes E D × E K²[(K+A)K−l(K+2A)] = E D[24+6a−l(6+4a)]≥0 (l≤2−a). Additional D on X contributes E D × E (K+A)K[(K+A)K−l(K+2A)] = E D[24+12a+2a(a+1)−l(6+6a+2a(a+1))]≥0. This also covers all p,c,q equal upper when distinct t earliest. Actual D may coincide with c right R, which has canceled from numerator, so independence only needed from K,A,L, true left/core groups.
+c upper<q: H shared c/q interval, P=H+A+L,C=H+A,Q=H+R. Actual slack U X[P H²−2 L C Q]. U cannot extend beyond c here: c upper y'/neutral, U supports y'. X may extend from c upper to inside R or beyond q because it omits first q-support upper. If X upper≤q, its actual right shell T inside R rank≤1 (ends min y,q upper), prior c-earlier S lemma applies with R=T+R0 and R0 rank≤1, E/T exclusive. If X upper>q, then q endpoint is omitted t/w, before y and other supported upper (if any). Hence H=K (y' first), R=T unit q extension after c, and X=K+T+D with D extra beyond q (one actual primitive to next support, no matter its actual raw rank nonnegative). Baseline X=K+T literal shell algebra slack already positive. D contribution independent of other groups, times E U[P K²−2 L C(K+T)], U=K+A. Coefficient on l≤0, saturate l=2−a, E K^j,E T^j=j!, A raw rank a∈{0,1}. Result 4 if a0,12 if a1 (e.g. a0 E K[(K+2)K²−4K(K+T)]=24−12−8=4). Thus actual extra right width improves total raw slack after integration, not equalizing it.
+This exhausts genuine U/X extra upper effects (distinct or coomit). All S and both inversion groups pass same fixed original price under raw actual weights, three original merges and dual. By exact dual+pair exchange covers corresponding third lower V or X (old U maps V, X stays X). Remaining one-one extra upper q and its dual lower U unresolved. No whole 00/M13 claim.
+
+# M13 (0,0) adjacent Y1,Y2,V one-one mixed + third upper q DISTINCT: full analytic fixed price
+Source root1136 and dual-pair OR. Actual residual lower z omits p=Y1 only; upper w omits c=Y2 only; separate upper t omits q=V only. U first, X before q; original three merges as previous. Actual special supporters U lower z upper y,y',w,t; X lower x',z upper y,w,t; p lower x upper y',w,t; c lower x,z upper y',t; q lower x,x',z upper w. Other exterior full support. Fixed legal original price m(U,p)+3m(p,c)+m(c,q)≤5/3 (five units), selected from whole actual source, common to all three orders.
+
+Inversion y'<x': U,p,c share actual upper y', q after x'; thus c→q forced1. If z latest among x,z/clipping, U=c same literal window H unit, p earlier by L rank≤1; m(U,p)=−m(p,c)=−L/(H+L), score1+2L/(H+L). True left width product H²(H+L), other two width factors wholly right independent; weighted ratio E H² L/E H²(H+L)=l/(3+l)≤1/4. Score≤3/2. If x latest, p=c same, U earlier by L rank≤1; score1+L/(H+L)≤5/4 by same literal rank calculation. If clipped equal all left, score1. 
+Inversion y<x: U before y,p after x, m(U,p)=1. p,c,q share lower x. p upper=min(c,q) because c endpoint min(y',t,neutral),q=min(w,neutral). If c earlier, p=c, q extends right R rank≤2 beyond p core K unit; score1+R/(K+R), true p/c factors K² give weighted ratio r/(3+r)≤2/5. If q earlier, p=q, c extends right R rank≤1 (y before x, c endpoint earliest y'/t), score1+2R/(K+R), ratio≤1/4. Both below5/3.
+
+Ordinary S common true core K, E raw unit optional p-right extension beyond core if y earliest. H=K+E shared right to p upper (=min c/q upper). Left A=c extra before q, B=X extra before q if x latest; A/B exclusive rank a,b≤1. L=p extra before c when z later than x; D=U extra before c when x later than z (or before X if x latest). U=K+A+B+D, X=K+B+T, P=H+A+L. If p earlier than U (owner P), B=D=0, l≤2−a. If U earlier/equal p (owner U), L=0,d≤1 and if a=0 then d≤b; a,b exclusive. Latest lower x' gives A unit, with p extra L or U extra D; latest z gives p extra L only; latest x gives B unit and optional D; clipped neutral latest gives none. All disjoint raw groups.
+In c-earlier-upper branch, C=H+A,Q=H+T+R0. T actual X right shell inside q extension (one raw gap if y' first and X later); t,e exclusive, residual r=rank R0≤3−e−t (four upper names). In q-earlier-upper branch C=H+A+R0,Q=H,T=0,r≤2−e (w first, c upper earliest y'/t, y may intervene). X upper formula valid since X supports t even though q omits t. Define J=H+A, k=UP m(U,p). If owner P, k=U(E−L) (p contains U); owner U, k=UP−(K+A)² (opposite tails). Actual raw scaled slack for price target5/3:
+c earlier: X[2UP C Q−3k C Q−9 U L C Q+3UP H²].
+q earlier: X[−4UP C Q−3k C Q+9 U J² Q−3UP(A−R0)Q].
+Derive from exact signs m(p,c)=L/P and m(c,q)=1−H²/(C Q) in first, or m(p,c)=1−J²/(P C) and m(c,q)=(A−R0)/C in second. These keep full literal density. Integrate all groups using rising factorials. Result common affine-multiaffine basis b0+b1 h+r(s0+s1 h), h=l for owner P, h=d for owner U. The rows below key (a,b,e,t) and coefficients (b0,b1,s0,s1), actual unit ownership indicators, not native word signs.
+owner P,c earlier:
+0000 (600,−24,48,−24); 0001 (792,−70,60,−32); 0010 (1020,−40,50,−32);
+1000 (1020,−70,120,−48); 1001 (1476,−190,168,−72); 1010 (1722,−108,126,−60).
+owner P,q earlier:
+0000 (600,−24,−24,12); 0010 (1020,−40,−70,16);
+1000 (1020,−70,−40,16); 1010 (1722,−108,−108,22).
+owner U,c earlier:
+0000 (600,0,48,0); 0001 (792,0,60,0); 0010 (1020,0,50,0);
+0100 (792,60,50,−8); 0101 (994,60,60,−10); 0110 (1476,168,38,−18);
+1000 (1020,50,120,−12); 1001 (1476,38,168,−18); 1010 (1722,126,126,−20).
+owner U,q earlier:
+0000 (600,0,−24,0); 0010 (1020,0,−70,0);
+0100 (792,60,−70,−32); 0110 (1476,168,−190,−72);
+1000 (1020,50,−40,−32); 1010 (1722,126,−108,−60).
+Every coefficient is obtained by expansion of the two displayed shared kernels with E unit^j=j!, E L^j=(l)_j, E D^j=(d)_j, E R0^j=(r)_j; L/D and R appear only linearly in appropriate owner. No original exterior-order enumeration bears proof. From common coefficient table and actual l≤2−a,d≤1: all base b0+b1 h≥552. For c earlier slope≥−14 and r≤3, slack≥552−42>0. For q earlier slope≥−262 and r≤2, slack≥552−524=28>0. All true S and both inversions pass at SAME fixed source price. Three original orders and actual dual. Extra upper q COOMITTED with center w is distinct source not claimed; true dual+pair-exchange transfers this distinct case to third separate lower U.
+
+# M13 (0,0) adjacent Y1,Y2,V, lower p + coomitted upper c,q: full true swap donor
+Source root1136 and one-one OR. p=Y1,c=Y2,q=V. Exactly residual lower z omits p only, residual upper w omits BOTH c and q, hence three actual incidences on two distinct names. w still supports p (necessary for p→c deficiency together with z). U first, X before q, three original total merges. Actual supporters U lower z upper y,y',w; X lower x',z upper y,w; p lower x upper y',w; c lower x,z upper y'; q lower x,x',z upper none. Other names full support and true nearest bounds. Fix SAME original price as distinct-upper-q source: m(U,p)+3m(p,c)+m(c,q)≤5/3, legal all three orders. No per-word price selection.
+
+**Inversions.** y'<x' exactly prior distinct-q inversion proof: U,p,c same upper y', q after x', one of U or p earlier lower by at most L unit; if z latest U=c, score1+2L/(H+L) with H² actual bias gives ≤3/2; if x latest p=c, score≤5/4. In y<x all odd share lower x, U before y before p, m(U,p)=1. If y' earlier than w, p=c, q later right by rank≤2, same raw right ratio as prior distinct proof, score≤5/3. If w earlier than y' and effective before neutral upper, p shorter than both; pair such actual inversions with their unique adjacent swap S (y,x incomparable, all other lowers before y and uppers after x; inverse unique). Let V=X actual left width unit, U=V+L rank l≤1; H inversion unit; K=p right unit; F=c right extra from w to y'/neutral (unit), R=q extra beyond c rank r≤1. C=K+F,Q=C+R, actual X-word p=K. Actual c/q/p all same lower x. Scaled true X slack:
+U V K[2 C Q−9F Q−3R C].
+The S donor has every one of five actual widths increased by H; U before p in mean comparison has opposite tails with common H, p/c lower identical, c/q lower identical. Scaled S slack:
+(V+H)[(U+H)(K+H){2(C+H)(Q+H)−9F(Q+H)−3R(C+H)}+3H²(C+H)(Q+H)].
+Add raw slack for true two words (no per-word normalization, exact same primitive count). Integrate unit V,H,K,F and raw L,R ranks l,r≤1. Exact common moment 1096−4l−142r−80lr≥870. Every paired inversion therefore paid by actual unique donor. This is not a whole-per-word sign claim.
+
+**Ordinary S individually.** If y' first (c upper≤w, or clipping makes p/c same upper) exact previous distinct-upper-q theorem c-earlier S kernel applies because p,c same upper, q neutral upper, X supports y,w so its T shell inside q extra, and e+t+r≤3. All true widths/ranks match prior shared coefficient table; raw slack positive at SAME fixed class price. Otherwise w first before y'/neutral: new branch p shorter than both c,q. Common left geometry identical to prior (p extra L if z after x, U extra D if x after z). K true unit core; H=K+E p shared right to w, E possible unit if y earlier. A=c left before q (q starts latest), B=X left before q if x latest, A/B exclusive unit; L=p extra before c, D=U extra left. U=K+A+B+D, X=K+B since supports w,y, P=H+A+L. If p earlier than U, B=D=0,l≤2−a; if U earlier/equal p, L=0,d≤1, if a=0 then d≤b. As in prior distinct proof, exact k=UP m(U,p) equals U(E−L) for p owner (p contains U) or UP−(K+A)² for U owner (opposite tails). Let J=H+A, F=c extra upper from w to y'/neutral, rank f=1 or2, R=q extra beyond c, rank r≥0, e+f+r≤3 (only special upper y,y',w, plus boundary; true clipping safe). C=J+F,Q=H+F+R. p→c opposite tails, sign1−J²/(P C); c→q opposite tails, sign1−(H+F)²/(C Q). Exact full scaled slack
+E X[−7UP C Q−3k C Q+9 U J² Q+3 UP(H+F)²].
+Independent unit K/A/B/E, L/D/F/R raw ranks. Common affine-multiaffine moment identity b0+b1 h+r(s0+s1 h), h=l for p owner, h=d for U owner. Rows key(a,b,e,f), then four coefficients and conservative lower bound on actual h/r:
+p owner:
+0001 (576,−40,6,−32)≥380;
+0002 (504,−60,−36,−40)≥268;
+0011 (924,−60,−12,−40)≥712;
+1001 (1004,−108,36,−60)≥848;
+1002 (892,−152,−48,−72)≥620;
+1011 (1602,−152,12,−72)≥1390.
+U owner:
+0001 (576,0,6,0)≥576;
+0002 (504,0,−36,0)≥468;
+0011 (924,0,−12,0)≥912;
+0101 (652,−22,−46,−38)≥462;
+0102 (392,−146,−142,−68)≥36;
+0111 (1120,8,−118,−68)≥942;
+1001 (1004,−36,36,−42)≥956;
+1002 (892,−164,−48,−72)≥608;
+1011 (1602,−10,12,−60)≥1544.
+These coefficients are the common factorial moment expansion of displayed kernel with e/f ownership ranks and l/d/r affine, not individual source profile/word signs. Lower bounds simply evaluate affine endpoint extrema h∈[0,2−a] or[0,1],r∈[0,3−e−f] on this common polynomial; all positive. Thus S singly pass, including actual donors as separately grouped. Add each actual bad X only with its own S donor, and other S/Y singly, exact full original price. All three original merges and actual dual. Combined prior q-distinct, U/X and p extra-upper and dual+pair exchange source transfer, completes U-first one-one mixed residual allocation proofs accepted by root and curator of adjacent Y duplicate. No whole 00/M13 claim before audits.
