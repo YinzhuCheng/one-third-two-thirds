@@ -12349,3 +12349,140 @@ Receipt [B relation mask,xcut,failed [N,t,unique raw vectors],success [N,t,uniqu
 ```json
 [[6,2,[[1,0,738],[2,0,1186],[3,0,1766],[3,1,3176],[4,0,2576],[4,1,6634],[4,2,6634]],[[0,0,356,[[[1,42],[6,29],[9,29]],-157]],[2,1,1186,[[[0,57],[15,43]],-116]],[3,2,1766,[[[0,40],[6,8],[9,3],[15,50]],-786]],[4,3,2576,[[[0,37],[6,12],[9,4],[15,47]],-1604]]]],[6,3,[[4,0,2576],[4,1,6634]],[[0,0,356,[[[1,59],[7,39],[12,2]],-933]],[1,0,738,[[[1,51],[7,40],[12,2],[16,7]],-648]],[2,0,1186,[[[1,46],[7,46],[12,2],[16,6]],-426]],[2,1,1186,[[[7,40],[12,8],[15,52]],-1080]],[3,0,1766,[[[1,41],[7,48],[8,4],[12,3],[16,4]],-72]],[3,1,3176,[[[7,40],[12,8],[15,52]],-80]],[3,2,1766,[[[7,44],[12,10],[15,47]],-2150]],[4,2,6634,[[[7,43],[12,9],[15,48]],-820]],[4,3,2576,[[[7,45],[12,11],[15,44]],-3500]]]],[12,2,[[2,0,766],[3,0,1206],[3,1,2196],[4,0,1876],[4,1,4954],[4,2,4954]],[[0,0,216,[[[6,33],[9,60],[14,7]],-471]],[1,0,458,[[[6,296],[9,543],[14,65],[16,97]],-159]],[2,1,766,[[[0,57],[15,43]],-116]],[3,2,1206,[[[0,49],[9,1],[14,1],[15,49]],-852]],[4,3,1876,[[[0,52],[9,1],[14,1],[15,47]],-1806]]]],[14,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,33],[9,60],[14,7]],-471]],[1,0,340,[[[6,296],[9,543],[14,65],[16,97]],-159]],[2,1,577,[[[0,45],[15,53],[16,1]],-144]],[3,2,926,[[[0,50],[14,1],[15,50]],-840]],[4,3,1470,[[[0,52],[14,1],[15,47]],-1772]]]],[18,2,[[1,0,458],[2,0,766],[3,0,1206],[3,1,2196],[4,0,1876],[4,1,4954],[4,2,4954]],[[0,0,216,[[[6,33],[7,15],[9,52]],-231]],[2,1,766,[[[0,57],[15,43]],-116]],[3,2,1206,[[[0,49],[15,51]],-930]],[4,3,1876,[[[0,51],[15,49]],-1944]]]],[18,3,[[4,0,1876],[4,1,4954]],[[0,0,216,[[[1,62],[7,38]],-954]],[1,0,458,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,766,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,766,[[[7,41],[12,8],[15,51]],-1050]],[3,0,1206,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,2196,[[[7,40],[12,7],[15,52]],-150]],[3,2,1206,[[[7,44],[12,9],[15,46]],-2150]],[4,2,4954,[[[7,43],[12,9],[15,48]],-820]],[4,3,1876,[[[7,45],[15,55]],-5520]]]],[22,2,[[1,0,340],[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,33],[7,15],[9,52]],-231]],[2,1,577,[[[0,57],[15,43]],-116]],[3,2,926,[[[0,48],[6,2],[15,50]],-846]],[4,3,1470,[[[0,50],[6,2],[15,48]],-1822]]]],[22,3,[[4,0,1470],[4,1,3911]],[[0,0,159,[[[1,62],[7,38]],-954]],[1,0,340,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,577,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,577,[[[7,41],[12,8],[15,51]],-1050]],[3,0,926,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,1693,[[[7,40],[12,7],[15,52]],-150]],[3,2,926,[[[7,44],[12,9],[15,46]],-2150]],[4,2,3911,[[[7,43],[12,9],[15,48]],-820]],[4,3,1470,[[[7,45],[15,55]],-5520]]]],[24,2,[[2,0,1186],[3,0,1766],[3,1,3176],[4,0,2576],[4,1,6634],[4,2,6634]],[[0,0,356,[[[6,35],[9,65]],-840]],[1,0,738,[[[6,32],[9,58],[16,10]],-318]],[2,1,1186,[[[0,43],[9,2],[15,54],[16,1]],-197]],[3,2,1766,[[[0,44],[9,3],[15,50],[16,3]],-918]],[4,3,2576,[[[0,31],[9,12],[15,58]],-2944]]]],[26,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,35],[9,65]],-840]],[1,0,340,[[[6,32],[9,58],[16,10]],-318]],[2,1,577,[[[0,44],[9,1],[15,54],[16,1]],-191]],[3,2,926,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,1470,[[[0,51],[14,1],[15,48]],-1828]]]],[28,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,35],[9,65]],-840]],[1,0,340,[[[6,32],[9,58],[16,10]],-318]],[2,1,577,[[[0,44],[9,1],[15,54],[16,1]],-191]],[3,2,926,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,1470,[[[0,52],[9,1],[15,47]],-1874]]]],[30,2,[[2,0,388],[3,0,646],[3,1,1190],[4,0,1064],[4,1,2868],[4,2,2868]],[[0,0,102,[[[6,35],[9,65]],-840]],[1,0,222,[[[6,32],[9,58],[16,10]],-318]],[2,1,388,[[[0,46],[15,53],[16,1]],-179]],[3,2,646,[[[0,48],[15,49],[16,3]],-780]],[4,3,1064,[[[0,52],[15,48]],-1888]]]],[38,2,[[2,0,593],[3,0,883],[3,1,1588],[4,0,1288],[4,1,3317],[4,2,3317]],[[0,0,178,[[[6,38],[7,21],[9,41]],-256]],[1,0,369,[[[1,5],[6,37],[7,12],[9,40],[16,5]],-78]],[2,1,593,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,883,[[[0,40],[6,8],[9,3],[15,50]],-786]],[4,3,1288,[[[0,37],[6,12],[9,4],[15,47]],-1604]]]],[38,3,[[4,0,1288],[4,1,3317]],[[0,0,178,[[[1,59],[7,39],[12,2]],-933]],[1,0,369,[[[1,51],[7,40],[12,2],[16,7]],-648]],[2,0,593,[[[1,46],[7,46],[12,2],[16,6]],-426]],[2,1,593,[[[7,40],[12,8],[15,52]],-1080]],[3,0,883,[[[1,41],[7,48],[8,4],[12,3],[16,4]],-72]],[3,1,1588,[[[7,40],[12,8],[15,52]],-80]],[3,2,883,[[[7,44],[12,10],[15,47]],-2150]],[4,2,3317,[[[7,43],[12,9],[15,48]],-820]],[4,3,1288,[[[7,45],[12,11],[15,44]],-3500]]]],[54,2,[[2,0,383],[3,0,603],[3,1,1098],[4,0,938],[4,1,2477],[4,2,2477]],[[0,0,108,[[[6,38],[7,21],[9,41]],-256]],[1,0,229,[[[1,5],[6,35],[7,12],[9,43],[16,5]],-56]],[2,1,383,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,603,[[[0,48],[6,2],[15,50]],-846]],[4,3,938,[[[0,50],[6,2],[15,48]],-1822]]]],[54,3,[[4,0,938],[4,1,2477]],[[0,0,108,[[[7,100]],-1500]],[1,0,229,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,383,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,383,[[[7,41],[12,8],[15,51]],-1050]],[3,0,603,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,1098,[[[7,40],[12,7],[15,52]],-150]],[3,2,603,[[[7,44],[12,9],[15,46]],-2150]],[4,2,2477,[[[7,43],[12,9],[15,48]],-820]],[4,3,938,[[[7,45],[15,55]],-5520]]]],[56,2,[[2,0,593],[3,0,883],[3,1,1588],[4,0,1288],[4,1,3317],[4,2,3317]],[[0,0,178,[[[6,35],[9,65]],-840]],[1,0,369,[[[6,32],[9,58],[16,10]],-318]],[2,1,593,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,883,[[[0,44],[9,3],[15,50],[16,3]],-918]],[4,3,1288,[[[0,31],[9,12],[15,58]],-2944]]]],[60,2,[[2,0,383],[3,0,603],[3,1,1098],[4,0,938],[4,1,2477],[4,2,2477]],[[0,0,108,[[[6,35],[9,65]],-840]],[1,0,229,[[[6,32],[9,58],[16,10]],-318]],[2,1,383,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,603,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,938,[[[0,52],[9,1],[15,47]],-1874]]]],[62,2,[[2,0,194],[3,0,323],[3,1,595],[4,0,532],[4,1,1434],[4,2,1434]],[[0,0,51,[[[6,35],[9,65]],-840]],[1,0,111,[[[6,32],[9,58],[16,10]],-318]],[2,1,194,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,323,[[[0,48],[15,49],[16,3]],-780]],[4,3,532,[[[0,52],[15,48]],-1888]]]]]
 ```
+
+
+## A1/B5 multi supported follower residual C4 C5 exact structured NEON4-013
+
+Root accepted, independent exact mathematics jointly b'0/1 and b'2/3, and independent curator true source PASS. Genuine T_s={p,q}, fixed original pqrs and all actual C after r, m=4,5. Exact Hall counts 9709/63551 support tuples, 32181/162225 logical support/order pairs, total194406. True b'=min(b,3), no min k0 because retained m−3 actual minima still in C' exterior; all actual selected cap/support bounds and exact literal 48-permutation head weights, comparable forward tilde E=Z safe only positive coefficients. Four globally fixed prices independently exact 16083495/12094309/9017060/6646196 scalar states, max −4084/−2808/−321/−2856, zero failures. Math STRUCTURED only, no strict upgrade or whole A1/B5 size count. All true source and original order weights preserved.
+
+### Mathematical proof
+
+证明等级：COMPLETE STRUCTURED（保留外序其余 m-3 个真实极小元的精确三极小纤维恢复 + 四个固定小整数原价的全域 64 位精确整数证明）
+未证明残余：无（0 个残余；m=4 全部 32,181 个与 m=5 全部 162,225 个 Hall 逻辑配对共 194,406 个配对全部闭合）
+
+一、精确证明范围与口径声明
+
+1. 证明目标范围：
+原均匀线性延拓律下满足 Delta <= 9、宽度恰为 5、去强制极小后恰有两个真实极小元 a, b 的有限偏序集 P：
+(1) A = P \ up(b) = {a}，B = P \ up(a) = {b, p, q, r, s}，其中 b 位于 p, q, r, s 之下，p, q, r 两两不可比，s 的完整严格 B-头前驱集为 T_s = {p, q}（p < s, q < s, r 不可比于 s），所有 A/B 跨部对不可比；
+(2) C = P \ (A U B) 位于 a, b 之上且无 C 元素位于私有 B 点之下，C 恰有 m = 4 或 m = 5 个真实极小元 c0, ..., c_{m-1}，C 的其余内部关系、支持集与后缀长度任意；
+(3) 在 NB 假设下固定原始强序 b -> a -> p -> q -> r -> s，且每个 c in C 全局强序位于 r 之后；将 m 个真实 C 极小元按原强序记为 c0 -> c1 -> ... -> c_{m-1}，设其中恰有 b in {0, ..., m} 个位于 s 之前（即 c0 -> ... -> c_{b-1} -> s -> c_b -> ... -> c_{m-1}）。
+
+2. 范围边界声明：
+本证明严格限定于上述 NEON-4-013 唯一剩余多支撑后继真残域（m = 4 与 m = 5）：不重复已独立验收的 m <= 3，不对其他 T_s 掩码、单支撑后继、四头星或整体 A1/B5 作泛化声称。
+
+二、Hall 守卫与 b 分支归约（m = 4, 5）
+
+按附件第 3 节的 10 个理想支持掩码（位权 p=1, q=2, r=4, s=8，满足 s => p, q）与 10 个真实头反链 J，已独立精确复核：
+- m = 4（D <= 1）：9,709 个 Hall 合法支持元组（D=0 有 5,133 个，D=1 有 4,576 个），按 b = 0..4 的合法对数为 [9709, 7711, 6113, 4835, 3813]，共 32,181 对；
+- m = 5（D = 0）：63,551 个 Hall 合法支持元组，按 b = 0..5 的合法对数为 [63551, 44498, 29317, 17233, 7626, 0]，共 162,225 对；
+- 其中 m = 5, b = 5 由 Hall 守卫 D = 0 直接排除：取单点反链 J = {s} 得 1 - |N({s})| <= 0，故必存在至少一个真实 C 极小元 c_i 满足 s < c_i（真实可比，从而 s -> c_i），不可能 5 个极小元全部强序在 s 之前。
+
+因此，对 m = 4 与 m = 5 的全部合法情形，均有 m >= 4 >= 3 且 b in {0, 1, 2, 3, 4}。固定前三个具名真实 C 极小元 {c0, c1, c2}，记 b' = min(b, 3) in {0, 1, 2, 3}：
+- b = 0 对应 b' = 0：s -> c0 -> c1 -> c2；
+- b = 1 对应 b' = 1：r -> c0 -> s -> c1 -> c2（且 s notin S0）；
+- b = 2 对应 b' = 2：r -> c0 -> c1 -> s -> c2（且 s notin S0, S1）；
+- b in {3, 4} 对应 b' = 3：r -> c0 -> c1 -> c2 -> s（且 s notin S0, S1, S2）。
+
+三、保留外序其余 m-3 个真实极小元的精确三极小纤维恢复模型
+
+为避免直接删空其余极小元导致权重或边界失真，我们严格保留其余 m - 3 in {1, 2} 个真实 C 极小元在冻结外序中：
+
+1. 外序纤维分解：
+令 C' = C \ {c0, c1, c2}（仍包含其余 m - 3 个真实 C 极小元）。将 C 的全部线性延拓 W 按其限制 sigma' = W|_{C'} 划分为两两不交的纤维。因为 c0, c1, c2 是 C 的真实极小元，它们在 C' 中无前驱且彼此不可比，故每个纤维 sigma' 对应的全部 W 与 {c0, c1, c2} 在 sigma' 中的字面恢复一一对应，每个真实延拓 W 及其原始 6 元头恢复重数 Z(W) 恰好计入一次，无任何均权化。
+
+2. 纤维 sigma' 上的全部真实物理守卫（无 min k'_i = 0 假设）：
+对固定 sigma'，记 S_i in {0, 1, 2, 3, 4, 5, 6, 7, 11, 15} 为 c_i (i = 0, 1, 2) 的真实头支持理想（满足 i < b' 时 s notin S_i）。
+(a) c_i 在 sigma' 中的截止位置 k'_i（sigma' 中首个 c_i 真实后继前的元素数，无后继则取 |sigma'|）：
+在原偏序集 P 中，c_i 在 C' 之外已与另外 2 个被删极小元及 4 - |S_i| 个非支持私有头不可比，在 sigma' 中又与前 k'_i 个元素不可比（注：保留在 sigma' 中的其余 m - 3 个极小元若位于前 k'_i 个位置，已计入 k'_i 内，不重复扣除）。由 Delta <= 9 必有
+k'_i + 2 + (4 - |S_i|) <= 9，即 0 <= k'_i <= 3 + |S_i|。
+因为 sigma' 的首元素可能是被保留的其余 m - 3 个极小元之一，故本证明不施加 min(k'_0, k'_1, k'_2) = 0 条件，允许全部 k'_i >= 1，严格覆盖所有真实外序。
+(b) 私有头 h in {p, q, r, s} 在 sigma' 中的截止位置 v'_h：
+由原度界 D = (6, 6, 5, 7)，在 C' 之外 h 与 #{i in {0,1,2} : h notin S_i} 个被删极小元不可比，故必有
+0 <= v'_h <= D_h - #{i in {0,1,2} : h notin S_i}。
+由传递性，若 h in S_i（即 h < c_i），则 c_i 在 sigma' 中的任一后继也是 h 的后继，故 v'_h <= k'_i；由 p < s 与 q < s，故 v'_p <= v'_s 且 v'_q <= v'_s。
+(c) 精确恢复与真实截断 u_h：
+将 c0, c1, c2 恢复至弱空隙 i_0 in [0, k'_0], i_1 in [0, k'_1], i_2 in [0, k'_2]，遍历 S_3 的全部 6 个字面平局排列 tau（满足弱空隙非降 g_0 <= g_1 <= g_2）。每个 c_i 在 W 中的 0-based 精确秩为 r_i = i_i + #{j != i : c_j 在 W 中先于 c_i}。头 h 在 W 中的精确截断上限为
+u_h = min( v'_h + sum_{i=0}^2 I[i_i <= v'_h], min_{i in {0,1,2} : h in S_i} r_i )（若无支持者则省去第二项）。
+容易逐案验证（按非支持者个数 t in {0,1,2,3}）：该精确公式恒满足 u_h <= D_h 与 u_p, u_q <= u_s（程序亦在每个恢复词上逐条断言核验），从而直接索引 1,134 个合法截断盒子的 48-排列精确原表 Z(u) 与 E_{xy}(u)。
+(d) 真实可比与不可比边统一计数：
+对 h -> c_i，当 h in S_i（真实可比 h < c_i）时由 u_h <= r_i 自动有 3 Z(u with u_h <- min(u_h, r_i)) - 2 Z(u) = +Z(u) = tilde E_{h, c_i}(W)；当 h notin S_i 时恰为原不可比净余量 E_{h, c_i}(W)。所有价格系数均严格非负。
+
+四、四个固定原价与精确 64 位整数全域核验结果
+
+对全部 4 个分支 b' in {0, 1, 2, 3}，在完全不施加 min(k'_0, k'_1, k'_2) = 0 与不对 {c0, c1, c2} 施加额外 Hall 剪枝的保守包络上，仅用以下四个固定小整数原价即在全部状态上严格为负（所有状态均采用 64 位整数精确计算，零浮点误差）：
+
+1. 分支 b' = 0（覆盖 m = 4, b = 0 与 m = 5, b = 0）：
+固定原价：
+L_0 = 10 E_ap + 16 E_pq + 9 E_qr + 3 tilde E_{s,c0} + 3 E_{c0,c1} + 2 E_{c1,c2}
+- 合法状态总数：16,083,495
+- 非负状态数：0 / 16,083,495
+- 精确整数极大值：-4,084，位于 S=(11, 15, 15), k'=(0, 0, 0), v'=(0, 0, 0, 0)
+- 精确比值极大值 (L_0 / Z)：-11,696 / 54,094（约 -0.216216），位于 S=(15, 0, 1), k'=(7, 0, 3), v'=(0, 3, 3, 5)
+
+2. 分支 b' = 1（覆盖 m = 4, b = 1 与 m = 5, b = 1）：
+固定原价：
+L_1 = 5 E_ap + 7 E_pq + 10 E_qr + 5 tilde E_{r,c0} + 4 E_{c0,s} + tilde E_{s,c1} + E_{c1,c2}
+- 合法状态总数：12,094,309
+- 非负状态数：0 / 12,094,309
+- 精确整数极大值：-2,808，位于 S=(7, 11, 11), k'=(0, 0, 0), v'=(0, 0, 0, 0)
+- 精确比值极大值 (L_1 / Z)：-8,211 / 34,054（约 -0.241117），位于 S=(7, 0, 1), k'=(3, 0, 4), v'=(0, 1, 3, 4)
+
+3. 分支 b' = 2（覆盖 m = 4, b = 2 与 m = 5, b = 2）：
+固定原价：
+L_2 = E_ap + 3 E_pq + 3 E_qr + tilde E_{r,c0} + E_{c1,s} + E_{c0,c1}
+- 合法状态总数：9,017,060
+- 非负状态数：0 / 9,017,060
+- 精确整数极大值：-321，位于 S=(1, 1, 1), k'=(0, 1, 2), v'=(0, 1, 2, 4)
+- 精确比值极大值 (L_2 / Z)：-321 / 18,300（约 -0.017541），位于 S=(1, 1, 1), k'=(0, 1, 2), v'=(0, 1, 2, 4)
+
+4. 分支 b' = 3（覆盖 m = 4, b in {3, 4} 与 m = 5, b in {3, 4}）：
+固定原价：
+L_3 = 3 E_pq + 5 E_qr + tilde E_{r,c0} + 5 E_{c2,s} + 3 E_{c0,c1} + 3 E_{c1,c2}
+- 合法状态总数：6,646,196
+- 非负状态数：0 / 6,646,196
+- 精确整数极大值：-2,856，位于 S=(0, 1, 1), k'=(0, 0, 1), v'=(0, 1, 2, 4)
+- 精确比值极大值 (L_3 / Z)：-2,856 / 12,120（约 -0.235644），位于 S=(0, 1, 1), k'=(0, 0, 1), v'=(0, 1, 2, 4)
+
+对任一满足目标条件的真实有限偏序集 P，按其唯一全局强序确定 b' = min(b, 3) in {0, 1, 2, 3}。由于 L_{b'}(sigma') < 0 对每一个纤维 sigma' in L(C') 严格成立，对全部纤维求和即得
+L_{b'}(P) = sum_{sigma'} L_{b'}(sigma') < 0。
+另一方面，L_{b'} 中每条边均为原强序下的合法强箭头（不可比者满足 E >= 0，正向可比者满足 tilde E = +Z > 0）且系数均为正整数，故 NB 下必有 L_{b'}(P) >= 0，矛盾。因此 m = 4 与 m = 5 全部真实残域无反例，完全闭合。
+
+五、先验基线核验与可复现伪代码
+
+1. 先验基线独立复核（全部精确一致）：
+- 6 元字面排列数 = 48，合法截断四元组数 = 1,134；
+- min P(a<p) = min P(a<q) = 23/48，min P(a<r) = 7/12，min P(a<s) = 19/24，max P(a<b) = 156/401；
+- 三条先验强序归约上界精确复现为 -291, -152, -74。
+
+2. 可复现精确核验伪代码：
+(1) 枚举 {a,b,p,q,r,s} 中满足 b < p,q,r,s 且 p,q < s 的全部 48 个排列；对 (gp, gq, gr, gs) in [0..6]x[0..6]x[0..5]x[0..7] 累加合法排列数与各有序对计数，做四维前缀和得 Z[u], N_{xy}[u]（纯 64 位整数）。
+(2) 对每个 b' in {0, 1, 2, 3}：
+    遍历 S0, S1, S2 in {0,1,2,3,4,5,6,7,11,15}（若 i < b' 则跳过 S_i & 8 != 0）；
+    设 k_max[i] = 3 + popcount(S_i)，v_deg[h] = D_h - sum_i I[(S_i & 2^h) == 0]；
+    遍历 k0 in [0..k_max[0]], k1 in [0..k_max[1]], k2 in [0..k_max[2]]（不限制 min(k) == 0）；
+    设 v_max[h] = min(v_deg[h], min_{h in S_i} k_i)；
+    遍历 vs in [0..v_max[3]], vp in [0..min(v_max[0], vs)], vq in [0..min(v_max[1], vs)], vr in [0..v_max[2]]；
+    对 6 个排列 tau in S_3 与非降 0 <= g0 <= g1 <= g2（g_t <= k_{tau(t)}），计算 r_{tau(t)} = g_t + t 及 u_h = min(v_h + sum_i I[i_i <= v_h], min_{h in S_i} r_i)，断言 0 <= u_p, u_q <= u_s <= 7, u_p, u_q <= 6, u_r <= 5，精确累加 L_{b'} 的整数值；
+    验证全部状态 L_{b'} <= max_int < 0（非负计数 = 0）。
+
+
+
+
+### Independent exact b'0/1 replay
+# NEON4-013 independent b'0/1 full exact mathematical replay PASS
+Actual W5,D9,A1/B5 T_s=pq, original p→q→r→s, all C strongly after r, m=4/5. Only first three actual C minima restored; remaining real minima retained in full genuine exterior. Thus do NOT require min k0. Original fixed b'=min(b,3), b0/b1 audited here; b2/b3 separate root independent replay. Author uses positive forward tilde price even when h<c comparable; legitimate +Z, never reversed comparable.
+
+Independent literal head table built from all 48 permutations a,b,p,q,r,s satisfying b before heads, p,q before s. Recursively assign weak nondecreasing gaps with roots gap0, actual D=(6,6,5,7), accumulate Z and actual N_ap,N_pq,N_qr (and prior head/root pairs separately), then 4D inclusive prefix. 1134 admitted cap vectors, min a<p/q=23/48, min a<r=28/48=7/12, min a<s=38/48=19/24, max a<b=1872/4812=156/401; prior three pointwise prices E_pq+3E_cp, E_pq+3E_cq, E_pq+tilde E_qc+3E_cr independently exact maxima−291,−152,−74 over every admitted cap and literal c cutoff0..8. These maintain actual global strong entrance.
+
+For each S0,S1,S2 among 10 actual ideals, bounds K_i=3+popcount(S_i), V_h=D_h−#selected minima unsupported; for b'1 skip S0 with s bit. Enumerate all actual relaxed suffix cut v within V and nested v_p,v_q≤v_s. For each support triple precompute every literal weak restoration i0,i1,i2 within K, all six permutations subject nondecreasing gaps. r_i=i_i+actual permutation index. Precompute for each head scalar v_h and literal state cap-index offset str_h*min(v_h+#i_t≤v_h, earliest supported r_t), true rank clip. All resulting actual physical u satisfy D: if earliest supported restored label before suffix cutoff, earlier restored labels unsupported and earlier suffix count≤v_h; else only unsupported restored labels augment v_h. True head nesting follows support ideals and nested v. No independent equalization, all literal restoration multiplicities.
+For each v compute raw L0/L1 and Z in grid of i, then inclusive prefix along all 3 axes. Query every k with max_{h∈S_i}v_h≤k_i≤K_i, without min k0 restriction. Same global prices as author; L1 reverse E_c0s=−Z−tilde E_s,c0 contributes correct −4Z plus −4 tilde. C pair raw +Z if actual physical order forward, else−2Z. Integer Int32 sums safe: at most6*C(10,3)=720 literal restore orders (weak values0..7), each head Z≤4812, sum absolute L≤2*(sum price coefficients≤43)*720*4812<3e8<2^31. Cross-products for exact ratios ≤86*(720*4812)^2<2^53, no float approximation. Independent V8 replay 57s, no native source skip.
+
+Results b'0: exact admitted states16,083,495; nonnegative0; max−4,084 at S=(11,15,15),v=(0,0,0,0),k=(0,0,0),Z308. Ratio max−11,696/54,094 at S=(15,0,1),v=(0,3,3,5),k=(7,0,3).
+b'1: exact12,094,309; nonnegative0; max−2,808 at S=(7,11,11),v0,k0,Z408. Ratio max−8,211/34,054 at S=(7,0,1),v=(0,1,3,4),k=(3,0,4).
+All counts, integer and normalized maxima and witnesses equal author. Together root's separate exact b2/3 replay (9,017,060/6,646,196 states, maxima−321/−2856) and curator Hall source counts, full structured mathematical proof as stated. This note independently certifies b0/1 only; source m4/5 Hall logical count separate. No strict paper grade, no extrapolation to other T/order or whole W5.
+
+
+### Independent exact b'2/3 replay
+# NEON4-013 final cat reply independent root exact b'=2,3 replay
+Independently built all eight head permutations with p,q before s, b first, literal a gap-zero slots (48 at cap0). Exact raw head Z, E_ap,E_pq,E_qr by 4D prefix. For actual three selected minima and every allowable support mask triple, independently generated every literal weak-slot placement and genuine six tied permutations. For fixed true v cap, precompute actual u clipped by first supported rank, get exact signed h<c via clipped head Z, c→h via Z−3N, literal c/c comparisons. Aggregate 3D exact prefix sums of raw score per restored weak triple (not normalization), query each actual k box with min bounds k_i≥v_h when support, no min(k)=0. All b2 9,017,060 states exact max −321 at S=(1,1,1),k=(0,1,2),v=(0,1,2,4); all b3 6,646,196 exact max −2856 at S=(0,1,1),k=(0,0,1),v=(0,1,2,4). Zero nonnegative, exact full counts and author integer extremizers reproduced. Mathematical STRUCTURED pass for b2,b3. 0359 independently replays b0,b1. Source curator full source/Hall PASS, no archive until other two math.
