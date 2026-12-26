@@ -11882,3 +11882,119 @@ Here actual U2 e has no V predecessors (zero X, no d), hence e∥d and e is uniq
 ### W5_A1B3_h0_M7_U0_d_le1_root_independent_exact_1855.md
 # Root independent exact M7 h0 actual singleton U0 d≤1 X predecessor
 Author W5_D9_A1B3_h0_M7_U0_one_X_support_mmin1_two_minima_orbit_complete_guard_1900.md including appended m_min0 complement. Independent literal d/e/Y weak-slot restores (two physical ties), true p and q minimal rank grouping, exact raw original Z and fixed global original signs. d0 8 a-case sums [12,51,120,213,315,402,441,390] exact. d1 same p=q min30 on140 scalar tuples; m_min0 true e bare min le0 min31 on140; distinct p/q genuine active or late prefix donor 679 tuples all eight fixed original orientation prices reproduce minima 1050,1314,390,1083,216,813,1380,1380. Root mathematical exact PASS STRUCTURED finite, curator actual source guards and prior m_min≥2 transfer pending. No whole M7 h0/size, only d≤1 X predecessor.
+
+## Fork C3 exact 630 selector and R2 all154 STRICT
+
+Root and independent1755 analytical math PASS; independent curator exact original source selector replay reproduces all 630 support/order IDs, 221803 unique relaxed cap profiles, valid original weights, all 16 previous rule counts/maxima/occurrences and two special residuals. Source IDs fixed by first genuinely legal AND successful old rule; selector only provenance, not bearing strict proof. R2 exact154 disjoint R1 324, fixed original E_ba+E_c1q, universal actual fork head caps P,Q<=7,S<=8, common s-gap analytic endpoint sum <=-9. Thus net +154 fork C3 strict 478/630=75.87%, mathematical630/630 unchanged. Not whole A1/B4 strict, W5 math35/45 strict28/45.
+
+
+### W5_fork_C3_exact_630_first_legal_successful_selector_source_map_curator_1859.md
+# Fork-up C3 actual original first legal + successful exact selector map (independent curator reconstruction)
+Original NEON3-009, 630 logical support/order pairs (not poset counts). Actual support bits 1=p,2=q,4=s; masks 0,1,2,3,7 only. Orders use 1,2,3 for actual c1,c2,c3. Independently generated 268 head caps, literal weak slots with both p/q tie orders, exact 2+n0 weights and a before h count 2+zero-based rank, 221803 raw support/parameter profiles, zero invalid. For each support triple and cap state, independently aggregate all actual three minimum gap restores with all tied permutations, exact head signed totals. For each actual order, choose first rule whose original arrows are genuinely incomparable forward AND whose maximum over all exact relaxed raw cap profiles is nonpositive. This matches every previously root-verified rule count, fiber count and exact max. Last F residual two special. Use these immutable sets only for source/credit accounting; strict proofs must avoid finite signs as mathematical bearing.
+Counts [324,154,74,38,10,6,4,4,2,2,2,3,2,1,1,1,2]
+Occurrences [733121,399280,74068,101089,23540,15098,7280,9110,4555,4555,5036,9458,4626,2518,2518,2518,4626]
+Maxima [-56,-118,-92,-24,-126,-192,-48,-6,-209,-396,-62,-433,-285,-1134,-501,-473]
+
+## R1
+```json
+[["pqs123",[0,0,0]],["pq1s23",[0,0,0]],["pq12s3",[0,0,0]],["p1qs23",[0,0,0]],["p1q2s3",[0,0,0]],["p12qs3",[0,0,0]],["1pqs23",[0,0,0]],["1pq2s3",[0,0,0]],["1p2qs3",[0,0,0]],["12pqs3",[0,0,0]],["pqs123",[0,0,1]],["pq1s23",[0,0,1]],["pq12s3",[0,0,1]],["p1qs23",[0,0,1]],["p1q2s3",[0,0,1]],["p12qs3",[0,0,1]],["1pqs23",[0,0,1]],["1pq2s3",[0,0,1]],["1p2qs3",[0,0,1]],["12pqs3",[0,0,1]],["pqs123",[0,0,2]],["pq1s23",[0,0,2]],["pq12s3",[0,0,2]],["p1qs23",[0,0,2]],["p1q2s3",[0,0,2]],["p12qs3",[0,0,2]],["1pqs23",[0,0,2]],["1pq2s3",[0,0,2]],["1p2qs3",[0,0,2]],["12pqs3",[0,0,2]],["pqs123",[0,0,3]],["pq1s23",[0,0,3]],["pq12s3",[0,0,3]],["p1qs23",[0,0,3]],["p1q2s3",[0,0,3]],["p12qs3",[0,0,3]],["1pqs23",[0,0,3]],["1pq2s3",[0,0,3]],["1p2qs3",[0,0,3]],["12pqs3",[0,0,3]],["pqs123",[0,1,0]],["pq1s23",[0,1,0]],["pq12s3",[0,1,0]],["p1qs23",[0,1,0]],["p1q2s3",[0,1,0]],["p12qs3",[0,1,0]],["1pqs23",[0,1,0]],["1pq2s3",[0,1,0]],["1p2qs3",[0,1,0]],["pqs123",[0,1,2]],["pq1s23",[0,1,2]],["pq12s3",[0,1,2]],["p1qs23",[0,1,2]],["p1q2s3",[0,1,2]],["p12qs3",[0,1,2]],["1pqs23",[0,1,2]],["1pq2s3",[0,1,2]],["1p2qs3",[0,1,2]],["pqs123",[0,2,0]],["pq1s23",[0,2,0]],["pq12s3",[0,2,0]],["p1qs23",[0,2,0]],["p1q2s3",[0,2,0]],["1pqs23",[0,2,0]],["1pq2s3",[0,2,0]],["pqs123",[0,2,1]],["pq1s23",[0,2,1]],["pq12s3",[0,2,1]],["p1qs23",[0,2,1]],["p1q2s3",[0,2,1]],["1pqs23",[0,2,1]],["1pq2s3",[0,2,1]],["pqs123",[0,2,2]],["pq1s23",[0,2,2]],["pq12s3",[0,2,2]],["p1qs23",[0,2,2]],["p1q2s3",[0,2,2]],["1pqs23",[0,2,2]],["1pq2s3",[0,2,2]],["pqs123",[0,2,3]],["pq1s23",[0,2,3]],["pq12s3",[0,2,3]],["p1qs23",[0,2,3]],["p1q2s3",[0,2,3]],["1pqs23",[0,2,3]],["1pq2s3",[0,2,3]],["pqs123",[0,3,0]],["pq1s23",[0,3,0]],["pq12s3",[0,3,0]],["p1qs23",[0,3,0]],["p1q2s3",[0,3,0]],["1pqs23",[0,3,0]],["1pq2s3",[0,3,0]],["pqs123",[0,3,1]],["pq1s23",[0,3,1]],["pq12s3",[0,3,1]],["p1qs23",[0,3,1]],["p1q2s3",[0,3,1]],["1pqs23",[0,3,1]],["1pq2s3",[0,3,1]],["pqs123",[0,3,2]],["pq1s23",[0,3,2]],["pq12s3",[0,3,2]],["p1qs23",[0,3,2]],["p1q2s3",[0,3,2]],["1pqs23",[0,3,2]],["1pq2s3",[0,3,2]],["pqs123",[0,3,3]],["pq1s23",[0,3,3]],["pq12s3",[0,3,3]],["p1qs23",[0,3,3]],["p1q2s3",[0,3,3]],["1pqs23",[0,3,3]],["1pq2s3",[0,3,3]],["pqs123",[0,7,0]],["pq1s23",[0,7,0]],["p1qs23",[0,7,0]],["1pqs23",[0,7,0]],["pqs123",[0,7,1]],["pq1s23",[0,7,1]],["p1qs23",[0,7,1]],["1pqs23",[0,7,1]],["pqs123",[0,7,2]],["pq1s23",[0,7,2]],["p1qs23",[0,7,2]],["1pqs23",[0,7,2]],["pqs123",[0,7,3]],["pq1s23",[0,7,3]],["p1qs23",[0,7,3]],["1pqs23",[0,7,3]],["pqs123",[1,0,0]],["pq1s23",[1,0,0]],["pq12s3",[1,0,0]],["p1qs23",[1,0,0]],["p1q2s3",[1,0,0]],["p12qs3",[1,0,0]],["pqs123",[1,0,2]],["pq1s23",[1,0,2]],["pq12s3",[1,0,2]],["p1qs23",[1,0,2]],["p1q2s3",[1,0,2]],["p12qs3",[1,0,2]],["pqs123",[1,1,0]],["pq1s23",[1,1,0]],["pq12s3",[1,1,0]],["p1qs23",[1,1,0]],["p1q2s3",[1,1,0]],["p12qs3",[1,1,0]],["pqs123",[1,2,0]],["pq1s23",[1,2,0]],["pq12s3",[1,2,0]],["p1qs23",[1,2,0]],["p1q2s3",[1,2,0]],["pqs123",[1,2,1]],["pq1s23",[1,2,1]],["pq12s3",[1,2,1]],["p1qs23",[1,2,1]],["p1q2s3",[1,2,1]],["pqs123",[1,2,2]],["pq1s23",[1,2,2]],["pq12s3",[1,2,2]],["p1qs23",[1,2,2]],["p1q2s3",[1,2,2]],["pqs123",[1,2,3]],["pq1s23",[1,2,3]],["pq12s3",[1,2,3]],["p1qs23",[1,2,3]],["p1q2s3",[1,2,3]],["pqs123",[1,3,0]],["pq1s23",[1,3,0]],["pq12s3",[1,3,0]],["p1qs23",[1,3,0]],["p1q2s3",[1,3,0]],["pqs123",[1,3,1]],["pq1s23",[1,3,1]],["pq12s3",[1,3,1]],["p1qs23",[1,3,1]],["p1q2s3",[1,3,1]],["pqs123",[1,3,2]],["pq1s23",[1,3,2]],["pq12s3",[1,3,2]],["p1qs23",[1,3,2]],["p1q2s3",[1,3,2]],["pqs123",[1,3,3]],["pq1s23",[1,3,3]],["pq12s3",[1,3,3]],["p1qs23",[1,3,3]],["p1q2s3",[1,3,3]],["pqs123",[1,7,0]],["pq1s23",[1,7,0]],["p1qs23",[1,7,0]],["pqs123",[1,7,2]],["pq1s23",[1,7,2]],["p1qs23",[1,7,2]],["pqs123",[2,0,0]],["pq1s23",[2,0,0]],["pq12s3",[2,0,0]],["pqs123",[2,0,1]],["pq1s23",[2,0,1]],["pq12s3",[2,0,1]],["pqs123",[2,0,2]],["pq1s23",[2,0,2]],["pq12s3",[2,0,2]],["pqs123",[2,0,3]],["pq1s23",[2,0,3]],["pq12s3",[2,0,3]],["pqs123",[2,1,0]],["pq1s23",[2,1,0]],["pq12s3",[2,1,0]],["pqs123",[2,1,1]],["pq1s23",[2,1,1]],["pq12s3",[2,1,1]],["pqs123",[2,1,2]],["pq1s23",[2,1,2]],["pq12s3",[2,1,2]],["pqs123",[2,1,3]],["pq1s23",[2,1,3]],["pq12s3",[2,1,3]],["pqs123",[2,2,0]],["pq1s23",[2,2,0]],["pq12s3",[2,2,0]],["pqs123",[2,2,1]],["pq1s23",[2,2,1]],["pq12s3",[2,2,1]],["pqs123",[2,2,2]],["pq1s23",[2,2,2]],["pq12s3",[2,2,2]],["pqs123",[2,2,3]],["pq1s23",[2,2,3]],["pq12s3",[2,2,3]],["pqs123",[2,3,0]],["pq1s23",[2,3,0]],["pq12s3",[2,3,0]],["pqs123",[2,3,1]],["pq1s23",[2,3,1]],["pq12s3",[2,3,1]],["pqs123",[2,3,2]],["pq1s23",[2,3,2]],["pq12s3",[2,3,2]],["pqs123",[2,3,3]],["pq1s23",[2,3,3]],["pq12s3",[2,3,3]],["pqs123",[2,7,0]],["pq1s23",[2,7,0]],["pqs123",[2,7,1]],["pq1s23",[2,7,1]],["pqs123",[2,7,2]],["pq1s23",[2,7,2]],["pqs123",[2,7,3]],["pq1s23",[2,7,3]],["pqs123",[3,0,0]],["pq1s23",[3,0,0]],["pq12s3",[3,0,0]],["pqs123",[3,0,1]],["pq1s23",[3,0,1]],["pq12s3",[3,0,1]],["pqs123",[3,0,2]],["pq1s23",[3,0,2]],["pq12s3",[3,0,2]],["pqs123",[3,0,3]],["pq1s23",[3,0,3]],["pq12s3",[3,0,3]],["pqs123",[3,1,0]],["pq1s23",[3,1,0]],["pq12s3",[3,1,0]],["pqs123",[3,1,1]],["pq1s23",[3,1,1]],["pq12s3",[3,1,1]],["pqs123",[3,1,2]],["pq1s23",[3,1,2]],["pq12s3",[3,1,2]],["pqs123",[3,1,3]],["pq1s23",[3,1,3]],["pq12s3",[3,1,3]],["pqs123",[3,2,0]],["pq1s23",[3,2,0]],["pq12s3",[3,2,0]],["pqs123",[3,2,1]],["pq1s23",[3,2,1]],["pq12s3",[3,2,1]],["pqs123",[3,2,2]],["pq1s23",[3,2,2]],["pq12s3",[3,2,2]],["pqs123",[3,2,3]],["pq1s23",[3,2,3]],["pq12s3",[3,2,3]],["pqs123",[3,3,0]],["pq1s23",[3,3,0]],["pq12s3",[3,3,0]],["pqs123",[3,3,1]],["pq1s23",[3,3,1]],["pq12s3",[3,3,1]],["pqs123",[3,3,2]],["pq1s23",[3,3,2]],["pq12s3",[3,3,2]],["pqs123",[3,3,3]],["pq1s23",[3,3,3]],["pq12s3",[3,3,3]],["pqs123",[3,7,0]],["pq1s23",[3,7,0]],["pqs123",[3,7,1]],["pq1s23",[3,7,1]],["pqs123",[3,7,2]],["pq1s23",[3,7,2]],["pqs123",[3,7,3]],["pq1s23",[3,7,3]],["pqs123",[7,0,0]],["pqs123",[7,0,1]],["pqs123",[7,0,2]],["pqs123",[7,0,3]],["pqs123",[7,1,0]],["pqs123",[7,1,2]],["pqs123",[7,2,0]],["pqs123",[7,2,1]],["pqs123",[7,2,2]],["pqs123",[7,2,3]],["pqs123",[7,3,0]],["pqs123",[7,3,1]],["pqs123",[7,3,2]],["pqs123",[7,3,3]],["pqs123",[7,7,0]],["pqs123",[7,7,1]],["pqs123",[7,7,2]],["pqs123",[7,7,3]]]
+```
+
+## R2
+```json
+[["p1q23s",[0,0,0]],["p12q3s",[0,0,0]],["p123qs",[0,0,0]],["1pq23s",[0,0,0]],["1p2q3s",[0,0,0]],["1p23qs",[0,0,0]],["12pq3s",[0,0,0]],["12p3qs",[0,0,0]],["123pqs",[0,0,0]],["p1q23s",[0,0,1]],["p12q3s",[0,0,1]],["p123qs",[0,0,1]],["1pq23s",[0,0,1]],["1p2q3s",[0,0,1]],["1p23qs",[0,0,1]],["12pq3s",[0,0,1]],["12p3qs",[0,0,1]],["p1q23s",[0,0,2]],["p12q3s",[0,0,2]],["1pq23s",[0,0,2]],["1p2q3s",[0,0,2]],["12pq3s",[0,0,2]],["p1q23s",[0,0,3]],["p12q3s",[0,0,3]],["1pq23s",[0,0,3]],["1p2q3s",[0,0,3]],["12pq3s",[0,0,3]],["p1qs23",[0,0,7]],["p1q2s3",[0,0,7]],["p12qs3",[0,0,7]],["1pqs23",[0,0,7]],["1pq2s3",[0,0,7]],["1p2qs3",[0,0,7]],["12pqs3",[0,0,7]],["p1q23s",[0,1,0]],["p12q3s",[0,1,0]],["p123qs",[0,1,0]],["1pq23s",[0,1,0]],["1p2q3s",[0,1,0]],["1p23qs",[0,1,0]],["p1qs23",[0,1,1]],["p1q2s3",[0,1,1]],["p1q23s",[0,1,1]],["p12qs3",[0,1,1]],["p12q3s",[0,1,1]],["p123qs",[0,1,1]],["1pqs23",[0,1,1]],["1pq2s3",[0,1,1]],["1pq23s",[0,1,1]],["1p2qs3",[0,1,1]],["1p2q3s",[0,1,1]],["1p23qs",[0,1,1]],["p1q23s",[0,1,2]],["p12q3s",[0,1,2]],["1pq23s",[0,1,2]],["1p2q3s",[0,1,2]],["p1qs23",[0,1,3]],["p1q2s3",[0,1,3]],["p1q23s",[0,1,3]],["p12qs3",[0,1,3]],["p12q3s",[0,1,3]],["1pqs23",[0,1,3]],["1pq2s3",[0,1,3]],["1pq23s",[0,1,3]],["1p2qs3",[0,1,3]],["1p2q3s",[0,1,3]],["p1qs23",[0,1,7]],["p1q2s3",[0,1,7]],["p12qs3",[0,1,7]],["1pqs23",[0,1,7]],["1pq2s3",[0,1,7]],["1p2qs3",[0,1,7]],["p1q23s",[0,2,0]],["1pq23s",[0,2,0]],["p1q23s",[0,2,1]],["1pq23s",[0,2,1]],["p1q23s",[0,2,2]],["1pq23s",[0,2,2]],["p1q23s",[0,2,3]],["1pq23s",[0,2,3]],["p1qs23",[0,2,7]],["p1q2s3",[0,2,7]],["1pqs23",[0,2,7]],["1pq2s3",[0,2,7]],["p1q23s",[0,3,0]],["1pq23s",[0,3,0]],["p1q23s",[0,3,1]],["1pq23s",[0,3,1]],["p1q23s",[0,3,2]],["1pq23s",[0,3,2]],["p1q23s",[0,3,3]],["1pq23s",[0,3,3]],["p1qs23",[0,3,7]],["p1q2s3",[0,3,7]],["1pqs23",[0,3,7]],["1pq2s3",[0,3,7]],["p1qs23",[0,7,7]],["1pqs23",[0,7,7]],["p1q23s",[1,0,0]],["p12q3s",[1,0,0]],["p123qs",[1,0,0]],["p1qs23",[1,0,1]],["p1q2s3",[1,0,1]],["p1q23s",[1,0,1]],["p12qs3",[1,0,1]],["p12q3s",[1,0,1]],["p123qs",[1,0,1]],["p1q23s",[1,0,2]],["p12q3s",[1,0,2]],["p1qs23",[1,0,3]],["p1q2s3",[1,0,3]],["p1q23s",[1,0,3]],["p12qs3",[1,0,3]],["p12q3s",[1,0,3]],["p1qs23",[1,0,7]],["p1q2s3",[1,0,7]],["p12qs3",[1,0,7]],["p1q23s",[1,1,0]],["p12q3s",[1,1,0]],["p123qs",[1,1,0]],["p1qs23",[1,1,1]],["p1q2s3",[1,1,1]],["p1q23s",[1,1,1]],["p12qs3",[1,1,1]],["p12q3s",[1,1,1]],["p123qs",[1,1,1]],["p1qs23",[1,1,2]],["p1q2s3",[1,1,2]],["p1q23s",[1,1,2]],["p12qs3",[1,1,2]],["p12q3s",[1,1,2]],["p1qs23",[1,1,3]],["p1q2s3",[1,1,3]],["p1q23s",[1,1,3]],["p12qs3",[1,1,3]],["p12q3s",[1,1,3]],["p1qs23",[1,1,7]],["p1q2s3",[1,1,7]],["p12qs3",[1,1,7]],["p1q23s",[1,2,0]],["p1q23s",[1,2,1]],["p1q23s",[1,2,2]],["p1q23s",[1,2,3]],["p1qs23",[1,2,7]],["p1q2s3",[1,2,7]],["p1q23s",[1,3,0]],["p1q23s",[1,3,1]],["p1q23s",[1,3,2]],["p1q23s",[1,3,3]],["p1qs23",[1,3,7]],["p1q2s3",[1,3,7]],["p1qs23",[1,7,1]],["p1qs23",[1,7,3]],["p1qs23",[1,7,7]]]
+```
+
+## R3
+```json
+[["pqs123",[1,1,2]],["pq1s23",[1,1,2]],["pq12s3",[1,1,2]],["pq123s",[1,1,2]],["pqs123",[1,1,3]],["pq1s23",[1,1,3]],["pq12s3",[1,1,3]],["pq123s",[1,1,3]],["pqs123",[1,1,7]],["pq1s23",[1,1,7]],["pq12s3",[1,1,7]],["pq123s",[1,2,1]],["pq123s",[1,2,2]],["pq123s",[1,2,3]],["pqs123",[1,2,7]],["pq1s23",[1,2,7]],["pq12s3",[1,2,7]],["pq123s",[1,3,1]],["pq123s",[1,3,2]],["pq123s",[1,3,3]],["pqs123",[1,3,7]],["pq1s23",[1,3,7]],["pq12s3",[1,3,7]],["pqs123",[1,7,1]],["pq1s23",[1,7,1]],["pqs123",[1,7,3]],["pq1s23",[1,7,3]],["pqs123",[1,7,7]],["pq1s23",[1,7,7]],["pq123s",[2,1,1]],["pq123s",[2,1,2]],["pq123s",[2,1,3]],["pqs123",[2,1,7]],["pq1s23",[2,1,7]],["pq12s3",[2,1,7]],["pq123s",[2,2,1]],["pq123s",[2,2,3]],["pqs123",[2,2,7]],["pq1s23",[2,2,7]],["pq12s3",[2,2,7]],["pq123s",[2,3,1]],["pq123s",[2,3,2]],["pq123s",[2,3,3]],["pqs123",[2,3,7]],["pq1s23",[2,3,7]],["pq12s3",[2,3,7]],["pqs123",[2,7,7]],["pq1s23",[2,7,7]],["pq123s",[3,1,1]],["pq123s",[3,1,2]],["pq123s",[3,1,3]],["pqs123",[3,1,7]],["pq1s23",[3,1,7]],["pq12s3",[3,1,7]],["pq123s",[3,2,1]],["pq123s",[3,2,2]],["pq123s",[3,2,3]],["pqs123",[3,2,7]],["pq1s23",[3,2,7]],["pq12s3",[3,2,7]],["pq123s",[3,3,1]],["pq123s",[3,3,2]],["pq123s",[3,3,3]],["pqs123",[3,3,7]],["pq1s23",[3,3,7]],["pq12s3",[3,3,7]],["pqs123",[3,7,7]],["pq1s23",[3,7,7]],["pqs123",[7,1,1]],["pqs123",[7,1,3]],["pqs123",[7,1,7]],["pqs123",[7,2,7]],["pqs123",[7,3,7]],["pqs123",[7,7,7]]]
+```
+
+## R4
+```json
+[["pq123s",[0,0,0]],["pq123s",[0,0,2]],["pq123s",[0,0,3]],["pqs123",[0,0,7]],["pq1s23",[0,0,7]],["pq12s3",[0,0,7]],["pq123s",[0,2,0]],["pq123s",[0,2,2]],["pq123s",[0,2,3]],["pqs123",[0,2,7]],["pq1s23",[0,2,7]],["pq12s3",[0,2,7]],["pq123s",[0,3,0]],["pq123s",[0,3,2]],["pq123s",[0,3,3]],["pqs123",[0,3,7]],["pq1s23",[0,3,7]],["pq12s3",[0,3,7]],["pqs123",[0,7,7]],["pq1s23",[0,7,7]],["pq123s",[2,0,0]],["pq123s",[2,0,2]],["pq123s",[2,0,3]],["pqs123",[2,0,7]],["pq1s23",[2,0,7]],["pq12s3",[2,0,7]],["pq123s",[2,2,0]],["pq123s",[2,2,2]],["pq123s",[2,3,0]],["pq123s",[3,0,0]],["pq123s",[3,0,2]],["pq123s",[3,0,3]],["pqs123",[3,0,7]],["pq1s23",[3,0,7]],["pq12s3",[3,0,7]],["pq123s",[3,2,0]],["pq123s",[3,3,0]],["pqs123",[7,0,7]]]
+```
+
+## R5
+```json
+[["pqs123",[0,1,3]],["pq1s23",[0,1,3]],["pqs123",[0,1,7]],["pq1s23",[0,1,7]],["pqs123",[1,0,1]],["pq1s23",[1,0,1]],["pqs123",[1,0,3]],["pq1s23",[1,0,3]],["pqs123",[1,0,7]],["pq1s23",[1,0,7]]]
+```
+
+## R6
+```json
+[["pq123s",[1,0,0]],["pq123s",[1,1,0]],["pq123s",[1,2,0]],["pq123s",[1,3,0]],["pq123s",[2,1,0]],["pq123s",[3,1,0]]]
+```
+
+## R7
+```json
+[["pqs123",[1,1,1]],["pq1s23",[1,1,1]],["pq12s3",[1,1,1]],["pq123s",[1,1,1]]]
+```
+
+## R8
+```json
+[["pq123s",[0,1,2]],["pq123s",[0,1,3]],["pq123s",[1,0,2]],["pq123s",[1,0,3]]]
+```
+
+## R9
+```json
+[["pq123s",[2,0,1]],["pq123s",[3,0,1]]]
+```
+
+## R10
+```json
+[["pq123s",[0,2,1]],["pq123s",[0,3,1]]]
+```
+
+## R11
+```json
+[["pqs123",[0,1,1]],["pq1s23",[0,1,1]]]
+```
+
+## R12
+```json
+[["pq123s",[0,0,1]],["pq123s",[0,1,0]],["pq123s",[0,1,1]]]
+```
+
+## R13
+```json
+[["pq12s3",[0,1,3]],["pq12s3",[0,1,7]]]
+```
+
+## R14
+```json
+[["pq123s",[1,0,1]]]
+```
+
+## R15
+```json
+[["pq12s3",[1,0,1]]]
+```
+
+## R16
+```json
+[["pq12s3",[0,1,1]]]
+```
+
+## Residual V2
+```json
+[["pq12s3",[1,0,3]],["pq12s3",[1,0,7]]]
+```
+
+
+### W5_A1B4_fork_up_C3_R2_single_fixed_Eba_Ecq_common_s_gap_polynomial_COMPLETE_2136.md
+# 2136 — fork-up fixed E_ba+E_cq all-C true fiber, R2 source transfer
+Actual fork-up private B b<p,q<s, p∥q; a private incomparable b,p,q,s, all C above a,b. True D9 head caps P,Q≤7,S≤8, P,Q≤S. Suppose actual original NB has b→a and c→q for one fixed actual C name c (necessarily q incomparable c). No assumption about other C minima or support. Fixed original J=E_ba+E_cq. Freeze actual full C word W, roots in gap0. Each literal head word weighted w=2+#followers at gap0, precisely one placement of a before b. Let Z weighted total, M unweighted literal head word count=N(a<b), F=N(q<c); exact J=2Z−3M−3F. Since actual c rank≥0, F at least all q0 mass. For s physical gap0, p=q=s initial, two p/q orders, each weight5, M=2,Z=F=10, exact J≤−16.
+For each positive s physical gap g, put a_g=min(P,g), b_g=min(Q,g). Number of literal p/q weak slots and tied orders M_g=(a_g+1)(b_g+1)+min(a_g,b_g)+1. Weighted Z_g=2M_g+a_g+b_g+4, because p0 occurs b_g+2 times and q0 a_g+2 times (both zero ties counted twice). Actual q0 mass F0_g=8+3a_g (two p0 tie orders each weight4, every positive p gap weight3). Therefore signed gap upper:
+2Z_g−3M_g−3F0_g = a_g b_g−6a_g+3b_g+min(a_g,b_g)−14.
+Increasing b_g only increases RHS, so replace algebraically by b_g'=min(7,g). Since a_g≤b_g' actual, now upper a_g(b_g'−5)+3b_g'−14. This is an upper bound on signed score, no changed source weights or caps.
+For g≤4 this is negative; g≥5 positive (b'=5 gives1, larger positive). Thus sum over actual positive s prefix 1..S, plus initial−16, bounded by max(−16, full eight-gap sum). Fixed P full sum over g1..8 has baseline P0: −16+Σ(3min(7,g)−14)=−23. Increasing P from j−1 to j adds Σ_{g=j}^8(min(7,g)−5). For j≤5 this increment nondecreasing in j because early terms ≤0 removed; for j≥5 every term nonnegative, so once positive never negative. Hence full function of P attains maximum at P0 or P7, by negative-then-positive increments. P7 contribution vs P0 is Σ_{g=1}^7 g(g−5)+7(7−5)=14 (sum squares140, sum g28). Thus full max−9. Consequently every actual W fiber J≤−9<0. Summing true original extension counts yields contradiction to same fixed strong arrows. Width-independent conditional theorem for true fork-up and these actual head cap bounds.
+NEON3-009 exact R2 first-legal-successful source (154 logical C3 support/order pairs) only requires these two original arcs b→a and c1→q; all have same actual fork head geometry. This stronger theorem covers all their actual guards, independent of residual selector; prior R1 strict not recounted. Root/curator exact source assignment and mathematical review pending. No per-cap table or finite source sign enumeration used in proof.
+
+
+### W5_fork_C3_R2_root_independent_strict_math_1857.md
+# Root independent strict math fork C3 R2 uniform all-C price
+Author W5_A1B4_fork_up_C3_R2_single_fixed_Eba_Ecq_common_s_gap_polynomial_COMPLETE_2136.md. True fork b<p,q<s, p∥q, a incomparable all B, actual P,Q≤7,S≤8. At fixed literal C word, roots gap0, one a before b placement per literal B head word, mass 2+# gap0 followers. For s gap0 two p/q orders weight5 each, J≤−16. For s positive g, p/q cap a,b respectively, literal tied M=(a+1)(b+1)+min(a,b)+1, zero mass additions a+b+4, q0 mass8+3a exactly. Fixed Eba+Ecq=2Z−3M−3F with F≥q0 mass; upper a*b−6a+3b+min−14, monotonic b and b'=min(7,g)≥a. Reduced bound a(b'−5)+3b'−14 negative g1..4, positive g≥5, actual prefix max initial/full. Full P0 −23, increments from j−1 to j sum_{g≥j}(b'−5) negative-to-positive, P7 net14, so max−9. All original fixed arrows/actual weights preserved; no finite bearing. Root strict math PASS for any actual fixed c→q in true fork guard, curator exact original R2 external 154 rule source transfer needed. No overlapping R1 count.
+
+### W5_fork_up_C3_R2_2136_independent_head_gap_full_audit_1755.md
+# Independent audit fork R2 2136 PASS
+Actual fork-up b<p,q<s, p∥q; a incomparable B, real C above a,b. Given original actual b→a and c→q (any fixed C name c incomparable q), J=2Z−3M−3F where M unweighted head word count N(a<b), F=N(q<c) includes all q gap0 mass. Initial s gap0 true two orders weight5 gives score≤−16. For s gap g>0, a=min(P,g),b=min(Q,g), literal M=(a+1)(b+1)+min(a,b)+1, Z=2M+a+b+4, q0 weighted F0=8+3a (two p/q zero tie orders weight4 plus a positive p slots weight3). Independent substitution gives ab−6a+3b+min(a,b)−14. Monotone b allows b'=min(7,g)≥a, so a(b'−5)+3b'−14. First g≤4 negative, later g≥5 positive, hence actual prefix maximum empty or all g1..8. Baseline P0 full−23; P increment at j is Σ_{g=j}^8(b'_g−5), nondecreasing until j5 then nonnegative, so P endpoint maximum. P7 extra Σg(g−5)+14=14, all full≤−9. Every true retained full C word strict, no support dependence or native sign count. R2 154 exact selector needs curator, but theorem applies wherever its original two arrows active. Author2136 math PASS.
