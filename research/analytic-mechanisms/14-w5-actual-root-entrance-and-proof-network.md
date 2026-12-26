@@ -15130,3 +15130,351 @@ Every physical q=s, positive p1. For h=min(target rank,s), G=5h²+31h−(s²+61s
 −16−19r+5 C(r,2)−20 C(r,3).
 First clearly strict; second differences in r forward slope −19+5r−20 C(r,2)<0 for integer r1..5, and r1−35. Thus every actual positive column strict, along with v0 minzero column, all same original price. No native-cap sign enumeration; common rank/slot differences and polynomial signs. Covers exactly R15/R16 two source groups (no R14 opposite s/c3 arrow). Independent/source review pending.
 
+
+
+## A1/B8 h3 complete actual three-head source, A2/B5 N1, and M15 matching3
+
+All three math STRUCTURED, exact independent arithmetic and actual source PASS, no whole size increment. A1/B8 h3 complete: p,q,r genuine equal lower {b}, add a and signed strong winner containment forces a→all heads. If first retained C is critical e=0, it has no B follower ancestor, and its complete lower among B is {b} or {b,p}; otherwise q/r-supported gate 1931. Actual critical c before r closes 5 original slots. After r choose actual first strong follower s (true minimal among followers), 7 nonempty support and 18 original merges per c type; one survivor c p-only, s waits p,q after c. Second strong follower t actual prior ancestors only p,q,r,s, either incomparable s or s<t forces p,q support; exactly nine masks. Actual c misses every B follower, true K≥e, caps subtract actual incomparable marks, all physical orders and ties restored. Prior first-C guard remains narrower, not duplicate count. h1/h2 otherwise separate.
+
+A2/B5 unique K actual αcut2 from signed residual19 and true N≤2 K high theorem. Four y support bases none/F/G/both (6/12/18/24). Optional H support represented by cap upper rather than falsely assuming no other edge, actual retained active y successor exact, inactive cap≥r. True K support mask only H,y; if base18 H-only, K cannot have G ancestor since y<G. Thus complete actual K nonroot B ancestors {H} or {H,F}; exact five legal original orders after x. Genuine K lower b plus actual F and H, no full-C predecessor (x-filter), upper constraints from full C only. True Q≥max(m,r) and bound by actual misses; joint restores enforce H<K including ties and keep y∥K. N1 owner closed conditional, no earlier class-bank duplicate credit.
+
+M15 matching3: three actual disjoint lower/upper support edges cost≥5 each, exact M15 saturates complementary omissions with no other nonneutral names. Earlier code not subset later from prior original F≥2. Choose actual matching once; bit permutations only relabel actual pairs. Complete visible extrema: last full-neutral lower and first full-neutral upper, formal actual terminal boundaries if absent. Actual optional inversions only if lower/upper disjoint support; others ordered through true core. Neutral names outside active intervals change common order-simplex normalizer only. Exact positive raw Γ fifth moments and robust separated plus min(0,other) preserve actual weights. No isolated-edge assumption or whole M15 claim.
+
+# A1/B8 three actual heads: fixed real early C-min c, 5/7 global orders plus one g guard
+Actual source and original p→q→r,a→all heads from 1931 note. The complement where some actual C-min misses q,r with e0 cap>3 matters only if that c has no actual B follower ancestor: if it has one, it cannot be first retained C with e=0, since every actual B ancestor retained must physically precede it. Thus select once actual C-min c whose complete B strict ancestors are {b} (s=0) or {b,p} (s=1), no B-follower ancestor; c misses q,r and all four B followers. If no such c, 1931 gate already covers all actual first retained C.
+Delete a,p,q,r,c and freeze actual retained word after b. e=#actual B followers before first remaining C (0..4; sentinel all if empty). Actual true head caps C,D,E: C≤5+s (miss a,other two heads,and c if s0), D,E≤5 (miss a,other two heads,c). c retained bare true cap K≤6+s (miss removed q,r and p if s0; no retained predecessors because true C-min and complete B ancestor set); K≥e (no B follower successor), if s1 also K≥C by p<c retained successor filter nesting. For e>0 first retained B follower awaits some head, so min(C,D,E)=0. Restore p,q,r independent genuine weak slots exactly as in 1931. Let after these restores their positions p',q',r', true B prefix before first remaining C b=e+[p restore inside]+[q inside]+[r inside]; updated c cap K' after the three restores by incrementing cap at each prior weak slot≤current cap. Restore c weak z=0..K' if s0, or z=p'..K' if s1. Final p= p'+[z<p'], q/r similarly; cpos=z+1. Original a has exactly T=2+min(b,z) legal weak slots. N(a<p)=min(p+1,T), similarly others; N(a<b)=1. Fixed seven coordinates (3−T,F_ap,F_aq,F_ar,H_pq,H_pr,H_qr) with F=2T−3N, H=(−1 if physically forward else2)T. Add H for c vs each genuine incomparable head, p/q/r order if s0, q/r if s1; signed once by actual original c insertion into p→q→r respecting actual p<c if s1. H=2T−3N_forward,T literal multiplicity. All fixed original margins global strict negative. 
+Exact widened box e0..4,C0..5+s,D/E0..5,K=max(e,s?C:0)..6+s, with e>0 min caps0. Scalar counts s0=3150,s1=3130. Exact integer fixed price and minima (coordinate convention above):
+s0 c,p,q,r |0,0,0,0,3,0,2,5,0,0|567
+s0 p,c,q,r |0,0,0,0,0,0,3,3,4,0|341
+s0 p,q,c,r |0,0,0,0,3,0,0,0,3,4|270
+s1 p,c,q,r |0,0,0,0,0,0,4,6,0|374
+s1 p,q,c,r |0,9,0,0,0,0,0,1,10|167.
+Remaining original p,q,r,c both s0/1. Additional fixed global g=#B followers before c originally; all four incomparable c. Physical #followers before c when z≤b exactly n=z−[p<cpos]−[q<cpos]−[r<cpos]; if z>b then between e and min(4,n). Fixed original aggregate lower G=(3dist(g,interval)−4)T. For s0,g4, extra coordinate G, fixed price 0,3,0,0,2,0,1,0,0,0,4 has exact min1063. Other g not proved. Thus actual existence of c of this form with original position before r already closes; no source membership inferred for remaining slots. STRUCTURED FINITE pending independent replay.
+Actual Notion mechanism use 44105a5b7caa8162b07cf4806ae4fd62 §07 true root/private rank, L1 capacity (c misses all four followers q/r), L2 exact true mark restoration, L0 original signed order, L5 fixed comparison composition, T1 true mark ideal-chain version (Notion tech map 42005b5a7caa8190ad1bdb64fa7e1f15). New actual c-min guard, conditional success, not replay. No whole A1/B8 claim.
+
+# A1/B8 h3 critical C-min and first actual B follower — 35/36 true support/order guards
+Inherit 1931/1935 true A1/B8 exactly three heads p,q,r, fixed original p→q→r and a→all three via prior actual lower-containment four-antichain theorem. Critical selected genuine C-min c has no B follower ancestors, actual B lower {b} or {b,p}; sup=0 or1. Prior 1935 closed actual c original before r; remaining fixed p→q→r→c. Choose s once first in original strong order among all four actual B followers. Then s true minimal among followers (no actual follower ancestor), complete B nonroot ancestors are nonempty subset H of p,q,r (mask bits1,2,4), actual s∥c since c has no B follower ancestors, and s cannot be above C. Every B follower has ≥2 actual B strict predecessors, so N(a<s)/T≥3/9=1/3, hence fixed a→s under NB. Original strong total order inserts s into p→q→r→c respecting actual head ancestors. 18 combinations per sup, namely mask1 floor after p (4 slots), masks2/3 floor after q (3 each), masks4/5/6/7 floor after r (2 each). Never choose orientation by literal word.
+Delete a,p,q,r,s,c and freeze complete actual remaining word W after b. e=#3 other B followers before first remaining C (0..3, sentinel if empty). Set M_i=I(head i supports s), h=popcount(mask). True p/q/r caps C,D,E≤4+sup+M_p,4+M_q,4+M_r, respectively (miss a, two other heads, c unless p and sup1, s unless support); c cap K≤5+sup (miss removed q,r,s and p if sup0), s cap L≤4+h (miss a,c, each non-supporting head). c and s genuine no retained predecessor, actual K≥e because c∥all B followers. If sup1, C≤K by true p<c. For each head supported by s, its cap≤L by true ancestor relation. e>0 ⇒ some head cap0 because first retained B follower descends some removed head (even if also waits s).
+Restore p weak k0..C, q weak l0..D+[k≤D]; p,q positions P,Q as previous. Update e,K,L sequentially +[slot≤current]. r true weak t0..E' (cap E+[k≤E]+[l≤E+[k≤E]]), update prefix b=e' +[t≤e'], caps V=K'+[t≤K'], Z=L'+[t≤L']; head positions p,q,r after r restore. Restore s weak z=floor..Z where floor=max(positions of actual supported heads); final head positions pp=p+[z<p],qq,rr similarly, ss=z+1. Update actual B prefix bb=b+[z≤b], c cap VV=V+[z≤V]. Restore c weak u=0..VV if sup0 or pp..VV if sup1. Actual final p0=pp+[u<pp], q0,r0,s0 similarly, c0=u+1. Original a true legal slots T=2+min(bb,u), N(a<h)=min(h0+1,T), same for s. All exact actual literal counts.
+Fixed coordinates: (3−T,F_ap,F_aq,F_ar,H_pq,H_pr,H_qr), then H_pc if sup0 and H_qc,H_rc always (original head→c fixed), then F_as, then H for each head/s actual incomparable in increasing p,q,r index, then H_sc (actual s/c strong direction). F=2T−3N(a<...), signed H=2T−3N_forward, where fixed event root N as above, head pairs and c/s order from physical positions. Each original margin globally negative. 
+Exact scalar boxes: e0..3,C0..4+sup+M_p,D0..4+M_q,E0..4+M_r,K=max(e,sup?C:0)..5+sup,L=max(supported head caps)..4+h; e>0 min head caps0. Sum all true k,l,t,z,u. Integer fixed price table sup,mask, original s insertion position pos (1 after p,2 after q,3 after r,4 after c) | fixed vector | min. Scalar counts per mask as indicated.
+0,1 (6570) pos1|0,0,0,0,0,0,3,0,0,0,0,6,0,0|1494
+0,1 pos2|0,2,0,0,0,0,0,0,0,3,0,0,6,0|1590
+0,1 pos3|0,1,0,0,1,0,4,0,0,0,0,0,2,2|198
+0,1 pos4|0,0,0,0,2,0,4,0,0,2,0,0,0,2|720
+0,2 (6570) pos2|0,0,0,0,8,0,0,0,0,0,0,0,2,0|2400
+0,2 pos3|0,0,0,0,7,0,0,0,0,0,0,0,0,3|2130
+0,2 pos4|0,1,0,0,5,0,2,0,0,2,0,0,0,1|1011
+0,3 (7590) pos2|0,0,0,0,4,0,0,0,0,0,0,4,2|1396
+0,3 pos3|0,1,0,0,6,0,0,0,0,0,0,0,3|920
+0,3 pos4|0,1,0,0,3,0,3,0,0,2,0,0,1|69
+0,4 (6570) pos3|0,0,0,0,0,2,7,0,0,0,0,0,0,1|1479
+0,4 pos4|0,0,0,0,2,0,8,0,0,0,0,0,0,0|2160
+0,5 (7590) pos3|0,0,0,0,0,0,6,0,0,0,0,0,4|1408
+0,5 pos4|0,2,0,0,7,0,22,0,0,0,0,0,0|3224
+0,6 (7590) pos3|0,0,0,0,0,6,0,0,0,0,0,0,4|1408
+0,6 pos4|0,0,0,0,5,0,5,0,0,0,0,0,0|295
+0,7 (10014) pos3|0,0,0,0,0,1,6,0,0,0,0,3|816
+0,7 pos4|0,1,0,0,9,0,11,0,0,0,0,0|1194
+1,1 (6769) pos1|0,0,0,0,0,0,3,0,0,0,6,0,0|1017
+1,1 pos2|0,2,0,0,0,0,0,0,2,0,0,6,0|992
+1,1 pos3|0,3,0,0,4,0,7,0,0,0,0,3,3|970
+1,1 pos4|0,5,0,0,3,0,6,0,3,0,0,0,3|1212
+1,2 (6930) pos2|0,0,0,0,6,0,0,0,0,0,0,4,0|1126
+1,2 pos3|0,4,0,0,21,0,0,0,0,0,0,0,6|2307
+1,2 pos4|0,4,0,0,7,0,4,0,3,0,0,0,2|893
+1,3 (7396) pos2|0,1,0,0,0,0,0,0,3,0,6,0|799
+1,3 pos3|0,3,0,0,4,0,0,0,0,0,0,3|467
+1,3 pos4 UNRESOLVED
+1,4 (6930) pos3|0,0,0,0,3,0,16,0,0,0,0,0,1|2484
+1,4 pos4|0,0,0,0,2,0,7,0,1,0,0,0,0|121
+1,5 (7396) pos3|0,0,0,0,3,0,14,0,0,0,0,4|1782
+1,5 pos4|0,3,0,0,7,0,19,0,2,0,0,0|2003
+1,6 (7966) pos3|0,0,0,0,2,0,5,0,0,0,0,4|568
+1,6 pos4|0,1,0,0,13,0,16,0,1,0,0,0|1373
+1,7 (9472) pos3|0,0,0,0,2,0,5,0,0,0,3|470
+1,7 pos4|0,3,0,0,3,0,4,0,0,0,0|319.
+All 35 exact positive min over stated widened scalar boxes, finite arithmetic bearing, independent review pending. Only genuine sup1/s waits p,q but not r, original p→q→r→c→s remains. Aggregate lower c and s vs other B followers did not immediately close final guard; no whole h3.
+Mechanism use on actual Notion 44105a5b7caa8162b07cf4806ae4fd62 L0 fixed original strong order; L1 capacity and actual support relation; §07 root/private-rank exact F_as; L2 true original restores; L5 fixed price composition. T1 actual marked ideal-chain restoring (tech page 42005a5b7caa8190ad1bdb64fa7e1f15), actual nonempty support floor. New structural 35/36 actual support/order guards, no old replay, conditional structured success; final one failure only of current fixed price search.
+
+# A1/B8 actual h3 final critical C-min order: second genuine follower t, complete structured candidate
+Inherit 1931/1935/1940 actual source. Last guard: actual C-min c has B lower {b,p}, all 4 B followers incomparable c; s genuine first original B follower, support {p,q}, r∥s; original p→q→r→c→s, a→all B nonroots, b→a. Select t second in original strong order among followers. Its complete B nonroot ancestors are among p,q,r,s only; nonempty actual head support mask H. Actual s<t or s∥t; if s<t then H includes p,q. Nine actual guards: mask1..7 when waits=0 (s∥t), mask3/7 when waits=1. c∥t and original fixed p→q→r→c→s→t. 
+Delete a,p,q,r,c,s,t, freeze full retained W after b. e=#2 remaining B followers before first remaining C (sentinel if none),0..2. Let M_p,M_q,M_r indicator t actual head support, h=popcount(mask), waits=I(s<t). True retained weak caps C,D,E,K,S,L for p,q,r,c,s,t satisfy C≤5+M_p, D≤4+M_q, E≤3+M_r, K≤5,S≤5+waits,L≤3+h+waits. These subtract actual named incomparable marks: p misses a,q,r,t if unsupported; q misses a,p,r,c,t if unsupported; r misses a,p,q,c,s,t if unsupported; c misses q,r,s,t; s misses a,c,r,t if incomparable; t misses a,c,unsupported heads,s if incomparable. True K≥e (c incomparable all B followers), C≤K by p<c, C,D≤S by p,q<s, supported head caps≤L, S≤L if s<t. e>0 ⇒ first retained B follower descends some head, min(C,D,E)=0. All removed marks except a have no retained strict predecessor; actual ancestor floors retained during restoration.
+Restore p weak k0..C,q weak l0..D+[k≤D], then r weak v0..E' updated cap. Track head positions p,q,r after r restore, update all pending caps and actual B-before-first-C prefix b by +[inserted slot≤current] after each prior insertion. At this stage c/s/t adjusted caps V,Z,Y. Restore s weak z=max(p,q)..Z (exact support p,q); head positions pp=p+[z<p],qq,rr similarly, ss=z+1. Update bb=b+[z≤b], VV=V+[z≤V],YY=Y+[z≤Y]. Restore actual second follower t weak x=max(M_p·pp,M_q·qq,M_r·rr,waits·ss)..YY. Then positions p1=pp+[x<pp],q1,r1,s1 similarly,t1=x+1; b1=bb+[x≤bb],V1=VV+[x≤VV]. Restore c weak u=p1..V1 (waits p only); final p0=p1+[u<p1],q0,r0,s0,t0 similarly,c0=u+1. Original a legal slots T=2+min(b1,u). Every complete actual literal restore once, exact same-gap orders and true floors. 
+Fixed score coordinates (3−T,F_ap,F_aq,F_ar,H_pq,H_pr,H_qr,H_qc,H_rc,F_as,H_rs,H_cs,F_at), then each H unsupported head→t in p,q,r order, then H_st only if s∥t, then H_ct. F_ah=2T−3min(h0+1,T). H=(−1 if physically forward else2)T for fixed actual original strong direction. All full sums strict negative under NB. 
+Exact box: e0..2,C0..5+M_p,D0..4+M_q,E0..3+M_r,K=max(e,C)..5,S=max(C,D)..5+waits,L=max(supported head caps,S if waits)..3+h+waits; e>0 min head caps0. Sum exact fixed price over k,l,v,z,x,u. Mask,waits|scalar tuples|price|min:
+1,0|11012|0,7,0,0,0,0,0,0,0,0,0,0,0,0,0,3,0|3284
+2,0|10246|0,0,0,0,8,0,0,0,0,0,0,0,0,0,0,1,1|3284
+3,0|11569|0,4,0,0,2,0,0,0,0,0,0,1,0,0,3,0|1622
+4,0|11205|0,2,0,0,1,0,6,0,0,0,0,2,0,0,0,0,0|1626
+5,0|12831|0,4,0,0,1,0,4,0,0,0,0,1,0,0,1,0|1630
+6,0|12571|0,4,0,0,5,0,1,0,0,0,0,0,0,0,1,0|1554
+7,0|15342|0,3,0,0,3,0,3,0,0,0,0,0,0,0,0|990
+3,1|11303|0,4,0,0,3,0,4,0,3,0,0,5,0,0,0|1550
+7,1|17852|0,1,0,0,2,0,3,0,2,0,0,2,0,0|450.
+All exact integer min over every scalar tuple. Last mask7 waits1 used row normalization solely for proposal search; unnormalized original integer rescore min450. Caching identical suffix sums by literal marked head positions/caps only accelerated computation. Thus last 1940 guard closed candidate. Combined 1931 when no dangerous actual C-min (any C-min with B-follower ancestor cannot be e=0 first; others wait q or r); if dangerous actual c exists choose one fixed, 1935 closes five original c slots, 1940 closes 35/36 remaining s orders/masks, present kernel covers all residual t supports. Actual h3 complete mathematical source OR candidate, no whole A1/B8 claim; STRUCTURED FINITE, pending independent math/source review.
+Mechanism receipt actual Notion 44105a5b7caa8162b07cf4806ae4fd62 L0 original fixed strong order, L1 actual support/degree, §07 true rank transfer F_ah, L2 exact literal true restores, L5 fixed price composition, T1 true marked ideal-chain restore from tech page. New final actual h3 subfamily success candidate, not old replay.
+
+Root independent simultaneous literal topological orders and sorted weak slots, histogram prefix by cap coordinates in JS for 1931,1935,1940 (not author sequential restore). 1931 635 tuples min59 exact. 1935 all five early actual c slots exact (sup0 3150 rows min567,341,270; sup1 3130 min374,167). 1940 all 35 fixed strong-order/support prices exact counts and minima, global min69. Final 1946 nine true second-follower masks exact independent C++ note 1942, min450. Full actual h3 complement reasoning checked: if no true C-min missing both q,r without actual B follower ancestors, then any first retained C at e=0 waits q or r. Otherwise fix that real c with ancestors b or b,p. Original c before r passes 1935; after r select first original B follower s, actual nonempty head ancestor subset, no follower ancestor; exact 35/36 cases handled 1940, sole remaining p,q supported s after c covered by choosing second original follower t and its complete true support and s relation. All source guards preserve original fixed directions, actual common C tails, not whole A1/B8. Earlier four-real-minimum theorem establishing a→all p,q,r and global order requires curator source verification. Grade STRUCTURED.
+
+# A2/B5 actual |K|=1 all-high: complete remaining h2 source αcut2 (author structured)
+
+Notion mechanism use, 19:21 JST: D9 机制证明地图｜当前主入口 43305a5b7caa8149abd1f0ff79a74cc6; M0「入口：决定保留哪些真实关系」 exact true y follower support; M2「计数：同一余词上恢复真实重数」 true joint head/K restore and actual cap; M3「符号：用同一份真实权重比较」 fixed original high K class price and final individual price. True new target actual A2/B5 |K|=1 residual h2 αcut2, all-high (strict n≤2 source implies unique K high). Author all structured exact proof success, independent review pending. Width-independent D9 true degree caps. No duplicate count of N1 profiles already 112 class bank signed or xcut3 etc.
+
+Same actual B four-base OR as W5_A2_B5_N2_all_high_ALL_middle_base_complete_1834.md: y supports none→base6, y both→base24, y only F→base12, y only G→base18; actual H optional extra follower support, actual y support exact; extra follower relation only restricts true order. Unique actual K original high after α from new at-most-two K theorem; H,y before α thus both strongly before K. True K head support mask 0/1/2/3, based on actual complete B ancestors; follower support not assumed determined by mask.
+
+Stage1 use actual prior joint true heads restore with retained unique K. Active true K rank q if before fullC or inactive; if head supports K and active, its cap before q; exact for y first true active y-supported follower or K (if successor occurs active then Y=q_first−1, else Y≥r). H optional actual earlier follower successor so only upper cap from base supporting follower/active supporting K, and if actual K unsupported cannot hit active K as first head successor. True Y≤7. Additional H edges to follower shorten caps and represented; actual new comparable directions forward positive E=Z. Complete actual head slots/tie restores same old bank, exact α<K raw moment, B-before-α→K upper inactive as prior (raises signed high score). 16 base/support masks; fixed price for15, sole failure base18 K H-only (mask1). Max by base6/12/18/24 −94/−159/−139/−318. Code W5_A2_B5_N1_all_high_base_optional_candidate_code_1834.md.
+
+Stage2 base18 y true supports G only, H true supports F and optional G. K H-only cannot wait G (actual y<G would force y<K), so exact full B strict nonroot ancestors S={H} or {H,F}. Delete H,y,K, freeze B followers F,G+b and full C. True retained before first fullC r=p≤3 all B. Exact weak independent head caps H≤7, y≤6 (because K misses y); actual H base F successor upper, earlier optional G cap allowed. y exact actual first G successor if active, else y cap≥r up to true cap. K true lower retained b plus F if supported, so m=max(last retained B predecessor rank,1); K actual upper all full C (unique K, can't precede B), true cap Q≥max(m,r) and ≤c_B+7 (K misses x,y, other retained incomparables ≤7). K waits H, joint literal H<K order imposed including ties; y∥K. Every true head/K restore in complete genuine rectangle counted once, true A weak gaps restored before first K/fullC. Actual α<K and B/K comparisons fixed by original global slot s3..5 respecting S; exact raw integer fixed price all five support/order cases, max−134. Code W5_A2_B5_N1_final_base18_H_K_joint_candidate_code_1834.md. All actual extra H support caps overcovered, F<G actual added relation restricts follower order and S ideals; any newly comparable forward price still E=Z strictly positive.
+
+Combining all four actual head-support bases, true N1 all αcut2 h2 residual complete at author grade. Other αcut and h3/h1/h4 already mathematically covered; low impossible by separate true theorem. Thus actual |K|≤2 math complete conditional (N0 prior bank, N1 here, N2 W5_A2_B5_N2_all_high_ALL_middle_base_complete_1834.md). No whole A2/B5 because N3/N4 high/one-low remain. No extra official count without curator.
+
+Exact fixed receipts stage1 [base,fail mask/count list,success mask/count/coef/max]; stage2 [fail,success [full K support mask,original K slot,raw count,[sparse coef,max]]].
+```json
+[[[6,[],[[0,600,[[[6,94],[7,5],[14,1]],-538]],[1,470,[[[6,94],[7,5],[14,1]],-538]],[2,372,[[[1,39],[6,28],[7,1],[9,29],[16,3]],-94]],[3,362,[[[1,37],[6,28],[9,31],[16,4]],-130]]]],[12,[],[[0,377,[[[1,9],[6,30],[9,53],[14,8]],-298]],[1,257,[[[6,296],[9,543],[14,65],[16,97]],-159]],[2,259,[[[6,32],[7,2],[8,1],[9,57],[14,7]],-399]],[3,229,[[[6,32],[7,2],[8,1],[9,57],[14,7]],-390]]]],[18,[[1,257]],[[0,377,[[[1,9],[6,33],[7,15],[9,38],[14,5]],-139]],[2,259,[[[1,34],[6,29],[7,4],[9,34]],-191]],[3,229,[[[1,11],[6,30],[7,10],[9,49]],-186]]]],[24,[],[[0,622,[[[6,34],[9,66]],-864]],[1,386,[[[6,32],[9,58],[16,10]],-318]],[2,492,[[[6,34],[9,66]],-864]],[3,376,[[[6,34],[9,66]],-864]]]]],[[],[[1,3,2711,[[[6,33],[9,41],[15,15],[18,7],[19,4]],-134]],[1,4,2711,[[[6,32],[7,16],[9,42],[18,6],[19,3]],-252]],[1,5,2711,[[[1,36],[6,24],[7,2],[9,33],[19,5]],-362]],[5,4,1410,[[[6,41],[7,16],[9,36],[19,6]],-207]],[5,5,1410,[[[1,39],[6,29],[7,2],[9,29]],-141]]]]]
+```
+
+
+# Candidate N1 all-high αcut2 actual exact y follower support, optional H cap.
+```python
+import itertools as it,numpy as np,collections,math
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+def posets():
+ for ns in range(64):
+  rel={p for j,p in enumerate(bp) if ns>>j&1}
+  if any((a,b) in rel and (b,c) in rel and (a,c) not in rel for a,b,c in it.combinations(B,3)):continue
+  h=[i for i in B if not any(b==i for a,b in rel)]
+  if len(h) in (2,3):yield ns,rel,h
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+def bank(rel,heads):
+ h=len(heads);followers=[i for i in B if i not in heads];rows=set()
+ for p in range(1,6-h):
+  for r in range(p,10-h):
+   for fr in it.permutations(range(2,11),len(followers)):
+    if any(x in [p+1,r+1] for x in fr):continue
+    if sum(x<=p for x in fr)!=p-1:continue
+    if r-1-sum(x<=r for x in fr)>4:continue
+    f0=dict(zip(followers,fr))
+    if any(a in followers and b in followers and f0[a]>=f0[b] for a,b in rel):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q and b in f0]+[9-h]) for q in heads]
+    # For each cap vector accumulate via prefix grid; use all head slot placements once
+    shape=tuple(c+1 for c in caps)+(len(P)+1,)
+    bank=np.zeros(shape,dtype=np.int64)
+    for js in it.product(*(range(1,c+1) for c in caps)):
+     # all literal permutations refining weak gap order
+     e=r+sum(j<=r for j in js);k=p+1+sum(j<=p for j in js)
+     z,A,M=moments(k,e); raw=bank[js]
+     for perm in it.permutations(range(h)):
+      if any(js[perm[i]]>js[perm[i+1]] for i in range(h-1)):continue
+      hr={heads[u]:js[u]+1+perm.index(u) for u in range(h)}
+      rr={q:f0[q]+sum(j<f0[q] for j in js) for q in followers}
+      pp={**hr,**rr}
+      # for inactive heads and followers, rank clip for A comparison, actual B pair order physical rank exact
+      ns=[A]+[M[a][min(pp[b],e+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+      raw[0]+=z;raw[1:]+=ns
+    for axis in range(h):bank=bank.cumsum(axis=axis)
+    for Y in it.product(*(range(1,c+1) for c in caps)):
+     rows.add(tuple(bank[Y]))
+ return np.array(list(rows),dtype=np.int64)
+def price(arr,rel,x):
+ z=arr[:,0];perm=['b','a']+list(B);perm.insert(x+2,'x')
+ cols=[j for j,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel)]
+ signs=[1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1 for i in cols]
+ A=np.array([3*arr[:,i+1]-2*z if s==1 else z-3*arr[:,i+1] for i,s in zip(cols,signs)]).T
+ norm=A/z[:,None]
+ sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(A@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+
+def bankextra(rel,heads,N,t,x,mask):
+ h=len(heads);followers=[i for i in B if i not in heads];rows=set(); extra=[('Wlow',t,-1),('Whigh',N-t,1)]+[('Bhigh'+str(i),N-t,1) for i in range(x)]+[('lowB'+str(i),t,1) for i in range(x,4)]+[('cross',t*(N-t),1)]
+ # base columns as earlier, plus moments raw sums
+ for p in range(1,6-h):
+  for r in range(p,10-h):
+   for fr in it.permutations(range(2,11),len(followers)):
+    if any(q in [p+1,r+1] for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr];d=len(ks)
+    if d>N:continue
+    f0=dict(zip(followers,fr))
+    if any(a in followers and b in followers and f0[a]>=f0[b] for a,b in rel):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q and b in f0]+[9-h]) for q in heads]
+    for tags in it.product([0,1],repeat=d):
+     lo=tags.count(0);hi=tags.count(1)
+     if lo>t or hi>N-t:continue
+     li=t-lo;hi0=N-t-hi
+     if N and hi0==0 and (li>0 or not tags or tags[-1]==0):continue # actual terminal K high
+     bank=np.zeros(tuple(c+1 for c in caps)+(len(P)+1+len(extra),),dtype=np.int64)
+     for js in it.product(*(range(1,c+1) for c in caps)):
+      e=r+sum(j<=r for j in js);k=p+1+sum(j<=p for j in js)
+      z,A,M=moments(k,e);raw=bank[js]
+      kr=[q+sum(j<q for j in js) for q in ks]
+      wl=sum(M[1][q] for q,g in zip(kr,tags) if g==0)+li*z
+      wh=sum(M[1][q] for q,g in zip(kr,tags) if g==1)+hi0*z
+      # K pair order known if both active; inactive high/low: safe upper for forward L->H
+      cross=(sum(g==0 and h2==1 for i,g in enumerate(tags) for h2 in tags[i+1:])+lo*hi0+li*hi0)*z
+      for perm in it.permutations(range(h)):
+       if any(js[perm[i]]>js[perm[i+1]] for i in range(h-1)):continue
+       hr={heads[u]:js[u]+1+perm.index(u) for u in range(h)}
+       rr={q:f0[q]+sum(j<f0[q] for j in js) for q in followers}
+       pp={**hr,**rr}
+       ns=[A]+[M[a][min(pp[b],e+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+       bh=[(sum(pp[i]<q for q,g in zip(kr,tags) if g==1)+hi0)*z for i in range(x)]
+       lb=[(sum(q<pp[i] for q,g in zip(kr,tags) if g==0)+li*(pp[i]>e))*z for i in range(x,4)]
+       raw[0]+=z;raw[1:]+=ns+[wl,wh]+bh+lb+[cross]
+     for axis in range(h):bank=bank.cumsum(axis=axis)
+     for Y in it.product(*(range(1,c+1) for c in caps)):
+      valid=True
+      for i,h0 in enumerate(heads):
+       q=min([f0[b] for a,b in rel if a==h0]+[k for k in ks if mask>>i&1]+[100])
+       if Y[i]>q-1:valid=False
+       if h0==1 and (Y[i]!=q-1 if q<=r else Y[i]<r):valid=False
+       if h0==0 and any(Y[i]+1==k for k in ks) and not(mask>>i&1):valid=False
+      if valid:rows.add(tuple(bank[Y]))
+ return np.array(list(rows),dtype=np.int64),extra
+def priceextra(arr,rel,x,extra):
+ if not len(arr):return 'empty'
+ z=arr[:,0];perm=['b','a']+list(B);perm.insert(x+2,'x')
+ cols=[j for j,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel)]
+ signs=[(1,1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1) for i in cols]
+ for j,(name,count,s) in enumerate(extra):
+  if count:cols.append(len(P)+j);signs.append((count,s))
+ A=np.array([3*arr[:,i+1]-2*c*z if s==1 else c*z-3*arr[:,i+1] for i,(c,s) in zip(cols,signs)]).T
+ norm=A/z[:,None]
+ sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(A@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+
+for ns,rel,hs in posets():
+ if ns not in [6,12,18,24]:continue
+ fs=[];ps=[]
+ for m in range(4):
+  a,extra=bankextra(rel,hs,1,0,2,m);v=priceextra(a,rel,2,extra)
+  if v:ps.append([m,len(a),v])
+  else:fs.append([m,len(a)])
+ print(__import__('json').dumps([ns,fs,ps],separators=(',',':')),flush=True)
+
+```
+
+
+# Candidate N1 final base18 actual y supports G only, H optional, K H-only. Joint heads and K.
+```python
+import itertools as it,numpy as np
+from math import comb
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp+[('x','K')]+[(i,'K') for i in B]
+rel={(0,2),(1,3)};heads=[0,1];followers=[2,3];N=1;x=2
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js,e,S):
+ g=list(js)+[e]
+ return [p for p in it.permutations(range(3)) if all(g[p[i]]<=g[p[i+1]] for i in range(2)) and all(p.index(h)<p.index(2) for h in S if h<2)]
+def rawrow(p,r,f0,js,e,S,k1=None,ks=()):
+ ell=r+sum(j<=r for j in js)+(e<=r);ans=np.zeros(27 if k1 is not None else 21,dtype=np.int64)
+ for perm in orders(js,e,tuple(sorted(S))):
+  kr=e+1+perm.index(2);first=p+1+sum(j<=p for j in js)+(e<=p);k=min(first,kr,ell+1)
+  z,A,M=moments(k,ell)
+  pp={i:js[i]+1+perm.index(i) for i in heads};pp.update({q:f0[q]+sum(j<f0[q] for j in js)+(e<f0[q]) for q in followers})
+  ns=[A]+[M[a][min(pp[b],ell+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+  ns += [M[1][min(kr,ell+1)]]+[z*(pp[i]<kr) for i in B]
+  if k1 is None:
+   qlist=[q+sum(j<q for j in js)+(e<q) for q in ks]
+   pass # no other K
+  else:
+   q=k1+sum(j<k1 for j in js)+(e<k1)
+   ns += [M[1][min(q,ell+1)]]+[z*(pp[i]<q) for i in B]+[z*(kr<q)]
+  ans += np.array([z]+ns,dtype=np.int64)
+ return ans
+def bank(S,S1=None,comp=False):
+ # S1 None: second K unmarked, only true K0->K1 aggregate upper.
+ rows=set(); known=S1 is not None;hs=[i for i in heads if i in S];fs=[i for i in followers if i in S]
+ for p in range(1,4):
+  for r in range(p,7):
+   for ranks in it.permutations(range(2,15) if known else range(2,14),3 if known else 2):
+    fr=ranks[:2];k1=ranks[2] if known else None
+    if any(q in (p+1,r+1) for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr]
+    if len(ks):continue
+    if known and (k1<=p or k1==r+1 or ks!=([k1] if k1<=r else [])):continue
+    f0=dict(zip(followers,fr))
+    if known and any(f0[i]>=k1 for i in followers if i in S1):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q]+[7-(q not in hs)]+([k1-1] if known and q in S1 else [])) for q in heads]
+    starts=[1,f0[3]-1 if f0[3]<=r else r]
+    if known:
+     for i,q in enumerate(heads):
+      first=min([f0[b] for a,b in rel if a==q]+([k1] if q in S1 else [])+[100])
+      starts[i]=first-1 if first<=r else r
+    if any(y>c for y,c in zip(starts,caps)):continue
+    m=max([f0[i] for i in fs]+[1]);Qmax=min(1+len(fs)+6+len(hs),k1-1 if known and comp else 100)
+    Qlo=max(m,r)
+    if m>Qmax or Qlo>Qmax:continue
+    grid=np.zeros(tuple(c+1 for c in caps)+(Qmax+1,27 if known else 21),dtype=np.int64)
+    for js in it.product(*(range(1,c+1) for c in caps)):
+     for e in range(m,Qmax+1):
+      if any(js[i]>e for i in hs):continue
+      grid[js+(e,)]=rawrow(p,r,f0,js,e,S,k1,ks)
+    for axis in range(3):grid=grid.cumsum(axis=axis)
+    for Y in it.product(*(range(s,c+1) for s,c in zip(starts,caps))):
+     pass # optional H cap, exact y cap already imposed
+     for Q in range(Qlo,Qmax+1):
+      if not known and Q<r and Q+1 not in ks:continue
+      row=tuple(grid[Y+(Q,)])
+      if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def solve(a,S,v,S1=None,comp=False):
+ if not len(a):return 'empty'
+ known=S1 is not None;Q=P
+ # unmarked second K: only K0->K1 true high; no extra α-high sum needed for found certs (see below)
+ z=a[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(Q) if not(i in B and k in B and (i,k) in rel) and not(k=='K' and i in S) and not(known and k=='J' and i in S1) and not(known and comp and (i,k)==('K','J'))]
+ signs=[1 if Q[i][1]=='others' or perm.index(Q[i][0])<perm.index(Q[i][1]) else -1 for i in cols]
+ E=np.array([3*a[:,i+1]-2*z if sg==1 else z-3*a[:,i+1] for i,sg in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(E@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+
+if __name__=='__main__':
+ fs=[];ps=[]
+ for mask in [1,5]:
+  S={i for i in B if mask>>i&1};a=bank(S)
+  for s in range(3,6):
+   v=list(B);v.insert(x,'x');v.insert(s,'K')
+   if any(v.index(i)>v.index('K') for i in S):continue
+   z=solve(a,S,v);entry=[mask,s,len(a)]
+   if z:ps.append(entry+[z])
+   else:fs.append(entry)
+ print(__import__('json').dumps([fs,ps],separators=(',',':')))
+
+```
+
+
+# Root independent exact A2/B5 N1 all-high remaining true base OR
+Author W5_A2_B5_N1_all_high_complete_1834.md and its two code notes. Independently generated all true four actual y-support base masks6,12,18,24, actual optional H follower cap, genuine retained unique K active head support mask, exact y first actual supported successor, complete true head weak ties and A restore. All15 first-stage exact raw count/max receipts reproduce, sole base18 H-only true K residual separate. For final two actual K full B supports {H} or {H,F}, independent joint H,y,K literal weak gaps, actual H before K, genuine Q lower/upper, optional H/exact y successor caps, A raw weights; all five original fixed global K slots exact count/max match (min max−134), no mismatch. Structured math PASS conditional on source true y-optional base OR and previously signed small-K all-high theorem; no whole A2/B5. Prospective M0/M2/M3 new actual |K|1 proof target only, previous 112 class bank overlapping not net twice.
+
+# M15 matching3 saturation exact author scope
+Actual D9 W5 under no-balance, original true strong q1<...<q5. Choose any three vertex-disjoint real disjoint-support lower/upper edges. Each costs≥5 omission incidences; exact M=15 forces all three pairs complementary (no overlap complement C) and no other nonneutral omissions. All other actual outside names full neutral. Let bit j of code(q_i) =1 iff lower selected x_j misses q_i, equivalently upper selected Y_j supports q_i. Then selected lower+upper contribute F_ik=2#j(bit_j(q_i)=1,bit_j(q_k)=0) for each original forward i<k. NB F>=2 iff earlier code not subset later. Codes distinct; each bit must attain both values because actual pair support nonempty (also automatic among5 distinct cube codes). Generate all sequences length5 of x∈0..7 incrementally, require for every prior y (y&~x)!=0. 348 exact. Quotient only permutation of 3 selected actual edge labels: take lex least digit-string across six bit permutations, first DFS occurrence canonical. 58 canonical frames. Actual selected matching multiplicity overcover, not poset count. Every actual case represented; actual graph may have extra disjoint-support edges, no assumption of isolated matching. Graph edge iff lower mask|upper mask=31. Exact graph3/4/5 edge counts40/16/2.
+For canonical code string, lower omission mask L_j=sum_i ((code_i>>j)&1)2^i, upper U_j=31^L_j. Actual outside words: take all distinct lower and upper support-mask permutations including one full-neutral representative mask0 on each side. True last lower neutral/first upper neutral, formal actual boundary if absent. Hidden neutral names outside active endpoint intervals only unused primitive factors, original actual common dimension/degree5 denominators preserved. Equal support identities fixed in true word; arithmetic same regardless. For each pair words, enumerate all binary shuffles preserving both subsequences. DFS lower-first (ordinary first), upper step permitted iff every remaining lower mask m has m|u=31 (true cross support disjoint). Actual upper<lower impossible since both have nonempty Q supports; any actual upper-before-lower inversion requires disjoint support and actual incomparable. Ordinary separated always legal. Real shuffles subset of allowed support shuffles. For each literal shuffle coordinate positions0..7, interval W_i latest supporting lower to earliest supporting upper. Both endpoints exist via neutral/boundary. Unit independent primitive gaps. Raw D=E product 5 widths via52 set partitions, block factor (size−1)! times intersection length. Signed numerator A_ij for intervals [a,z],[c,d]: disjoint z<=c gives D, reverse −D; crossing a<=c,z<=d gives D−R([c,z],[c,z]), reverse −D+R([a,d],[a,d]); containment a<=c,d<=z gives R([c,d],[a,c])−R([c,d],[d,z]); else R([a,z],[z,d])−R([a,z],[c,a]). R replaces pair intervals in same raw fifth moment. B_ij=D−3A_ij. For fixed positive price G=sum c_ij B_ij on original forward arcs, sufficient group raw lower bound G_ordinary+sum min(0,G_other_allowed_shuffle). This preserves actual optional inverse multiplicities, original dimensions and same fixed price globally. Arithmetic dedup of ordered raw B row arrays only, no change of actual counts.
+Exact 58 frames,33408 ordinary support words,41584 allowed binary support shuffles,7328 distinct per-frame raw row keys. 56 fixed unit price B12+B23+B34+B45; frame id35 zero-based DFS canonical code [7,3,1,2,0] uses3B23+2B34+2B45 min84; id44 code [7,3,5,1,0] uses2B23+5B34+B45 min382. Deterministic price selection: first unit; then lex nonzero coefficient vectors0..5 on adjacent four arcs. All pass min84, exact safe integer. No source claim beyond actual M15 matching3.
+Prospective usage: CAP saturation→actual 3-bit cube and F ordered support; SLOT true all-shuffle endpoint model; GAMMA exact raw fifth moments; WEIGHT optional inversion debt with actual original multiplicity. This is a new M15 support region, cross-M transfer from M14 actual matching2, not replay or strict-paper claim. Independent root+curator needed.
+
+
+Root independent JS generated all 348 sequences of five 3-bit codes requiring earlier not subset later, quotient six bit permutations=58 canonical frames. True support graph 3/4/5 edges 40/16/2. Independent ordinary word permutations and binary interleavings respecting no inversion with intersecting true support, actual primitive interval endpoint gamma moments by independently generated 52 set partitions; exact B=D−3A, robust group sum. 33408 ordinary words, 41584 shuffles, 7328 dedup group row keys, 56 unit prices; special canonical frame35 code 73120 price [0,3,2,2] min84, frame44 code73510 [0,2,5,1] min382. Global min84, zero failures. Author M15_matching3_saturated_cube_author_complete_345.md math PASS, curator actual M15 exact CAP and source/archival needed. Not whole M15, not strict. New cross-M mechanism not width/degree general claim.
