@@ -21170,3 +21170,284 @@ Equations (1) and (2), the already established single-head exit, and the genuine
 
 
 Independent grade decision: Theorems 4–6 (q2 incomparable, q1 genuine zero with corrected helper, and q1 first late universal common support) are strict analytic, and the actual q1 h1/h2 entrance is also strict. Theorem5's 3.4 helper now explicitly includes the corrected one-based last-required-predecessor index and removed counts from the continuation; supersedes the preliminary off-by-one formula. Theorem5 real missing-head donor group multiplicities verified. In remaining actual h3/h4 all-support q1 guard, the continuous simplex formal coefficient verifier remains STRUCTURED: its 37,788 coefficient signs bear the conclusion, not a hand-readable positive identity. Thus this is the full mathematical q1 OR, not a full strict q1 OR nor a whole A1/B9 strict upgrade. The special unique private head forces q=1 but can leave h3/4 structured. No source credit for q0.
+
+
+### 2039/40 — A1/B8 true two-head no-zero closure and genuine-zero direction reductions (strict)
+
+### 1. Original law and notation
+
+Continue with the actual original order
+
+\[
+a\Rightarrow p\Rightarrow q,\qquad a\Rightarrow F,
+\]
+
+where \(F\) consists of the five actual followers, \(p,q\) are the only secondary heads, and \(\Rightarrow\) denotes original probability \(>2/3\).
+
+Delete \(a,q\), retaining the full remaining word \(W\), which begins with \(b\). Write \(t=2+e\), where \(e\) counts retained private names after \(b\) before the first common name.
+
+The legal \(q\)-slots are \(j=0,\dots,K-1\) after \(b\), with \(K\le9\). Restore \(a\) last, in exactly
+
+\[
+T=t+[j<t-1]
+\]
+
+positions. Write \(Z=Kt+\min(K,t-1)\).
+
+On each restored \(q\)-word use
+
+\[
+B_p=2T-3N(a<p),\qquad
+U_{xy}=T(3{\bf1}_{y<x}-1).
+\]
+
+Every indicated strong direction requires a strictly negative original total for its corresponding expression. All sums below count the literal extensions.
+
+### 2. Strict no-zero theorem
+
+**Theorem.** If there is no genuine common minimum with strict lower set exactly \(\{a,b\}\), the surviving order \(a\Rightarrow p\Rightarrow q\) is impossible.
+
+Use the single fixed price
+
+\[
+\boxed{2B_p+U_{pq}.}
+\]
+
+If the first name after \(b\) in \(W\) is not \(p\), it must require \(q\). Indeed a follower must descend from a head, and a common name in this position must have private support by hypothesis. Hence \(K=1\), and the price is nonnegative since \(q<p\) physically on this word and \(B_p\ge-T\).
+
+Otherwise \(W\) starts \(b,p\). Then \(K\ge2\), \(t\ge3\), and
+
+\[
+N(a<p)=2+[j=0].
+\]
+
+The sum over the \(q\)-slots is exactly
+
+\[
+S=(3t-12)K+3\min(K,t-1)+3t-3.
+\]
+
+Consequently:
+
+* At \(t=3\), \(S=12-3K\).
+* At \(t=4\), \(S\ge15\), improving to \(18\) if \(K\ge3\).
+* At \(t\ge5\), \(S\ge24\), improving to \(36\) if \(K\ge4\).
+
+Only \(t=3\) can contribute negatively. Its first common name must have private support exactly \(\{p\}\), since support containing \(q\) gives \(K=2\).
+
+Fix the literal common order beginning with such a name and the literal order of all five followers. The first \(p\) is then forced before the first common name. The five follower gaps satisfy
+
+\[
+0\le X_1\le\cdots\le X_5\le8
+\]
+
+with their genuine coordinatewise deadline restrictions. The upper bound follows from each follower missing \(a\). These restrictions form a down-set. FKG on the uniform weak simplex gives
+
+\[
+\Pr(X_1=0)\ge\frac5{13},\qquad
+\Pr(X_2=0)\ge\frac5{39},\qquad
+\mathbb E X_2\le\frac83.
+\]
+
+These are auxiliary counts of actual \(W\)-words. The price \(S\) already incorporates the subsequent \(q,a\) multiplicities.
+
+There are two structural cases.
+
+**If either of the first two followers requires \(q\)**, then \(K\le3+X_2\). Put \(L=\#\{i:X_i=0\}\). The preceding bounds give
+
+\[
+S\ge 3-3X_2+12[L\ge1]+9[L\ge2].
+\]
+
+For \(L=0\) this follows from the deadline of the \(q\)-supported follower. For \(L\ge1\) it follows from the positive rank bounds. Therefore
+
+\[
+\mathbb E S\ge
+3-8+\frac{60}{13}+\frac{45}{39}
+=\frac{10}{13}>0.
+\]
+
+**If both first followers omit \(q\)**, then \(L\ge1\) gives \(K\ge3\), and \(L\ge2\) gives \(K\ge4\). Consequently
+
+\[
+S\ge-15+33[L\ge1]+18[L\ge2],
+\]
+
+so
+
+\[
+\mathbb E S\ge
+-15+33\frac5{13}+18\frac5{39}=0.
+\]
+
+This proves the theorem. It uses the actual follower order only to partition the original count. The price is identical in both cases.
+
+### 3. Every common name follows \(p\)
+
+This reduction also applies when genuine zeros exist.
+
+Delete \(a,b\) and let \(L\) count the initial private names before the first common name. The root direction \(b\Rightarrow a\) gives
+
+\[
+\mathbb E L>1.
+\]
+
+The survival sequence \(s_i=\Pr(L\ge i)\) is log-concave. To see this, adjoin a new marker below every common name and incomparable with the private names. Its rank-\((i+1)\) count is precisely the number of original words with \(L\ge i\). Stanley's rank log-concavity theorem applies.
+
+Since \(s_0=1\), log-concavity gives \(s_i\le s_1^i\). Thus
+
+\[
+1<\mathbb E L=\sum_{i\ge1}s_i
+\le\frac{s_1}{1-s_1},
+\]
+
+which implies \(\Pr(L=0)<1/2\).
+
+In the original law the probability that a common name precedes both heads is at most
+
+\[
+\frac{2\Pr(L=0)}{2+\mathbb E L}<\frac13.
+\]
+
+If any \(c\) satisfied \(c\Rightarrow p\), transitivity would give \(c\Rightarrow q\), and the union bound would give \(\Pr(c<p,c<q)>1/3\), a contradiction.
+
+Hence
+
+\[
+\boxed{p\Rightarrow C.}
+\]
+
+This argument is independent of width and degree.
+
+### 4. Every nonzero common name follows \(q\)
+
+Fix a common name \(c\parallel q\), and let \(m\) be its position after \(b\) in \(W\). The raw sum testing the hypothetical direction \(c\Rightarrow q\) is
+
+\[
+D_c=
+3\bigl(t\min(K,m)+\min(K,m,t-1)\bigr)-Z.
+\]
+
+For \(K\le m\), the value is \(2Z\). For \(K>m\), the displayed formula gives the following bounds.
+
+If \(c\) is first in the common order and has genuine private support, it requires \(p\). The sole possible negative configuration has \(W\) starting \(b,p,c\). For the literal private order starting with \(p\), again restore the five followers in the true weak simplex. Writing \(L\) for their initial occupancy gives
+
+\[
+D_c\ge -5+11[L\ge1]+6[L\ge2].
+\]
+
+Indeed the respective lower bounds are \(-5,6,12\), using \(K\le9\). Therefore
+
+\[
+\mathbb E D_c\ge-5+11\frac5{13}+6\frac5{39}=0.
+\]
+
+If another retained follower must precede \(c\), the negative configuration is already impossible.
+
+If \(c\) is second or later in the common order, project onto the six retained private names \(p,F\). For their initial occupancy \(e\), one has \(m\ge e+2\). Thus
+
+\[
+D_c\ge-4+8[e\ge1]+6[e\ge2].
+\]
+
+The genuine six-name simplex gives
+
+\[
+\Pr(e\ge1)\ge\frac37,\qquad
+\Pr(e\ge2)\ge\frac{15}{91},
+\]
+
+and the resulting expectation is positive.
+
+Consequently the only common names possibly preceding \(q\) strongly are genuine zeros.
+
+The same six-name bound also covers a first genuine zero whenever \(K\le6\) universally, in particular when \(\deg(q)\le6\). Thus a zero strongly preceding \(q\) requires \(\deg(q)\ge7\).
+
+### 5. Every private follower follows \(q\), including with genuine zeros
+
+Suppose some follower strongly precedes \(q\). Choose the first such actual follower \(f\) in the original strong order. Its complete private strict predecessors are \(b,p\). It has no follower predecessor and is incomparable with \(q\).
+
+Use the fixed price
+
+\[
+\boxed{B_p+U_{fq}.}
+\]
+
+Delete \(a,p,q,f\). In a retained word after \(b\), insert \(f\) at naked gap \(h\) and \(p\) at naked gap \(k\le h\), preserving their genuine upper deadlines and \(p<f\). The legal \(h\)'s form an initial segment, and for each \(h\) the \(k\)'s form an initial segment beginning at zero.
+
+If \(f\) lies beyond the first retained \(q\)-successor, all \(q\)-restorations precede \(f\), so the price is positive. Otherwise \(K\) is constant over the \(p,f\) placements in this region, and \(f\)'s position after \(b\) is \(m=h+2\).
+
+If the retained word begins with a follower, then a relevant placement requires \(p\) before that follower. In particular \(k=0\). For every such placement \(t\ge4\), and the raw sum is at least \(12\). At \(h=0\) one has \(t\ge5\) and the sum is at least \(27\).
+
+If the retained word begins with a common name, the following general lower bounds apply.
+
+* \(h=0\) contributes at least \(12\).
+* For \(h\ge1,k=0\), \(t=3\), and the contribution is at least \(9h-4\).
+* For \(h\ge1,k\ge1\), \(t=2\), and the contribution is at least \(6h-23\).
+
+These follow by summing the actual \(q\)-slots. For example, when \(p\) is first the sum is
+
+\[
+(t-6)K+\min(K,t-1)-3
++3tm+3\min(m,t-1),
+\]
+
+and when \(p\) follows the first common name the sum is \(6m+1-4K\).
+
+The first two \(h\)-levels together contribute at least \(12+5-17=0\). Level \(h=2\) contributes at least \(14-22=-8\). Level \(h=3\) contributes at least \(23-15=8\), and subsequent levels are nonnegative. These bounds also hold for shortened legal \(k\)-segments.
+
+Hence a retained word beginning with a common name has total at least \(-8\). A retained word beginning with a follower has total at least \(27\).
+
+Freeze the literal orders of the four remaining followers and all common names. Their genuine weak simplex has maximal gap at most eight, so the probability of an initial follower is at least \(4/12\). Therefore the average total is at least
+
+\[
+27\frac13-8\frac23=\frac{11}{3}>0.
+\]
+
+This contradicts the hypothetical strong directions. Thus
+
+\[
+\boxed{q\Rightarrow F.}
+\]
+
+### 6. Remaining genuine-zero source
+
+Let \(Z_0\) denote the actual common minima whose complete strict lower sets are \(\{a,b\}\).
+
+Every zero misses the seven private names in \(H\), leaving at most two common incomparabilities. If there were three zeros, they would exhaust one another's remaining incomparability budgets. All three would have identical strict predecessor and successor sets, giving an automorphism and a balanced pair.
+
+Under NB there are therefore at most two zeros. The no-zero theorem proves that at least one is necessary.
+
+There is an additional successor-cover restriction. Let \(R\) be the minimal elements of the true strict successor difference
+
+\[
+U(p)\setminus U(q).
+\]
+
+Every member of \(R\) is a follower or a nonzero common name, so Sections 4–5 force \(q\Rightarrow R\).
+
+If \(R\) is empty, swapping the two heads excludes \(p\Rightarrow q\). If \(R=\{w\}\), the genuine two-head insertion windows give the established successor-cover inequality
+
+\[
+2\Pr(p<q)+\Pr(q<w)\le2.
+\]
+
+This also excludes the original directions. Hence \(|R|\ge2\).
+
+The surviving strict-paper complement is consequently contained in
+
+\[
+\boxed{
+\begin{gathered}
+1\le |Z_0|\le2,\qquad |R|\ge2,\\
+b\Rightarrow a\Rightarrow p\Rightarrow q,\qquad
+p\Rightarrow C,\qquad
+q\Rightarrow F\cup(C\setminus Z_0),\\
+c\in Z_0,\ c\Rightarrow q\ \Longrightarrow\ \deg(q)\ge7.
+\end{gathered}}
+\]
+
+It also retains the earlier necessary naked-gap witness \(e=0,d\ge2,c<2d\). No assertion is made that these necessary conditions are jointly sufficient.
+
+
+Independent source/analytic audit: surviving original order from signed 2018; true no-zero first retained name has actual private predecessor, and the sole possible debtor first common support exactly p. Uniform auxiliary weak simplex with individual genuine upper deadlines is finite distributive lattice and decreasing cap event; exact composition occupancy bounds 5/13,5/39, 8/3; analogous six-name and four-name estimates. New marker below all actual C and incomparable private names gives rank counts exactly original survival sequence; actual root restoration weights are 2+L before averaging, and Stanley rank log-concavity gives true survival bound. First hypothetical follower f before q has complete private lower {b,p}, so literal p<f restoration and genuine early h/k slot prefix valid. Prior signed [actual successor-cover inequality](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b7dce9f4f4675b80ee00bc7394751095370f261b/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md) requires same full lower sets, p<w, U(p)⊆U(q)∪↑w, precisely satisfied for singleton R. No-zero h2 all-source is strictly closed. Remaining actual original necessary complement as above, with one or two zero minima and at least two minimal genuine p-exclusive successors, no claimed sufficiency or whole h2/size upgrade.
