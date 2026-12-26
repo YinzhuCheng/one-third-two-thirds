@@ -19030,3 +19030,72 @@ Discriminant Δ=72e⁴−1380e³+1732e²−3240e−18479. For 1≤e≤3, 72e⁴�
 All three possible zero caps covered by genuine source e>0 min cap0. These analytic inequalities do not depend on testing integer cap boxes; only use small real parameter e range and actual integer gap combinatorics. Therefore 1950 tertiary2/3 original fixed scores are strictly positive on every true full exterior via explicit paper algebra, without bearing finite signs. Original no-balance makes same global score strictly negative, contradiction. Together actual h1/h4 tertiary exits, the entire unique-secondary A1/B8 mathematical source now has STRICT analytic conversion independently verified; no reopening mathematical 45/45 or separate size count.
 
 Curator check: original 1950 actual head source, p-before/after first C, genuine e>0 cap0 from first retained actual follower, all literal tie orders. Independently reconstructed full raw rank formula T=3+e+#early, N=3+i+#preceding restored heads if i≤e else T, diagnostic exact minima 46/48/43/38/33 for h2 e0..4 and 24/75/96/117 for h3 e0..3 (nonbearing checks only). The symmetric cap ordering of the z0 positive-pair sum is justified only after the symmetric lower strip reserve 8(A+B); the displayed polynomial proof supplies signs. Same theorem transfers to genuine A1/B6/B7 unique secondary with h2/3 and smaller e bounds, identical Δ9 rank caps, ordinal and common-lower quartet exits where applicable; not arbitrary B topology or a whole-size grade upgrade.
+
+
+### R12 strict two empty minima (2007/2010 independent review): +2 exact original source
+
+Actual private shape b<p,q<s, p parallel q, a incomparable with b,p,q,s; all C above a,b. Let c=c1 empty and t be the other actual empty C minimum, u the actual p-only C minimum. The original comparisons p→q, q→c, c→t are strong and incomparable in both support groups. Use fixed J=E_pq+E_qc+E_ct. For each literal restored C word define Z its extension mass, N=N(q<p), F_k=N(q<c) with c physical zero-based rank k. The score divided by 3 is
+G=F_k-N-1[t<c]Z.
+This follows from E_xy=3N(x<y)-2Z and all three comparisons use exactly the same original counts.
+
+Freeze an arbitrary literal true C word after deleting c,t, retaining all other real labels, including u. The true weak insertion gaps are i=0..m,j=0..n, and ties have both actual named orders; c,t are genuine distinct minima, hence have no predecessor within C. Since each misses p,q,s and both other minima, D9 gives m,n≤4. Let P,Q,S be raw maximal gaps of p,q,s before their earliest actual retained successor (or the end if none). P,Q≤S. After insertion of c,t both unsupported by p,q,s, final physical caps are p=P+[i≤P]+[j≤P], q=Q+[i≤Q]+[j≤Q], K=S+[i≤S]+[j≤S]. If i≤j, the two named ranks are i,j+1; if i=j both orders occur. These formulae preserve actual private-head legality and root multiplicity.
+
+For each positive s physical gap g, set A=min(p,g), B=min(q,g). The actual head-weight formulas are
+H_g=8+3A+3B+2AB+2min(A,B),
+N_g=4+3A+2 sum_{h=1}^A min(B,h),
+F_{k,g}=8+3A+(3+2A)min(B,k)+2min(A,B,k).
+At s gap0, H0=10,N0=5,F0=10, where F0 in this sentence denotes the gap-0 contribution for any k≥0. They follow by enumerating the physical p,q gap pair: a is before or after b with literal weight 2+#followers at gap0, and ties at positive gap contribute two named orders. Every score is summed with these same literal counts.
+
+## 1. Raw minzero
+
+If m=0, every forward late word has c rank0 and physical p,q,K≥1. For g>0, F_{0,g}-N_g=4-2 sum_{h=1}^A min(B,h)≤2; initial contribution is 5. Thus each of at most n≤4 late chronological words contributes ≤5+2K. The two true tie orders with c,t both in gap0 share physical p,q,K≥2, with K=S+2. Their combined score is F_0+F_1−2N−Z; the g0 contribution is zero, g1=-7; for g≥2 the contribution is 13+2A−4 sum_{h=1}^A min(B,h)−H_g≤−27 since A,B≥2. (Indeed H_g≥32 and sum≥2A−1, giving ≤−15−6A≤−27.) Thus the tie reserve is −7−27(K−1). For K≥3, all late debt is at most 4(5+2K) and total ≤40−19K<0. If K=2 then raw S=0, every late word has physical K=1 and debt ≤28 versus reserve 34. If n=0 and m>0, every non-tie word has t<c, so G≤−N<0, while the same tie reserve is negative. This exhausts minzero m n.
+
+## 2. Extra both positive
+
+If m,n>0, first retained C name must be an actual C minimum: no deleted true minimum precedes it, and if it were not an actual minimum some retained actual C predecessor would have to come first. Hence it is u p-only. Thus P=0 and 1≤Q≤S. These are genuine cutoff guards.
+
+When n<m, delete unmatched reverse cells (G≤−N), reducing to m=n; for n≥m, further extending n to 4 adds only unmatched forward cells, each nonnegative (positive cells have p=0; c0 boundary has p=1). So it suffices to prove the algebraic widened aggregate for n=4, 1≤m≤4. All true tie cells are retained. The widened score uses the same exact formula; no virtual cell is claimed an actual extension.
+
+For positive i,j the physical p=0. On a paired cell 1≤i≤j≤m, combined score at a positive s gap is 3[min(B,i)+min(B,j+1)−B], and initial gap0 contribution is zero. An unmatched forward i≤m<j contributes 4+3min(B,i) per positive s gap and 5 at gap0. c0 boundary p=1, score 2 per positive s gap, 5 at initial. Reverse t0 boundary p=1, c rank i+1, score −9−5(B−i−1)_+ per positive s gap and −5 at initial. Initial tie p=2: combined score 0 at g0, −7 at g1, and at g≥2 its value is −13−7B.
+
+At Q=S=1 the aggregate is
+6m+3m(m−1)/2 + (4−m)(12m+7) +38 −37−23(m−1) −68
+= B(m) = −(21m²−45m+32)/2≤−4.
+Indeed square i=1 cells contribute 6 each; all i>1 cells 3 each. Excess column i1 contributes19, i>1 contributes12. c0 border has 11+3·9=38. Reverse t0 border is −37 at i1 and −23 otherwise. True tie −7−27−34=−68. The inequality B(m)≤−4 follows from B(m)−B(1)=−(m−1)(21m−24)/2 for positive integer m.
+
+## 3. Fixed-Q S increments
+
+Increase raw S from r−1 to r with Q<r. Each real cell adds 1+[i=r]+[j=r] physical s gaps; on all new gaps B=q saturates. For a positive paired cell the new per-gap score divided by 3 is Q if Q<i; i if i≤Q<j; i+j−Q−1 if j≤Q. New excess per-gap score is 4+3min(Q,i). Reverse t0 per-gap score is −9−5(Q+1−i)_+. Corner tie adds −27−7Q; forward c0 adds +2.
+
+Write h=min(Q,m), U=hm−h(h−1)/2, V=h(Q+1)−h(h+1)/2. The sum of the paired per-gap scores divided by 3 equals T=Q(m−Q)(m+2)/2 if Q≤m, else T=m(m+1)(m−Q)/2. These are sums of elementary arithmetic progressions over i≤j, partitioned by the three displayed ranges; U is the sum of min(Q,i), V the sum of (Q+1−i)_+ over i≤m.
+
+The baseline one-gap slope is D0=3T+(4−m)(4m+3U)−9m−5V−19−7Q.
+The additional slope if r≤m is 3(U+Q)+(4−m)(4+3Q)−7: the two square sides through r give U+Q, the excess row i=r gives (4−m)(4+3Q), and the borders +2−9. If m<r≤4, extra excess column plus c0 boundary adds 4m+3U+2. If r>4 no extra slope.
+
+For Q≤m the three total slopes, D0/R/E (no extra, r≤m, m<r≤4), are
+D0=−(23Q²+3Qm²−27Qm+7Q+8m²−14m+38)/2;
+R=−(26Q²+3Qm²−27Qm−26Q+8m²−6m+20)/2;
+E=−(26Q²+3Qm²−33Qm+4Q+8m²−22m+34)/2.
+At Q=1, D0=−(11m²−41m+68)/2<0; R=−(11m²−33m+20)/2≤1 for m≥2 by comparison to m2; E=1−11(m−2)(m−3)/2≤1 for integer m. At Q≥2 each decreases from its Q2 value: subtract (Q−2)/2 times respectively 23Q+3m²−27m+53, 26Q+3m²−27m+26, 26Q+3m²−33m+56; all positive on 1≤m≤4,Q≥2. Their Q2 values are −7m²+34m−72, −7m²+30m−36, −7m²+44m−73, strictly negative by quadratic discriminants. For Q≥m, D0 and E are affine with slope −(m+2)(3m+7)/2. At Q=m, E=−(3m³+m²−18m+34)/2<0 (m≥3 evident, m1,2 direct), and D0<E. Consequently only Q1,r≤4 may increase the score, by at most1 per step.
+
+## 4. Diagonal Q=S transitions
+
+Increase both Q=S from r−1 to r, r≥2. On existing physical gaps B=g both before and after, so no earlier gap changes. Compare the previous fixed-Q slope with Qold=r−1: on new gaps in the diagonal transition B=g instead of the old fixed saturated B. The exact corrections are:
+* Pair i,j<r: −3 each; i<r,j=r: −3; i<r<j: 0; i=r≤j: +6; r<i≤j: +3.
+* Excess i=r: +6; i>r: +3; otherwise 0.
+* Reverse t0 i≤r: −5 each; otherwise 0.
+* Corner tie: −7; c0 no change.
+
+If r>m every correction is nonpositive and the fixed-Q slope is negative (Qold≥m). Otherwise x=m−r≥0. Summing the counts in the listed ranges gives correction
+Δ=−(3r²+6rx+25r+3x²−27x−52)/2.
+Explicitly this is −3(r−1)(r+2)/2 +6(x+1)+3x(x+1)/2 +(4−m)(6+3x)−5r−7.
+Adding the old R slope gives
+Ddiag=−7x²+2x−4−(r−2)(3r²+6rx+13r+3x²+x−6)/2<0
+uniformly r≥2,x≥0 by the quadratic discriminant and positive multiplier.
+
+From Q=S=1 to general Q≤S, take diagonal steps to Q=S and then fixed-Q S steps. All diagonal steps decrease. At most three fixed-Q steps can increase and then by at most one apiece. The aggregate is at most −4+3<0. Therefore every real frozen retained word satisfies strict G<0 in the extra-positive case as well.
+
+Combining both guards and averaging with the exact original weights contradicts the three fixed original strong comparisons. No finite integer tables bear any sign, and only the two exact R12 source groups above are proved.
+
+
+Exact immutable first-legal-and-successful R12 selector: original pq123s support masks (0,0,1),(0,1,0) only, actual p=1,q=2,s=4. Third (0,1,1) remains. Independent mathematics reviewed head histogram and true minzero/border, fixed-Q and diagonal increments; source distinct from all prior R1–11,R13–16 and V2. Strict fork C3 ledger 627/630, 99.52%; mathematical coverage 630/630, no whole A1/B4 strict upgrade. Residual R12 (0,1,1) and V2 two (1,0,3),(1,0,7) pq12s3.
