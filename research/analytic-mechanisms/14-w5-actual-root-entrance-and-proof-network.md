@@ -6645,3 +6645,45 @@ No later M support can be B0 or omit H since L<M. All feasible later A-depth1/2 
 
 ## Required signoffs
 All previous root-signed sources plus recent math2094/95 and2089/92/93 need current grade check (common quadratic role arithmetic bearing in2094 explicitly recorded, no claim no finite arithmetic). Curator should verify exact outer K1 scope B7 and width-independent three-head 2018 transfer, and completeness of above actual support OR. Only after independent source+mathematics agreement promote whole actual A3/B7. No historical key or poset count change; this note alone no grade.
+
+### h1 any actual winning R minimum and true pure F_X bare minimum: global late-R direction (1437vg strict conditional)
+Root and curator source/math PASS. Actual X_R minimum r has no bare predecessor (pure-X predecessor would be X_R by ideal R), true F_X bare minimum f incomparable r. Genuine original y→r and assumed r→z fix 8H_rz+H_yr, no fiber selection. Independent literal y-before-r rank counts 18+5p at zero-initial, 11+3p if later z gap i<=p, 8+3p otherwise; substituted tc raw Z and H sums match. r-slot0 concave prefix 78+93q positive; for r later only p1,K7 debts≤42, actual f after all seven R gives b>=6 and unique a1, at most two debts. Distinct actual f0/r1 donor at least345, no reuse. Empty retained word direct K<=1. Thus all actual X_R minima and descendants globally after z if genuine pure F_X bare min exists. This is structural conditional necessary direction, not whole h1 or whole source.
+
+# 1437vg — any actual X_R minimum early excluded if genuine pure F_X bare minimum exists
+
+Author general conditional theorem, extending ts/uw beyond unique or exactly two actual X_R minima. Actual D9 h1 A1/B3 true root model, signed y→every C. Choose fixed actual X_R minimum r (hence genuine bare minimum), and true pure F_X bare minimum f (pure X, above z, no bare predecessors). They are actual incomparable. Assume original r→z; use single fixed 8H_rz+H_yr (both original negative). No assumption r ancestor other X_R or globally earliest. All other X_R and pure F_X counts arbitrary actual degree guards.
+
+Delete r,f,z; retain any true bare word W0. Weak ranks a=0..A for r, b=0..B for f, both actual minima after deleting z, A≤6 (r misses y,z,f), B≤7 (f misses y,r), full consecutive actual caps. Equal ranks preserve both distinct literal orders. True T first F cutoff W0≤6 since r removed from R. After restoring r,f K actual z cutoff≤7. Use exact tc root/waist law and fixed H_uv=2Z−3N(u<v).
+
+A. Physical r first. For actual initial pure winning X run m≥1, uv gives exact z-summed
+8H_rz+H_yr=270+90m−K(72+18m)−18min(K,m),
+decreasing in K. If first physical bare any F, K0 and H_rz=2Z,H_yr≥−Z imply price≥15Z>0. If W0 first F, all r-slot0 configurations either f first (K0) or r first, K≤1, direct positive.
+
+Assume W0 first R. Let q be its actual initial pure winning X run length (q0 if first U/Y), 0≤q≤4 because r,f pure X removed and total X≤6. At r weak slot0, f slot0 tie: physical r,f first gives m=q+2,K1 and price324+72q; physical f,r first K0 gives ≥15(28+5q)=420+75q. Thus total ≥744+147q.
+For b≥1 r first; actual initial m=q+2 for b≤q, otherwise q+1; K=1+min(T,b)≤1+min(6,b). This m assertion uses only actual first pure run (which can include F_X); f insert pure X extends if placed within it. q0 means first U/Y, so r-only initial for b>0. Substitute larger K. Lower sequence:
+b≤q: 324+72q−(126+18q)b;
+b>q: 252+54q−(90+18q)min(6,b).
+These decrease and at transition b=q→q+1 drop162 (when q0 no first branch). Full prefix b1..B concave, min B0 or7. At B7 identity Σ_{b1..7}min(6,b)=27 gives total lower
+744+147q+q(324+72q)−(126+18q)q(q+1)/2
++(7−q)(252+54q)−(90+18q)[27−q(q+1)/2]
+=78+93q≥78.
+B0 tie credit positive. Thus all r-slot0 group reserve ≥78 (or much more if W0 first F, where no possible K7 debts below).
+
+B. Physical r later (zero-based bare rank p≥1). Define A_p true prefix of Z_j through min(p,K). H_rz=3A_p−Ztot. If K≤p, z before r on all slots, H_rz=2Ztot and price≥15Ztot. Otherwise K>p.
+
+If physical first winning X and r lies WITHIN initial pure run (p<m), exact y-before-r raw counts: z slot0 N=18+5p (root weak slots y0=11,y1=7, later p slots weight5); later z slots N=11+3p for i≤p and 8+3p for i>p (x slot0 only). Both true y cap guards hold since p<m. Therefore
+H_yr=10m−15p−18+K(6m−8−9p)+6min(K,m)−9p
+for K>p, and
+8H_rz+H_yr=270+90m+(240+72m)p−K(72+18m+9p)−18min(K,m).
+For p≥1, coefficient of p above 240+72m−9K>0; lower at p1 is
+510+162m−K(81+18m)−18min(K,m).
+If K≤6 this ≥24+36m>0. For K7 it is ≥−57+18m (since m≤6), hence nonnegative m≥4; at m2 gives−21, m3−3 (p1<m ensures m≥2). Any p≥2 adds ≥177+72m, more than these debts. Thus negative only p1,K7,m2/3, debt ≤21.
+
+If physical r outside initial winning X run (including first U or losing Y), actual y before r in every root restore, so H_yr=−Ztot. Initial run m≤p. Price 24A_p−9Ztot. Since p≥m and K>p, direct tc expansion
+270+192p−72K + m(120+72p−27K)
+≥−234+192p+m(72p−69) for K≤7.
+For p≥2 positive. For p1,m0/1, K≤6 lower ≥30 (direct same expression at K6); only K7 debt ≤42 (m0 −42, m1 −39). Thus across all r-positive physical orders, negative requires p1,K7, magnitude ≤42.
+
+C. True final debt count and donor. K7 means all seven actual R before any F in physical bare word. f actual F thus restored after all seven R, weak slot b≥6 in W0 (six R retained after removing r); B≤7, so at most two b. Physical r rank1 then requires a=1 exactly; no tie with b≥6. Thus at most two literal debts, total ≤84, across entire W0 orbit. If either debt occurs, actual A≥1, so there is a distinct legal donor with f weak slot0,r weak slot1 (both minima; f first), K0, price≥15Z≥345 (f pure X so m≥1). It belongs to r-positive, not r-slot0 group and not any debt. This alone pays debts; r0 reserve positive independently. If no debt all rpositive nonnegative; if W0 first F no K7 possible. Thus full strict positive score.
+
+All same original true restore weights, no local pair choice. Contradiction excludes early direction r→z for EVERY actual X_R minimum whenever a genuine pure F_X bare minimum exists. Hence under NB all actual X_R minima satisfy z→r, and all descendants (every X_R label) also strongly after z by event inclusion. Signed sz forces all bare after z. This general all-z-first reduction does not itself exclude multiple minima; with q3 two minima vf completes that F-min-present subfamily. No source count.
