@@ -5309,3 +5309,43 @@ contradicting fixed original z→s.
 This is a two-sided true-tail contraction, not an unrestricted scalar cone. No degree bound beyond the actual structural guard was needed in the pair law; D9 supplies the genuine all-C-F conclusion. No count or whole h1 claim.
 
 General independent module: for incomparable i,j with independent conditional intervals, if fixed witness v lies between i's lower and upper and j's lower is no earlier than i's lower, and j's upper is at least v but its lower is no earlier than witness u between i's endpoints, the preceding elementary affine integration gives one-half contraction in the appropriate tail direction. In application above exact real endpoint guards, not this shorthand, are authoritative.
+
+## Actual all-U exact2 E6 k4 shared actual E_R predecessor conditional (1437ur)
+Root and curator PASS original-law conditional theorem. This is conditional on the all-U setup (um source derivation not yet independently signed at this pin), and actual shared E_R predecessor of the two E_F names; no whole k4/h1 or W5 increment. Independent moment replay: enumerate three sorted coordinate sectors a≤b≤x, b≤a≤x, b≤x≤a; for exponents i,j,k integrate 1/[(i+1)(i+j+2)(i+j+k+3)], expand (1−b)(1−M), exact rationals give I=11/120, m=19/360,l=29/720,m2=43/1260=172/5040,ml=131/5040. Discriminant −420. Comparable F-min MLR uses true external support endpoints, no arbitrary independence assumption.
+
+# 1437ur — actual joint-root quadratic + common predecessor upper-tail contraction
+
+Root and independent curator PASS precise conditional theorem. This closes the k4 all-U exact-two-minima residual when the two E_F labels share an actual E_R predecessor (in particular if the two E_F are comparable and both have E_R predecessor). No assertion for distinct disjoint-predecessor supports.
+
+Use genuine all-U setup of 1437un/um/up. Exactly two bare minima r,s, pure X; actual exclusive E=U(r)\U(s) of six names, other exclusive arm empty; four E_R incomparable z, two E_F above z. Every bare other than r,s is U (above x,y). All actual common C above r,s. Each E_F has an E_R predecessor. Fixed original strong r→z→s and s→every E. z may have at most one common successor of r,s incomparable with z; proof does not require any bound on their number. All genuine probability comparisons are on original full uniform LE law.
+
+A. Fix all actual U coordinates; normalize their first coordinate to 1 (sentinel not needed, six actual E exist). First U is in E since every C has an E ancestor; actual f=min(all z-successor U)≥1, actual h=min(common C)≥1 (physical top-bound sentinel rescaled if no C). Both cutoffs are fixed in this conditional integral. The remaining coordinates a,b,x,y,r,s,z satisfy
+0≤b≤x≤1, 0≤a≤1,
+y∈[b,1], M=max(a,x), L=max(a,b),
+r∈[M,1], s∈[M,h], z∈[L,f].
+Indeed all U above r? E above r and common C above r yes; all U above a,b,x,y. z above a,b, all others incomparable z except its true F support already retained. There are no omitted relationships among seven variable coordinates. Thus after integrating y and the r-length base, set B=(1−b)(1−M) on domain 0≤b≤x≤1,0≤a≤1. Common positive scale cancels all comparisons.
+
+Let Z be actual raw volume, A=P(z<r|U), β=P(min(E_F)<s|U), G=2P(z<s|U)−1. Since f=min(E_F, first common F), s≤h, the β cutoff is min(f,h), regardless of whether first common C is F. For f≤h the exact raw identities are:
+Z=∫ B(f−L)(h−M).
+N_A=ZA=∫ B[(1+M)/2−L](h−M), because z<r, r≤1≤f.
+N_β=Zβ=∫ B(f−L)(h−f).
+ZG=Z−∫ B(f−M)^2, because z<s has raw complement ∫_M^f(z−M) dz = (f−M)^2/2 (with L≤M).
+All integrals have the same a,b,x domain and actual common weight.
+
+B. Define moments I=∫B=11/120, m=∫BM=19/360, l=∫BL=29/720, m2=∫BM²=172/5040, ml=∫BML=131/5040. For explicit reproduction split the domain into ordered triples (a,b,x),(b,a,x),(b,x,a), with (M,L,b) respectively (x,b,b),(x,a,b),(a,a,b). Expand (1−b)(1−M). Each monomial in the three sorted coordinates t1^i t2^j t3^k integrates to 1/[(i+1)(i+j+2)(i+j+k+3)]. This elementary simplex identity gives the five moments by direct expansion, not a sign table.
+
+Raw price P=Z+11N_A+39N_β−40ZG
+= I f²+(39l−41m)f+40m2−39ml
++11[(I/2+m/2−l)h−(m/2+m2/2−ml)].
+Its h coefficient is positive, so h≥f gives
+P≥(462 f²−1218 f+803)/5040>0,
+discriminant 1218²−4·462·803=−420.
+
+If f>h, β=0. Z remains the same, N_A unchanged, and ZG=∫B(h−M)(h+M−f−L) by direct integration since z may exceed h. Increasing f with fixed h increases Z and decreases ZG by the same positive coefficient. Thus P≥P evaluated at f=h, strictly positive. Consequently in every actual U coordinate fiber
+40G < 1+11A+39β.
+Averaging at original COMPLETE U posterior weights gives the same strict inequality for original probabilities, without selecting a comparison per fiber.
+
+C. Upper-tail contraction if both actual E_F labels e1,e2 share a true E_R predecessor u. Retain u and all coordinates except s,e1,e2. s is uniform on [L_s,h], L_s=max(a,b,x)≤u. Both e_i actual external lower endpoints (excluding each other) ≥u; both upper endpoints (excluding each other) ≥h, because any other actual successor must be common C (E_R cannot be above a z-successor). None of s's constraints involve e_i. If u≥h the target β event is impossible. Otherwise e1,e2's conditional minimum stochastically dominates the minimum of two independent uniforms on [u,h]. If incomparable, follows directly by independent uniform intervals each stochastically later. If comparable e1<e2, min=e1 density on its allowed interval [L1,H1] proportional to (H2−max(t,L2))_+, with both lower caps ≥u, both upper caps ≥h. Relative to reference density h−t on [u,h), this is zero below L1 and then nondecreasing: for t≤L2 the numerator is constant; for t≥L2 the ratio (H2−t)/(h−t) is nondecreasing because H2≥h. Any extra support above h only improves the stochastic comparison. Normalized one-crossing establishes the claim; reverse comparable case just relabels actual e1,e2.
+Therefore given s=t≥u, conditional P(min(e1,e2)<s)≤1−[(h−t)/(h−u)]². Uniform s integration yields β≤(2/3)P(u<s) in every exterior, and then in the same original law. Fixed original s→u gives β<2/9. Likewise original r→z gives A<1/3. Hence 40G<1+11/3+39·2/9=40/3, i.e. P(z<s)<2/3, contradicting fixed original z→s.
+
+This closes only the common actual predecessor guard. If E_F incomparable with disjoint actual predecessor sets, the upper contraction instead involves the random earlier of two distinct predecessors; fixed comparisons alone do not bound that random minimum by 1/3. Do not substitute averaged local choices or claim entire k4 at this stage.
