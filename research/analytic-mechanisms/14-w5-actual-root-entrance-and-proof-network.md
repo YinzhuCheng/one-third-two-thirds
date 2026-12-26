@@ -6815,3 +6815,158 @@ Actual hard source enumeration independently generated all 7^m masks in {0,2,3,4
 Broadened actual source: raw main proof needs a single true mask0 C-min nu, not no-mask1, |R|=6 or width5. Nu has precisely three private incomparable heads, all roots below, no C predecessors; actual consecutive weak slots j0..L, L≤6. Each head has three other private incomparabilities plus fixed nu, so retained exact v_h≤5. For every fixed actual retained word, insertion u_h=v_h+1[j≤v_h], physical nu position j+1, alpha before nu iff g_alpha≤j. Hence every actual fiber lies in raw all1512 box, with genuine weights, regardless other neutral minima, actual |R| or ambient width. Original b→a and x→y fixed under NB by exact prior head bound (and one whole-poset relabel). Only either alpha→nu or nu→alpha chosen once for full original law: both are actual incomparable, so corresponding global fixed score contradicts NB. Raw answer formally claims hard guard only; root can explicitly accept this genuine broader source implication after independent math. No strict upgrade, finite extrema bearing.
 
 Whole A2/B3 OR: A2 private ideal necessarily a<alpha. B3 rooted private ideal either chain b<x<y or true fork b<x,y. Ch14 L83–88 prior root and curator approved width-independent A2 unique-secondary theorem: true exterior r,s, original Z=(r+1)(s+1)−r(r+1)/2, N(a<b)=s+1, N(a<x)=2s+1, N(a<x)/Z≥19/55>1/3, N(a<x)≤2N(a<b), root upper≤2/3. Thus chain closed. Fork C empty or every C waits x or y: pinned NEON3-012 351ed39392861597c66cc81446794d594b2c224d. Otherwise any neutral C name has an actual minimal C predecessor neutral (actual head support monotone). Mask0 minima closed by broadened literal NEON1. If neutral C-min mask1, prior true deletion H proof in task §3 exact first credit 252+48k0, subsequent t1..3 safe, t4 debt≤12k0,t5 debt≤18(k0+1), t6/7 each≤12+24k0, total surplus210−30k0≥60. Additionally independently replayed exact literal head 343 raw H=10D+Z−3|S| and all1260 relaxed mask1 actual retained bounds 0≤v_alpha≤6, v_alpha≤L≤7, 0≤v_x,v_y≤5. Insert true mask1 min at j0..L: u_alpha=min(v_alpha,j), u_x=v_x+1[j≤v_x], u_y=v_y+1[j≤v_y]. Exact min whole fiber H174 at (6,0,5,7), no failed values; root/waist OR fixed globally. Thus complete chain/fork + neutral mask0/mask1/nonneutral actual source, width independent D9. Entire size mathematical STRUCTURED if parent explicitly approves after NEON1 exact independent math; no strict increment.
+
+### NEON2-013 entire actual A1/B5 four-head star ALL C STRICT (broadened source)
+ROOT FORMAL FULL STRICT PASS, independent 1205rl and curator source. Original target m1–3 exact logical source 31/636/11055=11722. Actual fixed global unit path E_pq+E_qr+E_rs and all W weights depend ONLY on private four mutually incomparable heads, common sole lower b, other private root a and true u_h<=5, no C-min count or width/Hall guard. Thus entire B four-head star including arbitrary C, m0/4/5, even ambient width unrestricted with D9. Exact square-tail row constants 5/2,5, telescoping AM-GM path; uniform bound corrected: middle descending endpoint term 10q/(8q^2+60q+100)<=10/(60+2sqrt(800))<1/10, so ≤29/15, below monotone bound 3−(3/2)(1/3)^(1/3); all other cases likewise. Diagnostic 1296 boxes not bearing. NEON4-012 C4 star superseded, no duplicate credit. Other actual B shapes remain; W5 whole strict28/45, math32/45 unchanged.
+
+NEON-2-013 COMPLETE
+
+Verified attachment and reply identity; private transport metadata omitted.
+Proof Grade: STRICT (pure closed-form paper-and-pencil analytic proof; zero finite box search or computer enumeration is bearing on the proof; exact discrete box cross-check is also reported separately for transparency)
+
+1. TRUE SOURCE GUARD AND SCOPE
+
+Target domain proved: Every finite poset P with maximum incomparability degree Delta <= 9, width exactly 5, exactly two global minima a and b, A = P \ up(b) = {a}, B = P \ up(a) = {b, p, q, r, s} where b < p, q, r, s and p, q, r, s are pairwise incomparable (the four-head star), all A/B cross pairs incomparable, every element of C = P \ (A union B) strictly above both a and b with no C -> B relation, and C having exactly m in {1, 2, 3} actual minimal elements.
+
+Logical support/order overcover (not a count of real posets): m = 1 has 16 valid supports, 5 merges, 31 compatible pairs; m = 2 has 255 valid supports, 15 merges, 636 compatible pairs; m = 3 has 4034 valid supports, 35 merges, 11055 compatible pairs (11722 pairs total). All 11722 pairs are covered simultaneously without case-splitting on m, support sets, or C-minimum merges.
+
+Explicit non-claims: This submission does NOT claim whole A1/B5, any other B shape, or m = 4, 5 (even though the fiberwise analytic inequality below depends only on u_h <= 5 for all four heads, we restrict the claimed theorem strictly to the NEON-2-013 target m in {1, 2, 3}).
+
+2. GLOBALLY FIXED PRICE AND MAIN THEOREM
+
+Assume NB: every incomparable pair (u, v) in P has either P(u < v) > 2/3 or P(v < u) > 2/3. The four private heads p, q, r, s are pairwise incomparable; orienting each incomparable pair toward > 2/3 produces an acyclic tournament on {p, q, r, s} (no directed 3-cycle can exist because every linear extension satisfies at most 2 of the 3 cyclic arcs, whereas the sum of their expectations would exceed 2). Relabel the four heads once globally so that p -> q -> r -> s.
+
+Globally fixed price: F = E_{pq} + E_{qr} + E_{rs}, with unit weights (1, 1, 1) on the three genuinely incomparable pairs (p, q), (q, r), (r, s), where E_{uv} = 3 N(u < v) - 2 Z. This single fixed price never varies across fibers W in L(C), across m in {1, 2, 3}, or across support/order branches. Under NB, global expectations satisfy P(p < q) + P(q < r) + P(r < s) > 2, i.e., F > 0.
+
+Theorem (Strict Analytic Fiberwise Contradiction). For every linear extension W in L(C), the fiberwise conditional probabilities satisfy
+P(p < q | W) + P(q < r | W) + P(r < s | W) <= 3 - (3/2) * (1/3)^(1/3) < 2,
+equivalently E_{pq}(W) + E_{qr}(W) + E_{rs}(W) < 0 on every fiber W in L(C). Summing over all W in L(C) yields F < 0, contradicting NB.
+
+3. COMPLETE STRICT ANALYTIC PROOF
+
+Step 1: Exact W-fiber weight formula.
+Freeze any true linear extension W in L(C). Each head h in {p, q, r, s} is incomparable with a and with the three other heads (4 private incomparabilities), so Delta <= 9 implies h is incomparable with at most 5 elements of C. Thus its cutoff u_h in W (number of initial elements of W before the first element of W above h, or |W| if none) satisfies 0 <= u_h <= 5.
+
+In every linear extension of P restricting to W, the roots a, b sit at weak gap 0 of W and each head h sits at a weak gap g_h in [0, u_h], with b preceding all four heads and nondecreasing assigned gaps. For a fixed gap tuple g = (g_p, g_q, g_r, g_s), let n0 = #{h : g_h = 0} and m_k = #{h : g_h = k} for k >= 1.
+- Inside gap 0, b must precede all n0 heads at gap 0 (which permute in n0! ways), and a may occupy any of the n0 + 2 slots relative to b and those n0 heads, giving (n0 + 2) * n0! valid orderings of gap 0.
+- Inside each gap k >= 1, the m_k heads at gap k permute freely in m_k! ways.
+Hence the exact number of linear extensions in the fiber with gap tuple g is
+w(g) = (n0 + 2) * n0! * prod_{k >= 1} (m_k!).
+Conditioned on g, any two distinct heads x, y satisfy P(x < y | g) = 1 if g_x < g_y, 1/2 if g_x = g_y (since permuting tied heads is exact symmetry), and 0 if g_x > g_y.
+
+Step 2: Symmetric square-and-tail reduction for any head pair.
+Fix any two distinct heads x, y with cutoffs a = u_x, b = u_y in {0..5}, and let the other two heads have cutoffs c, d in {0..5}. Define the marginal gap weight
+W_{c,d}(g_x, g_y) = sum_{g_r = 0}^c sum_{g_s = 0}^d w(g_x, g_y, g_r, g_s).
+By symmetry of w in its arguments, W_{c,d}(g_x, g_y) = W_{c,d}(g_y, g_x).
+
+If a <= b, partition [0..a] x [0..b] into the square Q = [0..a] x [0..a] (total weight Z_Q) and the tail rectangle T = [0..a] x [a+1..b] (total weight Z_T). On Q, symmetry W_{c,d}(i, j) = W_{c,d}(j, i) gives P(x < y | Q) = 1/2 exactly. On T, g_x <= a < g_y always holds, so P(x < y | T) = 1 exactly. Therefore
+P(x < y | W) = ((1/2) Z_Q + Z_T) / (Z_Q + Z_T) = 1 - 1 / (2 * (1 + Z_T / Z_Q)).
+If a > b, swapping x and y gives
+P(x < y | W) = 1 - P(y < x | W) = 1 / (2 * (1 + Z_T(b, a) / Z_Q(b))).
+
+Step 3: Exact closed-form polynomials for W_{c,d}(x, y).
+For integers c, d >= 0, write m = min(c, d), and for any integer k >= 1 write I_k = 1[k <= c] and J_k = 1[k <= d]. Direct summation of w(x, y, g_r, g_s) over g_r in {0} union {1..c} and g_s in {0} union {1..d} (using (n0 + 2) * n0! = 2, 3, 8, 30, 144 for n0 = 0, 1, 2, 3, 4) yields four exact identities:
+
+(1) x = y = 0:
+g_r = g_s = 0 gives 144; exactly one zero gives 30(c + d); both positive with g_r = g_s gives 16 m; both positive distinct gives 8(cd - m). Thus
+W_{c,d}(0, 0) = 144 + 30(c + d) + 8cd + 8m.
+
+(2) x = 0, y >= 1 (and symmetrically x >= 1, y = 0):
+g_r = g_s = 0 gives 30; g_r = 0, g_s > 0 gives 8d + 8 J_y; g_r > 0, g_s = 0 gives 8c + 8 I_y; both positive gives base 3cd plus 3m (from g_r = g_s) plus 3 I_y d + 3 J_y c (from single ties with y) plus 6 I_y J_y (extra for g_r = g_s = y, since 3*6 = 18 = 3 + 3 + 3 + 3 + 6). Thus
+W_{c,d}(0, y) = 30 + 8(c + d) + 3cd + 3m + I_y(8 + 3d) + J_y(8 + 3c) + 6 I_y J_y.
+
+(3) x = y >= 1:
+g_r = g_s = 0 gives 16; g_r = 0, g_s > 0 gives 6d + 12 J_x; g_r > 0, g_s = 0 gives 6c + 12 I_x; both positive gives base 4cd plus 4m plus 8 I_x d + 8 J_x c plus 24 I_x J_x (since 2*24 = 48 = 4 + 4 + 8 + 8 + 24). Thus
+W_{c,d}(x, x) = 16 + 6(c + d) + 4cd + 4m + I_x(12 + 8d) + J_x(12 + 8c) + 24 I_x J_x.
+
+(4) x >= 1, y >= 1, x != y:
+g_r = g_s = 0 gives 8; g_r = 0, g_s > 0 gives 3d + 3(J_x + J_y); g_r > 0, g_s = 0 gives 3c + 3(I_x + I_y); both positive gives base 2cd plus 2m plus 2(I_x + I_y)d + 2(J_x + J_y)c plus 4(I_x J_x + I_y J_y) plus 2(I_x J_y + I_y J_x) (checking ties: g_r = g_s = x gives 2+2+2+2+4 = 12 = 2*3!; {g_r, g_s} = {x, y} gives 2+2+2+2 = 8 = 2*2!*2!). Thus
+W_{c,d}(x, y) = 8 + 3(c + d) + 2cd + 2m + (I_x + I_y)(3 + 2d) + (J_x + J_y)(3 + 2c) + 4(I_x J_x + I_y J_y) + 2(I_x J_y + I_y J_x).
+
+Step 4: Row-by-row sandwich lemma.
+For all integers a >= 0, c >= 0, d >= 0, every g_x in [0..a], and every g_y > a, let R(g_x) = sum_{j = 0}^a W_{c,d}(g_x, j). We prove:
+(a + 5/2) * W_{c,d}(g_x, g_y) <= R(g_x) <= (a + 5) * W_{c,d}(g_x, g_y).
+
+Proof of lower bound R(g_x) >= (a + 5/2) * W_{c,d}(g_x, g_y):
+Case 1 (g_x = 0): For every 1 <= j <= a < g_y, we have I_j >= I_{g_y} and J_j >= J_{g_y}, so W_{c,d}(0, j) >= W_{c,d}(0, g_y). Hence R(0) >= W_{c,d}(0, 0) + a * W_{c,d}(0, g_y). Using I_{g_y}, J_{g_y} <= 1 in (2) gives W_{c,d}(0, g_y) <= 52 + 11(c + d) + 3cd + 3m, so
+2 W_{c,d}(0, 0) - 5 W_{c,d}(0, g_y) >= 28 + 5(c + d) + cd + m > 0.
+Thus W_{c,d}(0, 0) > (5/2) W_{c,d}(0, g_y), giving R(0) > (a + 5/2) W_{c,d}(0, g_y).
+
+Case 2 (g_x = x >= 1): For every 1 <= j <= a with j != x, j < g_y implies I_j >= I_{g_y} and J_j >= J_{g_y}, so W_{c,d}(x, j) >= W_{c,d}(x, g_y). Hence R(x) >= W_{c,d}(x, 0) + W_{c,d}(x, x) + (a - 1) W_{c,d}(x, g_y). To prove R(x) >= (a + 5/2) W_{c,d}(x, g_y), it suffices to show 2(W_{c,d}(x, 0) + W_{c,d}(x, x)) - 7 W_{c,d}(x, g_y) >= 0. Substituting (2), (3), (4), the cd and m terms cancel identically (2*(3+4) - 7*2 = 0), leaving
+2(W_{c,d}(x, 0) + W_{c,d}(x, x)) - 7 W_{c,d}(x, g_y)
+= [36 + (19 I_x - 21 I_{g_y}) + (19 J_x - 21 J_{g_y}) + 32 I_x J_x - 28 I_{g_y} J_{g_y} - 14(I_x J_{g_y} + I_{g_y} J_x)]
+  + (7 + 8 J_x - 14 J_{g_y}) c + (7 + 8 I_x - 14 I_{g_y}) d.
+Because 1 <= x <= a < g_y, we have 0 <= I_{g_y} <= I_x <= 1 and 0 <= J_{g_y} <= J_x <= 1. Therefore:
+- Coefficient of c: 7 + 8 J_x - 14 J_{g_y} >= 7 - 6 J_{g_y} >= 1 > 0.
+- Coefficient of d: 7 + 8 I_x - 14 I_{g_y} >= 7 - 6 I_{g_y} >= 1 > 0.
+- Constant bracket: 19 I_x - 21 I_{g_y} >= -2, 19 J_x - 21 J_{g_y} >= -2, and since I_{g_y} J_{g_y}, I_x J_{g_y}, I_{g_y} J_x are each <= I_x J_x, we have 32 I_x J_x - 28 I_{g_y} J_{g_y} - 14 I_x J_{g_y} - 14 I_{g_y} J_x >= (32 - 28 - 14 - 14) I_x J_x = -24 I_x J_x >= -24. Thus the constant bracket is >= 36 - 2 - 2 - 24 = 8 > 0.
+Hence 2(W_{c,d}(x, 0) + W_{c,d}(x, x)) - 7 W_{c,d}(x, g_y) >= 8 + c + d > 0.
+
+Proof of upper bound R(g_x) <= (a + 5) * W_{c,d}(g_x, g_y):
+Case 1 (g_x = 0): Note sum_{j=1}^a I_j = min(a, c) <= c, sum_{j=1}^a J_j = min(a, d) <= d, and sum_{j=1}^a I_j J_j = min(a, c, d) <= m. Dropping the nonnegative I_{g_y}, J_{g_y} terms in W_{c,d}(0, g_y) gives W_{c,d}(0, g_y) >= 30 + 8(c + d) + 3cd + 3m, whence
+(a + 5) W_{c,d}(0, g_y) - R(0) >= 5(30 + 8(c+d) + 3cd + 3m) - (144 + 30(c+d) + 8cd + 8m) - c(8 + 3d) - d(8 + 3c) - 6m
+= 6 + 2(c + d) + cd + m > 0.
+
+Case 2 (g_x = x >= 1): Let B_x = 8 + 3(c + d) + 2cd + 2m + I_x(3 + 2d) + J_x(3 + 2c) + 4 I_x J_x <= W_{c,d}(x, g_y). For each 1 <= j <= a with j != x, W_{c,d}(x, j) - B_x = I_j(3 + 2d + 2 J_x) + J_j(3 + 2c + 2 I_x) + 4 I_j J_j. Since x in [1..a], summing over 1 <= j <= a, j != x satisfies sum I_j = min(a, c) - I_x <= c - I_x, sum J_j <= d - J_x, and sum I_j J_j <= m - I_x J_x. Writing a + 5 = (a - 1) + 6 gives
+(a + 5) W_{c,d}(x, g_y) - R(x) >= 6 B_x - W_{c,d}(x, 0) - W_{c,d}(x, x) - (c - I_x)(3 + 2d + 2 J_x) - (d - J_x)(3 + 2c + 2 I_x) - 4(m - I_x J_x)
+= (2 + I_x + J_x + 2 I_x J_x) + (1 + J_x) c + (1 + I_x) d + cd + m > 0.
+This completes the proof of the sandwich lemma.
+
+Step 5: Closed-form pairwise bound B(u_x, u_y).
+For any 0 <= a <= b <= 5, summing the sandwich lemma over g_x in [0..a] and g_y in [a+1..b] gives
+(b - a) / (a + 5) <= Z_T / Z_Q <= (b - a) / (a + 5/2).
+Substituting into Step 2 yields P(x < y | W) <= B(u_x, u_y) for all (u_p, u_q, u_r, u_s) in [0, 5]^4, where
+B(x, y) = 1 - (x + 5/2) / (2 * (y + 5/2))   if x <= y,
+B(x, y) = (y + 5) / (2 * (x + 5))           if x > y.
+Observe that B(x, y) <= 1/2 whenever x >= y, and B(x, y) <= 1 - (5/2) / (2 * (15/2)) = 5/6 for all x, y in [0, 5].
+
+Step 6: Proof that B(u_p, u_q) + B(u_q, u_r) + B(u_r, u_s) < 2 on all of [0, 5]^4.
+Classify the three adjacent steps (u_p, u_q), (u_q, u_r), (u_r, u_s) by how many are strictly decreasing:
+
+Case A (0 decreasing steps: u_p <= u_q <= u_r <= u_s):
+By AM-GM on three positive ratios,
+B(u_p, u_q) + B(u_q, u_r) + B(u_r, u_s)
+= 3 - (1/2) * ((u_p + 5/2)/(u_q + 5/2) + (u_q + 5/2)/(u_r + 5/2) + (u_r + 5/2)/(u_s + 5/2))
+<= 3 - (3/2) * ((u_p + 5/2) / (u_s + 5/2))^(1/3)
+<= 3 - (3/2) * (1/3)^(1/3) < 2,
+because (1/3)^(1/3) > 2/3 is equivalent to 1/3 = 9/27 > 8/27 = (2/3)^3.
+
+Case B (at least 2 decreasing steps):
+Sum <= 1/2 + 1/2 + 5/6 = 11/6 < 2.
+
+Case C (1 decreasing step at an endpoint: either u_p > u_q <= u_r <= u_s or u_p <= u_q <= u_r > u_s):
+By AM-GM on the two consecutive nondecreasing steps, their sum is at most 2 - sqrt((5/2)/(15/2)) = 2 - 1/sqrt(3). Adding at most 1/2 from the decreasing step gives 5/2 - 1/sqrt(3) < 2 (since 1/sqrt(3) > 1/2 <=> 4 > 3).
+
+Case D (1 decreasing step in the middle: u_p <= u_q > u_r <= u_s):
+Since B(u_p, u_q) is decreasing in u_p and B(u_r, u_s) is increasing in u_s, we bound at u_p = 0 and u_s = 5:
+B(0, u_q) + B(u_q, u_r) + B(u_r, 5) = (1 - 5/(4 u_q + 10)) + (u_r + 5)/(2 u_q + 10) + (1 - (2 u_r + 5)/30).
+For fixed u_q in [0, 5], this expression is affine (linear) in u_r over [0, u_q], so its maximum is attained at an endpoint u_r = u_q or u_r = 0:
+- At u_r = u_q: the value is 5/2 - (1/2) * ((5/2)/(u_q + 5/2) + (u_q + 5/2)/(15/2)) <= 5/2 - 1/sqrt(3) < 2 by AM-GM.
+- At u_r = 0: the value simplifies identically to
+11/6 + 5/(2 u_q + 10) - 5/(4 u_q + 10) = 11/6 + 10 u_q / ((2 u_q + 10)(4 u_q + 10)) = 11/6 + 10 u_q / (8 u_q^2 + 60 u_q + 100).
+Since 8 u_q^2 + 100 > 0 for all u_q >= 0, we have 10 u_q / (8 u_q^2 + 60 u_q + 100) < 10 u_q / (60 u_q) = 1/6 strictly, so the sum is strictly less than 11/6 + 1/6 = 2.
+
+In all four cases, P(p < q | W) + P(q < r | W) + P(r < s | W) <= 3 - (3/2) * (1/3)^(1/3) < 2 on every fiber W in L(C), completing the strict analytic proof. Q.E.D.
+
+4. OPTIONAL EXACT DISCRETE CROSS-CHECK (NON-BEARING)
+
+As an independent numerical verification of the exact 6^4 = 1296 box (not used by the strict analytic proof above):
+- Exact sanity checks: min N(a < h)/Z = 84/144 = 7/12; max N(a < b)/Z = 3024/8064 = 3/8.
+- Exact discrete maximum of (E_{pq} + E_{qr} + E_{rs}) / (9 Z) = (P(p<q) + P(q<r) + P(r<s) - 2) / 3 over all 1296 profiles u in {0..5}^4 is -113/3156 (-0.035805), attained at u = (0, 2, 4, 5), i.e., max (P(p<q) + P(q<r) + P(r<s)) = 2 - 113/1052 = 1991/1052 (1.892586) < 2.
+
+Exact residual: 0 / 11722 logical support/order pairs (complete strict analytic closure of NEON-2-013).
+
+
+#### Independent analytic audit and uniform bound repair
+# Independent math audit 1205rl: NEON2-013 four-head star
+Source: verified external reply /agent_notes/NEON_2_013_reply_20261226_verified.md. Mathematical PASS, STRICT analytic proof (no bearing finite box calculation). Curator independently controls actual original C1–3 source IDs and counts. Do not claim whole A1/B5.
+
+Actual A={a}, B={b,p,q,r,s} with b< each of four mutually incomparable heads, a incomparable B, every C above a,b and no C<B. Each head has four guaranteed incomparable private labels, hence D9 implies at most five C omissions. Fix a true full C word W, never just C minima. Its first head-successor cutoff u_h lies in [0,5], including sentinel no successor. All roots at gap0, heads have independent allowed gaps 0..u_h; with n0 heads there b before those heads and a free among n0+2 slots. All other ties freely permute. Exact weight w=(n0+2)n0! ∏_{k>0}m_k!. Each tied pair symmetric in its own gap, even under restoring a,b. Therefore conditional given W, every head pair probability equals square/tail formula from true marginal weight, exactly as reply. No change of exterior-word weight.
+
+I independently expanded four W_cd(x,y) formulas in Step3. n0 weights 2,3,8,30,144 correct. For x=y=0 the two-restored-head tie correction is 8m. For x0,y>0 positive spectator baseline 3cd, same positive tie 3m, each hit of y adds 3d or 3c, and triple tie needs extra6 (18 total). x=y>0 positive baseline4cd, same tie4m, hits8d,8c, all four tied needs cross24 (48 total). Distinct positive x,y baseline2cd, same tie2m, individual hits2d,2c; both at same x or y needs cross4 (12 total); at distinct x,y needs cross2 (8 total). Zero-spectator coefficients likewise direct n0 weights. Exact all four source formulas accepted.
+
+For x≤a<y, indicators I_x≥I_y,J_x≥J_y when x>0 and all positive gap j≤a have same dominance. Lower sandwich R(x)≥(a+5/2) W(x,y) is proved by retaining all off-diagonals at least W(x,y), then paying with R's zero and diagonal terms. x0 difference 2W00−5W0y≥28+5(c+d)+cd+m. x>0 difference 2(Wx0+Wxx)−7Wxy has cd,m cancel, c/d coefficients each≥1 and constant bracket≥8: linear I/J contributions≥−2 each, product mix≥−24. Upper sandwich R≤(a+5)W, x0 by full indicator sums ≤c,d,m gives remainder6+2(c+d)+cd+m. x>0 use B_x (Wxy with y indicators zero), sum j≠x indicators bounded c−I_x,d−J_x,m−I_xJ_x. Independent expansion 6B_x−Wx0−Wxx−(c−I_x)(3+2d+2J_x)−(d−J_x)(3+2c+2I_x)−4(m−I_xJ_x) equals 2+I_x+J_x+2I_xJ_x+(1+J_x)c+(1+I_x)d+cd+m, positive. All inequalities valid arbitrary nonnegative c,d. This verifies genuinely shared symbolic algebra, not a finite cutoff sign table.
+
+Sum rows gives (b−a)/(a+5)≤ tail/square ≤(b−a)/(a+5/2) for a≤b; equality b=a handled separately. Thus B(x,y)=1−(x+5/2)/(2(y+5/2)) for x≤y and (y+5)/(2(x+5)) for x>y. For fixed global majority path the sum bound is analytic. No decreases: telescoping product and AMGM ≤M=3−(3/2)·3^(−1/3)<2. At least two decreases gives11/6; one endpoint decrease ≤5/2−1/√3. Middle single decrease reduce endpoints0,5, expression affine in lower turning rank v∈[0,u], so evaluate v=u same AMGM5/2−1/√3 or v=0 giving11/6+10u/(8u²+60u+100). Author's comparison with 1/6 implicitly requires u>0 (actual strict decrease ensures this; at u=0 expression11/6); sharpen to <11/6+1/10=29/15 since 8u²−40u+100=8(u−5/2)^2+50>0. Also 5/2−1/√3<29/15 by 1/√3>17/30 (squares), and M>29/15 by 3^(−1/3)<32/45 (cubes). This supplies the exact *uniform* advertised constant M, which reply had only established casewise <2 outside no-decrease. All four strict bounds valid real [0,5], no finite scan. Under no balance orient actual global incomparable heads by probability >2/3; a directed triangle impossible since sum expectations >2, so globally fixed transitive tournament path p→q→r→s exists. Its fixed unit price 3 sum P−6>0 by NB yet <0 on every true W and thus in their true weighted average. No adaptive choice.
+
+Optional independent literal four-gap diagnostic confirmed maximum total adjacent P=1991/1052 at (0,2,4,5), normalized 3-price/(9Z)=−113/3156, min a<h=7/12, max a<b=3/8. These values were checked by exact integer weights and are wholly non-bearing. Proof actually works for any full C under exact star and D9 guard, irrespective m or width, though original task target exactly W5, m1–3 and logical 11722 source pairs; curator must establish source counts separately. No external actions or new grade/count by this audit.
