@@ -15523,3 +15523,308 @@ Full reproducer: Q labels ab123, selected lower x with support A, upper Y with s
 
 # Root independent exact replay M14 unique isolated disjoint edge t1 both actual A/B class types
 Author M14_unique_edge_t1_A1B3_author_stage_345.md and M14_unique_edge_21_exact_restart_receipts_345.md. Independent residual true masks quota, actual per-anchor degree max5 and cross-support uniqueness, true original all-pair F≥2 and class orders. Type A1/B3:42 row types,28267 quota,27957 cross,10500 F-compatible support frames/37118 original orders. Exact336524904 support words,1020568 endpoint keys,8709 internal-price frames,37118 passing orders,16 triple selectors,min0. Type A2/B2:46 row types,62500 quota,61170 cross,32215 frames/137820 orders. Exact871393248 words,3358633 endpoint keys,137820 all nonnegative, min0, zero failures; 15327 frames use internal prices including weighted internal (author reports10521 equal-internal, not same metric). Exact 75 triple price orders in our deterministic selector. Each true literal lower/upper support word counted by multinomial multiplicity conditioned on actual equal-support identities; reverse lower and forward upper stop when all five actual endpoints set; same raw Gamma degree5 set-partition moments. Optional inverse only when both designated tags at actual boundary, A lower shifts+1/B upper−1, min(0,G_inv) conservative. Fixed score selected once per true support frame and original order across every endpoint, no per-word price. Independent mathematical STRUCTURED full PASS both types, curator true source exact and actual dual audit required before archive. No whole M14 claim. Prospective mechanism actual unique-edge SLOT/GAMMA/WEIGHT/DONOR reuse only count one per distinct typed proof target, not raw states; CAP source mechanism separately if substantive.
+
+## A2/B6 entire actual size stronger quantitative balance mathematical STRUCTURED
+Root independent exact and curator source PASS. Whole mathematical 41/45=91.11%, strict remains28/45. Actual A2 true chain and B b-rooted, complete cross incomparability. Stronger threshold t=512/1533 valid for degree9. Original A2 two-slot p(a,i)≥19/55>t and root p(b<a)≥2/5>t (actual last-private first position). In h1 actual second rank count exactly 2ℓ+1 and root ℓ+1, ratio≤19/10 so if root pair below t then fixed second pair ≤(19/10)t<1−t and ≥19/55>t. Root pair upper ≤2/3, so no other direction ambiguity. h≥2 full transitive masks incl 4/5 heads, 317 natural masks × six alpha slots; no unsupported higher-threshold four-window transfer. Actual zero mask equals first real C-min support, empty all63. For four residuals select one fixed actual c with true support0 or2; marker cutoff≤3+|m|, all unrelated min retained, true nesting and incomparable subtract, exact literal restore and original fixed price weighted together. Stronger bound mathematical, no strict whole family.
+
+**A2/B6 is mathematically complete, STRUCTURED finite, with the stronger bound**
+\[
+\boxed{\delta(P)\ge \frac{512}{1533}=\frac13+\frac1{1533}.}
+\]
+
+This holds without a width restriction for the actual two-root A2/B6 source with \(\Delta\le9\). Both counting implementations produced identical exact results for all 1,928 certificate tests. The proof does not claim a strict paper-only whole-size grade.
+
+The new analytic component is a quantitative directed-triangle exclusion that permits the stronger threshold. The finite component uses 59 shared prices and at most **one genuine common minimum** in any branch.
+
+## 1. Quantitative directed-triangle exclusion
+
+Let \(t=512/1533\) and suppose \(\delta(P)<t\). Orient the original comparisons by \(u\Rightarrow v\) when \(p(u,v)>1-t=1021/1533\).
+
+For any three names of incomparability degree at most nine these orientations cannot cycle.
+
+A cycle containing a physical comparison is impossible because its expected realized edge count would exceed two. Consider therefore three physically incomparable names. In an extension realizing two edges of a proposed cycle, let their literal order be \(x,y,z\). Every name between the extreme names is incomparable to \(x\) or \(z\), since it cannot satisfy \(x<w<z\). Each extreme already misses the other two marked names. Consequently the two gaps between the three names together contain at most fourteen unmarked names. The shorter gap has length at most seven.
+
+Select that gap, breaking ties towards the first. Write its segment \(u,W,v\). Partition \(W\) into the subsequences \(I\) of actual predecessors of \(v\) and \(J\) of all the others, retaining their internal orders. Replace the segment by
+\[
+I,v,u,J.
+\]
+This is legal. Every element of \(I\) is incomparable with \(u\), every element of \(J\) is incomparable with \(v\), and no order relation from \(J\) to \(I\) can exist. The replacement reverses two consecutive members of the marked triple, producing an extension realizing exactly one cyclic edge.
+
+For a fixed resulting extension, choose which of the two adjacent marked pairs was exchanged. For an original gap of length \(s\), the split into \(I,J\) and their original interleaving have at most
+\(\sum_{i=0}^s\binom{s}{i}=2^s\)
+possibilities. The immediately preceding and following strings in the output determine \(I,J\) once their lengths are known. Therefore the inverse multiplicity is at most
+\[
+2\sum_{s=0}^{7}2^s=510.
+\]
+At least \(1/511\) of extensions realize one cyclic edge, so the expected realized edge count is at most \(2-1/511\). A directed triangle at the proposed threshold would require strictly more than \(3(1021/1533)=2-1/511\). Contradiction.
+
+Thus the original directions form a transitive total order extending every physical comparison. This argument is independent of the two-root geometry. It improves the usual \(1/3\) directed-triangle entrance for degree nine.
+
+## 2. Actual source and original fixed orientations
+
+Write \(A=\{a<\alpha\}\), \(B=\{b,0,1,2,3,4\}\), \(H=B\setminus\{b\}\), and \(C\) for the genuine common filter. The H labels will be ordered once by their original strong order.
+
+The exact unlabeled source census is
+
+| \(w(H)\) | \(h=1\) | \(h=2\) | \(h=3\) | \(h=4\) | \(h=5\) |
+|---|---:|---:|---:|---:|---:|
+| 1 | 1 | | | | |
+| 2 | 9 | 16 | | | |
+| 3 | 5 | 10 | 14 | | |
+| 4 | 1 | 1 | 1 | 4 | |
+| 5 | | | | | 1 |
+
+Here \(h=|\min H|\). Hence W5 has **62 genuine B shapes**, including seven beyond the W4 source. All can be realized at width exactly five by adjoining five common incomparable upper names. The proof also retains the last, wider shape.
+
+The census uses all transitively closed lower masks \(P_i\subseteq\{0,\ldots,i-1\}\), width by an antichain subset test, and canonical form given by the least lower-mask tuple over physical topological relabelings. The naturally ordered lower-mask counts by \(h\) are \(40,159,131,26,1\).
+
+**Orientation guard.** The A2 actual final-private-successor slots of [1437qf](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01cdf38477b4c74000526eefdac579d39a5dd68b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12891-L12913) give
+\[
+p(a,i)\ge19/55>t\quad(i\in H).
+\]
+Indeed for each complete actual \(B\cup C\) exterior word, the cutoff before the first actual successor of \(\alpha\) is \(\ell\le9\). The first two gaps for \(a\) contribute \(2\ell+1\) legal insertions, and the number of legal two-gap insertions is at most \((\ell+1)(\ell+2)/2\).
+
+In the reverse projection freeze a genuine B internal word and use the first common successor of its actual last private name. The initial exterior length is at most nine. Physical B-to-exterior constraints give a coordinatewise left-closed family of B positions. The probability of B taking the first seat is consequently at least \(6/(6+9)=2/5\), using the ordered-subset first-position coupling of the same theorem. Thus \(b\Rightarrow a\Rightarrow H\), and \(b\Rightarrow\alpha\).
+
+The \(h=1\) case has the established stronger \(10/29\) fixed-pair bound. The finite replay retains every \(h\ge2\), including four and five genuine secondary heads, so no higher-threshold transfer of the old four-window theorem is implicitly assumed.
+
+Insert \(\alpha\) after \(r=0,\ldots,5\) members of the global strong order of H. This leaves \(317\cdot6=1902\) cases.
+
+## 3. Six physical deadlines and the four residuals
+
+For a complete true C word, let \(d_i\) count its names before the first actual successor of physical name \(i\), with the actual end sentinel. Use vector order \((\alpha,0,1,2,3,4)\).
+
+Since \(\alpha\) misses all six B names, \(L_\alpha=3\). For \(i\in H\), let \(e_i\) count its genuine H comparabilities in either direction. Its two A misses and \(4-e_i\) H misses imply
+\[
+L_i=3+e_i.
+\]
+Keep the entire rectangular cap domain \(0\le d\le L\) with only \(d_i\le d_j\) on physical H relations.
+
+The direct replay closes 1,898 cases. At the stronger threshold the exact remaining four are
+
+| Actual H lower masks | \(\alpha\) slot | Required C-minimum support |
+|---|---:|---|
+| \((0,0,1,7,7)\) | 3 | 0 |
+| \((0,0,1,7,15)\) | 3 | 0 |
+| \((0,0,3,7,15)\) | 2 | 2 |
+| \((0,0,1,3,15)\) | 2 | 2 |
+
+Support bits on \((\alpha,0,1,2,3,4)\) are \(1,2,4,8,16,32\). Thus 0 means a genuine minimum above the two roots alone. Support 2 means additionally above exactly the first H label.
+
+For each residual a fixed price works for all caps whose zero-mask differs from the prescribed support \(m\). Hence if there is no actual C-minimum of support \(m\), that case closes. Empty C is included because its zero-mask is 63.
+
+Otherwise choose one such minimum \(c\) once in the original poset. It misses \(6-|m|\) private nonroots, where \(|m|\) denotes the bit count. Its first-successor gap \(U\) in the complete C word after removing \(c\) satisfies \(0\le U\le3+|m|\).
+
+Use projected cap vectors \(g\) respecting the physical H relations. If \(i\notin m\) require \(g_i\le L_i-1\). If \(i\in m\) require \(g_i\le \min(L_i,U)\), because every actual successor of \(c\) awaits \(i\). For each \(j=0,\ldots,U\), restore \(c\) at its literal gap and set
+\[
+d_i=\begin{cases}
+\min(g_i,j)& i\in m,\\
+g_i+{\bf1}_{j\le g_i}& i\notin m.
+\end{cases}
+\]
+Sum all gap restorations before pricing. No requirement is placed on the number of other C-minima, and no selected marker is assumed to have deadline zero.
+
+The slot of \(c\) in the original six-name strong order is fixed globally. All seven slots are tested for support 0 and all six physically possible slots for support 2. All 26 cases pass.
+
+## 4. Exact original multiplicities
+
+The following is the true two-slot transfer from the [Ch14 A2/B5 joint restoration](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1edcd2208f740500857bc56f51b9344195634af2/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md), now evaluated by the full H-gap histogram.
+
+For each physical H permutation \(w\), enumerate weakly increasing gaps of its labels in the fixed C word. In H-label order write those gaps as \(g_i\). For each true \(\alpha\) cap \(A=0,\ldots,3\), set
+\[
+ k=2+\#\{i:g_i=0\},\qquad
+ \ell=1+A+\#\{i:g_i\le A\},\qquad
+ \rho_i=2+g_i+\operatorname{index}_w(i).
+\]
+The index is zero-based. Here \(k\) is the first-C rank or terminal insertion count, \(\ell\) counts the actual \(B\cup C\) names before the first successor of \(\alpha\), and \(\rho_i\) is the actual \(B\cup C\) rank.
+
+Let \(F(k,\ell)=k(\ell+1)-k(k-1)/2\). All legal A placements are exactly the weak gap pairs \(0\le s\le t'\le\ell,\ s<k\). Thus
+\[
+\begin{aligned}
+Z&=F(k,\ell),\\
+N_{b<a}&=Z-\ell-1,\qquad N_{b<\alpha}=Z-1,\\
+N_{a<i}&=F(\min(k,\rho_i),\ell),\\
+N_{\alpha<i}&=F(\min(k,q_i+1),q_i),\qquad q_i=\min(\ell,\rho_i-1).
+\end{aligned}
+\]
+An H pair has numerator \(Z\) or zero according to its physical permutation. Sum by exact H gaps, then take five inclusive prefix sums. The \(\alpha\) cap has already been evaluated directly and is not cumulatively summed.
+
+For a restored marker at zero-based C rank \(j\), the count \(N_{i<c}\) is the same \(Z\) table with cap \(d_i\) clipped to \(\min(d_i,j)\). The rectangular table also stores entries outside the physically monotone deadline domain for these restricted counts.
+
+This preserves the actual multiplicity of every original extension, including all literal ties. As an independent calculation I enumerated the eight-name private permutations with both roots at gap zero and took six cumulative gap sums. The two methods agreed on every final price and maximum.
+
+## 5. Complete 59-price integer replay
+
+Each character is a base-36 index. Repeated characters repeat that comparison. The indices are
+
+- 0 for \(b\Rightarrow a\), 1 for \(b\Rightarrow\alpha\).
+- 2–6 for \(a\Rightarrow i\), \(i=0,\ldots,4\).
+- 7–11 for the five \(\alpha,i\) pairs.
+- 12–21 for H pairs in lexicographic order.
+- 22–27 for the six private nonroot versus selected marker pairs.
+
+Always use the direction in the fixed original strong order. For a directed comparison the integer charge is
+\[
+1533N-1021Z=511(3N-2Z)+Z.
+\]
+It is strictly positive under the proposed contrary hypothesis. A fixed sum nonpositive for every row contradicts that hypothesis.
+
+The following executable Python/NumPy verifier contains the complete certificate. No optimization solver or other data files are needed.
+
+```python
+from itertools import permutations, combinations, combinations_with_replacement
+from collections import defaultdict
+import numpy as np
+
+R = range(5)
+pairs = list(combinations(R, 2))
+prices = """
+c g j 8 7 l 9 cg b h k 2a 89c cj 78 ac cl ag 89 78g 2b gl
+8g 29 gj 9acg 9c 8l 89cj bl aj 7c 9ag 2j cgj 08g 8gjj q
+299acgl n o 9p mp r 2ccl 29agl 2299cg 9lmq 9mq m 8cmp ccp
+222299999agl 22222299999999accccgggggl 889ccc 9m 89pq
+8899ccjq 88899ccjj
+""".split()
+assert len(prices) == 59
+
+def variants():
+    for x in range(1024):
+        P = [0]*5
+        for k, (i,j) in enumerate(pairs):
+            if (x >> k) & 1:
+                P[j] |= 1 << i
+        if all(not ((P[j] >> i) & 1) or
+               (P[i] & P[j]) == P[i] for i,j in pairs):
+            yield P
+
+def area(k, ell):
+    return k*(ell+1) - k*(k-1)//2
+
+def table(P):
+    L = [3] + [3 + P[i].bit_count() +
+               sum((p >> i) & 1 for p in P) for i in R]
+    T = np.zeros(tuple(x+1 for x in L)+(23,), dtype=np.int64)
+    weak = np.array(list(combinations_with_replacement(
+        range(1+max(L)), 5)), dtype=np.int64)
+    for w in permutations(R):
+        if any(((P[j] >> i) & 1) and w.index(j)<w.index(i)
+               for i,j in pairs):
+            continue
+        g = weak[:,np.argsort(w)]
+        g = g[np.all(g <= L[1:], axis=1)]
+        K = 2 + (g == 0).sum(axis=1)
+        rho = g + 2 + np.argsort(w)
+        for A in range(4):
+            ell = 1 + A + (g <= A).sum(axis=1)
+            Z = area(K, ell)
+            a = area(np.minimum(K[:,None], rho), ell[:,None])
+            q = np.minimum(ell[:,None], rho-1)
+            alpha = area(np.minimum(K[:,None], q+1), q)
+            F = np.column_stack([
+                Z, Z-(ell+1), Z-1, a, alpha,
+                *[Z*(w.index(i)<w.index(j)) for i,j in pairs]
+            ])
+            T[A][tuple(g.T)] += F
+    for i in range(1,6):
+        T.cumsum(axis=i, out=T)
+    D = np.indices(T.shape[:6]).reshape(6,-1).T
+    for i,j in pairs:
+        if (P[j] >> i) & 1:
+            D = D[D[:,i+1] <= D[:,j+1]]
+    return T,D,np.array(L)
+
+residual = [
+    ([0,0,1,7,7],3),
+    ([0,0,1,7,15],3),
+    ([0,0,3,7,15],2),
+    ([0,0,1,3,15],2)
+]
+
+def run(P):
+    if P.count(0) == 1:
+        return []
+    T,D,L = table(P)
+    E = T[tuple(D.T)]
+    out = []
+
+    def check(F,r,label,j=-1):
+        Z = F[:,0]
+        G = 3*F[:,1:] - 2*Z[:,None]
+        G[:,7:7+r] = -G[:,7:7+r] - Z[:,None]
+        if j >= 0:
+            M = list(range(1,6))
+            M.insert(r,0)
+            for k in M[j:]:
+                G[:,22+k] = -G[:,22+k] - Z
+        for w in prices:
+            ids = [int(c,36) for c in w]
+            if max(ids) >= G.shape[1]:
+                continue
+            x = 511*sum(G[:,i] for i in ids) + len(ids)*Z
+            if x.max() <= 0:
+                out.append((label,len(Z),int(x.max()),w))
+                return True
+        return False
+
+    for r in range(6):
+        if check(E,r,'direct'):
+            continue
+        assert (P,r) in residual
+        m = 2 if r == 2 else 0
+        zero = (D == 0) @ (2**np.arange(6))
+        assert check(E[zero != m],r,'none')
+        b = np.array([(m >> i) & 1 for i in range(6)])
+        rows = []
+        for U in range(4+int(sum(b))):
+            g = D[np.all((D < L+b) & (D*b <= U),axis=1)]
+            total = 0
+            for h in range(U+1):
+                d = np.where(b,np.minimum(h,g),g+(g >= h))
+                M = []
+                for i in range(6):
+                    e = d.copy()
+                    e[:,i] = np.minimum(e[:,i],h)
+                    M.append(T[tuple(e.T)][:,0])
+                total = total + np.column_stack([T[tuple(d.T)],*M])
+            rows.append(total)
+        owners = np.vstack(rows)
+        for j in range(int(m>0),7):
+            assert check(owners,r,'marker',j)
+    return out
+
+summary = defaultdict(list)
+for P in variants():
+    for label,n,m,w in run(P):
+        summary[label].append((n,m))
+for label,V in summary.items():
+    print(label,len(V),sum(n for n,m in V),max(m for n,m in V))
+```
+
+The integer-only output is
+
+```text
+direct 1898 8978748 -189
+none      4   17295 -14252
+marker   26  234252 -8136
+```
+
+Total 1,928 fixed-price tests, 9,230,295 owner exposures. The maximum is strictly negative in every test. For checking transcription, the 59 words joined by one space and terminated by one newline have SHA-256 `0408e988b533d642eeeabd47c4750fbe2b69ff2de9c294ad85296f9e3330c9ba`.
+
+The largest price length is 25. An intentionally loose bound \(8!\,8^5\cdot4\) on a cap count, multiplied by five restorations, 25 comparisons and 1533, remains inside signed 64-bit arithmetic.
+
+## 6. Mechanism application report
+
+I consulted the [unified Notion mechanism map](https://app.notion.com/p/44105a5b7caa8162b07cf4806ae4fd62), its current usage records, and Ch14 before the calculation.
+
+| Mechanism | Genuine application and outcome |
+|---|---|
+| L0 原反设与固定方向 | **New successful quantitative extension.** The inverse multiplicity at most 510 excludes a directed triangle at \(512/1533\). No automatic reuse of the old \(1/3\) threshold. Applies across widths for degree nine. |
+| Ch14 1437qf actual A2 two-slot rank and unique second | Successful reuse on the true A2/B6 physical private ideals. The \(19/55\) direction survives the new threshold. The unique-second \(10/29\) theorem remains an established entrance, with no new claim for the old theorem itself. |
+| L1 阻挡容量与真实支持 / M0 入口：决定保留哪些真实关系 | **New complete source application.** Six real caps \(3,3+e_i\), the 62 W5 shapes, plus the wider shape, and four exact residual strong orders. Only genuine supports 0 or 2 require restoration. |
+| L2 同一原概率律、真实插位与 Gamma 矩 / M2 计数：同一余词上恢复真实重数 | Successful transfer of the Ch14 A2/B5 genuine joint restoration to five B nonroots and a complete physical H-gap histogram. Includes all high and low \(\alpha\) positions without assigning K labels per word. |
+| T1 任意枚实名插回：一个计数公式，两个尾和层级／真隙中的带标记插回 | Successful use on the four B6 terminal guards. A single actual C-minimum, its genuine successor cutoff, and all legal gaps jointly suffice. This transfers the [A2/B4 literal-marker mechanism](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b7dce9f4f4675b80ee00bc7394751095370f261b/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md) to a distinct target. |
+| L5 统一付款与覆盖 / M3 符号：用同一份真实权重比较 | Successful full A2/B6 fixed-price proof at the stronger threshold. The earlier \(1/3\) attempt needed three marker guards, and the strengthened result needs four. This is one revised target, not an additional usage obtained by rerunning the same replay. |
+
+The ordinary \(1/3\) argument and the two independent implementations are verification history only. The quantitative triangle lemma and the complete A2/B6 theorem are the substantive results. No change to the project ledger, Notion, or repository was made.
+
+Root independent C++ explicit physical H permutations, recursive sorted weak gaps, for every α cap literal A ordered weak pair enumeration (rather than author's area formula), true physical raw comparisons, five-axis prefix sums, genuine selected c restoring all literal gap positions and clipped counts. Exact price bank 59 words, SHA256 0408e988b533d642eeeabd47c4750fbe2b69ff2de9c294ad85296f9e3330c9ba. 317 non-h1 transitive natural H masks (40 h1 skipped by independently established stronger unique-second). Exact all three stages: direct1898/8978748 max−189; none4/17295 max−14252; marker26/234252 max−8136. 1928 fixed price tests, 9230295 owner exposures all exact. Four residual true H/αslot values match. Curator source and stronger triangle proof independently signed; global δ≥512/1533 at actual A2/B6 Δ≤9 no fixed width. STRUCTURED only. General quantitative directed-triangle up to Δ bound 1/3+1/[3(2^Δ−1)] independently reviewed: shortest literal gap ≤Δ−2, legal predecessor split and reversing adjacent triple, inverse at most 2^Δ−2; one-edge probability at least1/(2^Δ−1), triangle impossible for original directions above 1−t. No claim full poset balance for arbitrary D beyond guard.
