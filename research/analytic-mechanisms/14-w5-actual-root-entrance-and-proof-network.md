@@ -21534,3 +21534,68 @@ Remaining r0: with bound G≥−6Z common score lower260−150(u+v), v≤1. i1+ 
 All true k,l restoration sums therefore strictly positive in each genuine exterior, contradictory to the same original no-balance price. Converts actual 1910 M6/7 g1 U2 pX pos0 source guard without finite cap sign tables. New mechanism Ch13 actual ordinal e/X distance lower and same-law prefix debtor budget, root2012 scalar Q. Independent source and analytic audit passed; no claim g≥2.
 
 Exact original 1910 source and dedup: true p∈X sole V predecessor of e∈U2, original pos0 (p⇒y1⇒y2), M6 or7, p incomparable actual waist y. 2153 excludes p⇒y on both M, using exact raw N(y<p) from original root/waist restorations, and disjoint genuine early pair reserve. Remaining y⇒p⇒y1; the original g counts other X labels before e, with true physical other-X interval [min(l−1,c),min(l−1,M−1)]. 2154 excludes g=0, 2155 g=1 for both M; these prices don't need the waist sign but count only the remaining y⇒p guard to avoid overlap. Actual legal prefixes/suffixes and rank distance lower bounds, common diagonal polynomial and mandatory reserve groups verified. Six distinct scoped old source guard classes only, no native cap sign checks; g≥2 and whole h0/size grades not promoted.
+
+
+### 2037/40/47 — fork C4 all-nonempty and three true zero minima, exact strict source accounting
+
+## New one-marker donor: all four genuine C-min supports nonempty
+
+Suppose all four actual C minima have nonempty support in {p,q,pq,pqs}. If either p or q supports every actual minimum then every C name is above that head, so Ch14 common-supported-head true original root theorem (a→head already forced) proves contradiction. Otherwise both a genuine p-only and a genuine q-only actual minimum exist. No shell-width assumption is used.
+
+Take single globally fixed original price J=3E_ap+E_pq. Freeze any actual full C word and restore true fork heads and a,b. The first C name is an actual supported min, so min(p,q)=0 for actual physical head caps (names p,q also denote numerical cap in this paragraph). Let r=max(p,q), K=s cap with r≤K≤8,r≤7 and T(r,K)=r(2K−r+1)/2. The previously proved literal fork identity (R3) is
+J=−20−7K+3T(r,K)=−20+(3r−7)K−3r(r−1)/2.
+For p=0 this follows from Z=10+8K+3T(q,K), N(p<a)=5+3K+T(q,K), N(q<p)=5+4K. For q=0 the analogous counts Z=10+8K+3T(p,K), N(p<a)=5+3K, N(q<p)=5+4K+3T(p,K). Substitution in J=4Z−9N(p<a)−3N(q<p) gives the same identity. Both numerical directions are covered by one fixed price in original names.
+
+A nondecreasing upper envelope g(R) for r≤R is
+g(R)=−20 when R≤2; g(3)=−13, g(4)=2, g(5)=14, g(6)=23, g(7)=29.
+For r≤2 the K coefficient nonpositive, giving ≤−20; for r≥3 use K≤8, giving common concave polynomial −76+(51/2)r−(3/2)r² increasing for r≤7, with the displayed values. This is a rank identity and simple polynomial bound.
+
+Freeze an arbitrary literal σ after deleting the four actual C minima. At least one actual raw cap is zero. Choose one actual raw-zero minimum c. This selection is only a grouping of the same fixed J, not a change of scored comparison. If c supports both p,q (including pqs), its physical rank ≤3 in any literal gap-0 initial block, so r≤3 and every actual restored word has J≤−13.
+
+Otherwise c supports a singleton. Choose an actual opposite singleton t (exists by no common head); its true raw gap cap K_t≤4, since it misses two B heads and the other three actual minima. Keep every other actual mark, including c. In each exact literal extension W' of C minus t lying over the fixed σ, c remains in initial weak gap0, so W' begins with an actual C minimum and c rank≤2. Such W' are obtained exactly by restoring other three real minima and all their tied named orders.
+
+Restore t in its full actual genuine physical gap prefix, i.e. all ranks k=0..M before earliest actual successor in W' (or sentinel). There is one extension per rank because t is a genuine C minimum; all existing C labels and their literal order remain. Since K_t≤4 and only three other minima were restored, M≤K_t+3≤7. Every resulting word retains the same true head law and fixed price.
+
+If W' first minimum supports the head opposite to c, then after any t insertion both genuine heads have supported minima within ranks≤3 (c rank≤3; earlier other-head support rank≤1), thus r≤3 pointwise, J≤−13. If W' first supports c head (possibly both), then for t at k0, t supports the opposite head at rank0 and previous first min supports c head at rank1, so r≤1. For t at k≥1, W' first supports c head at rank0 while t supports opposite head at rank k, so r≤k. Consequently entire literal t-insertion orbit upper is
+Σ_{k=0}^M g(max(1,k)).
+The respective summands up to M7 are −20,−20,−20,−13,+2,+14,+23,+29. Initial prefix until rank3 negative; afterward all increments nonnegative and full M7 total −5. Thus every prefix negative, without any cap profile check.
+
+This proves whole actual all-nonempty C4 support guard. It also transfers to C3 (a singleton t raw cap≤5, only two other restored minima, M≤7), replacing prior more elaborate three-min support donor mechanism wherever opposite genuine singleton marks exist; no duplicate source credit. It is not claimed for C5 unless same cap+number of restored marks still bounds M≤7, and requires all actual C minima supported.
+
+
+Independent literal-source review: actual minzero chosen once after removing real minima, same fixed J in all true words; if chosen c supports both cap≤3, otherwise genuine opposite singleton t, actual naked cap≤4 and only three restored minima raise literal gap≤7. Exact scalar prefix g(max(1,k)) proof strict; no minzero cap sign table. F2 all nonempty 405 support/order logical pairs, 145 overlap with prior strong-winner containment, net260.
+
+## 5. Exact source accounting (structural counts only; independently reproduced counts)
+
+Fork C4 shell-width5 NEON3-011 total 2535 logical support/order pairs (not actual posets).
+- F1 1250 already archived independently, so no incremental count here.
+- F2 masks ∅,p,q,pq, head union nonempty, p,q before all minima, five s placements. Exactly three zero mins means sole support at one of four positions, with one of three masks p/q/pq: 12 tuples/order. Of these sole support at c1 (3/order) already covered by strong-winner containment. Other 9/order are disjoint from containment and all-nonempty theorem. Thus +45 F2 structural groups.
+- F3 sole pqs support, other3 zero: all 6 F3a +4 F3b are covered. Disjoint +10. Total additional +55 relative to already counted F1/F2 containment and signed all-nonempty 260.
+
+Fork C5 Hall D0 NEON1-010 denominator 8795 logical support/order pairs. Hall implies at least one pqs support and at least two nonempty supports. ≥3 zeros therefore exactly3 and exactly2 nonempty, one pqs. There are 70 support tuples (10 position pairs ×7 ordered nonempty-mask pairs with at least one pqs). The exact compatible logical pair count is 616, break-down (p,pqs)224, (q,pqs)168, (pq,pqs)168, (pqs,pqs)56. These are gross theorem-covered source IDs, not net grade absent curator disjointness. Among them structural 416 c1→q (other previous R2 transfer possible) and 16 S1 contains full union; do not add overlapping routes.
+
+For clarity, source count can be checked without any probability/score signs. For a fixed actual head order of three heads, insert them into five ordered c-min positions, weak counts g1≤g2≤g3 of preceding C names, 0≤g≤5. Exactly 56 shuffles. If a support has latest required head at rank r (1..3), then eligible support positions number 5−g_r. For two distinct supported types with latest required ranks r≤s, number of ordered distinct eligible positions is (5−g_r)(5−g_s)−(5−g_s). Across all shuffles the four gaps in the head order form a uniformly enumerated composition n0+...+n3=5, with g_r=sum of first r gaps. Direct stars-and-bars moments E n_i=5/4, E n_i(n_i−1)=2, E n_i n_j=1 for i≠j give E g_r=5r/4 and E g_r g_s=rs+9r/4. Therefore total compatible placements for distinct supported types is 56(20−4r−5s+rs). For identical supported types divide by 2. Fork fixed head order p,q,s gives above counts 224,168,168,56 immediately. This is structural denominator arithmetic only.
+
+Other actual sources covered gross, no automatic net:
+- C4 edge-isolated shell-width5 NEON C4 denominator 7112: exactly3 zero supports forces sole supported mask q/pq/ps/pqs. Across 3 actual head orders, compatible gross 630 groups, per mask 210/175/140/105. For fixed head order and last required head rank r, 35 weak shuffles of 4 C mins/3 heads have mean g_r=r (stars-and-bars), so number 35(4−r), summing head orders gives counts. No shell≤4 or previous grade reconciliation.
+- C5 edge-isolated Hall denominator 62260: exactly3 zeros and 2 nonempty types, Hall requires actual distinct q/s supporters. Unordered mask pairs (q,ps),(q,pqs),(pq,ps),(pq,pqs),(ps,pqs),(pqs,pqs), gross respectively 560,504,504,448,392,168, total2576. The same 56(20−4r−5s+rs) formula summed over 3 actual head orders gives these counts. No prior grade/dedup claim.
+- C4/C5 star shell-width5 Hall requires ≥2/3 distinct supported minima respectively; ≥3 zeros would prevent this, so no shell5 star credit here. Other true B shapes or shell widths remain valid conditional theorem but no size grade asserted.
+
+All counts are actual support/order logical IDs, not actual posets nor historical proof-key counts.
+
+Independent exact generator source readback using true support ideals, D=1 for C4 shell-width5, actual Hall D=0 for C5, compatible actual strong merges. Fork C4 ≥3zero 280 gross: already covered F1 210 and containment F2 15, exactly45 additional F2 and10 remaining F3, disjoint from all-nonempty. Net +315 to prior1650 = **1965/2535 strict (77.51%)**, math2535/2535, shell-width5 only. Conservative initial local strict lower-bound ledgers for separate exact immutable sources, no prior local strict source overlap reconciled: fork C5 Hall **616/8795 (7.00%)**, edge+isolated C4 shell5 **630/7112 (8.86%)**, edge+isolated C5 Hall **2576/62260 (4.14%)**. Each is unique IDs WITHIN its source and lower bound only; no new global net or summing across sources, previous other strict routes/overlaps unknown. Full mathematical coverage already accepted. No whole-size strict promotion, all C3 strict unchanged.
+
+### 2021/47 — actual multiple dangerous common minima, strict capacity exits
+
+Actual A1/B8 h3, genuine C-min dangerous means complete strict D={a,b} (sup0) or {a,b,p} (sup1), with no B follower ancestors. Each such c actually misses q,r and all four B followers (six), also p if sup0. All genuine C-mins mutually incomparable. This proof uses true full upper sets, NOT reduced weak caps; withdrawn 2020 source inference must not be used.
+
+If at least three distinct dangerous c1,c2,c3, each misses the other two and thus has at most one additional actual C incomparable if sup1, or zero if sup0. Pigeonhole two of the three have same sup and hence identical complete lower sets. Call them u,v. Every true successor of u/v lies in C (since C is common upper part, cannot lie below a private B name). Every genuine C point other than u,v is either above them or incomparable, since they are actual C minima. The third designated minimum misses both; therefore U(u) minus U(v) and U(v) minus U(u) each size≤1. By signed actual equal-lower one-exclusive-successor lemma, P(u<v),P(v<u) each≤2/3, so balanced pair. Sup0 pair has identical upper too. This is a strict actual source exit, independent of original c/s/t slots. Width5 bounds dangerous count≤3 (actual q,r plus all dangerous form antichain), not needed for proof.
+
+With exactly two dangerous minima both sup0, each spends 7 misses on p,q,r and four B followers, plus one on the other minimum. At most one further C incomparable each; same actual lower and one-blocker both directions give balanced pair. Thus this entire two-sup0 actual source also strict.
+
+If exactly two dangerous minima of mixed support, let c0 sup0, c1 sup1. c0 misses 8 known labels incl c1, leaving at most one further C incomparable. Then U(c1) minus U(c0) size≤1 and D(c0)⊂D(c1). Signed actual one-blocker with lower containment yields P(c1<c0)≤2/3, so under NB original strong c0→c1. Thus one may select c0 as earliest original dangerous C-min; if one is before r, signed early 1935 source applies. Conditional original direction only, not whole mixed source.
+
+With exactly two sup1, both have identical full D and at most two further C incomparable each; if upper-exclusive differences each≤1 direct balance. Otherwise original strong winner u→v requires |U(u) minus U(v)|≥2, so exact two distinct genuine C exclusive successors exhaust v remaining incomparability capacity. All other C other than u,v and these two above v. This exact saturation is a new structural reduction, not full proof for two sup1.
+
+
+Independent actual one-blocker source: signed Ch13 1205pk directional guard |D(r) outside D(x)|+|U(x) outside U(r)|≤1 ⇒ P(x<r)≤2/3. For mixed actual c1,c0, x=c1,r=c0 makes lower difference empty, U(c1) outside U(c0)≤1; c0⇒c1 under NB. Same-sup pair both upper-exclusive ≤1 yields real balance. Strict ≥3 dangerous or exactly two sup0; mixed/two-sup1 only stated structural reductions. No use of withdrawn weak cap inference, no smaller B without actual adjusted degree budget, no whole h3 grade.
