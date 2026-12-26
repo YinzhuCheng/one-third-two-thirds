@@ -4299,3 +4299,173 @@ Exact source +18 beyond prior +20: R23 Sc=p, Sd=pq/ps/pqs, Se empty (3); R30 e e
 
 # R24 remaining source selected d transfer: exact8 independent
 Actual NEON4-009 R24 pqcsde, t_p=d, earlier R17 q-before-s transfer removes Sc=pq, leaving Sc=p, Sd∅/q, Se any6. Exactly12 residual logical pairs. For Se∈{p,pq,ps,pqs}, actual c,e both p-supported and selected d omits p,s (may q), original s→d true strong after s, a→p forced. Apply literal same theorem 3E_ap+E_s[selected] by renaming actual d→selected e and actual other e→other d in previously signed root1328/1329/1339: W5_A1B4_edge_C3_R18_R23_R30_twenty_independent_P0_orbit_and_first_e_audit_1755.md and W5_A1B4_edge_C3_R23_R30_all18_independent_selected_s_supporter_column_donor_audit_1755.md. These proofs only use selected min p/s absence, two actual other p supports, actual q of selected or empty and full restore caps, and fixed a→p,s→selected. They never use a strong C-min comparison, so swapping other label names doesn't alter proof. If selected d=q use previous all-q-supported-selected branch; if d empty use all18 theorem arbitrary other true p-support. Full original σ/tie/a weights unchanged. Thus 2×4=8 exact additional R24 groups strict math/source transfer, independent PASS. Remaining four Sd∅/q, Se∅/q assigned root; no overlap or count update.
+
+
+## A3/B7 paired comparable earlier b-only depth1: true HY and YS/HYS closures, Hdesc direction gates 2070/71/73/74
+
+Root and curator source PASS, independent reconstructed common Newton coefficients. Actual comparable L<M, L b-only d1; 2070 exact HY later support, 2071 exact YS/HYS both depths, two global scores selected once by original orientation of L/s (or balance), genuine fixed raw weights and common arm-gap products. 2073/74 actual arbitrary later Hdesc only FORCE original L→s and y→L; not a contradiction of whole branch. Coefficientwise symbolic low-degree layer bounds explicitly retained, no native cap sign enumeration. No whole B7 increment.
+
+# 2070 — paired earlier b-only depth1 comparable, later exact HY={b,H,y}
+
+Actual D9 A3/B7, paired pure weak arm y<s, original H→y. Two K L<M, L depth1 exact B ancestors {b}, M exact B ancestors {b,H,y}, either depth1/2. Same single original composite price2067
+ 3f+6e+14≤60r, f=P(a<H),e=P(A2<L),r=P(a<b).
+2040 true nested-lower one-blocker gives e≥1/3 (NB thus >2/3), so this price contradicts f>2/3,r<1/3. Not an f-only price or change by fiber.
+
+All exact true ordered-slot V scores, actual inactive pool per genuine late M slot, and common m≤6 proof 2067 remain unchanged: later lower cutoff any≥2, active row proof i≤4; if H late, m≤3 and M waiting H makes no M active, inactive bracket≤0. M's support of size3 weakens its inactive position cap relative Y-only, but m≤6 need no cap at all since G=U+(8−m)(D)_+<0. Later support true both H,y; if either after R no active M. At m7 all B before R.
+
+## m7 exact true cutoff and composite reserve
+At m7, L actual inactive cap≤1. M misses four B and 2/1 A (depth1/2), comparable L, so at most3 or4 full C incomparable; n_M≤3 or4. G=U+D (D>0) at H B rank i2,3,4 exactly369,936,1296 respectively from2067. Both active later true lower a=max(rank H,rank y). Actual winner i2 has y rank a3..6 (y<s). Losing i3 has y2 and a3; losing i4 has literal b,y,s,H and a4.
+
+Use A true active ordered sum V as2067 and upper A+cap_M G. Winning i2, x=a−3∈0..3, exact common polynomial (2067 plus one extra inactive cap·369):
+ M depth1: −5101+2440x−250B2(x)−390B3(x);
+ M depth2: −4326+1900x+90B2(x)−470B3(x).
+Both negative for x≤2, only x3 (a6) debt≤1079/1174. Losing i3,a3 exact upper−1240/−213 respectively; losing i4,a4 exact upper3240/4012. These are single shared V formula evaluated at genuine lower support branches, no per-geometric cap replay.
+
+For literal B-prefix triple b,H,y,s / b,y,H,s / b,y,s,H all three actual orders permissible and same retained suffix, actual K order L<M. True later M lower3,3,4 respectively (M waits H,y, misses s). Pool complete three actual retained word orbits under same global fixed score; using winning x0 upper−5101/−4326 and losing values above combined ≤−3101/−527. Every actual literal triple paid without unrelated donor. Nontriple losing i3,a3 independently negative. Nontriple winning y rank3..5 independently negative.
+
+Only high winning y rank6 remains; s then rank7. In its retained B word promote y to immediately AFTER H (rank3), not before H: y true lower b, every crossed label is incomparable (none actual predecessor of y), retaining s last. New target still winning H rank2, later M exact lower changes a6→a3 while actual L/M upper support suffix unchanged. This target is nontriple (s rank7), with entire true orbit upper≤−4326 including its own actual inactive group. Each such target has at most ONE inverse retained high-debt word with y rank6 (move y back to that rank); if invalid omit. Thus ≤1174 debt paid, still negative. No literal triple reserve reused. This donor is by genuine retained B word and entire orbit sum, not equalized actual slot multiplicities. All fixed original labels and composite price unchanged.
+
+Hence exact HY later support and earlier b-only d1 comparable closed for paired arm, both later depth colors. Does not yet cover later waits s or Hdesc, or earlier winner-only depth1.
+
+# 2071 — paired earlier b-only depth1 comparable, later exact YS or HYS, two global orientation prices
+
+Actual D9 A3 chain/B7, paired genuine weak arm y<s, original H→y, two K L<M, L actual depth1 exact B ancestors {b}, later M exact B ancestors {b,y,s} (q3) or {b,H,y,s} (q4), either depth e=1/2. This is new compared2067/2070. Use original fixed names r=P(a<b), g=P(T<L), p=P(y<H), e0=P(A2<L), u=P(L<s). (Use d below for actual depth of M to avoid collision with e0.) By2040 under NB: r,g,p<1/3 and e0>2/3; fixed pair L,s is genuinely incomparable (L common, s private, L does not wait s). If u balanced done. Otherwise choose ONE score by actual global strong orientation:
+- if u<1/3: prove J1=6−12r−2g−p−3u≤0. Weighted four probabilities all below1/3 contradict.
+- if u>2/3: prove J2=4−17r−g+2e0+u≤0. Under NB 17r+g<6, 2e0+u>2, contradiction.
+We prove BOTH inequalities for this actual structural family, no per-fiber orientation. No assumption on f=P(a<H) needed.
+
+## Exact true orbit model and pooled inactive counts
+Freeze actual B/full-C exterior deleting L,M. m B before R. H B-rank i if before R, p indicator I=[y<H] fixed on retained B order. Let h be B-rank of s if before R, else m+1 (s late). If M exact YS, active M lower gap a=h; if HYS then a=max(h,i), and no M active if H or s after R. Active ordered gaps j1..m for L, l≥a for M, j≤l. Actual first k=j+1,t=m+3−k,C=B(t+1,2)−[d2]B(m+2−l,2), B(z,i)=binom(z,i). Exact Z=kC+t B(k+1,2)+B(k+2,3), R0=C+tk+B(k+1,2), G=B(k+2,3) for T<L, E=t B(k+1,2)+B(k+2,3) for A2<L. U=[j<h]Z for L<s (when s after R, always1 if L active). Raw signed scores:
+ V1=6Z−12R0−2G−I Z−3U;
+ V2=4Z−17R0−G+2E+U.
+M inactive, L active: same formulas with t=m+2−k,C=B(t+1,2). Let A_i be complete both-active ordered-gap sum, U_i (use letter U_i here only for total score) complete L-only active sum. Both inactive Z_f=B(m+3,3),R_f=B(m+2,2), E=G=Z_f. If s before R, U=0; if s after R, for V1 upper use U=0, for V2 upper use U=Z_f (actual U between); thus D1=(4−I)Z_f−12R_f, D2≤6Z_f−17R_f (if s beforeR exact D2=5Z_f−17R_f). Every genuine late M slot permits the complete active L orbit; n_L≤8−m and n_M≤7−m+q+d−1 by actual degree (L misses 2 A+6 B; M misses 3−d A and7−q B, comparable L). Both inactive count N≤n_L n_M. Therefore full orbit upper A_i+n_M[U_i+(8−m)(D_i)_+] for m≤6; if bracket signed may drop whole inactive pool. For m7 all B before R, exact fixed s before R, D2=5Z_f−17R_f, n_L≤1. Keep actual n_M and N separately for common pooling below.
+
+Actual paired support: if H wins, s rank≥4; if H loses s rank≥3, and h3 literal H4 or H-late. If HYS and h3,H4, true later cutoff a4 (otherwise H late, no M active). If YS or any other actual H-before-R case, a=h. These are exact B support conditions. 
+
+## m≤6: J1 all complete genuine retained words negative
+Both-active sum for h≤m, a=h, winning (I0), x=h−4,y=m−h,x+y≤2. Exact common binomial polynomials by summing displayed V1:
+ d1: −441−325y−196x+501B2(y)−30xy+B2(x).
+ d2: −450−376y−205x+396B2(y)−63xy−2B2(x).
+Use B2(z)≤z/2 on z≤2; both strict.
+Losing (I1), x=h−3,y=m−h,x+y≤3:
+ d1: −400−566y−308x−34B2(y)−326xy−96B2(x)+256B3(y)+70xB2(y)−63B2(x)y−B3(x).
+ d2: −394−561y−309x−60B2(y)−334xy−98B2(x)+208B3(y)+52xB2(y)−69B2(x)y−B3(x).
+Both strict since B3(y)≤y/3 and xB2(y)≤1. HYS special h3,a4 (actual H4): v=m−4,0≤v≤2, exact respectively −486−514v+228B2(v), −493−553v+148B2(v), strict. If M cannot active, A=0.
+
+Inactive U1 maximum when h minimal: h4 winning, h3 losing; moving h later only increases actual L<s count and decreases V1. For m≥3 winning set v=m−3≤3: U1≤−338−76v+99B2(v)+76B3(v)<0 (B2≤v,B3≤v/3). For m≥2 losing v=m−2≤4: U1≤−198−128v+7B2(v)+42B3(v)+13B4(v)<0 (B2≤1.5v,B3≤v,B4≤v/4). Smaller m all L active before s, hence score≤3Z−12R0−2G<0 since k≤3 gives R0≥Z/3. D1≤0 m≤6, since Z_f/R_f=(m+3)/3≤3. Thus full late M pooled bracket negative, regardless true cap or actual inactive count.
+
+## m≤6: J2 all complete genuine retained words negative
+For each both-active actual later gap l≥a≥h≥3, set h=l to upper bound positive L<s (U), because actual h≤l. True score V2 independent i. Put x=l−3,y=m−l,x+y≤3. Common full row j1..l:
+ d1: −319−76y−63x−10B2(y)+30xy+119B2(x)+7xB2(y)+47B2(x)y+86B3(x);
+ d2: −309−56y−70x+16xy+114B2(x)+37B2(x)y+86B3(x).
+For d1 x≤2 use xy≤2,xB2(y)≤1,B2(x)y≤1,B2(x)≤x,B3(x)≤x/3, upper ≤−205+(84+2/3)x<0. x3 forces y0 and exact−65 (same polynomial). For d2 use xy≤2,B2(x)y≤1,B2(x)≤x,B3(x)≤x/3, upper≤−240+(72+2/3)x<0.
+Inactive U2 worst h>m (all L before s). v=m−1≤5:
+ U2≤−47−80v−12B2(v)+39B3(v)+18B4(v)
+ ≤−47+16v−12B2(v)<0 (v≤2 immediate, v≥3 B2≥v).
+ D2 upper 6Z_f−17R_f. Exact U2+(8−m)D2 with both worst terms:
+ −236−143v+53B2(v)+42B3(v)−6B4(v).
+Use B2(v)≤1.5v+0.5B4(v), B3(v)≤v+B4(v), B4(v)≤v, gives ≤−236+41v≤−31. Thus bracket with positive part also negative. All m≤6 actual retained word groups signed for both prices.
+
+## m7: genuine complete weak-arm order group, common upper-cap counts
+All7 B before R. Delete y,s in addition to L,M. Retained B private remainder is b,H,three true H descendants in their fixed actual order. Genuine weak arm reinsertion ordered gaps j≤l, 1≤j≤Y, j≤l≤S, true upper gaps Y≤S≤5 given earliest retained actual B successor of each; all such pairs legal (only actual lower b and y<s, and all full C suffix after B). Nested Y≤S since every successor of s is also successor of y. Genuine retained B order determines all actual weak-arm placements, and all such words have exactly same real inactive slot counts n_M and N (all B predecessors before R; true upper full-C suffix unchanged). Thus pool complete actual y/s order group, no per-fiber score choice. For individual pair j,l:
+ i=2 if j>1; i=3 if j=1<l; i=4 if j=l=1.
+ h=l+2 actual s B rank; a=h (q3) or max(i,h) (q4). I=[i≥3].
+Let A_sum and U_sum be sums of A_i and U_i over all true arm gaps, D_sum same summed exact both-inactive scores (s before R so U=0). n_M≤q+d−1=:cM, n_L≤1, 0≤N≤n_M. Entire actual group A_sum+n_M U_sum+N D_sum is bounded by max of three affine endpoints
+ P0=A_sum, P1=A_sum+cM U_sum, P2=A_sum+cM(U_sum+D_sum).
+No artificial independence of actual inactive counts; SAME counts for actual complete arm group.
+
+Here are explicit common polynomial envelopes for these endpoints. They follow by exact finite binomial summation of the same two-level V formulas above over active j/l and genuine ordered weak-arm j/l, using x=Y−1,y=S−Y,x+y≤4. To specify the calculation unambiguously: for each later weak-arm gap l=1..S and earlier weak-arm gap j=1..min(Y,l), set i,h,a as just displayed, A=Σ_{r=a..7}Σ_{w=1..r} V(7,w,r,[i≥3],h,d), U=Σ_{w=1..7} V(7,w,null,[i≥3],h,d), D1=(4−[i≥3])B(10,3)−12B(9,2), D2=5B(10,3)−17B(9,2). Sum these actual expressions over weak-arm gaps and form P endpoints. Expand in B(x,j)B(y,k), using hockey-stick/Pascal or the equivalent common forward-difference coefficient formula. The following layer envelopes are coefficientwise upper bounds across q,d as indicated, with higher total degrees vanishing on actual x+y≤4. This is a shared polynomial envelope, not signs checked at each cap.
+
+### J1 (all q,d,all endpoint choices)
+Degree layers bounded above: constant−936; both linear coefficients≤−2232; all degree2 coefficients≤−512; all degree3 coefficients≤792; all degree4 coefficients≤2516. Thus u0=x+y≤4, by Vandermonde, upper
+ −936−2232u0−512B2(u0)+792B3(u0)+2516B4(u0).
+Use B3≤(2/3)B2,B4≤B2/6,B2≤1.5u0 to get strict (positive higher-degree minus negative B2≤435.34 B2≤654u0<2232u0). No per-cap sign assertion.
+
+### J2
+For P0 all q,d, and P1/P2 grouped by actual M support size q, use the following coefficientwise upper layer envelopes (degree d order B_d(y),xB_{d−1}(y),...,B_d(x)):
+ P0:
+ d0 −1987; d1(−1342,−2684); d2(1084,826,1910); d3(−319,366,1051,732); d4(−118,−665,−1199,−1705,−1877).
+ P1/P2 q3:
+ d0 −3917; d1(−2188,−4376); d2(1584,850,2369); d3(−279,1026,2331,2052); d4(−130,−659,−1167,−1649,−1847).
+ P1/P2 q4:
+ d0 −3646; d1(−2470,−4940); d2(1729,858,2522); d3(−269,1191,2651,2382); d4(−134,−657,−1159,−1635,−1837).
+For pure y axis x0, all strict using B2(y)≤1.5y, higher terms negative. Pure x axis y0 with x≤3, use B2(x)≤x,B3(x)≤x/3, all strict. Sole x4 endpoint of these common polynomials respectively −212,−846,−583, strict. For mixed x,y≥1, put X=x−1,Y'=y−1,X+Y'≤2. Exact shifted expansions of the THREE UPPER envelope polynomials (not individual cap functions), degree0; degree1(Y',X); degree2(B2(Y'),XY',B2(X)):
+ P0: −5187; (934,1103); (466,1044,1988).
+ q3: −9631; (1272,1174); (1672,3040,5103).
+ q4: −10198; (1308,1091); (1994,3541,5920).
+Thus bound by using linear maxima times2, quadratic maxima times B2(X+Y')≤1; respectively −993,−1984,−1662. Strict. These shifted polynomials are common analytic envelopes on the entire cap simplex, no per-geometry sign table.
+
+Consequently all m7 genuine arm groups have negative J1 and J2, so both global inequalities hold. The actual orientation of fixed pair L,s (or direct balance) selects contradiction. This closes paired earlier b-only d1 comparable later exact YS or HYS, both colors. It is a new actual L/s gate, not an application of the incompatible 1755 sandwich. Does not assert arbitrary later Hdesc support or whole B7.
+
+# 2073 — paired b-only depth1 comparable, later true H descendant: global low-u exclusion
+
+Actual A3 chain/B7 h2 paired weak arm y<s, winner H→y, L<M, L true depth1 exact B ancestors {b}; M either depth and requires at least one genuine strict H-descendant B ancestor. M may also wait y and/or s (requiring s implies y). Use fixed original probabilities r=P(a<b), g=P(T<L), p=P(y<H), u=P(L<s). Under NB r,g,p<1/3 and u∉[1/3,2/3]. Prove the SAME global inequality
+ 44−81r−18g−12p−21u≤0.
+All four probabilities below 1/3 imply strict positive left side, since (81+18+12+21)/3=44. Thus actual NB forces u>2/3. This is ONLY a direction gate, not whole family closure. The 1755 two-arc sandwich cannot apply directly: see 2069, actual L∥T violates the required p<t for corresponding marks.
+
+## Exact underlying law
+Use complete true 2071 retained B/full-C orbit, same actual active L gap j, active M gap l≥actual last B ancestor a, j≤l; m B before R; k=j+1,t=m+3−k and C=B(t+1,2)−[M depth2]B(m+2−l,2) using B(n,k)=binom(n,k). Actual Z=kC+tB(k+1,2)+B(k+2,3), R0=C+tk+B(k+1,2), G=B(k+2,3). Let I=[y<H] and h actual s rank, or m+1 when s late. U=[j<h]Z. Signed row
+ V=(44−12I)Z−81R0−18G−21U.
+For inactive M, same row with t=m+2−k,C=B(t+1,2). For both inactive use D≤(26−12I)B(m+3,3)−81B(m+2,2), exact if s before R; else discard the nonpositive −21U term. True degree cap n_L≤8−m, n_M≤7−m+q+d−1, where q is M's actual number of B ancestors and d its depth. Both inactive N≤n_L n_M. These are literal actual counts, no modified pair identities.
+
+## s late or M inactive in m≤6
+If s late, active rows have U=Z. Set I=0 for upper bound and write V=(23k−81)C+[23(k+1)/2−81]kt+[5(k+2)/3−81]B(k+1,2). Here 2≤k≤7,1≤t≤9−k,0≤C≤B(t+1,2). For k≤3 first two terms nonpositive. For k4/5 first term≤34·15=510, second nonpositive, negative final magnitude≥66·10=660. For k6/7 first term≤80·6=480 and second≤11·7·3=231, final magnitude≥66·21=1386. All strict.
+
+When m≤6, D≤0 since Z_f/R_f=(m+3)/3≤3. For inactive M the complete active L sum U0 is largest if h is smallest: h4 for I0, h3 for I1 (actual y<s and H winning/losing). Smaller m<3 when all L before s already signed by preceding row. For m≥3 put v=m−3≤3, exact common polynomials of U0 at these early h, directly summing V:
+ I0: −2187−357v+784B(v,2)+555B(v,3)+114B(v,4).
+ I1: −2553−1167v+124B(v,2)+303B(v,3)+78B(v,4).
+The first is convex over integer v and both endpoints negative (v0 −2187,v3 −351); the second ≤−2553−1167v+(124+101)v<0. Thus all actual inactive pools negative, even if a true M ancestor after R and no both-active row. When s before R and M active, all necessary B ancestors are in prefix; the next section includes these m≤6 too.
+
+## Shared complete true weak-arm orbit
+When s and every actual M B ancestor are before R, delete y,s along with L,M. Remaining B prefix has b,H and genuine H descendants, length m−2. Since M waits a strict H descendant, m≥5. Let c be retained rank of its latest strict H-descendant ancestor, 3≤c≤m−2. Weak arm actual upper gaps Y≤S≤m−2 determined by first true retained successors (or end of prefix); true insertion gaps 1≤j≤min(Y,l),l≤S all legal, and every such word shares exact inactive count n_M and N: true suffix and every M B ancestor location before R unchanged in this complete group. (For m<7 all B outside prefix remain unchanged; they are not silently moved.) Let htype h'=0,1,2 according to which weak ancestors M actually requires: neither, y only, or y and s. Exact physical H-rank i=2 if j>1,3 if j=1<l,4 if j=l=1; s rank h=l+2, latest strict H-descendant rank cv=c+[j<c]+[l<c]. Thus actual last M ancestor a=cv, max(j+1,cv), max(h,cv), respectively. Exact q≤c+h' because all required retained B ancestors precede or equal c. Set cM=7−m+c+h'+d−1,cL=8−m. For each arm placement A=sum_{r=a..m}sum_{w=1..r}V(m,w,r,I,h,d), U0=sum_{w=1..m}V(m,w,null,I,h,d), D as above exact. Sum each across genuine arm placements. Entire group A+n_M U0+ND is bounded by max of endpoints A, A+cM U0, A+cM(U0+cL D), since 0≤N≤cL n_M. This is shared cap count, never independent maxima across the original full weights.
+
+## Common analytic binomial envelopes
+Put x=Y−1,y'=S−Y,u0=x+y'≤m−3. Expand the three endpoint common polynomials in B(x,i)B(y',j) by finite binomial summation. Explicit calculation is fully specified by the displayed A,U0,D and retained arm sums: coefficient at i,j is sum_{v=0..i,w=0..j} (−1)^(i+j−v−w) B(i,v)B(j,w) P(v,w). The following are coefficientwise upper layers across h'=0,1,2,d=1,2 and three endpoints, layer order B_d(y'), xB_(d−1)(y'),..., B_d(x). Only layers through m−3 are necessary; terms beyond vanish throughout true cap simplex. These are shared low-degree symbolic coefficient bounds, not per-cap sign checks.
+ m5,c3: (−4759); (−6859,−8018); (−2205,−5779,−8060).
+ m6,c3: (−9255); (−14715,−12618); (−5670,−10083,−16173); (13235,13138,13512,19556).
+ m6,c4: (−4630); (−7360,−5348); (−2940,−4078,−7123); (−189,−3318,−6447,−6636).
+ m7,c3: (−11280); (−21612,−7332); (−10605,−9030,−20685); (14945,9505,4965,11030); (−6233,−2417,2326,9045,6635).
+ m7,c4: (−6919); (−13807,−1142); (−7350,−2875,−10645); (−546,−8442,−16338,−16884); (32410,38040,44090,50140,69772).
+ m7,c5: (−3311); (−6755,1022); (−3780,7,−3878); (−294,−4368,−8442,−8736); (777,−84,−273,−462,−357).
+
+Uniform sign from structural degree budget:
+ m5,c3 and m6,c4 all coefficients negative. m6,c3 use B3(u0)≤u0/3, so positive third layer≤6519u0<12618u0. m7,c3 use B3(u0)≤(2/3)B2(u0), B4≤B2/6, B2≤1.5u0. Total higher layers after negative degree2 at most (14945·2/3+9045/6−9030)B2<2442B2≤3663u0<7332u0.
+ m7,c4 if u0≤3 all layers nonpositive. If u0=4, fourth layer bounded69772. For x≤1, y'≥3, first two negative layers already reserve ≥3·13807+1142+3·7350+3·2875>69772. For 2≤x≤3, degree2 reserve≥6·2875+(10645−2875), degree3 reserve≥3·8442+546, degree1 reserve≥13807+3·1142. With constant6919, sum>69772. For x4, degree2+degree3 alone ≥6·10645+4·16884>69772.
+ m7,c5 if y'≥1 then linear≤−6755+3·1022<0, degree2 positive≤42, degree4 positive≤777, constant−3311 enough. If y'=0, x≤1 strict, x≥2 use B2(x)≥x−1 and negative −3878B2(x) pays 1022x; fourth pure x coefficient negative. All strict.
+
+Hence all actual common groups and late branches yield the same fixed global inequality. We have rigorously forced L→s if NB, conditional on this precise earlier-L/later-Hdesc family. The high-u direction and winner-only earlier comparable are not claimed. Root and curator PASS conditional; no new source count.
+
+# 2074 — actual global L<y gate for paired earlier b-only d1, later strict H descendant
+
+Same actual earlier-L/later-M structural guard and literal true rank model as2073. Put v=P(L<y), r=P(a<b). Prove 19r−v≥17/3, i.e. 17Z−57R0+3N(L<y)≤0 on the entire actual law. Under NB r<1/3, so v>2/3 impossible. Thus fixed y→L under NB. Together2073, fixed L→s, hence A2→L→s and y→L→T force A2→s and y→T under no balance (transitivity of strong order in absence of balance follows union bound). This is a conditional orientation gate, not whole branch exclusion.
+
+Use V=(17+3[j<h_y])Z−57R0, exact underlying Z,R0,k,t,C and active j/l as2073. If y late, use all active L<y. Both-inactive D≤20B(m+3,3)−57B(m+2,2); if y before R, exact 17B(m+3,3)−57B(m+2,2).
+
+## All inactive groups
+For m≤6, worst U0=complete L-only active sum takes every L<y. Put v0=m−1≤5. Exact sum by binomial summation
+ U0=−162−278v0−47B(v0,2)+129B(v0,3)+60B(v0,4).
+For v0≥1 its second difference is −47+129v0+60B(v0,2)>0, so upper by negative endpoints v0=1 (−440),5 (−432); v0=0 immediate. D≤0 if m≤5 by Z_f/R_f=(m+3)/3. At m6 D≤84 and n_L≤2, so U0+2D≤−264. All actual inactive pools negative. For m7 all B before R, y rank≤6 since y<s. Max U0 by h_y6 gives exact −30, using same displayed literal j sum (constant small rank evaluation at a true extremum, not a cap profile). D=17·120−57·36=−12. No inactive reserve reused in active proof.
+
+## Both active m≤6, every actual retained word
+For fixed later M gap l≥3 (true strict H-descendant ancestor), upper all L<y and sum j1..l; put x=l−3,z=m−l,x+z≤3. Exact common polynomials:
+ d1:
+ −911−137z−133x+9B2(z)+153xz+417B2(x)+43xB2(z)+166B2(x)z+289B3(x).
+ d2:
+ −920−155z−176x+67xz+397B2(x)+126B2(x)z+289B3(x).
+Use x+z≤2: positive degree2≤417, no degree3. If x+z=3,x≤2, degree2 at most 417+2·153=723 (if x≤1 smaller), degree3 at most166, and linear reserve≥399; strict. Sole x3 forces m=l6, row upper d1 230,d2 32. But both y,s after R impossible at m6 (B7 has only one B after R). Thus actual y rank≤6 and the true j6 row has L after y. Restore omitted −3Z there, Z≥7·2+2·B(8,2)+B(9,3)=154, enough. This is a true compulsory row, not a substitution of score or chosen cap.
+
+## Both active m7 common true weak-arm group
+All B before R. Delete y,s and L,M and use precisely 2073's retained prefix b,H,3 strict H descendants, latest M ancestor c∈{3,4,5}; genuine weak-arm gap caps Y≤S≤5. Let x=Y−1,z=S−Y,x+z≤4. For each weak-arm gap j,l, exact y rank j+1, s rank l+2, latest Hdesc rank cv=c+[j<c]+[l<c], actual M lower a=cv/max(j+1,cv)/max(l+2,cv) for support type0/1/2. Compute A=sum_{l=1..S}sum_{j=1..min(Y,l)}sum_{r=a..7}sum_{w=1..r} V(7,w,r,d,w<j+1). Complete actual group. Since all inactive pools independently negative, no need use their weights as active donors.
+Coefficientwise upper layers of the common polynomial A across d=1/2 and three true support types, layer order B_d(z),xB_(d−1)(z),...,B_d(x), from displayed binomial sums by standard forward differences:
+ c3:
+ (−4683); (−4683,−8142); (0,−3459,−1983); (2455,4438,7416,8732); (−2295,−2295,−2295,−638,−4602).
+ c4:
+ (−2653); (−2653,−4490); (0,−1837,−853); (0,0,984,1110); (4792,6834,8876,11077,15207).
+ c5:
+ (−1058); (−1058,−1708); (0,−650,−158); (0,0,492,555); (0,0,0,63,45).
+Signs by genuine degree budget, no individual cap tests:
+ c3 if x≤1, positive third layer≤4438 B3(x+z)≤4438(x+z), paid by linear. If x≥2 and x+z≤3, third layer≤8732 while linear reserve≥16284. If x+z=4,x2, third=2·7416+2·4438=23708<2·8142+2·4683. If x≥3, third≤34928, linear≥29109, degree2 reserve≥3·1983, constant4683 enough. 
+ c4 if x+z≤3, positive third ≤1110<2653. If x+z=4 and x≤2, fourth≤8876, third≤1968, linear reserve≥10612 plus constant2653. If x≥3, fourth≤15207, third≤4440, linear≥16123, degree2 reserve≥2559 plus constant2653. Strict.
+ c5 third≤555B3(x+z)≤555(x+z), fourth≤63, constant and linear enough.
+
+Thus every actual group negative under fixed original price, so 19r−v≥17/3 globally, forcing v<1/3 under NB. This proof does not assume s is late or that M requires s; all three actual support types and either depth covered. Combined2073 gates, the remaining four actual fixed orientations of A2<y and T<s are distinct next targets. Author candidate, independent audit pending, no whole branch count.
