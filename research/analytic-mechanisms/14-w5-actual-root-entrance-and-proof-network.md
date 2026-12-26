@@ -9073,3 +9073,53 @@ for M=2..3, L=1..5+M, d=max(0,L−5)..min(M,L−1):
 No native graphs, actual Y-prefix scans or independently selected fixed K weights. Finite arithmetic nonetheless bearing and independent replay requested.
 
 All genuine retained words and exact actual y restorations satisfy signed bound, hence whole-law fixed mean price under NB contradiction. All pairwise-incomparable Kset M2/3 no-q1 singleton low-u, arbitrary actual depths, now covered if independently signed. Unique-depth1-min prior1205sk and all-depth2 prior2114 complementary; comparable third K with ≥2 depth1 minima still separate. No whole B6 count.
+
+## NEON1-013 full actual chained followers C1–2, internally repaired 38,993/38,993 STRUCTURED
+
+Prior original author partial accepted 38,926; two erroneous singleton price families and real D9 W5 countercontrols remain visible in previous subsection. INTERNAL repair replaces all Tier3b prices with 33 fixed sums, independently replayed all 71 slot pairs. Curator separately parsed 33 groups and checked all 71 slots unique and original forward incomparable comparisons (zero violations). Root direct exact integer replay all four (v,k) min0 count and maxima agrees; worst −58. Net +67 only to actual logical math ledger, no double credit to last4 previously signed. Entire task target math 38,993/38,993 after correction, not original external answer as written. Stronger Tier1 40/41 head branches arbitrary C, sole residual head m≥3 unresolved. No strict or whole A1/B6 size increment.
+
+# NEON1-013 Tier3b independent repaired fixed prices, 71/71
+This supersedes only submitted erroneous Tier3b certificate, not the mathematical partial audit. Exact surviving true source Ts=pq, Tt=pqr, original H order p→q→r→s→t; actual m=2 C minima strong order c1→c2, supports S1,S2∈{∅,{p}} (encode 0/1). Slots i≤j in 0..5 insert c1,c2 around ordered five H, each slot≥1 if its support is {p}. Only genuine incomparable arrows of that fixed original order may appear. Actual min(k1,k2)=0: after deleting both actual C minima, first true retained suffix label has an actual C-minimum ancestor, or suffix empty and both caps0. This required original source guard is used in repair (unlike author failed price, which even fails it).
+Fresh exact 37-moment replay over the four support pairs: v_h≤D_h−#missed minima, D=(6,6,5,7,8), v_p,v_q≤v_s≤v_t, v_r≤v_t, k_j≤3+|S_j|, k_j≥max supported v_h, min k=0. For each v accumulate over all weak restored i_j≤K_j=3+|S_j|, both literal ties. Physical r_j=i_j+[other restored physically before it]. u_h=min(v_h+Σ[i_j≤v_h],min supported r_j) with empty min omitted. Use exact original 5D Z,N table (independently generated as audited): for private labels N direct table; h<c_j numerator Z with u_h truncated to min(u_h,r_j); a,b<c always true; c1<c2 numerator Z iff r1<r2, else0. For each insertion tuple accumulate Z and E_xy=3N(x<y)−2Z for all 36 unordered pairs in fixed index order [p,q,r,s,t,a,b,c1,c2] forward orientation. Prefix-sum over i1,i2 axes. Keep actual k restrictions above. Reverse E_yx=−Z−E_xy. Exact rows by support S: (0,0)7231, (0,1)4423, (1,0)4423, (1,1)2565. For each group below take integer dot product on every row for S, max negative. LP only proposed small weights, not bearing proof: fixed integer weights divided by gcd and replayed exact. Independent arrow support/order check, all 71 slots unique, 0 invalid. Largest group maximum −58.
+ 
+33 deterministic groups cover disjoint 71 slot pairs; format S | slots | fixed nonnegative sum (E omitted in label) | exact max.
+00 | 00,01,02,03,04,05 | c1→p | -1678
+00 | 11,12,13,14,15 | c1→q | -1678
+00 | 22 | 8*p→q + q→c1 + c1→c2 | -5098
+00 | 23,33 | p→q | -616
+00 | 24 | 2*c1→r + 3*s→c2 | -4274
+00 | 25,35,45 | t→c2 | -1000
+00 | 34 | s→c2 | -58
+00 | 44 | s→c1 | -58
+00 | 55 | t→c1 | -1000
+01 | 01,11 | c2→q | -1610
+01 | 02,03,04,05 | c1→p | -1508
+01 | 12,13,14,15 | c1→q | -1388
+01 | 22 | c2→r | -1286
+01 | 23 | q→c1 + c1→r | -652
+01 | 24 | 9*p→q + s→c2 | -3062
+01 | 25,35,45 | t→c2 | -260
+01 | 33 | 3*q→r + 3*r→c1 + 2*c1→c2 + 2*c2→s | -2099
+01 | 34 | 4*p→q + s→c2 | -1462
+01 | 44 | s→c1 + c1→c2 | -202
+01 | 55 | t→c1 | -710
+10 | 11,12,13,14,15 | c1→q | -1610
+10 | 22,23,24,25 | c1→r | -1286
+10 | 33 | 4*q→r + 2*r→c1 + 3*c1→c2 + c2→s | -1637
+10 | 34 | 2*c1→s + 3*s→c2 | -2284
+10 | 35,45,55 | t→c2 | -710
+10 | 44 | 2*s→c1 + 3*c1→c2 | -946
+11 | 11,12,13,14,15 | c1→q | -1361
+11 | 22,23,24,25 | c1→r | -1079
+11 | 33 | 2*q→r + 3*r→c1 + 3*c1→c2 + 2*c2→s | -1958
+11 | 34 | 8*a→p + r→c1 + s→c2 | -2168
+11 | 35,45 | t→c2 | -245
+11 | 44 | 8*a→p + 2*s→c1 + c1→c2 | -2983
+11 | 55 | t→c1 | -245
+
+No source-wide sign reversal. Actual concrete author singleton countercontrols remain valid, but repaired globally fixed prices negative. Thus independently verified repaired Tier3b mathematical STRUCTURED (bearing finite exact shared rank extrema), not author's certificate as written. Together independently verified Tier1/2/3a, entire 38,993 logical source candidate mathematical only upon root/curator confirmation of Hall/source count and independent acceptance of this replacement. No native profile counts, no whole A1/B6 or W5 credit.
+
+
+# Root independent NEON1 Tier3b repair full pass
+Read 445 repaired fixed prices /agent_notes/NEON_1_013_Tier3b_repaired_71_fixed_prices_445.md, original independent partial audit separately. Independently rebuilt literal 7-label private-order rank distribution with 56 legal linear extensions of b below all private heads, p,q below s, p,q,r,s below t, a free but both roots gap 0. Nondecreasing weak five-gap enumeration and 5-axis cumulative sums on all exact integer Z and 21 private pair numerators; Z(0)=56. Independently enumerated v caps and actual k1,k2 with min k=0, literal restore each (i1,i2), both tie orders; physical positions r1,r2 and exact u_h including supported c cutoff. Direct sum over each actual (v,k), NOT reused author's prefix weights; no invalid u/nesting in any restore. Each comparison N(h<c) exact via truncated u_h, opposite directions by true complements, actual a,b before c and literal c1/c2 relation preserved.
+Four support pair row counts 7231,4423,4423,2565, all 33 fixed grouped price maxima exactly match frozen 445 note (global worst -58). Separate independent original-slot checker: 71 unique slot pairs, expected 71, missing 0, duplicates 0, invalid original incomparable forward arrows 0. E.g. actual errors of original singleton p→c2 remain countercontrols, replacement different fixed original-price sums. All 33 prices nonnegative integer combinations of fixed genuine incomparable edges from one original strong order, not adaptive to words. Exact repair mathematical STRUCTURED (finite bearing), no strict or full width5 claim. Root approval: entire NEON1-013 38,993 / 38,993 logical source math after internal repair, prior 38,926 partial plus 67 repaired. Curator may formally archive and release lane only after dual readback. Not original answer as written.
