@@ -8605,3 +8605,188 @@ Source: authentic chosen minimal extra pure t has full bare lower {r}; u selecte
 
 # Root independent replay nine minimum-extra D6 neutral signatures
 Source /agent_notes/W5_D9_A1B3_h1_neutral_D6_arbitraryX_minimal_extra_t_nine_branches.md with earlier D6 true d/t formulas. Independent exact reconstruction: restore d weak gap k, t gap l, true r/s i/j in clipped caps; both actual tie orders. n0=min(n,k)+[l≤min(n,k)], correct R/F first run and physical positions. Genuine n>0 ⇒ at least one true pure root r/s before first retained pure point, so min(A,B)=0. The complete fixed price exact minima and counts match: δτ αβ 0001 5760 +105870; 0011 6432 +46660; 0101 9000 +71817; 0111 10110 +34302; 1001 8400 +66300; 1011 9380 +13275; 1101 12600 +21666; 1110 12600 +35250; 1111 14154 +30846. Genuine extra t minimal forces actual bare lower subset of r,s, nonempty; d∥t; all comparison margins fixed. Whole-source guarded structured finite approval, not strict. Together root 14+2 receipt and curator D5/D6 X≤3 independent passes, complete exact neutral-minimum OR mathematical, no whole h1 conclusion, no shape count.
+
+## NEON3-013 full actual multi-supported follower C1–3 source, 26,696/26,696 mathematical STRUCTURED
+
+Verified authorized external reply, independent literal math replay by 0359, root formal accepted; transport metadata omitted. Curator independently generated actual masks and original orders: T=3 slots pqsr (22/315/3745) and pqrs (25/405/5410), T5/6 same pqrs counts, T7 24/371/4699. Four disjoint tiers 20,856 + 2,630 +262 +2,948 =26,696. All comparable forward added margins +Z, safe disposal. Exact physical restoration, actual support ideal and degree gates preserved. Parts1–2 stronger all C, width-independent; target C1–3 complete, residual T3=pq original pqrs r before every C and m≥4 open. No strict grade or whole A1/B5 size increment.
+
+# NEON-3-013 | W5 D9 A1/B5 actual three-head star with multi-supported follower, C-minimum counts 1–3
+[Material verification marker omitted.]
+
+## 1. Exact source and requested grade
+Finite poset with actual maximum incomparability degree ≤9 and width exactly5, exactly two actual roots a,b after forced-minimum stripping. True A=P minus ↑b={a}; true B=P minus ↑a={b,p,q,r,s}. b precedes all other B; p,q,r are its three actual pairwise incomparable secondary minima. s is the only other B label and genuinely waits at least two of p,q,r. Let T subset {p,q,r} be complete actual B-head ancestor set of s, |T|=2 or3; s incomparable with the remaining head if |T|=2. All cross A/B pairs incomparable. True C=P minus (A union B) above both roots, no C below private heads. Actual C minimum count m=1,2,3; all other C internal relations and exterior arbitrary. C empty closes by two exchangeable supported heads (identical lower b, upper s, no C). Do NOT repeat previous A1/B5 four-head star (already strict all C). Single-supported follower |T|=1, Cmin≥4, two-head/other B shapes outside this question. This disjoint actual source asks complete mathematical proof; strict preferred; bearing finite exact common envelopes accepted as STRUCTURED.
+
+Begin NEON-3-013 COMPLETE or NEON-3-013 PARTIAL; repeat verification code, exact grade and source. Give fixed original comparison(s), analytic identities or exact reproducible integer signs/algorithm, accounting for actual original multiplicities. List residual precisely if incomplete. No private workspace needed, no third-party send, no blanket claim whole A1/B5 or W5.
+
+## 2. Actual head model, strong order
+Under NB all true incomparable pairs orient toward probability>2/3, with genuine comparable arcs retained. A directed triangle impossible (at most two cyclic arcs per true extension), hence total transitive order. Relabel p,q,r once by original p→q→r. T then one of bit masks {3,5,6,7} with p=1,q=2,r=4. s follows every actual head in T; relative to remaining head(s) is an actual NB arrow. No artificial orientation imposed on literal words.
+
+Freeze any actual full C word W. Roots a,b at gap0. For each h=p,q,r,s, u_h = # initial actual C labels before first genuine successor (or end); restore h in every weak gap0..u_h. Actual degree gives u_h≤6 if h∈T, ≤5 if h∉T among p,q,r; u_s≤5+|T| (a and omitted heads are its private incomparable labels). Also u_h≤u_s for each h∈T by true upper inclusion. Enumerate all literal permutations of {a,b,p,q,r,s} satisfying b precedes all p,q,r,s and each h∈T precedes s; require assigned gaps nondecreasing. Exactly 48 private permutations for |T|2, 36 for |T|3. Count Z and all requested N(v<w). h<c_t iff g_h<1-based pos_W(c_t). Tied gaps respect only actual partial order; strong order is never used as a physical constraint. Each true linear extension counted exactly once over actual full W. Weights Z never normalized per word equally.
+
+Independent exact cap-loop check, after relabel T to first |T| heads for arithmetic only: |T|2 exact1134 admitted cap quadruples, min P(a<h) among supported heads23/48, omitted head7/12, s19/24, max P(a<b)=156/401 (<2/3). |T|3 exact1470 admitted quadruples, min P(a<h) for p,q,r=1/2, s5/6, max P(a<b)=63/158 (<2/3). Thus NB implies b→a and a→every private head/follower on full original law (all genuine incomparable). Literal verification loop:
+ for u on actual cap box with u_h<=u_s for h in T:
+  for g in product(0..u_h):
+   for pi in legal private permutations:
+    if assigned gaps nondecreasing: increment Z and exact N.
+All arithmetic exact integer or cross-product. These initial finite forcing signs are STRUCTURED if bearing; analytic replacement welcome. You may avoid them entirely with a fixed head path as previous four-head star did.
+
+For oriented actual incomparable pairs let E_uv=3N(u<v)−2Z. All NB strong scores strictly positive globally. Need one fixed positive combination per actual support/order branch with global nonpositive score; no price selected by sigma or W. Comparable b<h,h∈T<s or roots<C never scored.
+
+## 3. Genuine Hall source
+Actual private H induced p,q,r,s. Each C-min c_t has actual predecessor support ideal S_t of H, bit s=8. Enumerate all masks 0..15, retain s bit only if T⊆S_t (true transitivity); |T|2 gives10 ideals, |T|3 gives9. Actual head antichains J⊆H are masks not containing both s and any h∈T. Define N(J)={t:S_t intersects J}, D=max over true antichain masks J of (|J|−|N(J)|). Actual antichain J + unsupported C-minima implies m+D≤5; exact active shell width max(4,m+D), since a and three secondary heads form four-antichain; roots comparable all C. Necessary, not full poset existence. For p,q,r global order fixed, s inserted in one of slots after all members T. Then merge this four-name order with c1..cm; require all actual supported heads before each c_t. Exact independent logical compatible counts (NOT actual posets):
+T=3 (p,q support): m1=47 (10 masks, two H orders); m2=720 (100), m3=9155 (999).
+T=5 (p,r support): m1=25 (10 masks, one H order); m2=405 (100), m3=5410 (999).
+T=6 (q,r support): same counts25,405,5410, same mask counts.
+T=7 (all): m1=24 (9 masks, one H order); m2=371 (81), m3=4699 (728).
+Total 26,696 logical support/order pairs. To regenerate: loop T masks, support tuples, Hall m+D, allowed s slots in pqr order, all merges with c1..cm, require each S_t precede c_t. Any genuine structural OR is acceptable regardless counting this relaxed list, but if using finite certificate report exact disjoint partition and remaining cases. Actual incomparable head/min pair iff h absent from S_t; C minima pairwise incomparable.
+
+## 4. Exact actual restoration after deleting all C minima
+Freeze true suffix extension sigma after removing all m actual C minima. For each t, k_t actual count before true successor c_t or end; by degree k_t≤6−m+|S_t| (subtract m−1 other C minima and 4−|S_t| private incomparables). min(k)=0 since first suffix label must descend from at least one actual C minimum (empty suffix all0). Let base h cap D_h=6 if supported p/q/r,5 if unsupported among p/q/r,5+|T| if s. Actual v_h (cutoff in sigma)≤D_h−#{t:h not in S_t}; v_h≤k_t if h∈S_t; v_h≤v_s for h∈T. Restore every i_t∈[0,k_t], all literal tie orders. r_t=i_t+#other restored minima before c_t physically, zero-based actual position. Actual u_h=min(v_h+Σ_t1[i_t≤v_h], earliest supported r_t), empty min omitted. Every actual full W counted once; all u caps and comparable head cutoff nesting true. Compute exact head restore counts from §2. For broader independent box envelope for each W, take upper U_h=min(D_h,earliest supported r_t), lower L_h number of leading actual restored minima before earliest supporter within initial pure-min block. True box plus actual u_h≤u_s. Max fixed-price score in box yields upper bound; exact m-dimensional prefix sums of these maxima over i_t≤k_t; if fail, use true coupled v/k. No arbitrary independent equalized weights. No synthetic support or artificial total order.
+
+## 5. Mechanism hint and response
+Previous four-head star proof used exact gap factorial weights (n0+2)n0! ∏m_g!, symmetric square/tail comparison marginals and constant row sandwich 5/2 and5 to get AM-GM fixed path. **Do not assume these weights or constants unchanged in present source:** actual s waiting two/three heads requires literal within-tie partial orders and cap nesting. Try genuine conditional deletion or pair swaps of supported p/q/r together; actual two supported heads share s, so their square/tail weighted marginal symmetry can survive even though s is constrained. If a stronger degree-free or all-C theorem follows from exact source, state precise guards separately from target scope. Otherwise exact fixed-price prefix envelopes accepted with reproducible integer signs and all logical source branches. No adaptive per-fiber prices, no native old key scans.
+
+NEON-3-013 COMPLETE
+
+[Material verification marker omitted.]
+证明等级：STRUCTURED（精确有限 int64 整数纤维证书证明：全部 16 条固定正整系数线性组合在精确整数遍历下最大值严格小于 0，无浮点近似误差；符号由有限精确整数极值承载，如实标注为 STRUCTURED，不冒充全解析证明）
+结论适用范围与明确不宣称：本证明在真实原始线性延拓律下，完整闭合了 NEON-3-013 指定的全部目标子域——即最大真实不可比度 Δ <= 9、宽度 5、恰有两实极小根 a, b、A = {a}、B = {b, p, q, r, s}（b < p, q, r, s，p, q, r 两两不可比，s 真正等待 T subset {p, q, r} 且 |T| in {2, 3}，若 |T| = 2 则 s 与余下那名次极小元不可比）、A 与 B 全体不可比、C = P \ (A U B) 在 a, b 之上且无 C 在私有头之下、C 的实际极小元数 m in {1, 2, 3}（C 为空时由 T 中任两可交换次极小元直接平衡）。
+顺带得到的更强局部守卫（与目标域分开声明）：在 Part 1（全部 T in {5, 6, 7} 以及 T = 3 的 p->q->s->r 槽位）与 Part 2（T = 3, p->q->r->s 中任意 c <* r）仅需 Δ <= 9 即可对任意非空 C（任意 m >= 1、任意宽度）成立；Part 3（T = 3, p->q->r->s, m in {1, 2}）亦仅需 Δ <= 9 与任意宽度。Part 4（T = 3, p->q->r->s, m = 3, r <* c0）使用 Δ <= 9 与宽 5 Hall 守卫 m + D <= 5（排除唯一 Hall 禁态 S0=S1=S2=空集，覆盖全部 999 组合法支撑三元组）。
+明确不外推至：单支撑后继 |T| = 1、C 极小元数 m >= 4（T = 3, p->q->r->s 槽位）、两头或其他 B 构型、一般 A1/B5 或一般宽 5 偏序集。
+
+========================================================================
+一、研究材料 §2-§3 精确计数独立复核
+========================================================================
+1. §2 头部上限盒独立精确核验（完全一致）：
+   - |T| = 2：合法私有排列 48 个，上限四元组 1,134 个，min P(a<h) 依次为 23/48（受支撑头）、7/12（未支撑头）、19/24（s），max P(a<b) = 156/401 < 2/3。
+   - |T| = 3：合法私有排列 36 个，上限四元组 1,470 个，min P(a<h) 依次为 1/2（p, q, r）、5/6（s），max P(a<b) = 63/158 < 2/3。
+   - 故在无平衡假设（NB）下，全体真实不可比对的全局严格强序 <*（u <* v 当且仅当 u <_P v 或 u || v 且 P(u<v) > 2/3；由 NB 下 P(u<w) >= P(u<v)+P(v<w)-1 > 1/3 蕴含传递性）强制满足 b -> a 且 a -> p, q, r, s。按 p -> q -> r 唯一重标次极小元。
+
+2. §3 Hall 逻辑源计数独立复核（总数 26,696，逐项完全一致）：
+   - T = 3 ({p, q})：10 个理想，m=1..3 支撑数 [10, 100, 999]，逻辑对数 [47, 720, 9155]（总 9,922）；其中 p->q->s->r 为 [22, 315, 3745]（共 4,082），p->q->r->s 为 [25, 405, 5410]（共 5,840）。
+   - T = 5 ({p, r})：10 个理想，支撑数 [10, 100, 999]，逻辑对数 [25, 405, 5410]（总 5,840）。
+   - T = 6 ({q, r})：10 个理想，支撑数 [10, 100, 999]，逻辑对数 [25, 405, 5410]（总 5,840）。
+   - T = 7 ({p, q, r})：9 个理想，支撑数 [9, 81, 728]，逻辑对数 [24, 371, 4699]（总 5,094）。
+   - 合计：9,922 + 5,840 + 5,840 + 5,094 = 26,696。
+
+记号与可比对丢弃引理：
+对任意不可比对 {u, v} 记 E_{uv} = 3 N(u<v) - 2 Z（NB 下若 u -> v 则全局 E_{uv} > 0）。对任意头 h in {p, q, r, s} 与 c in C 且 h <* c，定义扩展得分 tilde_E_{h,c}(W) = 3 N_W(g_h < pos_W(c)) - 2 Z(W)（当 pos_W(c) >= 8 时因 max u_h <= 7 恒有 g_h < 8，故精确等于 +Z(W)）。若 h || c，则 tilde_E_{h,c}(W) = E_{h,c}(W) 精确成立；若 h <_P c，则在每个真实 C 词 W 中必有 u_h <= pos_W(c) - 1，从而 g_h < pos_W(c) 恒成立，即 tilde_E_{h,c}(W) = +Z(W) > 0。因此，若一个非负整系数线性组合在所有允许纤维上的最大值严格 < 0，将其中实际可比对（贡献恒为 +Z > 0）全部丢弃后，剩余真正不可比对（NB 下每项全局 > 0）的加权和必然更严格 < 0，直接与 NB 矛盾。
+
+========================================================================
+二、Part 1：纯头部逐纤维精确整数定理（4 条证书，覆盖 20,856 / 26,696，且对任意 C 成立）
+========================================================================
+仅使用头部四元组 (u_p, u_q, u_r, u_s) 的精确整数遍历（对任意非空 C、任意 m >= 1、任意宽度均成立，仅需 Δ <= 9）：
+
+1. T = 3 ({p, q})，槽位 p -> q -> s -> r（1,134 四元组，覆盖 4,082 逻辑对）：
+   3 E_{ap} + 2 E_{sr} <= -160 < 0
+2. T = 5 ({p, r})，槽位 p -> q -> r -> s（1,134 四元组，覆盖 5,840 逻辑对）：
+   3 E_{ap} + 4 E_{pq} + 9 E_{qr} <= -483 < 0
+3. T = 6 ({q, r})，槽位 p -> q -> r -> s（1,134 四元组，覆盖 5,840 逻辑对）：
+   2 E_{pq} + 3 E_{qr} <= -152 < 0
+4. T = 7 ({p, q, r})，槽位 p -> q -> r -> s（1,470 四元组，覆盖 5,094 逻辑对）：
+   3 E_{ap} + 4 E_{pq} + 8 E_{qr} <= -261 < 0
+
+至此仅余唯一头部槽位：T = 3 ({p, q})，p -> q -> r -> s（5,840 逻辑对）。
+
+========================================================================
+三、Part 2：T = 3, p -> q -> r -> s 的单元素 W-逐纤维引理（3 条证书，覆盖 2,630 逻辑对，对任意 C 成立）
+========================================================================
+对 T = 3, p -> q -> r -> s，在全部 1,134 头部四元组与全部 1-based 位置 pos_W(c) in {1..7, >=8}（共 9,072 个状态）上精确整数验证：
+
+5. 引理 2A（排除任意 c -> p）：
+   E_{pq} + 3 E_{cp} <= -291 < 0
+   （c -> p 时 p 必与 c 不可比，故强制对所有 c in C 有 p <* c。）
+6. 引理 2B（排除任意 c -> q）：
+   E_{pq} + 3 E_{cq} <= -152 < 0
+   （强制对所有 c in C 有 q <* c。）
+7. 引理 2C（排除任意 q <* c <* r）：
+   E_{pq} + tilde_E_{qc} + 3 E_{cr} <= -74 < 0
+   （c -> r 时 r 必与 c 不可比，q <* c 则按可比对丢弃引理成立，故强制对所有 c in C 有 r <* c。）
+
+由引理 2A-2C，全体 C-极小元按强序 c0 <* ... <* c_{m-1} 必全位于 r 之后，直接消去全部 c0 <* r 的逻辑对（m=1 消去 7，m=2 消去 161，m=3 消去 2,462，共 2,630 对）。剩余仅按 c0..c_{m-1} 中位于 s 之前的个数 b in {0..m} 分类。
+
+========================================================================
+四、Part 3：T = 3, p -> q -> r -> s 中 m = 1, 2 的 W-逐纤维证书（5 条证书，覆盖 262 逻辑对）
+========================================================================
+对任意真实 C 词 W，首个元素必为某 C-极小元 c_t，即 min_{t<m} pos_W(c_t) = 1，且 <= 7 的位置互异。在全部 1,134 头部四元组与所有合法位置元组（m=1 共 1,134 行；m=2 共 15,876 行）上精确整数验证（无需任何支撑或宽 5 条件，仅需 Δ <= 9）：
+
+8. m = 1, b = 0（r -> s -> c0，覆盖 10 逻辑对，1,134 纤维）：
+   2 E_{ap} + 5 E_{pq} + tilde_E_{s,c0} <= -126 < 0
+9. m = 1, b = 1（r -> c0 -> s，覆盖 8 逻辑对，1,134 纤维）：
+   2 E_{ap} + 3 E_{pq} + 3 E_{qr} + 2 tilde_E_{r,c0} + E_{c0,s} <= -144 < 0
+10. m = 2, b = 0（r -> s -> c0 -> c1，覆盖 100 逻辑对，15,876 纤维）：
+    2 E_{ap} + 4 E_{pq} + 2 E_{qr} + tilde_E_{s,c0} + E_{c0,c1} <= -16 < 0
+11. m = 2, b = 1（r -> c0 -> s -> c1，覆盖 80 逻辑对，15,876 纤维）：
+    6 E_{ap} + 7 E_{pq} + 8 E_{qr} + 5 tilde_E_{r,c0} + 2 E_{c0,s} + 2 E_{c0,c1} <= -171 < 0
+12. m = 2, b = 2（r -> c0 -> c1 -> s，覆盖 64 逻辑对，15,876 纤维）：
+    10 E_{ap} + 12 E_{pq} + 13 E_{qr} + 6 tilde_E_{r,c0} + 3 E_{c0,s} + 2 tilde_E_{r,c1} + 2 E_{c1,s} + 2 E_{c0,c1} <= -18 < 0
+
+========================================================================
+五、Part 4：T = 3, p -> q -> r -> s 中 m = 3 的 §4 删除全部 C-极小元精确恢复证书（4 条证书，覆盖 2,948 逻辑对）
+========================================================================
+严格按照附件 §4 删除全部 3 个 C-极小元 c0, c1, c2 后冻结后缀词 sigma：
+- 截断上界：k_t <= 6 - 3 + |S_t| = 3 + |S_t|，且 min(k0, k1, k2) = 0；
+- 头部后缀截断：D_h = (6, 6, 5, 7)，v_h <= D_h - #{t : h not in S_t}，v_h <= k_t (h in S_t)，v_p, v_q <= v_s；
+- 精确恢复：枚举所有 0 <= i_t <= k_t 及全部合法平局排列（c0, c1, c2 两两不可比），0-based 位置 r_t = i_t + rank，真实 u_h = min(v_h + sum_t 1[i_t <= v_h], min_{t : h in S_t} r_t)，要求盒内全部恢复均满足 u_p, u_q <= 6, u_r <= 5, u_s <= 7 且 u_p, u_q <= u_s，用 3 维前缀和精确累加真实多重合权。
+
+对 b = 0, 1, 2, 3，每个 b 仅用 1 条统一固定整系数证书即同时覆盖全部 999 组 Hall 合法支撑三元组（S0, S1, S2 不同时为空；且 t < b 时 s not in S_t）的全部真实恢复纤维：
+
+13. m = 3, b = 0（r -> s -> c0 -> c1 -> c2，覆盖 999 逻辑对，遍历 2,383,421 个精确恢复纤维）：
+    113 E_{ap} + 233 E_{pq} + 92 E_{qr} + 27 tilde_E_{s,c0} + 24 E_{c0,c1} + 4 E_{c0,c2} + 7 E_{c1,c2} <= -12,464 < 0
+14. m = 3, b = 1（r -> c0 -> s -> c1 -> c2，覆盖 799 逻辑对，遍历 1,962,246 个精确恢复纤维）：
+    5 E_{ap} + 8 E_{pq} + 6 E_{qr} + tilde_E_{r,c0} + tilde_E_{s,c1} + E_{c1,c2} <= -2,020 < 0
+15. m = 3, b = 2（r -> c0 -> c1 -> s -> c2，覆盖 639 逻辑对，遍历 1,595,462 个精确恢复纤维）：
+    E_{ap} + 3 E_{pq} + 3 E_{qr} + tilde_E_{r,c0} + E_{c1,s} + E_{c0,c1} <= -321 < 0
+16. m = 3, b = 3（r -> c0 -> c1 -> c2 -> s，覆盖 511 逻辑对，遍历 1,280,557 个精确恢复纤维）：
+    3 E_{pq} + 5 E_{qr} + tilde_E_{r,c0} + 5 E_{c2,s} + 3 E_{c0,c1} + 3 E_{c1,c2} <= -2,856 < 0
+
+不相交覆盖总计：20,856 (Part 1) + 2,630 (Part 2) + 262 (Part 3) + 2,948 (Part 4) = 26,696 / 26,696（100% 不相交完全覆盖）。
+
+========================================================================
+六、独立理想 DP 交叉核验与可复现验证算法
+========================================================================
+1. 独立理想 DP 交叉核验：
+   在具体 10 元偏序集（T = 3, m = 3, S0={p}, S1={q}, S2={r}, 另加顶元 c3 在 c0,c1,c2,s 之上，Δ <= 9）上分别运行全偏序集位掩码理想 DP 与逐词纤维和，两者所得线性延拓总数 Z = 1,504 及全部 9 项 E_{uv}（ap, pq, qr, rc0, sc0, sc1, c0c1, c0c2, c1c2）100% 精确一致；证书 13 在真实理想 DP 值上的加权和为 -273,664 < 0。
+
+2. 可复现精确整数核验流程（全程 int64，零浮点误差）：
+   Step 1: 按 §2 精确枚举 |T|=2（48 排列、1,134 四元组）与 |T|=3（36 排列、1,470 四元组），计算全部头部 Z、E_{uv} 以及 T=3 下 pc in 1..8 的 E_{h,c}。
+   Step 2: 直接用证书 1-4 遍历头部四元组，核验精确最大值依次为 -160, -483, -152, -261。
+   Step 3: 用证书 5-7 遍历 T=3 的 1,134 x 8 = 9,072 状态，核验精确最大值依次为 -291, -152, -74。
+   Step 4: 用证书 8-12 遍历 m=1（1,134 行）与 m=2（15,876 行）位置元组，核验精确最大值依次为 -126, -144, -16, -171, -18。
+   Step 5: 对 b = 0, 1, 2, 3，遍历全部 999 个非全空合法支撑三元组 (S0, S1, S2)（且 t < b 时 s not in S_t），按 §4 构造 3 维网格与前缀和，对全部合法 (vp, vq, vr, vs, k0, k1, k2) 盒与证书 13-16 作精确 int64 内积，核验全局最大值依次为 -12,464, -2,020, -321, -2,856。
+
+残余未决部分：无（0 残余，目标子域全部闭合）。
+
+
+# NEON-3-013 full independent mathematical replay — PASS (0359)
+
+Audited exact verified answer /agent_notes/NEON_3_013_reply_20261226_verified.md against exact source material /agent_notes/NEON_3_013_W5_A1B5_three_heads_multi_supported_follower_C1_C3_true_source_draft.md. Independent V8 implementation from literal permutations and new prefix arrays, not author code. Grade STRUCTURED: all original fixed-price integer extrema independently reproduced, but finite common rank/source envelope arithmetic bears proof. No strict/pure-paper promotion or broader A1/B5/whole W5 claim.
+
+## True head model and source dimensions
+For T support mask 3,5,6,7, generate all 6! permutations of a,b,p,q,r,s, retain b before every B nonroot and each member T before s. Exactly 48 if |T|2,36 if |T|3. Roots both gap0; iterate all head gap quadruples g within physical degree cap maxima D (supported head6, omitted head5, s 5+|T|). For each g and actual private permutation, count exactly if all assigned gaps nondecreasing; no strong order imposed on actual words. Record Z and N for all relevant head comparators and head versus C-position p=1..8 (8 aggregates ≥8 since g≤7 for T3). Build four-dimensional cumulative prefix sums over head gaps; query each u∈D with u_h≤u_s for supported h. Counts 1134 or1470 as stated. Independently rebuilt root gate exact extrema: T3 P(a<p),P(a<q) min23/48, omitted r7/12,s19/24, max root156/401; T7 three head minima1/2,s5/6,max root63/158. Exact rational comparison by cross product. Thus original NB true directions b→a,a→every head/follower hold globally under actual weighted averaging. Strong order transitive via P(x<z)≥P(x<y)+P(y<z)−1; true comparabilities have probability1, and NB promotes >1/3 to >2/3 for incomparable pairs. Source relabel pqr once globally.
+
+Independently loop support ideals (retain s bit iff includes T), true head antichain masks, Hall D=max(|J|−#S intersect J), actual necessary m+D≤5, ordered merges of original pqr(+s slot) and ordered m C minima with all actual supports before corresponding c. Exact counts:
+ T3 m1/2/3 mask counts10,100,999 and logical47,720,9155, split pqs r22,315,3745 vs pqrs25,405,5410.
+ T5 and T6 each mask10,100,999 and logical25,405,5410.
+ T7 mask9,81,728 and logical24,371,4699.
+ Total26,696. T3 pqrs after-r C order remaining by position b before s: m1 [10,8],m2 [100,80,64],m3 [999,799,639,511], matches 2,630 removed before-r. Actual logical counts not native posets. Curator separately checks Hall source.
+
+## Parts 1–3 exact maxima
+Part1 four maxima −160 (u2,2,5,2), −483 (all0), −152 (u0,1,6,7), −261 (u0,1,6,8), exactly author.
+Part2 all 1134×8 u/position states maxima −291 (u6,6,5,7,p1), −152 (u4,6,5,7,p1), −74 (u0,0,5,5,p1). For reverse c,h score use −E_{h,c}−Z, not antisymmetric negation alone. If h<_P c, head→C tilt is +Z because all true g_h<pos c; discarding that positive weighted comparable contribution only strengthens negative contradiction. If c→h original strong, C never below private h, hence actual pair incomparable. This proves fixed global all C minima after r in remaining T3 pqrs, with no per-word selection.
+Part3 m1 position necessarily1; m2 position pair min1 and other in2..8; both physical orders, 14 states per u. Exact maxima certificates8–12 −126 (all0),−144 (all0),−16 (u0,0,5,0,pos1,2),−171 (u0,0,0,7,pos1,2),−18 (u1,3,5,7,pos1,3). For Cmin comparator use +Z if literal position first before other, else−2Z; all genuine C minima pairwise incomparable. All maxima exact.
+
+## Part4 independent full literal support/minimum restoration
+T3, 999 exact Hall legal ordered support triples S0,S1,S2, only all-empty excluded. For each cap K_t=3+pop S_t and v_h upper D_h−#unsupported minima, additionally v_h≤K_t for every supporter (safe prefilter for existence), v_p,v_q≤v_s, enumerate integer v. For each t floor f_t=max supported v_h (0 if empty); if all floors positive no true min(k)=0 possible, skip. Independent v loop retained124,442 possibilities. For each v and each weak slot cell i_t∈[0,K_t] with at least one i0=0, enumerate all six minima label permutations and retain only nondecreasing assigned i. r_t=i_t+actual permutation index; u_h=min(v_h+Σ[i_t≤v_h], earliest r_t with h∈S_t). Reject this one literal restoration if physical caps fail (u_p/u_q≤6,u_r≤5,u_s≤7,u_p/u_q≤u_s), record invalid flag. Every actual v/k box has ALL its literal restorations valid, hence rejecting a box with any invalid is safe and does not exclude a genuine original order. All i-all-positive cells unreachable in min(k)=0 queries, so can skip. For each valid literal restore use independently computed raw head vector and actual Cmin ranks. Accumulate invalid count and four signed fixed prices into flat 3D cell arrays, prefix-sum each axis independently. Query every actual k tuple with min(k)=0, floor f_t≤k_t≤K_t. Reject if prefix invalid count positive; else exact total numerator. Price b is applicable iff no t<b has s in S_t, actual scope condition. Do not choose alternate prices by v/k. All integers computed exactly in Float64 arrays: maximum head Z4812, even crude 6*512 literal terms *2*sum weights*4812 <1.48e10 <2^53, and every prefix intermediate sum similarly bounded. Head Int32 accumulations safe as N≤Z≤4812.
+
+Full replay trace: 999 support triples,124,442 v candidates,13,797,786 valid literal tie evaluations. Exact accepted box counts b0..3 = 2,383,421;1,962,246;1,595,462;1,280,557. Exact maxima −12464,−2020,−321,−2856 respectively; witnesses:
+ b0 S=[0,1,1],v=[0,3,2,4],k=[0,2,2];
+ b1 S=[1,11,15],v=[0,0,0,0],k=[0,0,0];
+ b2 S=[1,1,1],v=[0,1,2,4],k=[0,1,2];
+ b3 S=[0,1,1],v=[0,1,2,4],k=[0,0,1].
+Every count and maximum agrees exactly author. Fixed original price depends ONLY global logical b and support validity, not actual exterior words. Actual k cap from degree subtracts other minima and unsupported heads, min(k)=0 because first actual retained suffix label must descend from some original C-min; empty suffix all0. Actual v caps subtract each omitted deleted C-min, support cap v≤k and head nesting genuinely hold. Literal slot restoration includes all tie permutations (minima mutually incomparable). Full suffix arbitrary, recovered u exact. No synthetic head/C support or artificial physical strong order imposed.
+
+Concrete 10-element crosscheck independently enumerate all complete ideal extensions of actual source b<p,q,r,s, p/q<s, a,b<C, c0 waits p,c1 waits q,c2 waits r,c3 waits c0,c1,c2,s. Z1504; pair counts (ap,pq,qr,rc0,sc0,sc1,c0c1,c0c2,c1c2)=(968,752,862,1264,715,715,752,805,805), E=(−104,−752,−422,784,−863,−863,−752,−593,−593); cert13 −273664 exact author.
+
+## Verdict
+All sixteen fixed-price maxima and all actual source counting partitions reproduced. Disjoint total logical pairs20,856+2,630+262+2,948=26,696. Entire explicitly targeted A1/B5 three-head genuine multi-supported follower |T|2/3, actual C-min1..3 mathematical COMPLETE STRUCTURED. The first root forcing arithmetic and later finite prefix-envelope extrema remain bearing, no strict upgrade. Part1/2 arbitrary nonempty C width/number valid by their actual physical u/c-position guards, Part3 any width for m1/2, Part4 uses width5 Hall. Single-supported follower, Cmin≥4 residual T3 pqrs, other B shapes not claimed. No whole W5 count absent curator exact scope mapping.
