@@ -7604,3 +7604,104 @@ q0, if i<S let h=i≥m, T(m,h)=Σ min(m,k). Exact J0=4S−45−24h+6m(S−h)−3
 ### Genuine length-two branch cross profiles and saturated cross-gap general OR (1205qc/qd/qee/qf/qg/qi)
 Actual A1<A2,B1<...<Bn, x incomparable branches,x<y; y waits A1 and initial b B (1≤b<n), misses remaining. Complete real external upper common, y/A/B common lower C≥L_x. Exact graph cross closures below only, not assumed balance preserved by adding relations. True sectors x<C and x≥C, v=#B before y and u∈{1,2} A before y. Base literal weights w1=(v+1)(n−v+1),w2=binom(v+2,2); second multiply v+2/v+3 (true x legal slots). Actual reverse extreme **qc B1<A2 only** removes all-A-before-B word u2 at every v. Tail1 fixed y,B_n with earlier/later e0 F−1,F+1 (F=n(n+5)/2) and e1 (n³+7n²+4n−4)/2,(n³+8n²+15n+4)/2, both thirds. Others n≤5 choose y,A2; exact per-v u1 ratio decreases in both sectors, second marginal tilt v+1+E[u|v] nondecreasing. e0 b1 exact1/2 by convolution; e1 last3 lower 2H≥J iff 3n²(5−n)+2n+14≥0. **qd A1<B_(n−1),B_n only** actual forbidden terminal shuffles A1,A2,B_n; A1,B_n,A2; B_n,A1,A2 following first n−1 B. Loss u1/2=(2,1) at v=n−1,(2,3) at v=n. Tail1/2 fixed y,B_n e0 three last equal F−3, e1 g_−,g_+ with previous g(n−2)=2g_−−g_+>0, tails thirds. Other n4/5 choose y,A2, actual per-v conditionals decreasing; original unrestricted upper≤1/2,2/5 by true binomial LR, removed family's u1 ratios≥same hence retained≤; last4 e1 lower iff (n−1)(−2n²+15n−16)≥0. **qee B1,B2<A2 only** true lost three initial A/B shuffles, remove u2 three every v and u1 two at v1. Tail1 n≥3 true e0 F−3,F−1, e1 difference positive and 2g_−−g_+>0. Other n≤5 min e1 last3 condition 3n²(5−n)+14n+38−24I[n3]>0, e0 upper≤2/3 by exact H≥4n−2; n2 v1/v2 actual (2,0),(3,3), sector5/8,6/11. **qf A1<B_n and B1<A2** both forbidden extreme words disjoint, deduct respective literal counts. Tail1 e0 equal F−1, e1 2g_−−g_+>0 and g_+>g_−. Others actual monotone conditional and e0 equality1/2 by equal lost counts, e1 last3 lower 3n²(5−n)+12>0. **qg A1<B_(n−1),B_n plus B1<A2** penultimate three forbidden and reverse extreme disjoint; exact combine qd/qc loss. Tail1/2 e0 last3 F−4, e1 g(n−2)=2g_−−g_+>0, later increasing, thirds. Others n4/5 per-v true ratio monotone even last2 correction, e0 max1/2 (subtract4 from each total), e1 last4 lower positive qd difference+4n+6. All choose by actual graph n,b once, not exterior posterior; independent actual lost-order enumeration and scalar inequalities PASS, root exact arithmetic review. No claim arbitrary cross geometry or whole B7.
 **qi general exact saturated cross gap:** forward A1 below all B_c..B_n (c=n+1 sentinel), reverse B1..B_g below A2 (g0 absent), no others. Exact actual y-rank weights directly from A gap placements: w1(v)=min(v+1,c)(n−max(v,g)+1); w2(v)=Σ_{s=g}^v min(s+1,c) (empty zero), v≥b. True e1 multipliers v+2/v+3 as above. If c≤min(b+1,g+1), common positive c factors out from ratios only, true full sector masses retained; w1=c(n−max(v,g)+1),w2=c(v−g+1)_+. If g≤b, e0 v uniform N=n−b+1, e1 weights linear d+u,d=b+2−(g+1)/(n−g+3)≥3/2. Choose fixed y,B_(b+s),s=floor(2N/3), CDF e0≤2/3,e1≥s(s+1)/(N(N+1))≥1/3 except N4 where d≥3/2 fixes. If g>b, q=g−b,t=n−g+1. Let ORIGINAL global P=P(y<A2),Q=P(y<B_g). In each true sector low ranks v<g force u1, upper first conditional1/2, second conditional (3g+t+5)/(6g+3t+12)∈[1/3,1/2], so P≥1/3,P≤(1+Q)/2. True second v marginal tilt increasing gives Q≤Q0=q/(q+t+1)≤2/3 if q≤2(t+1), automatic n≤5, explicit parameter guard beyond D9. If whole P≤2/3, choose actual y,A2 else Q>1/3, y,B_g balanced; global existence not per sector. Exact current extension for truly saturated c/g and common exterior, not general c,g probability. Root/curator independent direct rank, global mixture and scalar CDF proof PASS. These overlapping conditional mechanisms have no cumulative source count or new size.
+
+
+## Actual two-chain cross tails: near-extreme qh and entire m=2 arbitrary two-direction cross-tail qj
+
+Root and curator independent actual source and scalar audit PASS. This is a common-exterior conditional theorem, n≤5; not general width two or whole W5 bucket. qj supersedes the near-extreme restrictions for this actual two-tail cross geometry.
+
+# Two-parameter near-extreme cross family: exact inclusion-exclusion and complete h,g≤2 variable guard (1205qh)
+
+Actual common-exterior low-R two-chain block of1205qb/qc/qd/qee/qf/qg: literal A_1<A_2 and B_1<...<B_n, x incomparable both chains, x<y, y waits A1 and first b B (1≤b<n), remaining tails incomparable y. Complete external upper support common; y/A/B external lower common floor C≥x floor L; true sectors x<C, x≥C with actual exterior weights. Two-direction actual cross family: h≥0 forward relations A1 below last h B (if h>0 define c=n−h+1), g≥0 reverse relations first g B below A2. No other cross relation. h,g≤n for actual family. The following **exact raw formula** works for any h,g, but closure here only h,g≤2, actual n≤5 (D9 total extras≤7).
+
+## General exact two-parameter forbidden word formulas
+Let u=#A before y (1,2), v=#B before y (b..n). Unrestricted first-sector count w^0_u(v)=C(u+v,u)C(2+n−u−v,2−u), second multiplied by u+v+1 for literal x insertion before y. Actual forward failure means A1 after B_c; reverse failure means A2 before B_g. Count via weak B gaps of ordered A1,A2 and y. With h=0 set all E=0, g=0 all F=0; intersection I=0 if either absent. Otherwise exact forbidden counts:
+E1(v)=1_{v≥c}(v−c+1)(n−v+1), E2(v)=1_{v≥c}C(v−c+2,2);
+F1(v)=1_{v<g}(v+1)(g−v), F2(v)=C(min(v,g−1)+2,2).
+Indeed for u1, A1 lies before y in B gap ≤v; forward restricts its gap≥c, reverse restricts A2's after-y gap≤g−1. For u2 both A before y, weak ordered positions in allowed earlier B gaps counted by combinations. Intersection (both failures) requires c<g (both A after B_c and before B_g), and then
+I1(v)=1_{c≤v<g}(v−c+1)(g−v),
+I2(v)=1_{min(v,g−1)≥c}C(min(v,g−1)−c+2,2).
+If c≥g, intersection impossible. Actual w_u=w^0_u−E_u−F_u+I_u; second sector exact same w_u times u+v+1, since x unrelated A/B and must precede y. This preserves every actual cross relation's transitive closure and actual tie/order, not assuming conditional balance invariance.
+
+Earlier notes cover h,g=(0,0)1205py, (1,0)qb, (2,0)qd, (0,1)qc, (0,2)qee, (1,1)qf, (2,1)qg. Complete last two h,g≤2 cases below.
+
+## h1,g2: actual A1<B_n, B1,B2<A2
+Forbidden families disjoint (c=n≥2=g). Exact actual w1=(v+1)(n−v+1)−1[v=n]−2[v=1], w2=C(v+2,2)−3−1[v=n]. Second weights ×v+2 or v+3. Same true prefixes variable.
+Tail1 b=n−1,n≥3: first actual total weights at v=n−1,n both F−3, F=n(n+5)/2. Second totals
+g_-=(n³+7n²−12)/2, g_+=(n³+8n²+7n−18)/2.
+These from1205qee last weight minus2n+5, earlier unchanged. g_+−g_-=(n²+7n−6)/2>0 and 2g_-−g_+=(n³+6n²−7n−6)/2>0 n≥3. Thus fixed y,B_n probability1/2 first and within[1/3,1/2] second, both balanced.
+
+Remaining b≤n−2,n3..5 fixed y,A2. Conditional u1 proportion at v1 equals1 (w2 zero); for 2≤v<n, first/second ratios decrease exactly as1205qee (2(v+1)(n−v+1)/[(v−1)(v+4)], multiply(v+2)/(v+3)). At v=n actual ratio2n/(n²+3n−6) is less than half previous4n/(n²+n−6), so decreases even after sector multiplier. Sector2 per-v u1 lower, v marginal tilted later by nondecreasing factor v+1+E[u|v], hence total sector2≤first; both decrease with actual b. First max b1: set H=n(n+1)(n+5)/6 (qc/qee convolution). Actual sums H−3 and H−2n−1 (qee sums each lose one at final v), so A≤2/3 because H≥4n−1 (true n≥2). Second lower b=n−2: from qee exact last-three sums subtract final u1 weight n+2 and u2 n+3. Thus P=6n²+n−6·1_{n=3}, Q=(3n³+9n²−8n−36)/2. Difference 4P−2Q=3n²(5−n)+12n+36−24·1_{n=3}>0 for n3..5, so P/(P+Q)>1/3. Both sectors balanced. n2 sole b1 actual w1/w2 v1=(2,0),v2=(2,2); fixed y,A2 gives first4/6=2/3, second14/24=7/12. This closes all h1,g2 actual guards.
+
+## h2,g2: actual A1<B_{n−1},B_n and B1,B2<A2
+For n≥3, c=n−1≥2=g so forbidden families disjoint. w1=(v+1)(n−v+1)−2[v≥n−1]−2[v=1], w2=C(v+2,2)−3−[v=n−1]−3[v=n]. Tail1/2 fixed y,B_n. First totals at v=n−1,n both F−6; at v=n−2 also F−6 except n3 v1 with extra subtraction2. Thus tail1 1/2, tail2 between1/2 and2/3. Exact second at last2:
+g_-=(n³+7n²−6n−20)/2,
+g_+=(n³+8n²+n−34)/2.
+Difference g_+−g_-=(n²+7n−14)/2>0; 2g_-−g_+=(n³+6n²−13n−6)/2>0 n≥3. At v=n−2, actual g=2g_-−g_+−2n·1_{n=3} (positive). Thus tail1 second≥1/3≤1/2; tail2 adds positive numerator but sum of first two weights≤3g_-−g_+≤2g_+, so upper≤2/3. All actual sectors balanced.
+
+Other b≤n−3, actual n4/5, fixed y,A2. At v1 w2=0; v2..n−2 conditional ratios decrease same as qee. Transition ratios:
+v=n−2: 6(n−1)/[(n−3)(n+2)],
+v=n−1: 4(n−1)/(n²+n−8),
+v=n: 2(n−1)/(n²+3n−10).
+First transition ratio exceeds factor3/2, second factor2; sector2 multipliers preserve decrease as before. Thus actual u1 conditional ratios decrease in v, sector2≤first and comparison decreases b. First max b1 total sums H−6 and H−2n−4, so ≤2/3 iff H≥4n+2, true n4/5. Second min b=n−3 true last-four sums: use qd exact u1 10n²−14n+4, subtract 6 if n4 because v1 extra2 removed; P=10n²−14n+4−6·1_{n=4}. Complement qd J minus3Σ_{v=n−3}^n(v+3)=12n+18, so Q=2n³+3n²−9n−26. Difference 2P−Q equals qd positive margin (n−1)(−2n²+15n−16) +12n+18−12·1_{n=4}>0. Thus both sectors in band, no additional finite scan.
+At n2,h2,g2, c1<g2 means forbidden intersection exists; exact actual closure A1<B1<B2<A2 is a single true chain. y waits A1,B1 and omits B2,A2 (literal prefix2 of length4 chain); x incomparable whole chain. Therefore1205po applies directly (k=2,m=4, nonexception) under same common exterior supports, fixed pair; do not apply disjoint counts there.
+
+## Exact scope
+Combining these two proofs with previous seven true h,g≤2 cases yields whole **near-extreme two-parameter family** for m2 variable prefix1, n variable prefix b, actual n≤5. Cases distinct by literal actual cross sets, not per-word relabeling or probability. General inclusion-exclusion formula available above for h or g≥3, but those larger cross guards remain unproved here. No arbitrary width2 or whole B7 assertion, no source count.
+
+# Actual two-chain cross guard: g ≥ b, arbitrary c (1205qj)
+
+Same actual module and original posterior as 1205qi: chains A1<A2 and B1<...<Bn, x incomparable both chains, x<y; y waits A1 and B1,...,Bb, with 1≤b<n≤5, and omits A2 and all later B. Cross edges precisely A1<B_c,...,Bn and B1,...,B_g<A2, c=1,...,n+1 (n+1 means none), g=0,...,n. All other actual relations and genuine common exterior windows as in qi, with x floor possibly earlier. No new source coverage. This lemma handles g≥b for every c, not merely saturated c≤min(b+1,g+1).
+
+Condition on actual exterior and the true coordinate x relative to the common chain floor C. In the sector x<C, use exact uniform internal words (y follows x automatically). In the sector x≥C, the lower-floor x is restored into u+v+1 actual slots before y. These are precisely the two original-law sectors of qi; no equalization of actual exterior mass. Let u=1,2 be the number of A before y, v=b,...,n the number of B before y. Restore the two A positions as weak B gaps r≤c−1,s≥g,r≤s. Put R_v=min(v+1,c). The two weights in sector0 are
+
+w1(v)=R_v(n−max(v,g)+1), w2(v)=sum_{s=g}^v R_s
+
+(empty sum zero). Sector2 weights are (v+2)w1 and (v+3)w2. This is the actual gap count, including the weak tie between A1 and A2 in one gap.
+
+Let P=Pr(y<A2), Q=Pr(y<B_g). Q=0 for g=b because y waits B_g; no issue. First condition on v≥g in either sector. In sector0 total u=1 and u=2 mass are exactly equal:
+Σ_{v=g}^n R_v(n−v+1) = Σ_{v=g}^n Σ_{s=g}^v R_s.
+For sector2 the same two quantities become
+N1=Σ_{s=g}^n R_s(n−s+1)(s+2),
+N2=Σ_{s=g}^n R_s(n−s+1)(s+n+6)/2.
+Consequently N2≥N1. Moreover (s+n+6)/(2(s+2))≤2, since n≤5 and s≥g≥b≥1 (equivalently n+2≤3s+? directly n+6≤3s+8, i.e. n−2≤3s). Therefore conditional u1 mass in [1/3,1/2] in BOTH actual sectors. When g=b, this directly balances the fixed y,A2 pair for every actual exterior.
+
+When g>b, the low-v range b≤v<g has u=1 only. Thus in either sector (and after genuine outer weighting)
+1/3≤P≤(1+Q)/2.
+Put q=g−b, t=n−g+1. The low sector0 mass ≤q R_g t by monotonic R_v; the high sector0 mass ≥R_g t(t+1) by the displayed exact equal sums. Hence Q0≤q/(q+t+1)≤2/3; last follows from q≤4, t≥1, or q≤2(t+1). The sector2 multiplier on every low word v<g is v+2≤g+1, and on every high word is at least g+2, hence Q2≤Q0 by odds ratio. Thus Q≤2/3 under true original outer weights. If P≤2/3 it is a fixed balanced pair y,A2; otherwise P>2/3 forces Q>1/3, and the fixed pair y,B_g is balanced. These two comparisons are genuine incomparable for g>b and pair selection is based on full original probabilities only. No wordwise adaptive comparison, no finite sign table.
+
+Residual from this direct formula: g<b and nonsaturated c>g+1. The qi saturated g≤b guard remains valid; qj is an independent complete complement for the g≥b region.
+
+## Complement: g=b−1, nonsaturated c>b
+
+Here P=Pr(y<A2) alone is balanced. For v≥b the u2 weight is S+Σ_{s=b}^v R_s with S=Σ_{s=g}^{b−1}R_s=b, because c>b and g=b−1. The u1 weight remains R_v(n−v+1). Let N=n−b+1≥2. In sector0 N1≥R_b N(N+1)/2=(b+1)N(N+1)/2 and N2=N1+SN; consequently N2≤2N1 and N1≤N2. In sector2 N1,N2 now denote the weighted sums (not sector0 quantities); N2≥N1 and
+2N1−N2 = 1/2 [Σ_{s=b}^n R_s(n−s+1)(3s+2−n)−SN(b+n+6)].
+All coefficient factors 3s+2−n are nonnegative for b≥1,n≤5; R_s≥R_b=b+1. By the elementary arithmetic progression triangular sum,
+Σ_{s=b}^n (n−s+1)(3s+2−n)=N(N+1)(b+1).
+Thus twice the debt is ≥N[(N+1)(b+1)^2−b(b+n+6)] = N[(N−1)b²+(N−3)b+N+1]>0 because N≥2 and the expression is increasing in N, at N=2 equals b²−b+3. Hence N2≤2N1 in sector2 too. Both original sectors give 1/3≤P≤1/2; fixed incomparable y,A2. Saturated c≤b is already qi (indeed g+1=b), so the complete adjacent parameter strip g=b−1 is covered. Remaining nonsaturated guard g≤b−2, automatically b≥2. Since n≤5, this leaves b=2,3,4 only; no claim yet.
+
+
+## Final complement g≤b−2: all remaining actual c
+
+In this region b≥2 and N=n−b+1≤4. On v=b,...,n put X_v=w1+w2=R_v(n−v+1)+Σ_{s=g}^v R_s and Y_v=(v+2)w1+(v+3)w2=(v+2)X_v+w2. Both are actual positive weights. Write d_v=R_{v+1}−R_v∈{0,1}. Direct differences are
+X_{v+1}−X_v=d_v(n−v+1),
+Y_{v+1}−Y_v=(v+3)d_v(n−v+1)+X_v+R_{v+1}.
+Both weight sequences nondecreasing. Moreover Y_{v+1}≤2Y_v. Indeed it suffices to show
+(v+3)d_v(n−v+1)+R_{v+1}≤(v+1)X_v+w2(v).
+For d_v=0, R_{v+1}=R_v≤w2(v). For d_v=1, R_v=v+1, R_{v+1}=v+2, X_v≥(v+1)(n−v+2), w2(v)≥v+1, and (v+1)^2≥v+3 for v≥1. This proves the claim.
+
+The ratio Y_v/X_v lies in [v+2,v+3], hence is nondecreasing across these integer v. Therefore the lower-prefix probabilities under sector0 X dominate those under sector2 Y (elementary monotone likelihood ratio, normalizations exact). For each chosen fixed cut both probabilities are at most the corresponding uniform-prefix fraction since both weights nondecreasing.
+
+If N=2 choose the first cut, y<B_{b+1}; Y_b≥Y_{b+1}/2 gives probability at least 1/3 and the monotone upper is 1/2. If N=3 choose the second cut, y<B_{b+2}; Y_{b+2}≤2Y_{b+1}≤2(Y_b+Y_{b+1}), so probability at least 1/3 and upper 2/3. Sector0 lower follows by likelihood ratio, upper separately by monotone X. These are genuine incomparable pairs.
+
+If N=4, the actual n≤5,b≥2 forces n=5,b=2,g=0. Put S=R0+R1. The four true Y weights are
+Y2=21R2+5S,
+Y3=21R3+6R2+6S,
+Y4=19R4+7R2+7R3+7S,
+Y5=15R5+8R4+8R2+8R3+8S.
+For the middle cut y<B4 the numerator condition 3(Y2+Y3)≥ΣY follows from
+2(Y2+Y3)−Y4−Y5=39R2+27R3−27R4−15R5+7S≥0.
+If c≤3, all R2,...,R5 equal c, giving 24c+7S>0. If c≥4, R2=3,R3=4,S=3 and R4≤R2+2,R5≤R3+2, giving lower 12R2+12R3+7S−84=21>0. The upper middle-prefix probability is ≤1/2 by monotonicity, and sector0 follows as above. No native case or sign table is used; only the forced N=4 threshold n5,b2,g0.
+
+Together the three disjoint regions g≥b, g=b−1, g≤b−2 close the entire actual two-parameter m2 family with 1≤b<n≤5 and arbitrary c,g, using the already-signed qi saturated subguard in the second region. This is not arbitrary width2: an actual cross B_j<A1 or A2<B_j beyond the stipulated two cross tails is not part of the theorem, nor are additional noncommon exterior supports. All selected comparisons are fixed on the actual whole poset (P vs Q only in first region), and the sector inequalities apply under genuine original outer weights.
+
