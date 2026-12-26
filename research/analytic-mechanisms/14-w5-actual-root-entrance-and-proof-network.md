@@ -4797,3 +4797,188 @@ Hence every true full g legal-cut orbit positive, contradiction under equal true
 
 ## Strictly weaker actual upper guard (nested extension)
 It suffices U(g)⊆U(f), where g has true R lower predecessor(s), f actual E-minimum. Then true retained upper caps satisfy D_g≥A_f≥p (all R_E before first C). On common square of rank ranges0..A_f, g lower L≤A_f if nonempty, the entire preceding equal-cap argument applies with D=A_f (it only used equal actual caps on that square). Each additional actual g slot j>A_f is after first C, and its full f orbit is the positive late-g expression S_p+(A_f−p)P_p(p). If L>A_f, only those positive late slots occur. No actual g lower bound removed. p0 still impossible: first retained C above at least one E, with no R retained first and g having R lower, the E ancestor must f. Since f has that C successor, A_f=0; g cap may ≥0, and any g legal slot after its R lower≥1 is late, so only f rank0 first F before C and positive P_{B1,T0}. Thus actual upper inclusion U(g)⊆U(f) excludes the whole nested subcase via same fixed price. No forced inclusion claim.
+
+## NEON2-012 actual edge-isolated C4 active-shell5 all7112 mathematical STRUCTURED
+Root, independent full integer replay 1205 and curator independent source/replay L1–26 PASS. Original 36 fixed prices and all exact maxima, no strict upgrade. Combined prior actual shell≤4 transfer yields entire actual edge-isolated C4 mathematically. C5 edge/fork remain; W5 whole sizes stay strict28/math29. C3 edge1597/1764 strict unchanged. Logical pairs not actual poset counts.
+
+NEON-2-012 COMPLETE
+
+Verified task attachment and response identity (private transport metadata omitted).
+Proof Grade: STRUCTURED (exact finite common-coordinate integer proof with zero floating-point error; 36 fixed integer prices covering 7112 / 7112 compatible pairs, residual = 0)
+
+TRUE SOURCE GUARD AND SCOPE
+
+Proved domain: Finite poset P of true width 5 with Delta <= 9, two global minima a and b, A = {a}, B = {b, p, q, s} with b < p < s, b < q, q || p, s, A || B, C above a and b with no C -> B and exactly 4 incomparable minima c1, c2, c3, c4, under the active shell width 5 guard D = max_J (|J| - |N(J)|) = 1 over head antichains J in {empty, {p}, {q}, {s}, {p,q}, {q,s}}.
+
+Explicit non-claims: This proof does NOT claim width-5 whole, C5, any other B type, or active shell width <= 4 (D <= 0).
+
+Fixed-price discipline: Every fixed price below depends ONLY on the structural and strong-order branch (head order, support tuple (S1, S2, S3, S4), and c-slots), and NEVER varies across literal words W, W', or sigma within a single source.
+
+1. EXACT DOMAIN ENUMERATION
+
+Each Si belongs to the 6 downideals {empty, {p}, {q}, {p,q}, {p,s}, {p,q,s}} of {p < s, q}. Out of 6^4 = 1296 ordered 4-tuples (S1, S2, S3, S4), exactly 337 satisfy D = 1, partitioned disjointly into:
+Case I (N(s) = empty, N(q) != empty): 240 tuples.
+Case II (N(q) = empty, N(s) != empty): 65 tuples.
+Case III (N(q) != empty, N(s) != empty, |N(qs)| = 1, so a unique Si* = {p,q,s} and the other three lie in {empty, {p}}): 32 tuples.
+
+Under NB (no incomparable pair with 1/3 <= P(x < y) <= 2/3, so every active NB arrow x -> y satisfies E_{xy} = P(x < y) - 2/3 > 0), we fix c1 -> c2 -> c3 -> c4, b -> a, a -> p, q, s, and one of the 3 head orders pqs, psq, qps, yielding 3 * C(7,3) = 105 total strong orders on {p, q, s, c1, c2, c3, c4}. Filtering by poset compatibility (h in Si implies h precedes ci in the strong order) yields exactly 7112 compatible (S1..S4, strong order) pairs:
+pqs: 2687 pairs
+psq: 1719 pairs
+qps: 2706 pairs
+Total: 7112 pairs.
+
+For any fixed integer weight vector w = {w_e > 0} on active NB incomparable arrows e with W_sum = sum_e w_e, we verify that on every admissible profile of the chosen restoration level (W, W', or sigma), the exact integer numerator sum_e w_e * (3 * N_e - 2 * T) is strictly negative, where T is the exact total linear-extension weight of that profile. The normalized maximum reported below is max (sum_e w_e * (3 * N_e - 2 * T)) / (3 * T * W_sum) < 0. Since a positive linear combination of E_e cannot be strictly negative on every fiber when all E_e > 0, every covered branch is impossible under NB.
+
+2. EXACT RESTORATION MODELS
+
+Model W (exact head restoration over fixed W in L(C)):
+Head cap profiles satisfy 0 <= up <= us <= 7 and 0 <= uq <= 6 (252 profiles). Gaps range over gp in 0..up, gs in gp..us, gq in 0..uq. Ties preserve p < s (3 orders if gp = gq = gs; 2 if gp = gq < gs or gp < gq = gs; 1 otherwise). Each placement has weight w = 2 + n0 (where n0 is the number of heads at gap 0), N(b < a) = w - 1, N(a < h) = w if gh > 0 else (zero-based index of h in the gap-0 group) + 2, and h < ci iff gh < pos_W(ci). If h in Si, then uh <= pos_W(ci) - 1. Because max(uh) <= 7, pos_W(ci) >= 9 all have identical counts (g_h < pos_W(ci) always holds and no cap is imposed), so pos_W(ci) in 1..9 is exhaustive.
+
+Model W' (single-c deletion on W' in L(C \ {ci})):
+Deleting a single minimal element ci of C leaves W' with head caps (u'p, u'q, u's) satisfying 0 <= u'p <= u's, u'p <= 7 - 1[p not in Si], u's <= 7 - 1[s not in Si], u'q <= 6 - 1[q not in Si]. Because ci is minimal in C and incomp_P(ci) <= 9 with 3 - |Si| incomparable heads in B \ {b}, ci inserts at gap j in 0..k'i where 0 <= k'i <= 6 + |Si|. For every h in Si, h < ci implies every x in C \ {ci} above ci is also above h, hence u'h <= k'i. Inserting ci at gap j yields pos_W(ci) = j + 1 and u_h(j) = min(u'h, j) if h in Si else u'h + 1[j <= u'h]. Summing exact W-restoration counts over j in 0..k'i gives the exact fiber counts over W'.
+
+Model sigma (4-minima deletion on sigma in L(C \ {c1, c2, c3, c4})):
+Deleting all 4 minimal elements leaves sigma with 0 <= kt <= 3 + |St| (since ct is incomparable with the 3 other minima and 3 - |St| heads outside St, leaving at most 9 - 3 - (3 - |St|) = 3 + |St| incomparables in C \ {c1..c4}), 0 <= vp <= vs <= 7 - #{t : s not in St}, vp <= 7 - #{t : p not in St}, 0 <= vq <= 6 - #{t : q not in St}, and vh <= kt whenever h in St. Restoring (c1, c2, c3, c4) chooses gaps (i1, i2, i3, i4) in prod_t [0..kt] and breaks ties within each gap group by all m! permutations. For each resulting W, pos_W(ct) = 1 + it + #{t' != t : ct' <_W ct}, and u_h(W) = min(vh + sum_t 1[it <= vh], min_{t : h in St} (pos_W(ct) - 1)). Notice that for fixed (vp, vq, vs), the exact sum over all (i1, i2, i3, i4) <= (k1, k2, k3, k4) is a 4D prefix sum over the grid [0..k1_max] x ... x [0..k4_max], making exact verification over all sigma-profiles fast and exact.
+
+3. FOUR-LAYER EXACT INTEGER PROOF (36 FIXED PRICES, 7112 / 7112 COVERED)
+
+Slot convention: slot(ci) in {0, 1, 2, 3} is the number of heads in {p, q, s} preceding ci in the strong order.
+
+LAYER 1: Single-c W-pointwise certificates (15 prices; kills 5366 / 7112 pairs, leaving 1746)
+If any ci matches (head_order, Si, slot(ci)) below, the listed fixed integer price on W is strictly negative on every admissible (up, uq, us, pos_W(ci)):
+
+1. pqs, Si = empty, slot 0: 2 E_{ba} + E_{c_i p}, exact max = -2/155 (-0.012903)
+2. pqs, Si = {p}, slot 1: E_{ap} + E_{qs} + E_{c_i q}, exact max = -1/370 (-0.002703)
+3. pqs, Si = {q}, slot 2: E_{ap} + 2 E_{pq} + E_{c_i s}, exact max = -11/2856 (-0.003852)
+4. pqs, Si = {p,q}, slot 2: E_{ap} + 2 E_{pq} + E_{c_i s}, exact max = -11/2856 (-0.003852)
+5. psq, Si = empty, slot 0: E_{sq} + E_{c_i p}, exact max = -107/690 (-0.155072)
+6. psq, Si = empty, slot 1: 2 E_{sq} + E_{c_i s}, exact max = -5/462 (-0.010823)
+7. psq, Si = empty, slot 2: 2 E_{ap} + E_{sq} + E_{s c_i} + 3 E_{c_i q}, exact max = -11/840 (-0.013095)
+8. psq, Si = {p}, slot 1: E_{ap} + E_{sq} + E_{c_i s}, exact max = -28/837 (-0.033453)
+9. psq, Si = {p}, slot 2: 2 E_{ap} + E_{s c_i} + 3 E_{c_i q}, exact max = -2/87 (-0.022989)
+10. psq, Si = {p,s}, slot 2: E_{c_i q}, exact max = -2/39 (-0.051282)
+11. qps, Si = empty, slot 0: E_{qp} + E_{c_i q}, exact max = -5/74 (-0.067568)
+12. qps, Si = empty, slot 1: E_{q c_i} + 3 E_{c_i p}, exact max = -19/1860 (-0.010215)
+13. qps, Si = {p}, slot 2: E_{aq} + E_{qp} + E_{c_i s}, exact max = -7/540 (-0.012963)
+14. qps, Si = {q}, slot 1: E_{c_i p}, exact max = -58/465 (-0.124731)
+15. qps, Si = {p,q}, slot 2: E_{aq} + E_{qp} + E_{c_i s}, exact max = -7/540 (-0.012963)
+
+LAYER 2: Single-c W'-pointwise certificates (11 prices; kills 1099 / 1746 remaining pairs, leaving 647: 627 pqs, 0 psq, 20 qps)
+Note that Layer 2 eliminates 100% of all remaining psq pairs (all 337 of which had slots (3,3,3,3)). If any ci matches (head_order, Si, slot(ci)) below, the listed fixed integer price on W' = L(C \ {ci}) is strictly negative on every admissible (u'p, u'q, u's, k'i):
+
+16. pqs, Si = empty, slot 1: 6 E_{ba} + E_{qs} + 2 E_{c_i q}, exact max = -1/1467 (-0.000682)
+17. psq, Si = empty, slot 3: E_{ap} + E_{sq} + E_{q c_i}, exact max = -19/972 (-0.019547)
+18. psq, Si = {p}, slot 3: E_{ap} + E_{sq}, exact max = -7/744 (-0.009409)
+19. psq, Si = {q}, slot 3: E_{sq}, exact max = -34/717 (-0.047420)
+20. psq, Si = {p,q}, slot 3: E_{sq}, exact max = -19/825 (-0.023030)
+21. psq, Si = {p,s}, slot 3: 3 E_{ap} + 4 E_{sq}, exact max = -2/1659 (-0.001206)
+22. psq, Si = {p,q,s}, slot 3: E_{ap} + E_{sq}, exact max = -205/6774 (-0.030263)
+23. qps, Si = empty, slot 3: E_{qp} + E_{s c_i}, exact max = -59/1101 (-0.053588)
+24. qps, Si = {p}, slot 3: E_{qp} + E_{s c_i}, exact max = -1/165 (-0.006061)
+25. qps, Si = {q}, slot 3: E_{aq} + 2 E_{qp} + E_{s c_i}, exact max = -109/11472 (-0.009501)
+26. qps, Si = {p,q}, slot 3: 4 E_{aq} + 7 E_{qp} + 3 E_{s c_i}, exact max = -22/22785 (-0.000966)
+
+LAYER 3: Pure c-chain sigma-pointwise certificates (4 prices; order-independent, kills 292 / 337 S-tuples and 502 / 647 remaining pairs, leaving 145: 140 pqs, 5 qps)
+Using only the three adjacent incomparable c-chain arrows E_{c1 c2}, E_{c2 c3}, E_{c3 c4} on Model sigma, four fixed integer prices eliminate 292 of the 337 valid D = 1 support tuples independently of head order and slots (each S-tuple is assigned the first price in the list below that is strictly negative on all its sigma-profiles):
+
+27. L3-a: E_{c1 c2} + E_{c2 c3} + E_{c3 c4}
+Covers 257 of the 337 S-tuples; exact worst max across all 257 tuples = -5/16379 (-0.000305).
+28. L3-b: E_{c1 c2} + 2 E_{c2 c3} + 2 E_{c3 c4}
+Covers 22 additional S-tuples; exact worst max = -49/23060 (-0.002125).
+29. L3-c: E_{c1 c2} + 2 E_{c2 c3}
+Covers 11 additional S-tuples; exact worst max = -71/16359 (-0.004340).
+30. L3-d: E_{c1 c2} + 2 E_{c2 c3} + 3 E_{c3 c4}
+Covers 2 additional S-tuples; exact worst max = -77/53700 (-0.001434).
+
+LAYER 4: Mixed sigma-pointwise certificates (6 prices; kills all 145 / 145 final remaining pairs, residual = 0)
+The 145 surviving pairs partition cleanly into 6 structural/strong-order branches, each eliminated by a single fixed integer price on Model sigma whose arrows are verified to be active NB incomparabilities on every pair in the branch:
+
+31. L4-qps (all 5 remaining qps pairs; all have S1 = empty and slot(c1) = 2):
+2 E_{qp} + E_{p c1} + E_{c1 c2} + E_{c2 c3} + E_{c3 c4}
+Covers 5 pairs; exact worst max = -713/31370 (-0.022729).
+
+32. L4-pqs-3333 (all 45 remaining pqs pairs with slots = (3,3,3,3); all have s not in S1):
+E_{ap} + E_{s c1} + E_{c1 c2} + E_{c2 c3} + E_{c3 c4}
+Covers 45 pairs; exact worst max = -29/4866 (-0.005960).
+
+33. L4-pqs-2223 (all 18 remaining pqs pairs with slots = (2,2,2,3); all have s not in S3):
+E_{c3 s} + E_{c1 c2} + E_{c2 c3}
+Covers 18 pairs; exact worst max = -146/28665 (-0.005093).
+
+34. L4-pqs-2233 (all 34 remaining pqs pairs with slots = (2,2,3,3); all have q not in S1 and s not in S2):
+3 E_{pq} + 3 E_{q c1} + 6 E_{c2 s} + 4 E_{c1 c2} + E_{c3 c4}
+Covers 34 pairs; exact worst max = -182/260049 (-0.000700).
+
+35. L4-pqs-2333-A (all 41 remaining pqs pairs with slots = (2,3,3,3) and s not in S2; all have q, s not in S1):
+E_{pq} + E_{q c1} + 2 E_{c1 s} + 2 E_{s c2} + 2 E_{c2 c3} + E_{c3 c4}
+Covers 41 pairs; exact worst max = -347/61842 (-0.005611).
+
+36. L4-pqs-2333-B (the 2 remaining pqs pairs with slots = (2,3,3,3) and s in S2, namely S = (empty, {p,s}, {p,s}, {p,s}) and ({p}, {p,s}, {p,s}, {p,s}); both have s not in S1):
+E_{c1 s} + E_{c3 c4}
+Covers 2 pairs; exact worst max = -1133/50016 (-0.022653).
+
+4. REPRODUCIBLE EXACT VERIFICATION ALGORITHM (PSEUDOCODE)
+
+1. Precompute integer tables H_TOT[up, uq, us], H_CNT[up, uq, us, e], and H_GLT[up, uq, us, h, pos] for 0 <= up <= us <= 7, 0 <= uq <= 6, pos in 1..12 directly from the W-restoration definition.
+2. Enumerate all 6^4 ordered tuples (S1..S4), keep the 337 tuples with D = max_J (|J| - |N(J)|) = 1, and pair with all 105 strong orders on {p, q, s, c1..c4} satisfying h in Si => pos(h) < pos(ci) to obtain all 7112 pairs.
+3. Layer 1 check: For each of the 15 certificates (ho, Sc, slot, w), iterate over pos_c in 1..9 and all (up, uq, us) with uh <= pos_c - 1 for h in Sc, compute exact integer num = sum_e w_e * (3 * N_e - 2 * T), assert num < 0 on every profile, and remove all pairs where some ci matches (ho, Sc, slot) after asserting every arrow in w is an active NB incomparability on that pair.
+4. Layer 2 check: For each of the 11 certificates (ho, Sc, slot, w), iterate over u'p <= u's <= 7 - 1[s not in Sc], u'p <= 7 - 1[p not in Sc], u'q <= 6 - 1[q not in Sc], and k' in max_{h in Sc} u'h .. 6 + |Sc|. Sum exact H_TOT and arrow numerators over j in 0..k' with uh(j) = min(u'h, j) if h in Sc else u'h + 1[j <= u'h] and pos_c = j + 1. Assert exact sum num < 0 on every profile and remove matched pairs.
+5. Precompute all 5040 tie-resolved placements (i1..i4, pos1..pos4) for i1..i4 in 0..6.
+6. Exact sigma evaluator exact_sigma_max(S1..S4, w): Filter placements to it <= 3 + |St|. For each (vp, vq, vs) with 0 <= vp <= vs <= 7 - #{t : s not in St}, vp <= 7 - #{t : p not in St}, 0 <= vq <= 6 - #{t : q not in St}, and min_kt = max_{h in St} vh <= 3 + |St|: compute uh = min(vh + sum_t 1[it <= vh], min_{t : h in St} (pos_t - 1)), evaluate exact integer T and num = sum_e w_e * (3 * N_e - 2 * T) per placement, accumulate into a 4D grid indexed by (i1..i4), take 4D prefix sums along axes 0..3, slice to kt >= min_kt, and assert max(num) < 0 across all cells.
+7. Apply Layer 3 (certificates 27..30) to all 337 S-tuples (removing 292 tuples / 502 of 647 remaining pairs), then apply Layer 4 (certificates 31..36) to the 145 remaining pairs after verifying active-arrow validity on each pair. Confirm residual = 0 / 7112.
+
+Exact residual: 0 / 7112 pairs. The width-5 A1/B4 true edge-isolated C4 active shell width 5 (D = 1) subdomain is completely closed.
+
+### Independent full arithmetic/source audit
+# NEON-2-012 independent exact full audit (1205qv)
+Verified original reply; full mathematical PASS structured, no strict.
+
+## Actual scope
+Finite width5, actual degree≤9, exactly two minima a,b; A={a} incomparable B={b,p,q,s}, true b<p<s,b<q, q incomparable p,s; C above both roots, no C below B; exactly four genuine C-minima c1..c4. Actual head support for each c is an order ideal of p<s,q, so mask in {0,1,2,3,5,7}, p1,q2,s4. Actual active shell deficiency D=max_{J∈{∅,p,q,s,pq,qs}}(|J|−|N(J)|)=1 is explicit additional guard, not a consequence of all width5. Every J and C-mins unsupported by J actual antichain, so D≤1 forced. D1 cases hold as reply: N(s) empty N(q) nonempty; N(q) empty N(s) nonempty; or both nonempty union size1 (unique support7 and other three in 0/1). N(s)⊆N(p) genuine. Both empty violates D≤1. Independently counted 337 support tuples, split240/65/32. No logical pair count interpreted as actual posets.
+
+No balance yields transitive tournament of strong original arrows plus truthful comparable edges, by cyclic triangle forward expectation≤2. Rename C minima once by their global strong order. Head order pqs,psq,qps since true p<s. Actual a insertion below first C gives w=2+#heads in initial gap0, N(b<a)=w−1≥w/2, N(a<head)≥2w/5; hence NB forces b→a and a→all heads. The 105 compatible-order possibilities are all merges of ordered four C labels with one of three head words, 35 each. Filter by actual supported head before c in strong order. Independent counts 2687/1719/2706=7112. These are abstract support/order assignments, with arbitrary true C internal suffix thereafter. No claim C5, other B type or D≤0 shell.
+
+## Exact source restoration guards
+W actual full C word: p,s each miss a,q, cap≤7; q misses a,p,s, cap≤6; true p<s implies cap_p≤cap_s. Restore gp≤gs, and all ties exactly with p<s (head permutation pqs,psq,qps). a positions w; if h gap0, N(a<h) for literal tie order is initial index+2; else w. h<c iff gh<pos_W(c), actual supported h forces cap_h<pos_W(c). All 252 actual relaxed cap tuples. Positions beyond8 all equivalent to pos9. No omitted ties: sort head gaps and count only permutations respecting p<s.
+
+W' actual C minus one genuine c-min: non-support ci consumes one incomparable allowance for h, hence cap'_h≤(7,6,7)_h−1[h unsupported], cap'_p≤cap'_s. Actual ci legal gap0..k'≤6+|S_i| by degree; supporters have cap'_h≤k' via transitivity to each ci successor. For j insert ci at gap j, actual cap min(cap',j) if supporter, otherwise cap'+1[j≤cap']; position j+1. Sum all gaps, original raw weights retain same fixed price. C order arbitrary, never normalized.
+
+Sigma actual C minus four genuine incomparable minima: kt≤3+|St| since 3 other minima plus unsupported heads use degree; v_h≤(7,6,7)_h−number omitted minima, vp≤vs; each true supporter forces v_h≤kt. All legal weak gaps i_t≤kt with all tie permutations. Actual restored positions i_t+1+number earlier minima, cap_h=min(v_h+#i_t≤v_h, supporter positions−1). No outside lower within sigma for a true C-min. True actual sigma can have min kt=0; proof does not need to impose this, since overcover includes every actual profile. Outer true sigma sums use raw restored weights. No chart-specific choice.
+
+## Independent exact replay
+Used separate JS literal gap/head permutations with exact integer raw counts (Float64 integer representation only below safe bound; rational maxima compare exact integer products, falling back to BigInt when exceeding 2^53). H cap map p*64+q*8+s, 252 rows. For each triple gp≤gs, gq, loop 3 head permutations and keep sorted gaps; add w to Z and actual raw vote counts; h/c gap histograms yield E_hc=3*N−2Z and reverse −E_hc−Z. All price entries integer. For maxima divide weighted sum by 3Z∑coeff, compare cross-products then reduce gcd. Thus no approximate sign or floating-point division.
+
+For layers1/2, iterate exactly W and W' bounds above. All 26 normalized rational maxima independently identical, listed in reply order:
+L1: −2/155,−1/370,−11/2856,−11/2856,−107/690,−5/462,−11/840,−28/837,−2/87,−2/39,−5/74,−19/1860,−7/540,−58/465,−7/540.
+L2: −1/1467,−19/972,−7/744,−34/717,−19/825,−2/1659,−205/6774,−59/1101,−1/165,−109/11472,−22/22785.
+Independent matching removal 5366 leaving1746 (805/337/604), then1099 leaving647 (627/0/20). Independently evaluated 46,061 active-arrow instances across every compatible L1/2 match (all valid); price fixed by actual supports, head order and slot, not exterior.
+
+Sigma evaluator algorithm:
+1. For actual support tuple S, grid dimension d_t=4+popcount(S_t); row-major strides = products of later d's. For every i in this grid, loop all 24 permutations of four true minima, retain sorted gaps, compute literal positions. Cache this list by dimensions only.
+2. For each admissible v_p≤v_s, v_q within actual relaxed degree caps above, put k0_t=max({v_h:h∈S_t}∪{0}); skip if any k0≥d. Allocate zero arrays T and raw score A (or three raw adjacent C scores for L3).
+3. For every retained placement, compute actual restored u_h formula above, obtain independent head H cap row, add T=Z and exact signed score to its grid cell. A C-chain edge contributes +Z or −2Z by literal permutation. For head/C cross use precomputed actual Eg at literal position (or reverse −Eg−Z).
+4. For each coordinate j, scan row-major ascending I; if i_j>0 add prefix cell I−stride_j to all arrays. Scan every cell k≥k0 for normalized exact maxima. This independently implements full overcover of true sigma profiles. Each raw head row total ≤8*8*7*3*5=6720; at most 7^4*24=57624 relaxed placements, and total Z<4e8; weighted numerator with max coefficients sum≤17 has absolute <1.4e10, all safe exact integers. Cross product comparisons use BigInt for larger products. Actual placement lists are smaller than that crude bound.
+
+Layer3: evaluated 3,734,549 admissible sigma cap/fiber profiles over all337 support tuples; assign first negative price in list (1,1,1),(1,2,2),(1,2,0),(1,2,3) on three original C-chain arcs. Counts 257/22/11/2; exact worst across assigned tuples −5/16379,−49/23060,−71/16359,−77/53700. Independently removes502 of647, leaving145 (140pqs,5qps). Exact 45 unretires support masks (p=1,q=2,s=4), so curator can reconstruct:
+0002,0003,0007,0012,0013,0015,0017,0021,0022,0023,0031,0032,0033,0055,0112,0113,0115,0117,0123,0132,0133,0155,0213,0221,0223,0233,0313,0323,0333,0555,1013,1015,1017,1033,1055,1112,1113,1115,1117,1123,1133,1155,1555,2223,2233.
+Filter layer2 original survivors by this list. The 45 supports are not distinct actual posets.
+
+Layer4: exact branch counts [5,45,18,34,41,2] per reply order. Checked actual price edges against each remaining true support/strong order (head/head incomparable iff one is q; head/C requires unsupported and correct global order; C/C fixed c1→c2→c3→c4; a/head as above). All valid; no actual p<s scored. Replayed same exact sigma evaluator for each branch support. Output (price id,count,profiles,max):
+31: 5,52592,−713/31370
+32: 45,507394,−29/4866
+33: 18,215060,−146/28665
+34: 34,386760,−182/260049
+35: 41,464952,−347/61842
+36: 2,20202,−1133/50016.
+All ratios exactly match reply. Hence all145 residual pairs eliminated, total 7112/7112 mathematical closed.
+
+All certificates fixed after actual support/order classification and before exterior. Negative exact raw prices on every actual fiber contradict positive original strong arcs under NB. Finite checks remain genuinely bearing, so STRUCTURED, not strict. Exact family only genuine D1 C4 edge+isolated of width5, Δ≤9; no whole width5 or other shell claim. Root/curator owns counters and lane disposition.
+
+### Curator independent source and first26 replay
+# NEON2-012 C4 edge isolated shell5 curator independent source and first 26 arithmetic
+Source exact verified response; full L3/L4 independent replay now root approved. Actual B edge p<s plus q incomparable; true antichain J in heads {∅,p,q,s,pq,qs}. For 4 actual C minima and genuine support ideals mask 0,1(p),2(q),3(pq),5(ps),7(pqs), source active shell width5 iff D=1 by mixed shell antichain J plus all unsupported minima; other a,b branches width≤3. Actual full width5 separately stipulated. Fresh literal JS enumeration over six ideals to fourth power gave D0/D1/D2=943/337/16. D1 exact case split N(s)=empty,N(q)≠empty 240; N(q)=empty,N(s)≠empty 65; both nonempty union size1, unique pqs with other three empty/p 32. 105 strong orders: three genuine head merges pqs,psq,qps into fixed C-min chain strong order, choose 3 positions among7. Filter support h before its min. Counts 2687/1719/2706=7112. Strong order NB tournament transitive by triangle expectation; a→h because each initial a gap inserts in ≥2 of ≤5 slots, b→a because ≥1/2.
+Independent source layer1 5366, layer2 1099 removed by first matching rule; 647 left 627 pqs,20 qps. First-match rule counts L1 [470,470,592,350,334,334,339,173,162,40,488,494,615,220,285], L2 [178,238,82,15,1,1,0,362,158,49,15]. Verified all 46,061 score arrow occurrences across 19,060 rule/min matches (including redundant matches), every genuine incomparable and in same actual original strong direction. No profile-based rule selection.
+True W restoration head caps p/s≤7 and q≤6 by actual incomparabilities with a and q or p,s respectively, p<s gives up≤us. Three physical p<s head orders with nondecreasing weak gaps; all ties exactly once. b before head, a inserted in 2+n0 initial slots, ba count w−1, a<h count w if h positive else 2+index. h<ci iff g_h<pos_W(ci). For single-c deleted W', u'_h ≤ natural cap−1 if h unsupported c, and u'_h≤k' if h supports c since upward transitive containment. k'≤6+|S| genuine degree including remaining 3 minima as actual incomparable. Actual reinsert c at every weak j≤k' precisely; h support cap=min(u'_h,j), unsupported cap=u'_h+I[j≤u'_h]. For sigma delete all4 minima, kt≤3+|S|, head v subtract each omitted min; v_h≤kt whenever supporting, up≤us by true containment. Literal ties all permutations; pos_t=1+i_t+earlier restored min count, u_h=min(v_h+number of restored mins at weak gap≤v_h, earliest supported physical min index−1). True actual min k=0 but accepting larger boxes is safe overcover. Head cap still monotone/within original from these constraints. Prefix grids exact full boxes, no independent normalizing.
+Independently rebuilt table 252 head caps by exhaustive weak gaps and the 3 orders. Each primitive contribution integer raw weight w and counts. For each L1 Sc,slot,price, iterate positions1..9 (9 stands for all later; every max head gap7). Filter actual support cap ≤pos−1. For L2 iterate u' caps and k' interval max supported u' ... 6+|Sc|, sum exact W contributions along entire c orbit. Normalize only by ratio 3TΣw for comparing maxima, exact cross multiplication. Independent maxima L1 −2/155,−1/370,−11/2856,−11/2856,−107/690,−5/462,−11/840,−28/837,−2/87,−2/39,−5/74,−19/1860,−7/540,−58/465,−7/540; L2 −1/1467,−19/972,−7/744,−34/717,−19/825,−2/1659,−205/6774,−59/1101,−1/165,−109/11472,−22/22785. Exact match all26. L1 profile counts [2268,1680,1512,1302,2268,2268,2268,1680,1680,1092,2268,2268,1680,1512,1302]; L2 [1176,1176,1008,980,1050,936,1218,1176,1008,980,1050].
+Old W4 active-shell≤4 certificate transfers only to actual corresponding active downset with same caps, not full W5 arbitrary suffix width; combined shell5 proof as accepted yields complete actual edge C4 mathematical coverage, no strict/whole A1/B4 until C5 edge/fork. Logical pairs not actual poset count. Finite arithmetic STRUCTURED.
+1205 independent L3 support set 45 residual masks (p=1,q=2,s=4): 0002,0003,0007,0012,0013,0015,0017,0021,0022,0023,0031,0032,0033,0055,0112,0113,0115,0117,0123,0132,0133,0155,0213,0221,0223,0233,0313,0323,0333,0555,1013,1015,1017,1033,1055,1112,1113,1115,1117,1123,1133,1155,1555,2223,2233. Curator independently filters L1/L2 647 by this set, exact145/140pqs+5qps. L4 source six rules disjoint/exhaustive counts 5/45/18/34/41/2; checked every 724 scored arrow occurrence against original strong order and actual support incomparabilities, all pass. Last two exact masks 0555,1555. L3 pure C-chain prices always use actual incomparable minima. Full logical source coverage PASS independent arithmetic and root final grade PASS. No native strict claim.
