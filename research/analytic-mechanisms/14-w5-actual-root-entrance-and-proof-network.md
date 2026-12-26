@@ -15828,3 +15828,263 @@ I consulted the [unified Notion mechanism map](https://app.notion.com/p/44105a5b
 The ordinary \(1/3\) argument and the two independent implementations are verification history only. The quantitative triangle lemma and the complete A2/B6 theorem are the substantive results. No change to the project ledger, Notion, or repository was made.
 
 Root independent C++ explicit physical H permutations, recursive sorted weak gaps, for every α cap literal A ordered weak pair enumeration (rather than author's area formula), true physical raw comparisons, five-axis prefix sums, genuine selected c restoring all literal gap positions and clipped counts. Exact price bank 59 words, SHA256 0408e988b533d642eeeabd47c4750fbe2b69ff2de9c294ad85296f9e3330c9ba. 317 non-h1 transitive natural H masks (40 h1 skipped by independently established stronger unique-second). Exact all three stages: direct1898/8978748 max−189; none4/17295 max−14252; marker26/234252 max−8136. 1928 fixed price tests, 9230295 owner exposures all exact. Four residual true H/αslot values match. Curator source and stronger triangle proof independently signed; global δ≥512/1533 at actual A2/B6 Δ≤9 no fixed width. STRUCTURED only. General quantitative directed-triangle up to Δ bound 1/3+1/[3(2^Δ−1)] independently reviewed: shortest literal gap ≤Δ−2, legal predecessor split and reversing adjacent triple, inverse at most 2^Δ−2; one-edge probability at least1/(2^Δ−1), triangle impossible for original directions above 1−t. No claim full poset balance for arbitrary D beyond guard.
+
+## A1/B8 unique secondary entire h1 and A2/B5 N2 high-high completed structured
+Independent root arithmetic and actual source PASS, both mathematical STRUCTURED conditional, no whole size increment. A1/B8 unique true secondary p is below all remaining six B private names, N(a<p)=2 even if first C before p; original true projected law μ>6, p→a and a→R by true rank≥3/T≤9. R genuine minima full lower {b,p}, 4 common-lower quartet strict, ≥5 impossible width5 with a, 1 ordinal actual unique third rank strict. For 2 or3 R-min, select true marks globally, all actual weak gaps after p. e=−1 when p physically after first C gives all true T=2; else p immediately after b, e true retained B prefix. If e>0 first genuine follower supports at least one marked min, true mincap0. Exact 188/1067 tuples with same fixed original prices, min33/24. Entire h1, h3 earlier, h2 separate, no whole A1/B8.
+
+A2/B5 N2 actual h2 αcut2 all-high, states selected by support of actual y follower 0/F/G/both and true K0 original earliest high. Low impossible by signed small K. H optional true additional support allows smaller cutoff and stronger true relation only restricts actual support/order. K0 actual minimal K, K1 later; literal relation K0<K1 or incomparable; full B support ideal and true order. Both last residuals actually full strict B nonroot ancestors {H} for both K and incomparable, no y/follower predecessors. Delete H,y,both K, remaining B follower actual retained ranks and p=r genuine full C. Caps from actual incomparable degree, each K cutoff≥r as no possible B successor. Restore all physical weak gaps of four marks including literal tie orders with H<K0,K1, exact A weak pair counts and true original fixed comparison prices. Previously signed other xcuts/h and N0/N1 complete. No whole A2/B5, remaining N3/N4.
+
+# A1/B8 actual unique secondary p, all tertiary-head counts — complete mathematical candidate
+Actual A={a}, B true b-rooted size8, true C common above a,b, all A/B cross incomparable, Δ≤9,W5. Assume B\{b} has unique actual minimum p, so b<p below every R=B\{b,p} (size6). Delete a, freeze actual complete B∪C word, T=1+#B before first actual C or terminal, 2≤T≤9. Exactly T original a slots, N(a<b)=1,N(a<p)=2. Under NB root p(a<b)≤1/2, root must <1/3 so μ=E T>3. If μ≤6 then a/p balanced (2/μ in [1/3,2/3)), hence μ>6 and actual p→a. All R labels have B rank≥3, N(a<v)/T≥3/9=1/3 pointwise (if v after first C then ratio1); original a→all R. 
+Actual minima of R mutually incomparable, full actual lower {b,p}; 4 such marks have balance by previously signed equal-lower quartet (D9, independent of width), ≥5 impossible with a giving ≥6 antichain (in fact W5 limits to4 as a incomparable all). One R-min x means ordinal prefix b,p,x, N(a<x)≤3 and pointwise ratio≥1/3, μ>6 implies global upper≤3/μ<1/2, fixed balance. Only h=2/3 actual R-min remains.
+Name actual R-min x,y,(z) once by original strong order x→y(→z), true complete lower {b,p}. Delete a and all these marks, freeze actual complete W with b,p retained (b first). If p physically after first actual C, put e=−1. Then every inserted R-min must be after p, hence after first C, T=2 and N(a<all marks)=2. Their true weak windows after p start slot0 to individual caps; restoring them never changes first C prefix. If p before first actual C, p is physically immediately after b (all other retained B waits p, no C yet), let e actual count remaining R followers before first C (0..6−h, sentinel if no C). Each actual R-min cap≤9−h (misses a and h−1 other marks); mark genuine after p only, so every allowed earlier retained word label after p is truly incomparable until first true successor. If e>0 first retained follower must wait some actual R-min (all R descendants some min, first retained has no other retained follower ancestor), hence min caps0. 
+Restore x weak k0..C, y weak l0..D+[k≤D], positions P=k+1+[l≤k],Q=l+1 after p. If h3 restore z weak t0..E+[k≤E]+[l≤E+[k≤E]], final x/y positions P+[t<P],Q+[t<Q], z=t+1; h2 no dummy restore. If e≥0 update a=e+[k≤e]+[l≤e+[k≤e]] then +[t≤current] only h3. True T=3+a; N(a<each mark)=min(mark position+2,T). e−1 T2, N(a<each)=2; original root weight same T. H_pa=6−T, F_ax=2T−3N(a<x) etc, original head H=(−1 if physically forward else2)T. Each fixed original global margin strict negative by directions.
+Scalar box h2 e=−1..4,C,D0..7, e>0 requires min cap0; exactly188 tuples. Fixed original J=15H_pa+9F_ax+5H_xy, exact minimum33. h3 e=−1..3,C,D,E0..6, e>0 requires min cap0; exactly1067 tuples. Fixed original J=4H_pa+3F_ax+2H_xy+H_yz, exact minimum24. Each sum all actual k,l,(t), no changing original labels or local comparisons. Exact integer over common widened scalar box; LP only proposed price. Positive per-fiber contradicts globally negative original sum.
+Thus all actual R-min counts 1/2/3/4 exhausted, entire actual unique B-secondary p A1/B8 mathematical COMPLETE candidate, pending independent arithmetic/source review. Structured finite for h2/3, not strict entire guard; old analytic k≤2 proof 1929 kept as independent narrower strict. A1/B8 actual h3 secondary candidate separate, 2-head residual still under work. 
+Mechanism receipt actual Notion 解析机制体系 page44105a5b7caa8162b07cf4806ae4fd62 §11 true equal-complete-lower quartet transfer; §07 ordinal root-rank and fixed comparisons; L0 original strong order, L1 width/capacity, L2 actual mark restoration with p physically before/after true first C treated separately, L5 fixed same original score. New true whole unique-secondary subfamily mathematical success candidate, structured common finite; no old-key replay.
+
+Root independent literal h2/h3 tertiary-mark permutations, direct sorted weak gaps from retained p, true physical ranks, e=−1 T=2 and e≥0 T=3+actual total prefix. Exact h2 188 cap tuples min33 (15H_pa+9F_ax+5H_xy), h3 1067 tuples min24 (4H_pa+3F_ax+2H_xy+H_yz). Author note 1950. Source actual unique p implies R all above p, μ>6 under NB; actual R rank≥3 yields a→R, one R min ordinal prefix N(a<x)≤3 and ratio≥1/3; four equal complete lower {b,p} via established D9 four-minimum theorem, ≥5 excluded W5 with a; h2/h3 rank bank covers actual p before or after first C. Structured whole h1, not strict; curator original source guard. This finishes h1,h3 candidate A1/B8, h2 remains.
+
+# A2/B5 exact true y-terminal B mask6, xcut2, N2 ALL-HIGH conditional complete (author structured, exact)
+
+Mechanism usage 19:14 JST: Notion D9 机制证明地图｜当前主入口 (43305a5b7caa8149abd1f0ff79a74cc6), M0「入口：决定保留哪些真实关系」(actual full support, true terminal y), M2「计数：同一余词上恢复真实重数」(true joint head/earliest K restore, exact caps and tie mass), M3「符号：用同一份真实权重比较」(fixed original strong price per actual support/order). New true target is A2/B5 residual B mask6, αcut2, K count2 all-high; author STRUCTURED success pending independent. Additional width-free transfer to same exact head supports with actual extra follower relation (mask38), because no head cap changes; original comparable forward E=Z strictly positive. Degree guard absolute caps based true D9, no Δ10 transfer. Actual independent source count not yet updated. Not duplicate 136/112: these exact logical N2 all-high residuals were uncovered.
+
+True A={a<x}, B={b,H,y,F,G}, B heads H=0,y=1, both actual followers F=2,G=3 descend H, not y; F,G incomparable in base mask6, or actual F<G allowed (mask38; actual original B strong order H→y→F→G already fixed). Actual αcut2: original strong b→a→H→y→x→F→G after accounting additional K. Actual K count2 both original strongly after x (indeed now n≤2 theorem). Name K0=K earliest in original global strong order, K1=J second. This is a fixed global choice; K0 has no actual predecessor in K by true order; K1 may wait K0 or not; true full B ancestor sets S,S1 (nonroot masks over0..3, b always) are actual downideals of true B relation, and S⊆S1 if K0<K1. Actual extra follower edge only restricts S/S1 and their true retained order, no new head predecessor and no effect on exact head upper supports. Original strong K0→K1; all global slots s0/s1 selected once respecting actual support and high direction. No physical order relabel.
+
+Delete actual H,y,K0 from original exterior V=B∪C, freeze entire true remaining word with b first, two B followers, actual K1 and all full C. Retained p names before true first common (or terminal), r before first full C above x (or terminal), p≤3, r≤6 since x misses all B+K (≤9) and these three omitted true labels. Actual follower physical retained ranks f0; p=1+#followers rank≤p; no follower at p+1 or r+1 if actual common cuts (and terminal sentinel impossible rank). Number active retained K≤1. If K1 known rank (second-stage), it is the sole non-B active rank if active, otherwise actual rank≥r+2; must after all actual retained follower ancestors S1. Actual retained suffix ranks beyond every possible cap11 clipped to distinct12,13,14 preserving true order, so no comparison or cap changes. First stage without marking K1 exact ordering for active positions and conservative upper K0→K1 if K1 inactive. Second stage exact K1 retained physical rank for all comparisons.
+
+Each actual head h_i legal weak gaps j_i=1..Y_i relative retained word; only true retained lower predecessor b. Its upper cap before first actual retained successor. Bound Y_i≤7−[head not in S] because it already misses A2, other head, and if unsupported also deleted K0; before first retained successor all retained nonpredecessors incomparable. Known actual B follower successors clip caps by retained rank−1. If Y<r, cap+1 must be actual supported follower or active K1; first stage unknown K1 support overcovered. Second stage actual S1 gives first actual retained successor among true supported followers and K1; if active, Y exact rank−1, else Y≥r and up to known later cap. Adding actual F<G does not alter head successor sets; proof cap grammar remains genuine exact for mask38.
+
+K0 true actual minimal in K. Its retained lower ancestors are b and S's follower members (other actual A ancestor a restored, actual head ancestors removed and separately impose h<K0). m=last actual retained follower predecessor rank or1. Its cap Q before first actual retained successor (or terminal). K0 misses x and unsupported deleted heads; if s=#supported heads, remaining incomparable budget≤6+s, so Q≤c_B+6+s with c_B=1+#supported followers. Restore K0 weak e=m..Q, heads j_i1..Y_i in joint slots; enforce h_i<K0 for each actual supported head, and all literal compatible tie permutations. First stage unknown K1 relation: if Q<r then Q+1 must be sole active K1 (K0 cannot have B successor). Second stage if actual K0<K1 and K1 active, exact Q=rank(K1)−1; if comparable inactive Q≤rank(K1)−1 and Q≥r, if incomparable Q≥r (no K successor before fullC). True constraints both K labels unchanged. Each actual legal joint restore appears once. A restored afterwards by exact true ordered weak gaps using first common actual rank k=min(shifted first retained common,physical K0 rank,ell+1), ell=r+#head slots≤r+[K0 slot≤r]. Actual raw R=ell+1, Z and A rank counts via literal weak pairs. Raw B comparisons from actual positions. Stage1 K0→K1 exact when K1 active, upper N=Z inactive; stage2 exact K0/K1 comparisons and all x,K1 / B,K1 from actual retained rank, including after cut. Signed high E=3N−2Z, low E=Z−3N under once fixed global strong order. Comparable forward terms if extra F<G are trivially E=Z>0. All genuine raw orbit mass summed; no per-slot price, no invented suffix or equalized weights.
+
+Fixed integer receipts: first stage 20 legal actual S/global K0-slot high profiles, 15 pass, 5 fail relaxed cone. Five expand by actual S1, comp, original K1 slot into109 profiles; ALL109 pass. Worst max −17 first/−20 second, exact int arithmetic. Combined whole actual mask6 xcut2 N2 high-high author candidate mathematical STRUCTURED, including mask38 transfer above. No size-level promotion or whole N2 other B head supports.
+
+Exact reproducing code saved separately /agent_notes/W5_A2_B5_exact_mask6_N2_joint_earliest_K_candidate_code_1834.md. Source note says exploratory; this receipt now supplies all exact price vectors. Stage1 schema [S-mask,s0,unique row count,[sparse vector,exact max]], fail list [mask,s0,count]; stage2 [S0-mask,S1-mask,comp,s0,s1,unique raw count,[vector,max]]. Actual masks bits index B0..3. Column order in code P and P+...; no LP needed for independent replay. Sparse integer coefficients used only in their fixed global original directions. 
+```json
+[[[[1,3,6230],[3,3,9346],[3,4,9346],[3,5,9346],[11,5,5663]],[[0,3,4672,[[[6,38],[9,30],[14,2],[15,16],[18,6],[19,3],[20,5]],-822]],[0,4,4672,[[[6,24],[7,24],[9,17],[18,35]],-1559]],[0,5,4672,[[[6,22],[7,15],[8,11],[14,1],[18,27],[19,24]],-1952]],[1,4,6230,[[[1,261],[6,296],[7,66],[9,257],[18,92],[19,1],[20,28]],-1470]],[1,5,6230,[[[1,336],[6,303],[7,5],[9,225],[14,2],[18,41],[19,43],[20,45]],-1814]],[2,3,5948,[[[6,32],[9,53],[18,7],[19,7],[20,2]],-646]],[2,4,5948,[[[1,8],[6,29],[7,8],[9,46],[19,4],[20,4]],-60]],[2,5,5948,[[[1,18],[6,27],[7,6],[8,2],[9,42],[14,1],[20,4]],-214]],[5,4,3536,[[[1,30],[6,32],[7,7],[9,27],[19,1],[20,3]],-24]],[5,5,3536,[[[1,24],[6,31],[7,6],[9,29],[14,3],[19,3],[20,3]],-102]],[7,4,5663,[[[1,28],[6,33],[7,8],[9,27],[19,2],[20,3]],-17]],[7,5,5663,[[[1,25],[6,34],[7,8],[9,26],[14,2],[19,1],[20,3]],-48]],[9,5,3536,[[[1,344],[6,330],[7,7],[8,44],[9,238],[20,38]],-158]],[13,5,2310,[[[1,25],[6,34],[7,3],[8,3],[9,32],[20,3]],-174]],[15,5,3804,[[[1,28],[6,35],[7,4],[8,4],[9,26],[20,4]],-41]]]],[[],[[1,0,0,3,4,17326,[[[6,96],[14,1],[23,2],[24,1]],-1184]],[1,0,0,3,5,17326,[[[6,95],[14,1],[18,3],[24,1]],-1130]],[1,0,0,3,6,17326,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,1,0,3,4,14190,[[[6,96],[14,1],[23,2],[24,1]],-1184]],[1,1,0,3,5,14190,[[[6,95],[14,1],[18,3],[24,1]],-1130]],[1,1,0,3,6,14190,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,1,1,3,4,5902,[[[6,96],[14,1],[23,2],[24,1]],-1184]],[1,1,1,3,5,5902,[[[6,95],[14,1],[18,3],[24,1]],-1130]],[1,1,1,3,6,5902,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,2,0,3,4,11698,[[[1,31],[6,30],[9,28],[15,7],[18,1],[19,1],[25,2]],-20]],[1,2,0,3,5,11698,[[[1,31],[6,30],[9,28],[15,7],[18,1],[19,1],[25,2]],-20]],[1,2,0,3,6,11698,[[[1,31],[6,30],[9,28],[15,7],[18,1],[19,1],[25,2]],-20]],[1,3,0,3,4,10536,[[[1,343],[6,267],[9,308],[15,59],[18,3],[19,3],[25,17]],-122]],[1,3,0,3,5,10536,[[[1,343],[6,267],[9,308],[15,59],[18,3],[19,3],[25,17]],-122]],[1,3,0,3,6,10536,[[[1,276],[6,317],[9,273],[15,78],[18,14],[19,14],[23,7],[24,7],[25,14]],-140]],[1,3,1,3,4,5174,[[[6,74],[15,26]],-362]],[1,3,1,3,5,5174,[[[6,76],[15,22],[23,3]],-490]],[1,3,1,3,6,5174,[[[6,78],[15,15],[23,3],[24,3]],-414]],[1,5,0,3,5,7095,[[[6,95],[14,1],[18,3],[24,1]],-1130]],[1,5,0,3,6,7095,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,5,1,3,5,4254,[[[6,95],[14,1],[18,3],[24,1]],-1130]],[1,5,1,3,6,4254,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,7,0,3,5,6285,[[[6,79],[18,19],[19,2]],-266]],[1,7,0,3,6,6285,[[[6,80],[18,14],[19,2],[24,4]],-320]],[1,7,1,3,5,3974,[[[6,77],[15,22]],-1122]],[1,7,1,3,6,3974,[[[6,80],[15,14],[18,1],[19,1],[24,4]],-908]],[1,9,0,3,6,7095,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,9,1,3,6,4254,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,11,0,3,6,6285,[[[6,80],[18,2],[19,14],[23,4]],-320]],[1,11,1,3,6,3974,[[[6,80],[14,1],[15,15],[18,1],[23,4]],-910]],[1,13,0,3,6,4730,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,13,1,3,6,3334,[[[6,95],[14,1],[18,3],[19,1]],-1130]],[1,15,0,3,6,4456,[[[6,85],[18,7],[19,7]],-630]],[1,15,1,3,6,3200,[[[6,86],[7,7],[8,7]],-644]],[3,0,0,3,4,30096,[[[6,31],[9,49],[14,2],[18,2],[19,2],[23,5],[24,3],[25,7]],-67]],[3,0,0,3,5,30096,[[[1,25],[6,28],[9,38],[14,2],[18,4],[19,1],[25,2]],-77]],[3,0,0,3,6,30096,[[[1,26],[6,28],[9,37],[14,1],[18,4],[19,2],[23,1],[24,1]],-56]],[3,0,0,4,5,30096,[[[1,23],[6,29],[7,6],[9,36],[18,3],[19,2],[25,2]],-201]],[3,0,0,4,6,30096,[[[1,22],[6,29],[7,7],[9,35],[18,3],[19,2],[25,2]],-167]],[3,0,0,5,6,30096,[[[1,149],[6,310],[7,106],[8,17],[9,329],[14,36],[18,21],[19,16],[23,9],[25,7]],-425]],[3,1,0,3,4,24150,[[[6,30],[9,52],[14,2],[18,5],[19,2],[23,2],[24,2],[25,6]],-166]],[3,1,0,3,5,24150,[[[1,129],[6,285],[9,449],[14,16],[18,54],[19,6],[23,6],[24,14],[25,40]],-1290]],[3,1,0,3,6,24150,[[[1,12],[6,29],[9,44],[14,1],[18,6],[19,4],[23,2],[24,1]],-111]],[3,1,0,4,5,24150,[[[1,220],[6,282],[7,58],[9,356],[18,30],[19,19],[23,11],[25,23]],-696]],[3,1,0,4,6,24150,[[[1,233],[6,281],[7,54],[9,352],[18,30],[19,17],[23,18],[24,6],[25,9]],-843]],[3,1,0,5,6,24150,[[[1,41],[6,27],[9,26],[18,1],[19,1],[23,3],[24,1]],-50]],[3,2,0,3,4,20434,[[[6,31],[9,49],[14,2],[18,2],[19,2],[23,5],[24,3],[25,6]],-95]],[3,2,0,3,5,20434,[[[1,40],[6,26],[9,32],[25,1]],-114]],[3,2,0,3,6,20434,[[[1,38],[6,27],[9,33],[18,1],[19,1]],-113]],[3,2,0,4,5,20434,[[[1,39],[6,27],[7,1],[9,30],[18,1],[25,1]],-120]],[3,2,0,4,6,20434,[[[1,39],[6,27],[7,1],[9,30],[18,1],[25,1]],-120]],[3,2,0,5,6,20434,[[[1,40],[6,27],[9,30],[19,1],[25,1]],-141]],[3,3,0,3,4,18350,[[[6,31],[9,49],[14,2],[18,2],[19,2],[23,5],[24,3],[25,6]],-95]],[3,3,0,3,5,18350,[[[1,38],[6,26],[9,34],[25,1]],-156]],[3,3,0,3,6,18350,[[[1,36],[6,27],[9,34],[18,1],[19,1]],-141]],[3,3,0,4,5,18350,[[[1,37],[6,27],[7,1],[9,32],[18,1],[25,1]],-162]],[3,3,0,4,6,18350,[[[1,38],[6,27],[7,1],[9,32],[18,1],[25,1]],-155]],[3,3,0,5,6,18350,[[[1,38],[6,26],[9,32],[19,1],[25,1]],-184]],[3,3,1,3,4,7218,[[[6,32],[9,49],[15,9],[23,5],[24,5]],-338]],[3,3,1,3,5,7218,[[[6,30],[9,51],[14,2],[15,8],[18,7],[24,2]],-344]],[3,3,1,3,6,7218,[[[1,35],[6,27],[9,34],[15,4]],-188]],[3,3,1,4,5,7218,[[[1,25],[6,28],[7,5],[9,38],[18,3],[24,1]],-235]],[3,3,1,4,6,7218,[[[1,37],[6,28],[7,3],[9,30],[18,3]],-131]],[3,3,1,5,6,7218,[[[1,42],[6,28],[9,26],[18,2],[19,2]],-224]],[3,5,0,3,5,12075,[[[6,31],[9,49],[14,4],[18,12],[19,4]],-95]],[3,5,0,3,6,12075,[[[6,31],[9,49],[14,4],[18,11],[19,4]],-123]],[3,5,0,4,5,12075,[[[1,38],[6,28],[7,3],[9,28],[18,2]],-126]],[3,5,0,4,6,12075,[[[1,40],[6,28],[7,2],[9,28],[18,2]],-140]],[3,5,0,5,6,12075,[[[1,41],[6,28],[9,27],[14,1],[19,3]],-203]],[3,7,0,3,5,10861,[[[6,32],[9,50],[18,13],[24,6]],-136]],[3,7,0,3,6,10861,[[[6,32],[9,49],[14,4],[18,11],[19,4]],-122]],[3,7,0,4,5,10861,[[[1,40],[6,28],[7,3],[9,28],[18,2]],-112]],[3,7,0,4,6,10861,[[[1,37],[6,27],[7,2],[9,31],[18,1],[24,1]],-120]],[3,7,0,5,6,10861,[[[1,43],[6,27],[9,27],[18,1],[19,1],[24,1]],-134]],[3,7,1,3,5,5741,[[[6,30],[9,52],[15,2],[18,11],[24,5]],-242]],[3,7,1,3,6,5741,[[[1,30],[6,28],[9,37],[14,1],[15,3],[18,2]],-184]],[3,7,1,4,5,5741,[[[1,6],[6,30],[7,12],[9,47],[14,2],[18,1],[24,1]],-120]],[3,7,1,4,6,5741,[[[1,38],[6,28],[7,2],[9,30],[18,2],[24,1]],-154]],[3,7,1,5,6,5741,[[[1,41],[6,28],[8,1],[9,27],[14,1],[19,3]],-175]],[3,9,0,3,6,12075,[[[1,35],[6,27],[9,34],[14,1],[18,2],[23,1]],-92]],[3,9,0,4,6,12075,[[[1,41],[6,27],[9,30],[18,2]],-218]],[3,9,0,5,6,12075,[[[1,42],[6,28],[9,27],[14,1],[18,2],[19,1]],-196]],[3,11,0,3,6,10861,[[[1,23],[6,27],[9,44],[18,2],[19,4]],-260]],[3,11,0,4,6,10861,[[[1,38],[6,26],[9,35],[18,1],[19,1]],-226]],[3,11,0,5,6,10861,[[[1,43],[6,28],[9,27],[18,1],[19,1],[23,1]],-133]],[3,11,1,3,6,5741,[[[1,37],[6,27],[9,32],[15,4]],-146]],[3,11,1,4,6,5741,[[[1,38],[6,28],[7,2],[9,29],[18,3]],-224]],[3,11,1,5,6,5741,[[[1,42],[6,28],[9,26],[18,2],[19,2]],-266]],[3,13,0,3,6,8050,[[[6,32],[9,50],[14,2],[18,10],[19,6]],-164]],[3,13,0,4,6,8050,[[[1,37],[6,28],[7,2],[9,32],[18,2]],-217]],[3,13,0,5,6,8050,[[[1,42],[6,28],[9,27],[18,1],[19,2]],-224]],[3,15,0,3,6,7670,[[[6,32],[9,50],[14,2],[18,10],[19,6]],-164]],[3,15,0,4,6,7670,[[[1,38],[6,28],[7,2],[9,31],[18,1]],-140]],[3,15,0,5,6,7670,[[[1,43],[6,28],[9,27],[18,1],[19,1]],-161]],[3,15,1,3,6,4746,[[[6,31],[9,52],[18,9],[19,9]],-193]],[3,15,1,4,6,4746,[[[1,38],[6,28],[7,2],[9,30],[18,2]],-182]],[3,15,1,5,6,4746,[[[1,42],[6,28],[8,1],[9,27],[18,1],[19,2]],-196]],[11,0,0,5,6,18736,[[[1,15],[6,73],[8,12]],-151]],[11,1,0,5,6,15580,[[[1,15],[6,73],[8,12]],-151]],[11,2,0,5,6,11648,[[[1,38],[6,28],[9,31],[25,2]],-138]],[11,3,0,5,6,10837,[[[1,35],[6,28],[8,2],[9,33],[25,2]],-156]],[11,5,0,5,6,7790,[[[1,15],[6,73],[8,12]],-151]],[11,7,0,5,6,6796,[[[1,41],[6,28],[9,28],[18,1],[25,2]],-88]],[11,9,0,5,6,11472,[[[1,15],[6,73],[8,12]],-151]],[11,11,0,5,6,9765,[[[1,41],[6,29],[9,28],[14,1],[23,1]],-115]],[11,11,1,5,6,3344,[[[1,41],[6,29],[9,28],[18,2]],-115]],[11,13,0,5,6,6953,[[[1,15],[6,73],[8,12]],-151]],[11,15,0,5,6,6463,[[[1,42],[6,29],[9,28],[18,1]],-127]],[11,15,1,5,6,2811,[[[1,42],[6,29],[9,28],[14,1]],-127]]]]]
+```
+
+
+# A2/B5, actual |K|=2, all high: complete remaining h2 αcut2 true B-head-support OR (author structured)
+
+Mechanism usage tracking: Notion D9 机制证明地图｜当前主入口 43305a5b7caa8149abd1f0ff79a74cc6, M0「入口：决定保留哪些真实关系」actual complete B support split and global original order; M2「计数：同一余词上恢复真实重数」true joint weak slot restoration and exact capacity, M3「符号：用同一份真实权重比较」fixed original signed comparisons, full orbit sums. New true target all residual h2 xcut2, N2 all high, after initial136 and 112 class bank. Author success STRUCTURED exact integer rank proof; independent review pending. Tightened guard covers all actual optional extra H support, arbitrary true follower relations and actual complete C tails. Cross-width degree9 without width-specific premise; no Δ10 claim. No duplicate use of already accepted N2-low or xcut3 class branches.
+
+Actual A2 chain a<α, B5 h2 true heads H=0,y=1 original strong H→y, actual followers F=2,G=3 global original F→G, xcut2: both heads before α, both followers after α. |K|=2, both high (strict n≤2 true clearance separately signed); name K0 globally earliest K and K1 later; K0 actual minimal K, K1 may wait K0 or incomparable only. Each actual B follower waits at least one actual head. True exact y follower support determines canonical base:
+- y supports NONE, then H supports both. Actual base6, extra F<G only. Existing /agent_notes/W5_A2_B5_mask6_N2_all_high_complete_1834.md exact full proof 15/20 +109/109. True head caps unchanged by extra follower order; actual S/S1 downideal and relative B words subset. Comparable forward E=Z strictly positive.
+- y supports BOTH, actual base24 (y<F,y<G). H may support either/both or neither.
+- y supports exactly F, base12 (H<G,y<F), H may also support F.
+- y supports exactly G, base18 (H<F,y<G), H may also support G.
+
+For last three bases, do NOT treat optional extra H follower support as absent. In joint head+earliest K0 restore of mask6 source, use exactly true y support to determine active first-successor cap. For H, enforce only known base follower successors as cap upper, and allow earlier actual cap at any retained follower (represents possible optional H support; even if not actual, harmless overcover). When K1 unmarked, any active retained K1 may determine head cap; when K1 actual full B ancestor S1 recorded, H cap cannot terminate at K1 if H not in S1, otherwise known K1 successor cap upper applies. Do not force H's earlier cap to equal first BASE successor. For exact y, when K1 marked, y true cap equals first actual active y-supported follower or K1 minus1, or ≥r if none active. All other true B relation, K0 complete actual B support S/K1 S1/mask monotonic along actual K0<K1, true m/Q bounds, actual literal ties, original signed prices as mask6 source. Every stronger actual B relation lies in correct base's overcover because actual extra follower ordering only removes words, extra H support may shorten cap but explicitly allowed, and S/S1 actual downideal in stronger relation implies base downideal. Newly comparable forward B price E=Z strictly positive, so valid original fixed strong score. No false transfer from exact unsupported follower guards.
+
+First/second stage exact code /agent_notes/W5_A2_B5_N2_true_y_support_H_optional_cap_candidate_code_1834.md. Base24 all20 high K0 support/slot profiles pass max−36. Base12 18/19 max−12; sole residual refined into30 true K1 support/relation/global slots,29 pass max−60. Base18 16/19 max−24; three residuals refined into71,70 pass max−52. The only two final exact residuals are (S0,S1)=(1,1) (both actual full B ancestor set {b,H}, not just head mask), K0∥K1, global original slots (3,4) base12 and (3,6) base18. Thus actual K0,K1 both have lower {a,b,H}, no y or follower predecessor. Exact source not arbitrary K masks.
+
+## Final two actual residuals: restore both K plus both B heads
+Delete H,y,K0,K1 from actual exterior, freeze full retained B followers+b/full C word. Retained prefix before first full C consists only B; r=p∈1..3. True B followers at f0 ranks (clip after all caps to distinct late ranks preserving order), exactly r−1 active followers, no follower rank r+1, actual true follower order overcovered. Each actual head has lower only b. K0,K1 each actual retained lower only b, actual a restored separately and H deleted so impose H<K0,H<K1 on joint order; y incomparable both, K0∥K1. No other marked relations. Head absolute cap H≤7 (misses A2 and y), y≤5 (misses A2,H,both K), each K≤7 (misses α,y,other K; H comparable); all bounds include b and remaining true incomparable slots before first actual retained successor. K cap≥r since no retained B successor, first true successor can only full C after retained cut. H cap≤base-supported B successor rank−1; allow any earlier gap cap (optional actual H follower support, safe overcover). y exact known one follower: if active cap exactly rank−1, otherwise ycap≥r and≤retained successor rank−1, true y≤5. Restore all 4 labels in genuine independent weak gaps with H<K0,K1 constraint including literal tie order. Then exact A weak ordered pair: ell=r+#marked gaps≤r, k=min(physical K0 rank,physical K1 rank,ell+1), original count Z. All mark and B follower physical ranks exact including after cut, fixed original strong comparisons. Grid prefix sum in all4 caps counts complete actual orbit once. No constraints from unlisted full C replaced, actual first retained successor caps simply projected. No extra H support assumed absent. Exact code /agent_notes/W5_A2_B5_N2_final_mixed_heads_double_K_true_restore_candidate_code_1834.md. 10580 unique raw moment vectors per base; fixed integer max−1056 at required base12 slots3,4 and−4464 at required base18 slots3,6 (additional independently passed base18 slots3,4 and3,5 not counted as new source).
+
+Combining all four exact true y-support classes, no residual actual h2 xcut2 N2 all-high remains at author level. Since broader h2 xcut3 N2 all-high was already class112 covered, and xcut0/1/4 and all h3/h1/h4 covered earlier, A2/B5 true |K|=2 mathematically complete conditional author STRUCTURED (low directions impossible by strict n≤2). No whole A2/B5 because N1/N3/N4 residuals separate. No strict grade for rank banks.
+
+## Fixed exact receipts 
+First/second stage records [BASE or FINAL,base-mask,[fail-list,success-list]], schema identical source mask6 note.
+```json
+[["BASE",24,[[],[[0,3,4876,[[[0,37],[6,14],[9,42],[15,3],[20,5]],-2041]],[0,4,4876,[[[9,57],[18,38],[19,1],[20,4]],-4897]],[0,5,4876,[[[9,51],[14,5],[19,42],[20,2]],-7175]],[1,3,6200,[[[0,29],[6,16],[9,37],[15,12],[18,1],[19,1],[20,3]],-36]],[1,4,6200,[[[6,18],[9,58],[18,15],[19,2],[20,6]],-1068]],[1,5,6200,[[[6,5],[9,57],[14,4],[19,31],[20,4]],-2344]],[2,3,6490,[[[6,31],[9,61],[18,1],[19,1],[20,7]],-1834]],[2,4,6490,[[[6,28],[9,59],[18,4],[19,3],[20,7]],-2050]],[2,5,6490,[[[6,14],[9,60],[14,2],[19,17],[20,6]],-3264]],[3,3,9668,[[[6,29],[9,65],[20,6]],-653]],[3,4,9668,[[[6,27],[9,63],[18,3],[19,1],[20,6]],-827]],[3,5,9668,[[[6,24],[9,62],[14,1],[19,7],[20,7]],-1012]],[6,4,3783,[[[6,32],[7,2],[9,60],[19,1],[20,6]],-444]],[6,5,3783,[[[6,34],[7,10],[9,48],[14,2],[20,6]],-258]],[7,4,5962,[[[6,32],[7,2],[9,60],[19,1],[20,6]],-444]],[7,5,5962,[[[6,34],[7,10],[9,48],[14,2],[20,6]],-258]],[10,5,3783,[[[6,31],[9,64],[20,6]],-449]],[11,5,5962,[[[6,31],[9,64],[20,6]],-449]],[14,5,2508,[[[6,34],[7,6],[8,6],[9,47],[20,6]],-243]],[15,5,4030,[[[6,34],[7,6],[8,6],[9,47],[20,6]],-243]]]]],["FINAL",24,[[],[]]],["BASE",12,[[[1,3,5383]],[[0,3,3917,[[[0,40],[6,13],[9,27],[14,3],[15,6],[18,3],[19,3],[20,4]],-1002]],[0,4,3917,[[[9,50],[14,2],[18,43],[19,3],[20,2]],-4402]],[0,5,3917,[[[7,5],[8,4],[9,39],[14,6],[18,27],[19,19]],-4081]],[1,4,5383,[[[6,18],[9,55],[14,4],[18,14],[19,3],[20,6]],-389]],[1,5,5383,[[[6,156],[9,560],[14,85],[18,49],[19,92],[20,58]],-966]],[2,3,5385,[[[6,28],[9,60],[14,3],[19,4],[20,4]],-1728]],[2,4,5385,[[[6,27],[9,55],[14,6],[18,3],[19,3],[20,6]],-1622]],[2,5,5385,[[[6,23],[9,58],[14,8],[19,5],[20,7]],-1912]],[3,3,8475,[[[6,26],[9,63],[14,2],[19,5],[20,4]],-416]],[3,4,8475,[[[6,26],[9,59],[14,3],[18,3],[19,4],[20,5]],-572]],[3,5,8475,[[[6,24],[9,58],[14,8],[19,4],[20,6]],-596]],[6,4,2991,[[[6,34],[7,14],[9,39],[19,7],[20,5]],-108]],[6,5,2991,[[[6,34],[7,14],[9,39],[14,7],[20,5]],-108]],[7,4,4556,[[[6,34],[7,14],[9,39],[19,7],[20,5]],-108]],[7,5,4556,[[[6,34],[7,14],[9,39],[14,7],[20,5]],-108]],[9,5,2915,[[[6,31],[8,10],[9,49],[14,4],[18,1],[20,6]],-12]],[11,5,4455,[[[6,314],[7,6],[8,101],[9,485],[14,38],[20,55]],-513]],[15,5,2335,[[[1,1],[6,34],[7,14],[8,1],[9,39],[14,6],[20,6]],-60]]]]],["FINAL",12,[[[1,1,0,3,4,11824]],[[1,0,0,3,4,15668,[[[6,33],[9,45],[14,6],[15,11],[18,4],[19,1],[25,1]],-94]],[1,0,0,3,5,15668,[[[6,33],[9,45],[14,1],[15,11],[18,4],[19,1],[24,5],[25,1]],-94]],[1,0,0,3,6,15668,[[[6,32],[9,46],[14,6],[15,10],[18,4],[19,1]],-120]],[1,1,0,3,5,11824,[[[6,3335],[9,3960],[14,318],[15,1282],[18,453],[19,227],[23,190],[25,235]],-254]],[1,1,0,3,6,11824,[[[6,3335],[9,3960],[14,318],[15,1282],[18,453],[19,227],[23,36],[24,154],[25,235]],-254]],[1,1,1,3,4,4933,[[[6,47],[9,28],[15,17],[23,5],[24,3]],-176]],[1,1,1,3,5,4933,[[[6,33],[9,39],[15,15],[18,4],[23,2],[24,6]],-60]],[1,1,1,3,6,4933,[[[6,327],[9,395],[14,35],[15,151],[18,43],[19,24],[23,25]],-590]],[1,2,0,3,4,11743,[[[6,32],[9,48],[14,6],[15,9],[18,3],[19,2],[23,1]],-82]],[1,2,0,3,5,11743,[[[6,32],[9,48],[14,6],[15,9],[18,3],[19,1],[25,1]],-122]],[1,2,0,3,6,11743,[[[6,32],[9,49],[14,6],[15,8],[18,3],[19,1]],-162]],[1,3,0,3,4,9790,[[[6,32],[9,49],[14,6],[15,9],[18,2],[24,1],[25,2]],-124]],[1,3,0,3,5,9790,[[[6,31],[9,51],[14,6],[15,8],[18,2],[25,1]],-192]],[1,3,0,3,6,9790,[[[6,32],[9,50],[14,6],[15,7],[18,2],[19,2],[25,1]],-93]],[1,3,1,3,4,4639,[[[6,33],[9,41],[14,4],[15,18],[23,3],[24,2]],-145]],[1,3,1,3,5,4639,[[[6,33],[9,40],[14,4],[15,15],[18,4],[23,2],[24,2]],-92]],[1,3,1,3,6,4639,[[[6,33],[9,40],[14,4],[15,15],[18,4],[19,2],[23,2]],-92]],[1,6,0,3,5,5924,[[[6,32],[9,50],[14,6],[15,8],[18,4]],-164]],[1,6,0,3,6,5924,[[[6,32],[9,50],[14,6],[15,8],[18,4],[19,1]],-124]],[1,7,0,3,5,5539,[[[6,32],[9,50],[14,6],[15,8],[18,4]],-164]],[1,7,0,3,6,5539,[[[6,32],[9,50],[14,6],[15,8],[18,4],[19,1]],-124]],[1,7,1,3,5,3439,[[[6,33],[9,43],[15,14],[18,5],[24,5]],-176]],[1,7,1,3,6,3439,[[[6,33],[9,43],[14,4],[15,13],[18,4],[19,1]],-214]],[1,9,0,3,6,5912,[[[6,33],[9,45],[14,6],[15,11],[18,4],[19,2]],-94]],[1,9,1,3,6,3589,[[[6,33],[9,44],[14,4],[15,13],[18,4],[19,2]],-176]],[1,11,0,3,6,5513,[[[6,32],[9,49],[14,6],[15,8],[18,3],[19,2]],-122]],[1,11,1,3,6,3488,[[[6,32],[9,48],[14,5],[15,11],[18,2],[19,2]],-206]],[1,15,0,3,6,3684,[[[6,32],[9,50],[14,6],[15,7],[18,3],[19,2]],-122]],[1,15,1,3,6,2714,[[[6,33],[9,44],[14,4],[15,13],[18,4],[19,2]],-176]]]]],["BASE",18,[[[1,3,5383],[1,4,5383],[1,5,5383]],[[0,3,3917,[[[0,9],[6,32],[9,31],[15,13],[18,7],[19,5],[20,4]],-846]],[0,4,3917,[[[6,23],[7,23],[9,24],[18,29]],-1863]],[0,5,3917,[[[7,13],[9,40],[14,1],[18,10],[19,37]],-3944]],[2,3,5385,[[[6,27],[9,61],[18,7],[20,4]],-1770]],[2,4,5385,[[[6,30],[7,10],[9,54],[19,2],[20,4]],-1188]],[2,5,5385,[[[6,24],[7,9],[9,61],[19,3],[20,3]],-1982]],[3,3,8475,[[[6,26],[9,63],[18,8],[20,4]],-364]],[3,4,8475,[[[1,4],[6,28],[7,10],[9,53],[18,2],[19,1],[20,3]],-204]],[3,5,8475,[[[1,4],[6,25],[7,8],[9,57],[19,1],[20,4]],-369]],[5,4,2915,[[[1,22],[6,30],[7,10],[9,32],[19,2],[20,4]],-24]],[5,5,2915,[[[1,19],[6,30],[7,10],[9,33],[14,3],[19,1],[20,4]],-58]],[7,4,4455,[[[1,22],[6,30],[7,10],[9,32],[19,2],[20,4]],-24]],[7,5,4455,[[[1,17],[6,31],[7,12],[9,34],[14,3],[19,1],[20,4]],-36]],[10,5,2991,[[[1,32],[6,28],[7,2],[8,2],[9,31],[20,5]],-45]],[11,5,4556,[[[1,32],[6,28],[7,2],[8,2],[9,31],[20,5]],-45]],[15,5,2335,[[[1,21],[6,30],[7,8],[9,36],[14,1],[20,4]],-80]]]]],["FINAL",18,[[[1,1,0,3,6,11824]],[[1,0,0,3,4,15668,[[[6,35],[9,40],[15,12],[18,1],[19,4],[23,5],[24,1],[25,2]],-74]],[1,0,0,3,5,15668,[[[1,16],[6,36],[9,30],[15,10],[18,3],[19,2],[24,1],[25,2]],-104]],[1,0,0,3,6,15668,[[[1,154],[6,332],[9,325],[14,2],[15,106],[18,37],[19,34],[25,11]],-610]],[1,0,0,4,5,15668,[[[1,14],[6,30],[7,12],[9,35],[18,5],[19,2],[24,1],[25,1]],-110]],[1,0,0,4,6,15668,[[[1,14],[6,30],[7,11],[9,35],[18,5],[19,2],[25,1]],-190]],[1,0,0,5,6,15668,[[[1,18],[6,22],[7,7],[9,44],[19,8],[25,1]],-342]],[1,1,0,3,4,11824,[[[6,442],[9,271],[14,30],[15,116],[18,57],[19,9],[23,14],[24,22],[25,38]],-162]],[1,1,0,3,5,11824,[[[6,411],[9,300],[14,13],[15,128],[18,58],[19,30],[23,4],[24,20],[25,37]],-130]],[1,1,0,4,5,11824,[[[6,44],[7,14],[9,26],[18,6],[19,7],[23,2],[24,1],[25,1]],-78]],[1,1,0,4,6,11824,[[[1,68],[6,397],[7,124],[9,262],[18,63],[19,57],[23,3],[24,5],[25,22]],-685]],[1,1,0,5,6,11824,[[[1,233],[6,251],[7,67],[9,348],[14,15],[19,49],[23,8],[24,24],[25,4]],-258]],[1,1,1,3,4,4933,[[[6,64],[9,12],[14,4],[15,11],[23,3],[24,7]],-376]],[1,1,1,3,5,4933,[[[6,58],[9,16],[14,4],[15,12],[18,4],[24,6]],-308]],[1,1,1,3,6,4933,[[[6,418],[9,295],[14,17],[15,161],[18,65],[19,45]],-1276]],[1,1,1,4,5,4933,[[[6,43],[7,16],[9,27],[14,3],[18,8],[24,3]],-292]],[1,1,1,4,6,4933,[[[1,24],[6,28],[7,9],[9,30],[14,1],[18,8]],-316]],[1,1,1,5,6,4933,[[[1,31],[6,22],[7,3],[9,37],[19,8]],-358]],[1,2,0,3,4,11743,[[[6,32],[9,48],[14,1],[15,9],[18,2],[19,3],[23,6]],-82]],[1,2,0,3,5,11743,[[[1,25],[6,28],[9,37],[15,6],[18,4]],-68]],[1,2,0,3,6,11743,[[[1,25],[6,28],[9,37],[15,6],[18,4]],-68]],[1,2,0,4,5,11743,[[[1,21],[6,29],[7,10],[9,32],[18,6],[19,2],[25,1]],-220]],[1,2,0,4,6,11743,[[[1,27],[6,28],[7,7],[9,31],[18,4],[19,2],[24,1]],-104]],[1,2,0,5,6,11743,[[[1,34],[6,23],[7,2],[9,34],[19,6]],-450]],[1,3,0,3,4,9790,[[[6,31],[9,50],[15,8],[18,1],[23,6],[24,1],[25,2]],-150]],[1,3,0,3,5,9790,[[[1,52],[6,308],[9,441],[14,5],[15,96],[18,73],[23,1],[24,5],[25,20]],-706]],[1,3,0,3,6,9790,[[[1,64],[6,308],[9,429],[15,95],[18,68],[19,25],[23,5],[24,6]],-560]],[1,3,0,4,5,9790,[[[1,3],[6,31],[7,15],[9,40],[18,8],[19,2],[25,2]],-364]],[1,3,0,4,6,9790,[[[1,12],[6,29],[7,12],[9,37],[18,6],[19,2],[25,1]],-180]],[1,3,0,5,6,9790,[[[1,24],[6,22],[7,5],[9,42],[19,7]],-512]],[1,3,1,3,4,4639,[[[6,33],[9,41],[15,18],[23,5],[24,3]],-218]],[1,3,1,3,5,4639,[[[6,33],[9,41],[15,17],[18,6],[24,3]],-77]],[1,3,1,3,6,4639,[[[6,33],[9,40],[15,15],[18,7],[19,4],[24,2]],-52]],[1,3,1,4,5,4639,[[[6,39],[7,17],[9,30],[14,2],[18,11],[24,2]],-242]],[1,3,1,4,6,4639,[[[1,18],[6,28],[7,11],[9,34],[18,9],[19,1]],-140]],[1,3,1,5,6,4639,[[[1,34],[6,23],[7,2],[9,35],[19,6]],-296]],[1,5,0,3,5,5912,[[[6,51],[9,23],[15,10],[18,8],[19,3],[24,5]],-140]],[1,5,0,3,6,5912,[[[6,34],[9,40],[15,13],[18,8],[19,4]],-102]],[1,5,0,4,5,5912,[[[6,43],[7,16],[9,28],[18,7],[19,6],[24,1]],-298]],[1,5,0,4,6,5912,[[[6,36],[7,17],[9,35],[14,1],[18,6],[19,4]],-174]],[1,5,0,5,6,5912,[[[1,41],[6,26],[7,1],[9,27],[14,1],[19,4]],-248]],[1,5,1,3,5,3589,[[[6,51],[9,24],[14,2],[15,14],[18,5],[24,5]],-310]],[1,5,1,3,6,3589,[[[6,34],[9,38],[15,16],[18,7],[19,4]],-144]],[1,5,1,4,5,3589,[[[6,43],[7,16],[9,30],[14,3],[18,6],[24,3]],-262]],[1,5,1,4,6,3589,[[[6,32],[7,18],[9,40],[18,7],[19,4]],-208]],[1,5,1,5,6,3589,[[[1,36],[6,24],[7,2],[9,33],[19,5]],-362]],[1,7,0,3,5,5513,[[[6,32],[9,47],[15,9],[18,10],[24,1]],-120]],[1,7,0,3,6,5513,[[[6,32],[9,48],[14,1],[15,9],[18,10],[19,1]],-82]],[1,7,0,4,5,5513,[[[6,32],[7,18],[9,41],[14,1],[18,5],[19,2]],-90]],[1,7,0,4,6,5513,[[[1,17],[6,30],[7,11],[9,34],[18,5],[19,2],[24,1]],-158]],[1,7,0,5,6,5513,[[[1,29],[6,24],[7,4],[9,37],[19,5]],-354]],[1,7,1,3,5,3488,[[[6,33],[9,38],[14,1],[15,18],[18,7],[24,3]],-134]],[1,7,1,3,6,3488,[[[6,33],[9,39],[15,15],[18,7],[19,4],[24,1]],-90]],[1,7,1,4,5,3488,[[[6,31],[7,16],[9,43],[18,9],[24,1]],-560]],[1,7,1,4,6,3488,[[[6,31],[7,17],[9,41],[18,9],[19,3]],-436]],[1,7,1,5,6,3488,[[[1,36],[6,24],[7,2],[9,33],[19,5]],-362]],[1,10,0,3,6,5924,[[[6,32],[9,44],[15,12],[18,7],[19,5]],-80]],[1,10,0,4,6,5924,[[[1,27],[6,29],[7,7],[9,31],[18,5],[19,2]],-238]],[1,10,0,5,6,5924,[[[1,42],[6,25],[9,29],[19,4]],-308]],[1,11,0,3,6,5539,[[[6,32],[9,44],[15,12],[18,7],[19,5]],-80]],[1,11,0,4,6,5539,[[[1,27],[6,29],[7,7],[9,31],[18,5],[19,2]],-238]],[1,11,0,5,6,5539,[[[1,42],[6,25],[9,29],[19,4]],-308]],[1,11,1,3,6,3439,[[[6,33],[9,40],[15,15],[18,7],[19,4]],-132]],[1,11,1,4,6,3439,[[[6,31],[7,17],[9,41],[18,9],[19,3]],-436]],[1,11,1,5,6,3439,[[[1,34],[6,23],[7,2],[9,35],[19,6]],-452]],[1,15,0,3,6,3684,[[[6,32],[9,45],[15,11],[18,8],[19,3]],-120]],[1,15,0,4,6,3684,[[[6,32],[7,17],[9,41],[18,6],[19,3]],-210]],[1,15,0,5,6,3684,[[[1,42],[6,25],[9,29],[19,4]],-308]],[1,15,1,3,6,2714,[[[6,33],[9,40],[15,15],[18,7],[19,4]],-132]],[1,15,1,4,6,2714,[[[6,32],[7,17],[9,40],[18,7],[19,4]],-248]],[1,15,1,5,6,2714,[[[1,36],[6,24],[7,2],[9,33],[19,5]],-362]]]]]]
+```
+Last stage [minimal relation pair list,unique raw count,[[s0,s1,[sparse index/weight,exact max]],...]].
+```json
+[[[[0,3],[1,2]],10580,[[3,4,[[[6,44],[9,25],[15,14],[18,1],[23,5],[24,3],[25,9]],-1056]]]],[[[0,2],[1,3]],10580,[[3,4,[[[6,44],[9,25],[15,14],[19,1],[23,3],[24,5],[25,9]],-1056]],[3,5,[[[6,49],[9,9],[14,2],[15,6],[18,9],[23,17],[24,8]],-1938]],[3,6,[[[6,2],[9,4],[14,7],[15,10],[18,3],[19,18],[23,1],[24,55]],-4464]]]]]
+```
+
+
+# Exploratory base24/12/18 exact y supported positions, optional H cap head-follower extras. Actual N2 all-high xcut2, no proof receipt yet.
+```python
+import itertools as it,numpy as np
+from math import comb
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp+[('x','K')]+[(i,'K') for i in B]
+rel=set();heads=[0,1];followers=[2,3];N=2;x=2
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js,e,S):
+ g=list(js)+[e]
+ return [p for p in it.permutations(range(3)) if all(g[p[i]]<=g[p[i+1]] for i in range(2)) and all(p.index(h)<p.index(2) for h in S if h<2)]
+def rawrow(p,r,f0,js,e,S,k1=None,ks=()):
+ ell=r+sum(j<=r for j in js)+(e<=r);ans=np.zeros(27 if k1 is not None else 22,dtype=np.int64)
+ for perm in orders(js,e,tuple(sorted(S))):
+  kr=e+1+perm.index(2);first=p+1+sum(j<=p for j in js)+(e<=p);k=min(first,kr,ell+1)
+  z,A,M=moments(k,ell)
+  pp={i:js[i]+1+perm.index(i) for i in heads};pp.update({q:f0[q]+sum(j<f0[q] for j in js)+(e<f0[q]) for q in followers})
+  ns=[A]+[M[a][min(pp[b],ell+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+  ns += [M[1][min(kr,ell+1)]]+[z*(pp[i]<kr) for i in B]
+  if k1 is None:
+   qlist=[q+sum(j<q for j in js)+(e<q) for q in ks]
+   ns += [z*(sum(kr<q for q in qlist)+1-len(qlist))]
+  else:
+   q=k1+sum(j<k1 for j in js)+(e<k1)
+   ns += [M[1][min(q,ell+1)]]+[z*(pp[i]<q) for i in B]+[z*(kr<q)]
+  ans += np.array([z]+ns,dtype=np.int64)
+ return ans
+def bank(S,S1=None,comp=False):
+ # S1 None: second K unmarked, only true K0->K1 aggregate upper.
+ rows=set(); known=S1 is not None;hs=[i for i in heads if i in S];fs=[i for i in followers if i in S]
+ for p in range(1,4):
+  for r in range(p,7):
+   for ranks in it.permutations(range(2,15) if known else range(2,14),3 if known else 2):
+    fr=ranks[:2];k1=ranks[2] if known else None
+    if any(q in (p+1,r+1) for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr]
+    if len(ks)>1:continue
+    if known and (k1<=p or k1==r+1 or ks!=([k1] if k1<=r else [])):continue
+    f0=dict(zip(followers,fr))
+    if known and any(f0[i]>=k1 for i in followers if i in S1):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q]+[7-(q not in hs)]+([k1-1] if known and q in S1 else [])) for q in heads]
+    starts=[1,1]
+    if known:
+     for i,q in enumerate(heads):
+      first=min([f0[b] for a,b in rel if a==q]+([k1] if q in S1 else [])+[100])
+      starts[i]=(first-1 if first<=r else r) if i==1 else 1
+    if any(y>c for y,c in zip(starts,caps)):continue
+    m=max([f0[i] for i in fs]+[1]);Qmax=min(1+len(fs)+6+len(hs),k1-1 if known and comp else 100)
+    Qlo=(k1-1 if comp and k1<=r else max(m,r)) if known else m
+    if m>Qmax or Qlo>Qmax:continue
+    grid=np.zeros(tuple(c+1 for c in caps)+(Qmax+1,27 if known else 22),dtype=np.int64)
+    for js in it.product(*(range(1,c+1) for c in caps)):
+     for e in range(m,Qmax+1):
+      if any(js[i]>e for i in hs):continue
+      grid[js+(e,)]=rawrow(p,r,f0,js,e,S,k1,ks)
+    for axis in range(3):grid=grid.cumsum(axis=axis)
+    for Y in it.product(*(range(s,c+1) for s,c in zip(starts,caps))):
+     if not known and any(i==1 and y<r and y+1 not in ks and not any(f0[b]==y+1 and (heads[i],b) in rel for b in followers) for i,y in enumerate(Y)):continue
+     if known and Y[0]<r and Y[0]+1==k1 and 0 not in S1:continue
+     for Q in range(Qlo,Qmax+1):
+      if not known and Q<r and Q+1 not in ks:continue
+      row=tuple(grid[Y+(Q,)])
+      if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def solve(a,S,v,S1=None,comp=False):
+ if not len(a):return 'empty'
+ known=S1 is not None;Q=P+([('x','J')]+[(i,'J') for i in B]+[('K','J')] if known else [('K','others')])
+ # unmarked second K: only K0->K1 true high; no extra α-high sum needed for found certs (see below)
+ z=a[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(Q) if not(i in B and k in B and (i,k) in rel) and not(k=='K' and i in S) and not(known and k=='J' and i in S1) and not(known and comp and (i,k)==('K','J'))]
+ signs=[1 if Q[i][1]=='others' or perm.index(Q[i][0])<perm.index(Q[i][1]) else -1 for i in cols]
+ E=np.array([3*a[:,i+1]-2*z if sg==1 else z-3*a[:,i+1] for i,sg in zip(cols,signs)]).T
+ norm=E/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(E@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+
+if __name__=='__main__':
+ for bid in [24,12,18]:
+  rel={p for j,p in enumerate(bp) if bid>>j&1}
+  fail=[];succ=[]
+  for mask in range(16):
+   S={i for i in B if mask>>i&1}
+   if any(b in S and a not in S for a,b in rel):continue
+   arr=bank(S)
+   for s in range(3,6):
+    v=list(B);v.insert(x,'x');v.insert(s,'K')
+    if any(v.index(i)>v.index('K') for i in S):continue
+    y=solve(arr,S,v)
+    entry=[mask,s,len(arr)]
+    if y:succ.append(entry+[y])
+    else:fail.append(entry)
+  print('BASE',bid,__import__('json').dumps([fail,succ],separators=(',',':')),flush=True)
+  rmap={}
+  for mask,s,_ in fail:rmap.setdefault(mask,[]).append(s)
+  fs=[];ps=[]
+  for mask,slots in rmap.items():
+   S={i for i in B if mask>>i&1}
+   for mask1 in range(16):
+    S1={i for i in B if mask1>>i&1}
+    if any(b in S1 and a not in S1 for a,b in rel):continue
+    for comp in [False,True]:
+     if comp and not S<=S1:continue
+     arr=bank(S,S1,comp)
+     for s0 in slots:
+      for s1 in range(s0+1,7):
+       v=list(B);v.insert(x,'x');v.insert(s0,'K');v.insert(s1,'J')
+       if any(v.index(i)>v.index('K') for i in S) or any(v.index(i)>v.index('J') for i in S1):continue
+       y=solve(arr,S,v,S1,comp);key=[mask,mask1,int(comp),s0,s1,len(arr)]
+       if y:ps.append(key+[y])
+       else:fs.append(key)
+   print('PROGRESS',bid,mask,len(ps),len(fs),flush=True)
+  print('FINAL',bid,__import__('json').dumps([fs,ps],separators=(',',':')),flush=True)
+
+```
+
+
+# Candidate final N2 all-high middle base B relation with exact y one follower, optional H extra, both actual K H-only full support, incomparable. Joint 4-mark restore.
+```python
+import itertools as it,numpy as np
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2))
+# marked pair basis base root and A/B then B pairs then x/K0, B/K0, x/K1, B/K1, K0/K1
+P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp+[('x','K')]+[(i,'K') for i in B]+[('x','J')]+[(i,'J') for i in B]+[('K','J')]
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+@lru_cache(None)
+def orders(js):
+ return [p for p in it.permutations(range(4)) if all(js[p[i]]<=js[p[i+1]] for i in range(3)) and p.index(0)<p.index(2) and p.index(0)<p.index(3)]
+def bank(rel):
+ rows=set()
+ for r in range(1,4): # all retained before first full C are real B follower names+b
+  for fr in it.permutations(range(2,11),2):
+   if any(q==r+1 for q in fr):continue
+   if sum(q<=r for q in fr)!=r-1:continue
+   f0={2:fr[0],3:fr[1]}
+   Hcap=min([f0[b]-1 for a,b in rel if a==0]+[7]);ycap=min([f0[b]-1 for a,b in rel if a==1]+[5])
+   yf=next(f0[b] for a,b in rel if a==1)
+   ystart=yf-1 if yf<=r else r
+   # K0,K1 cap≥r, ≤7: deleted true H comparable; misses x,y,other K, b retained sole lower
+   shape=(Hcap+1,ycap+1,8,8,len(P)+1)
+   grid=np.zeros(shape,dtype=np.int64)
+   for js in it.product(range(1,Hcap+1),range(1,ycap+1),range(1,8),range(1,8)):
+    e=r+sum(j<=r for j in js);raw=grid[js]
+    for perm in orders(js):
+     ranks=[js[i]+1+perm.index(i) for i in range(4)]
+     K,J=ranks[2:];k=min(K,J,e+1);z,A,M=moments(k,e)
+     rr={0:ranks[0],1:ranks[1],2:fr[0]+sum(j<fr[0] for j in js),3:fr[1]+sum(j<fr[1] for j in js)}
+     ns=[A]+[M[a][min(rr[b],e+1)] for a in range(2) for b in B]+[z*(rr[a]<rr[b]) for a,b in bp]
+     ns += [M[1][min(K,e+1)]]+[z*(rr[i]<K) for i in B]+[M[1][min(J,e+1)]]+[z*(rr[i]<J) for i in B]+[z*(K<J)]
+     raw[0]+=z;raw[1:]+=ns
+   for ax in range(4):grid=grid.cumsum(axis=ax)
+   for Y in it.product(range(1,Hcap+1),range(ystart,ycap+1),range(r,8),range(r,8)):
+    # H optional support to other follower permits early cap; y support exact.
+    row=tuple(grid[Y])
+    if row[0]:rows.add(row)
+ return np.array(list(rows),dtype=np.int64)
+def price(arr,rel,v):
+ z=arr[:,0];perm=['b','a']+v
+ cols=[j for j,(i,k) in enumerate(P) if not(i in B and k in B and (i,k) in rel) and not(k in ('K','J') and i==0)]
+ signs=[1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1 for i in cols]
+ A=np.array([3*arr[:,i+1]-2*z if sg==1 else z-3*arr[:,i+1] for i,sg in zip(cols,signs)]).T
+ norm=A/z[:,None];sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(A@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+for rel,slist in [({(0,3),(1,2)},[(3,4)]),({(0,2),(1,3)},[(3,4),(3,5),(3,6)])]:
+ arr=bank(rel);res=[]
+ for s0,s1 in slist:
+  v=list(B);v.insert(2,'x');v.insert(s0,'K');v.insert(s1,'J')
+  res.append([s0,s1,price(arr,rel,v)])
+ print(__import__('json').dumps([sorted(rel),len(arr),res]),flush=True)
+
+```
+
+
+# N2 independent exact review, 19:43 JST
+Independent literal C++ integer enumeration used actual A weak ordered pairs and the three restored marks H,y,K0, no author's LP. 288 logical records, 2,436,161 profile-row evaluations (not posets), 277 successful fixed signed certificates, all raw row counts and all exact maxima reproduced.
+mask6 stage1 15/20, 112,299 profile rows, max −17; stage2 109/109, 1,279,519, max −20. mask24 stage1 20/20, 117,475, max −36. mask12 stage1 18/19, 94,279, max −12; stage2 29/30, 230,495, max −60. mask18 stage1 16/19, 94,102, max −24; stage2 70/71, 507,992, max −52. Independent actual support/slot enumeration exactly 20+20+19+19 and 109+30+71 with no omissions or duplicate profiles. Nine first-stage failures refine further; two final second-stage failures are the parent-audited double-K restoration.
+True source: b first exterior; p before first retained common, r before first retained full C. Only active non-follower is the genuine K1; if inactive the stage1 high K0→K1 count Z conservatively upper-bounds it. Head cap 7−[not supporting K0] follows true incomparable-degree budget; K0 cap 7+|S| follows real predecessor count and remaining budget. Correct a cap min(first retained common shifted, K0 actual rank, alpha cutoff+1); alpha cap shifted r. Literal ties restore exactly once, fixed original b,a,H,y,x,F,G order and fixed K slots, never per-word directions. Optional H support shortens cap, covered by the flexible overcover; extra follower relation restricts actual support ideals and retained words; new comparable forward score E=Z. Notion M0/M2/M3 used for audit, no additional prospective usage target credited. Scope only h2 xcut2 N2 high/high; prior N2 low exclusion and other h/xcut cases are separate dependencies. Structured finite, not strict paper. Parent has separately audited the final 2 profiles. No whole-size promotion here.
