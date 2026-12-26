@@ -8288,3 +8288,64 @@ This explicitly permits t<S and arbitrary d, tying real physical cutoff distance
 Concrete nonterminal t<S example: k2,S7,L2 (t6), left=5+84*(26/56)=44<45, valid for EVERY actual y cap Y≤S. This is beyond short-cut S≤4, no actual B7 source asserted. At k5,S≥7,L1, left ≤8+147*2/8=44.75<45, recovering terminal rank threshold; larger L needs corresponding budget. These are only structural sufficient guards, not claims every true exterior meets them.
 
 All assumptions real: actual strict lower sets of weak arms as stated, a true root, all actual cross supports to other retained labels encoded by their genuine upper deadlines, no unknown a/arm comparability. Target z retained and actual incomparable with priced arm, so suitable for original strong comparison argument where appropriate. This is transferable analytic fixed-price numerator screen distinct from 2094 native active-prefix proof. No W5 net or blanket balance claim.
+
+### Actual early-arm deadline and retained-twin donor extensions rj/rk (general conditional)
+Root and curator PASS. rj condition true earlier q gaps with p<=u, exact uniform legal suffix, FKG decreasing true deadlines and increasing late event; conditioning full suffix on all gaps>=u increases late chance, uniform Q*; no equal prefix weight. Actual t>k gives W<=k+j. rk actual retained twins with same a relation, support contrast prefix q, exact swap changes only true upper deadlines, E_g=E_b∩{g_q<R}, weighted target only bad difference. Condition actual tail; decreasing true cap restriction increases good-prefix chance, binomial donor theta; raw paired affine price preserves unequal masses and rank k, no arbitrary equal caps. Actual example true N_b28,N_g10,Z_b100,Z_g40, weighted late60, raw−310, not whole-poset sign. No W5 count.
+# Earlier actual weak-arm support sharpens late fixed-price bound (1205rj)
+
+Same actual true weak-arm deletion as ri. Real roots a,b incomparable; arm Y1<...<Y_d with each strict lower set exactly {b,previous arm labels}, incomparable a, all retained relations preserved. Freeze full actual retained exterior, b first, genuine last allowed a gap k and true individual arm upper deadlines U_i≤S. True weak arm vectors sorted 1≤g1≤...≤gd≤S with each g_i≤U_i, uniform when a not yet restored. a insertions W=k+1+C where C=#g_i≤k, exactly one gives a<b. Fixed retained target z actual incomparable to Y_j, true rank t, event z<Y_j iff g_j≥t. Original r=P(a<b)=1/E W, w=P(z<Y_j)=E[W1_event]/E W. All exterior and actual prefix weights preserved.
+
+Suppose there is an actual earlier arm label Y_q, 1≤q<j, with **genuine upper gap U_q≤u<t**. This is a structural earlier deadline, not a condition chosen in each late word. (E.g. actual earliest retained successor of Y_q occurs by rank u+1, strictly before the late threshold.) Then improved late bound:
+[
+Q^* = Q_{d-q,j-q}(S-u+1,t-u+1),
+]
+where Q is the exact uniform weak-vector tail from ri (binomial split, not per-label independent draws). In particular for q=j−1 put r'=d−j+1 (suffix length) and L=S−t+1, giving
+[
+Q^* = \binom{L+r'-1}{r'} / \binom{S-u+r'}{r'}.
+]
+If t>S then true late event empty and take Q*=0. If no actual legal gap vector, there is no completion. If S≥t>u≥1 and actual feasible, all denominators positive.
+
+Proof: in the true unweighted legal arm law before a restoration, condition on each exact real initial q gaps, with p=g_q≤u. Remaining suffix length d−q lies in weak sorted [p,S], true individual upper caps, and no other extra constraints (chain prefix already fixed, all true external successor deadlines retained). Uniform on this legal subset; true cap indicator decreasing in coordinatewise order. The full weak-vector lattice [p,S] is uniform log-supermodular (closed under min/max), so finite FKG bounds increasing late event above by its full-lattice probability Q_{d−q,j−q}(S−p+1,t−p+1). To compare p to u, condition the same uniform full lattice on all suffix gaps≥u; this is an increasing event, conditional law exactly uniform weak lattice [u,S]. FKG shows late event probability can only rise, giving bound Q* uniformly over actual prefixes. Average with genuine unweighted legal prefix probabilities; no assumed uniform prefix law. Weighted law after a insertion also has w≤Q*, since decreasing a weight W tilts away from increasing late event (or FKG directly on true feasible weak lattice; its caps preserve distributive closure). More importantly price numerator uses **unweighted** true bound as below and does not require separate weighted prefix normalization.
+
+For t>k, late event forces C≤j−1; hence w/r≤(k+j)Q*, 1/r≤k+d+1. For fixed α,β,γ≥0, sufficient genuine conditional inequality:
+[
+α(k+d+1)+β(k+j)Q^* ≤ γ
+quad\Rightarrow\quad α+βw−γr≤0.
+]
+Strict scalar gives strict true fixed-score numerator. If t≤k still use safe k+d+1 for beta term. If t>S, w=0 and threshold α(k+d+1)≤γ. All fixed quantities preserved under outer averaging when this criterion holds throughout actual designated source. No per-exterior price choice. One may also take min of original ri Q and this Q* where both known.
+
+Optional exact conditional prefix refinement: after fixing actual q gaps, C0=#{those≤k}. If p>k then all remaining suffix >k, a weight constant k+1+C0 (not k+d+1), and w/r=(k+1+C0)*true suffix late probability. This can tighten score on genuine such prefix subgroups if separate full source coverage available. Otherwise use the global uniform Q* bound above; no assertion that an upper cap forces p>k.
+
+## Strictly larger actual sufficient region
+d=2,j=2,q=1,k=2,S=8,t=6,L=3, original ri common uniform ratio Q=42/72=7/12; for α=1,β=21,γ=45 threshold numerator 5+84*(7/12)=54>45 fails. But if actual earlier arm upper cap U_1≤u=2, Q*=L/(S−u+1)=3/7, giving 5+84*(3/7)=41<45. Thus genuine conditional fixed-price sign despite original coarser FKG screen failure, and still t<S. This is not a claim the coarser theorem is false, nor any conjecture counterexample. Exact arbitrary d/q theorem with actual early/late support separation; no native profile table, no W5/B7 source retirement, no overlap with actual 0359 specialized closure.
+
+# True retained-twin swap donor for weak-arm fixed score (1205rk)
+
+Actual weak-arm deletion as ri/rj: true incomparable roots a,b, arm Y1<...<Y_d with strict lower sets exactly {b,earlier Y}, a incomparable all arm, all remaining actual relations retained. Target retained z genuine incomparable with all arm. Let another retained label v have exactly an actual prefix of arm predecessors through Y_q, with q≥j≥1 (price compares z<Y_j), and no arm successor relation; by actual chain, support prefix q. **In the induced retained poset after deleting a and all arm marks, v,z are actual incomparable twins** (identical strict lower and upper sets among retained others). They also have same true relation to a (both successors of a or both incomparable, a root). v,z distinct from b. These are real structural assumptions, not merely equal numerical caps.
+
+Freeze any actual pair of retained words interchanged by swapping v,z. This is a genuine involution in retained linear extensions: v/z are twins, every retained relation preserved, no others moved. Assume b first (same in both), and denote earlier occupied rank R and later U, R<U. Bad word z at R,v at U; good word v at R,z at U. Last admissible a gap k is unchanged because v,z have same a relation, all other positions same. Use true original restore y-arm and a gap weight W(g)=k+1+C(g), C=#arm gaps≤k, exactly one a<b. Neither total number of legal completions nor weighted Z is assumed equal between the two words.
+
+## Genuine donor cardinality
+Let E_b be unweighted legal ordered weak arm vectors for bad word, E_g those for good. The only changed actual arm deadline is the successor v moving from U to R, which tightens first q arm upper gaps from ≤U−1 to ≤R−1 (other real deadlines may be more restrictive), while z is unsupported. Thus E_g⊆E_b and precisely E_g=E_b∩{g_q≤R−1}. If q≥j then all good words have Y_j before v before z; good target event z<Y_j impossible. Bad target event z<Y_j means g_j≥R, which by sorted order implies g_q≥R, hence belongs to E_b\E_g.
+
+Let N_b=|E_b|,N_g=|E_g|. If N_b=0, both actual words no completions. Otherwise exact lower relative donor count
+[
+N_g/N_b ≥ θ=\binom{R+q-2}{q}/\binom{U+q-2}{q}.
+]
+Proof: condition on exact actual suffix gaps g_{q+1},...,g_d of an unweighted bad legal arm vector (empty if q=d). The true remaining prefix weak vector length q has all coordinates in [1,B], where B=min(U−1,g_{q+1}) or B=U−1 empty suffix; additional true individual upper deadlines only decreasing indicators. If B<R, entire prefix meets good cap automatically. Else uniform full weak lattice in [1,B]^q has decreasing event all gaps≤R−1 with probability binom(R+q−2,q)/binom(B+q−1,q). By finite FKG, restricting to decreasing actual deadline indicators cannot decrease this probability. Since B≤U−1, ratio≥θ. Average actual unweighted bad suffix distribution, not uniformly chosen suffixes. This proves donor lower bound even with q<d and arbitrary other true successors.
+
+## Exact raw price sign
+Let original root probability r0=P(a<b), fixed target w=P(z<Y_j), affine price α+βw−γr0 with α,β,γ≥0. Assume R>k (real target rank later than a cutoff). For each bad vector in target event, at most j−1 arm gaps≤k, so W≤k+j. For all vectors W≤k+d+1. Good target count zero; bad target vector count≤N_b−N_g exactly, from genuine cap difference above. Put D=γ−α(k+d+1)≥0. Total **raw** numerator across the paired words bounded by
+[
+α(Z_b+Z_g)+βN^{weighted}_{bad,z<Y_j}−γ(N_b+N_g)
+≤−D(N_b+N_g)+β(k+j)(N_b−N_g)
+≤N_b[-D(1+θ)+β(k+j)(1−θ)].
+]
+Hence real paired-word contribution nonpositive if β(k+j)(1−θ)≤D(1+θ), strict if strict and N_b>0. If R≤k still use k+d+1 instead of k+j. If actual N_g/N_b known, replace θ by that exact ratio for a stronger criterion. All inequalities on original raw completion counts, no orbit equalization or word-adaptive price. Pairing only actual retained words with given rank parameters; full original score signed if all actual relevant pairs meet threshold or other genuine whole-orbit payment. Non-first-b words require separate genuine guard (e.g. a<b forced as2098). If retained twin/actual support relation absent, swapping is not authorized as mathematical donor.
+
+## Strict improvement and actual feasible realization
+Take d=q=j=2, k2, R5,U8, α1,β21,γ45. Bad last arm cap≤7 due v, target rank5 (late L3), ordinary ri screen at S7 gives Q=18/28, 5+84Q=59>45. Here θ=binom(5,2)/binom(8,2)=10/28. Paired bound compares β(k+j)(1−θ)=84·18/28=54 with D(1+θ)=40·38/28=380/7≈54.2857, hence strict donor closure. This is a real structural improvement, not claiming ri false.
+Actual realization of these ranks: roots a,b, true arm b<Y1<Y2 with exact stated lower sets, retained labels b,f1,x0,f2,z,f3,f4,v, all seven non-b retained labels above b. Add a<x0, and Y2<v (so v waits both arm labels); no other relations beyond closure. Then v,z retained incomparable twins above b, both incomparable a; z incomparable arm. Retained word (b,f1,x0,f2,z,f3,f4,v) legal, its swap legal. a first retained successor x0 at rank3 →k2, target/witness ranks5/8. Exact true pair realizes the improved guard. This example is a conditional orbit certificate, not whole-poset proof for other words.
+
+This is a transferable actual reversible support operation beyond the weak-arm cap alone. Works arbitrary d,q,j under genuine retained twins and actual support contrast. No native profile enumeration, no W5 count or overlapping actual A3/B6/2094 proof.
+Concrete pair exact check: bad weak gaps 1..7 give N_b=28, Σ C=16 (uniform occupancy mean2·2/7), Z_b=3·28+16=100. Good gaps1..4 give N_g=10, Σ C=10, Z_g=40. Bad target late Y2≥5 gives18 vectors, six of them have an early Y1≤2, so weighted late count3·18+6=60; good zero. Original paired raw price=140+21·60−45·38=−310<0. General inequality above already yields −8<0; example exact counts illustrate genuine retained reweighting (100 vs40, emphatically not equal). 
