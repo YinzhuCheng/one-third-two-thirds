@@ -3622,3 +3622,67 @@ Actual O support {b,H}, depth2, Y waits y arbitrary extra support/either depth. 
 Actual R3 q→s, p→c→q, hence head strong order p,q,s; c→d→e. True support ideals ∅,p,q,pq,ps,pqs, empty triple intersection. Independent literal merge of pqs/cde and actual support compatibility yields 165 logical pairs: p supported by c I65 (20 distinct ordered supports), absent II100 (36 supports), actual orders pcqsde/pcqdse/pcqdes/pcdqse/pcdqes/pcdeqs counts I20/16/12/8/6/3, II36/24/16/12/8/4. In I Sc=p (formal ps impossible since s after c); II Sc empty (q support incompatible strong c→q, s implies p). All fixed prices actual incomparable strong: I E_ap+E_qs+E_cq, II29E_ba+5E_qs+10E_cq. No change by exterior W. Literal head rank caps p≤s≤7,q≤6, actual c index r. Support I gives p≤r, II p0 gives r≥1, since actual c cannot be first p-successor. E_cq decreasing in r, so use genuine upper price at r=p for I, r=1 if II p0, otherwise r0.
 Exact six classes from occupancy at gap0, w=2+n0; T=p(2s−p+1)/2, a=min(p,q),b=min(s,q), C=sq+b,D=b(2s−b+1)/2,F=qT+a(2s−a+1)/2+a(a+1)/2+p(b−a), G=Σ_{k≤s}min(p,k)min(q,k)+a(2s−a+1)/2. Then Z=15+4q+8s+3C+3T+2F,E_ba=6+q+2s−F,E_ap=−9−2q−s+3T+2F,E_qs=−8q+8s+3(3D−2C)+3T+2(3G−2F). Exact q gap0 mass15+8s+3T, positive gap g mass4+3(s+[g≤s])+2(T+(s−g+1)[g≤p]+min(p,g)[g≤s]); E_cq=3Σ_{g>r}mass−2Z. Root and curator independently reconstructed every literal weighted head order; all252 analytic formulas exact, diagnostic extrema −9/370 and−4/163 (not bearing proof).
 I q≤p gives ≤−24 directly. I p<q≤s common doubled price linear in s, endpoints s=q or7. s=q,d=q−p exact (6p+3)d²−(6p+27)d−2p³−21p²−73p−78, convex d endpoint0 negative, q6 gives4p³−84p²+98p−132≤−64p²+98p−132<0 for p≤5 by discr−24188. s7 concave q, vertex numerator V=96p⁴−2160p³+516p²+2412p−1719<0 (p0/1 direct; p≥2 bound p(−1584p²+516p+2412)−1719). I s<q decreases in q, at q=s+1 at most boundary q=s minus6s+12. II p0: q≤1 direct−51−31q−62s; s0,q≥2 direct29q−246; q≤s use doubled price−45q²+90qs+103q−304s−672, s endpoints q/7 (convex q at s=q, increasing q at s7 max−22). s<q doubled58q+45s²−259s−672, q6 then convex s endpoints1/5 negative. II p≥1,q≤p: doubled price s slope (2p+92)q−90p−124<0; at s=p,d=p−q expression (q−45)d²+(2q²+3q−169)d−(9q³+27q²+84q+252)<0. II p<q≤s endpoints s=q (d=q−p: (45−28p)d²−(27p²+55p+21)d−(9p³+27p²+84p+252), p≥2 all negative, p1 convex endpoint) and s7 (q concave, vertex numerator−359p⁴+4466p³−23977p²−319658p+335689, p1 direct−3839; p≥2 factor −p²(359p²−4466p+23977)−(319658p−335689)<0 by discr−14485816). II p≤s<q: q slope29(p²−2ps−p+2)≤0, take q=s+1 and d=s−p gives (45−28p)d²−(27p²+113p+21)d−(9p³+56p²+113p+194), p≥2 all negative, p1 convex endpoints0/4. Thus all actual W negative pointwise at same original source price, no C-min orbit averaging or bearing native sign table. Root+curator independent math and source FULL STRICT PASS. **Net+165, edge-C3 strict1307/1764=74.09%, mathematical1764/1764 unchanged.** No duplicate R1/R2/R4–34, no whole A1/B4 or W5 size.
+
+
+### NEON3-010 actual C4 star active-shell5 full mathematical STRUCTURED source OR
+True A1/B4 star, exactly four actual common minima, active shell width5 (ν support matching2). Other B shapes, C5 and shell≤4 OUTSIDE this new proof. Independent recursive actual support matching counts among8^4: ν0/1/2/3 =1/61/909/3125; Hall witness A/B/C of ν2=663/168/78. Merge p,q,r and c1..c4 actual strong orders (35 shuffles), impose literal h support c_t ⇒h earlier. Independent curator and structure source count F1/F2/F3a/F3b/F4/F5=2208/598/367/215/327/582, total4297 compatible logical order/support pairs. F1 c2 before r (31 orders), F2 c1 before q and r before c2 (2), F3 p,q,c1,r,c2 (one; q support split), F4/5 all heads before all minima (one, r∈S1 vs not). Original actual a insertion forces b→a and a→heads under NB, p/q/r named by original global strong order. Each fixed price uses only actual incomparable original strong arcs.
+F1 fixed E_pq+E_qr+E_c1c2+7E_c2r; π2=1 gives E_c1c2=−2Z, otherwise≤Z and E_c2r≤Z−3H_r(1) (0-based gap prefix). F2 E_pq+6E_qr+6E_c1q, π1≥1; F3a E_ap+5E_pq+3E_qc1+6E_c1r, F3b E_pq+E_c1r with u_q≤π1−1 by true support. Exact independent enumeration of 343 common head caps0..6, π1=1..7 clipping, literal six true head permutations with weight2+n0, reproduced maxima−126/−63/−314/−36/−51. These first34 original orders/3388 logical pairs are mathematically covered but finite cap signs bearing; NOT strict analytic.
+F4 fixed 2E_pq+3E_qr+E_c1c2+2E_c2c3+2E_c3c4; F5 fixed E_ap+7E_pq+6E_qr+5E_c1c2+3E_c2c3+2E_c3c4+6E_rc1. Price chosen once by actual r support c1, not per physical W. Delete four actual minima, freeze true suffix σ. True k_t≤3+|S_t|, min k0; s_h≤2+|N(h)|; each support implies s_h≤k_t. Restore actual minima in all weak gaps i_t≤k_t with every tie order, pos0=i_t+rank_in_restore_order. Exact u_h=min(s_h+Σ_t[i_t≤s_h],min_supported pos0). Automatically u_h≤6: if none supported before s_h, only unsupported minima augment s_h; otherwise earliest supported min preceded only by unsupported minima and ≤s_h σ names. Exact real rank overcover, not assertion every relaxed tuple realizable. Enumerate 24*binom(10,4)=5040 possible sorted-gap/tie states; for each source S,s filter true caps, sum original fixed price in i cells, 4D prefix sum then every k with true lower constraints and min0. Independent executed V8 exact count s-tuples18061/33926, k/s tuples1537046/2840641, total4377687. Exact max F4−7176 (S7,1,1,1,k=s0), F5−7500 (tied S1,7,1,1 or1,1,1,7,k=s0). Int32 bound5040*1224*2*30=370137600<2^31. Root independent source verification, 0556 full burden-bearing exact replay and curator separate source count PASS. Executable independent replay retained below. **Complete 4297 logical support/order pairs mathematically STRUCTURED, zero strict increment.** Combined with legacy W4 C4 star shell-width≤4 mathematical structured proof (ν3 shell), actual star C4 full mathematical support OR; edge/fork shell5 not included, no whole A1/B4 or W5 size. No new historical key tally.
+
+Independent executable replay (literal head weights and 4D prefix kernel):
+```js
+function headTable(){
+
+const perms=a=>a.length?a.flatMap((x,i)=>perms(a.filter((_,j)=>i!==j)).map(p=>[x,...p])):[[]];
+const P=perms([0,1,2]), T=perms([0,1,2,3]);
+let heads=[];
+for(let a=0;a<7;a++)for(let b=0;b<7;b++)for(let c=0;c<7;c++){let caps=[a,b,c],D=0,npq=0,nqr=0,nap=0, hist=[Array(8).fill(0),Array(8).fill(0),Array(8).fill(0)];
+for(let p of P)for(let i=0;i<=caps[p[0]];i++)for(let j=i;j<=caps[p[1]];j++)for(let k=j;k<=caps[p[2]];k++){let g=[i,j,k],n0=g.filter(x=>x===0).length,w=2+n0;D+=w;if(p.indexOf(0)<p.indexOf(1))npq+=w;if(p.indexOf(1)<p.indexOf(2))nqr+=w;nap+=g[p.indexOf(0)]===0?2+p.indexOf(0):w;for(let h=0;h<3;h++)hist[h][g[p.indexOf(h)]]+=w;}
+for(let h=0;h<3;h++)for(let i=1;i<8;i++)hist[h][i]+=hist[h][i-1];
+heads.push({D,epq:3*npq-2*D,eqr:3*nqr-2*D,eap:3*nap-2*D,hist});}
+return {heads,T}
+}
+function replay(start,end,heads,T,graphs){
+
+const pop=m=>((m&1)>0)+((m&2)>0)+((m&4)>0);
+const all=[];for(let p of T)for(let a=0;a<7;a++)for(let b=a;b<7;b++)for(let c=b;c<7;c++)for(let d=c;d<7;d++){let i=Array(4),pos=Array(4),ct=Array(7);[a,b,c,d].forEach((x,j)=>{i[p[j]]=x;pos[p[j]]=x+j});for(let s=0;s<7;s++)ct[s]=(a<=s)+(b<=s)+(c<=s)+(d<=s);let e=[0,1,2].map(t=>pos[t]<pos[t+1]?1:-2);all.push({i,pos,ct,C4:e[0]+2*e[1]+2*e[2],C5:5*e[0]+3*e[1]+2*e[2]})}
+let max=[-1e15,-1e15],arg=[null,null],count=[0,0],sCount=[0,0];
+const D=Int32Array.from(heads.map(h=>h.D)),G4=Int32Array.from(heads.map(h=>2*h.epq+3*h.eqr)),G5=Int32Array.from(heads.map(h=>h.eap+7*h.epq+6*h.eqr)),R=Int32Array.from(heads.flatMap(h=>h.hist[2].map(n=>6*(3*n-2*h.D))));
+for(let gi=start;gi<end;gi++){
+let S=graphs[gi],f=(S[0]&4)?0:1,cap=S.map(m=>3+pop(m)),sz=cap.map(x=>x+1),st=[sz[1]*sz[2]*sz[3],sz[2]*sz[3],sz[3],1],n=sz[0]*st[0],ns=[0,0,0];for(let m of S)for(let h=0;h<3;h++)if(m&(1<<h))ns[h]++;
+let ix=[],ct=[],m0=[],m1=[],m2=[],cp=[],C=[];
+for(let w of all){if(w.i.some((x,t)=>x>cap[t]))continue;ix.push(w.i.reduce((x,j,t)=>x+j*st[t],0));ct.push(...w.ct);let m=[9,9,9];for(let t=0;t<4;t++)for(let h=0;h<3;h++)if(S[t]&(1<<h))m[h]=Math.min(m[h],w.pos[t]);m0.push(m[0]);m1.push(m[1]);m2.push(m[2]);cp.push(Math.min(w.pos[0],7));C.push(f?w.C5:w.C4);}
+let nn=ix.length,arr=new Int32Array(n);
+for(let a=0;a<=2+ns[0];a++)for(let b=0;b<=2+ns[1];b++)for(let c=0;c<=2+ns[2];c++){
+let s=[a,b,c],lo=S.map(m=>Math.max(0,...s.filter((_,h)=>m&(1<<h))));if(lo.some((x,t)=>x>cap[t])||lo.every(x=>x>0))continue;sCount[f]++;arr.fill(0);
+for(let j=0;j<nn;j++){let u0=Math.min(a+ct[7*j+a],m0[j]),u1=Math.min(b+ct[7*j+b],m1[j]),u2=Math.min(c+ct[7*j+c],m2[j]);if(u0>6||u1>6||u2>6)throw Error("cap");let ii=49*u0+7*u1+u2;arr[ix[j]]+=(f?G5[ii]+R[8*ii+cp[j]]:G4[ii])+C[j]*D[ii];}
+for(let t=0;t<4;t++){let d=st[t],block=d*sz[t];for(let i=0;i<n;i+=block)for(let j=i+d;j<i+block;j++)arr[j]+=arr[j-d];}
+for(let k0=lo[0];k0<=cap[0];k0++)for(let k1=lo[1];k1<=cap[1];k1++)for(let k2=lo[2];k2<=cap[2];k2++)for(let k3=lo[3];k3<=cap[3];k3++){if(k0&&k1&&k2&&k3)continue;count[f]++;let v=arr[k0*st[0]+k1*st[1]+k2*st[2]+k3];if(v>max[f]){max[f]=v;arg[f]={S,k:[k0,k1,k2,k3],s}}}
+}
+}
+return {max,arg,count,sCount,start,end}
+}
+function graphTable(){
+ const out=[];
+ for(let I=0;I<4096;I++){
+  let S=[I&7,(I>>3)&7,(I>>6)&7,(I>>9)&7], ns=[0,0,0];
+  for(let t=0;t<4;t++)for(let h=0;h<3;h++)if(S[t]&(1<<h))ns[h]|=1<<t;
+  let mm=0;
+  function m(h,used,n){
+   if(h==3){mm=Math.max(mm,n);return;}
+   m(h+1,used,n);
+   for(let t=0;t<4;t++)if((ns[h]&(1<<t))&&!(used&(1<<t)))m(h+1,used|(1<<t),n+1);
+  }
+  m(0,0,0);
+  if(mm==2)out.push(S);
+ }
+ return out;
+}
+let {heads,T}=headTable(),graphs=graphTable();
+let count=[0,0],max=[-1e15,-1e15],arg=[null,null],sCount=[0,0];
+for(let start=0;start<graphs.length;start+=100){
+ let end=Math.min(graphs.length,start+100),r=replay(start,end,heads,T,graphs);
+ for(let i=0;i<2;i++){if(r.max[i]>max[i]){max[i]=r.max[i];arg[i]=r.arg[i]}count[i]+=r.count[i];sCount[i]+=r.sCount[i];}
+}
+console.log({max,arg,count,sCount});
+```
