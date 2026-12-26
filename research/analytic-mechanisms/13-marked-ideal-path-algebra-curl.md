@@ -8455,3 +8455,61 @@ Freeze all actual coordinates except A2,T,K using normalized order polytope (uni
 Actual B6 application: A genuine private chain a<A2<T, exactly three Kset=C∖up(T), named K depth1, complete B ancestors{b}, incomparable other two K. Its nine actual incomparable names are five nonroot B, A2,T,other2 K. No additional full C can be incomparable by D9; cannot precede K because full C succeeds T and T∥K, so all full C above K. No private A/B successor of common K by actual cross/private ideal, no other K successor. Likewise T upper all full C, since A-top, incomparable B and K. Thus genuine complete U equality. K lower exactly a,b because depth1 and B support{b}, other K incomparable and full C cannot precede K. Actual private A chain gives exact A2/T lower sets, root r<1/3 under NB as signed1962. This is a legitimate fixed balanced pair for full three-K isolated mark guard, any head/arm. If fewer K or extra A/B support degree accounting changes; no blanket B6.
 
 General extension extra actual K lower names (other than frozen a), none A2/T, all frozen: L_K=max actual predecessor coords≥L, same lower bound. Further condition on actual A2=t: T uniform[t,U], K uniform[L_K,U] independent. On real event L_K≤A2, K stoch earlier gives P(T<K)≤1/2, off event≤1. True original unconditional expectation gives upper1−P(L_K≤A2)/2. If joint event every additional K predecessor before A2 has probability≥2/3, fixed pair balanced. Example exact B support b,H, no K predecessor, depth1, complete upper equality, joint event H<A2 (b<H,a<A2), signed2111 paired guard forces it under NB. Not from isolated predecessor marginals without nesting, nor actual almost-equal upper sets. No whole B6.
+
+## 2117/2118 actual A3 common mark orientation gates, strict conditional
+
+Root/independent audits accepted. For 2118 source, b actual first in B∪C, T misses L plus m retained labels before cut, so m≤8. Minimal b-only L has no K predecessor; full C cannot precede L because T incomparable L. Actual successor deadlines, including K, remain in true cap P. The physical gap bound is 1+8 or 1+7 by depth. Exact Z(k,g,e)=Σ_{j=0}^{g−1}min(k,j+1)(e−j+1), root numerator Z(1,g,e) unchanged when only the earlier a cap is relaxed for W; the actual first depth2 mark cutoff remains. Active/inactive/sentinel transitions and prefix endpoints preserve original weights. These are orientations, not a claim of balanced pair or whole B6 singleton.
+
+# 2117 — universal A3 middle versus genuine common mark lower clearance
+
+Actual A3 private chain a<A2<T, exactly two real roots a,b, max incomparability degree of T≤9 (hence physical exterior prefix ell≤9 before first true fullC above T). Let L be ANY true common mark omitting T and not waiting A2 (depth1), so L above a,b and incomparable A2,T. Other K/C/B relations arbitrary. We prove true original
+ P(a<b)+P(A2<L)≥2/3.
+Thus whenever original root no-balance forces r=P(a<b)<1/3, fixed A2,L probability>1/3 and NB forces A2→L. This applies regardless whether L comparable to other K or its B support, not an equal-upper assumption.
+
+Freeze full actual V exterior B∪C order. Cut before first fullC R or terminal; ell≤9. Let k be first active K rank (or ell+1 if none), g first active depth2 K rank (or ell+1), so 2≤k≤g≤ell+1. True ordered A weak gaps a_g≤b_g≤t_g, a_g<k,b_g<g,t_g≤ell. Z exact count, R count a_g0. Let lambda physical L rank if before cut, or ell+1 if later; always lambda≥k because L is actual omitted-tail K. Actual U=N(A2<L) equals count b_g<lambda. Hence U≥Z0, count all a,b gaps before k. Let r'=ell−k+1≥0. At g=k, exact R0=k(k+1)/2+r' k, Z0=binom(k+2,3)+r' binom(k+1,2). For later g≥k the extra A2 gap choices sum C=Σ_{b_g=k..g−1}(ell−b_g+1), 0≤C≤binom(r'+1,2); for each later b_g choice, a has all k slots and T suffix as counted. Thus R=R0+C,Z=Z0+kC, U≥Z0. Therefore
+ 3(R+U)−2Z≥3R0+Z0−(2k−3)C≥3R0+Z0−(2k−3)binom(r'+1,2).
+Last expression concave in r'∈[0,10−k], so min at endpoints. At r'0 strictly positive. At r'=10−k, multiplying6 yields −8k³+156k²−628k+990. Put x=k−2∈[0,8], this equals294−100x+108x²−8x³ ≥294−100x+44x²>0 by negative discriminant. Thus every genuine V row strictly positive, averaged with exact true weights gives claimed lower (even strict).
+If L depth2 then A2<L actual, so orientation naturally trivial. The result is independent of any B head/weak arm or K-support assumptions. Particularly all actual depth1 q1 low K in singleton B6 obey fixed original A2→L, even with genuine K successors/extra common gaps. No upper equality assumed, no count. This removes the low A2/L orientation branch before any subsequent price.
+
+
+# Independent 2117 audit
+Source /agent_notes/general_true_A3_root_middle_common_mark_lower_clearance_2117.md. FULL mathematical STRICT PASS. Actual A3 private chain a<A2<T, exactly two genuine roots a,b, true degree of T≤9, K=C∖up(T), fixed true L∈K depth1 (incomparable A2/T), all other relations arbitrary. Original true inequality P(a<b)+P(A2<L)>2/3, hence NB root minority r<1/3 gives fixed A2→L. No width/arm restrictions.
+
+Freeze full actual V=B∪C word, physical cut ell≤9 before first full C waiting T, k first active K rank or ell+1, g first active depth2 rank or ell+1; 2≤k≤g≤ell+1 since b actual first. True legal A ordered weak gaps a≤middle≤tail, a<k,middle<g,tail≤ell. Actual L physical rank λ≥k or sentinel if after cut, so U=N(A2<L)≥Z0=Z(k,k,ell). Put r'=ell−k+1≥0. At middle cap k exact R0=k(k+1)/2+r'k; Z0=C(k+2,3)+r'C(k+1,2) by ordered weak slot sums. Extra middle choices k..g−1 total C=Σ(ell−j+1)≤C(r'+1,2), then R=R0+C,Z=Z0+kC (all k true a slots). Thus 3(R+U)−2Z≥3R0+Z0−(2k−3)C(r'+1,2). Concave in actual r'∈[0,10−k], min endpoints; r'0 positive, at r'=10−k times6 exactly−8k³+156k²−628k+990 independently expanded, with x=k−2∈[0,8] equals294−100x+108x²−8x³≥294−100x+44x²>0, discr−41744. Every actual word has strict margin, average raw true weights. This proof also gives r+P(A2 before first K or terminal)>2/3 for the variable earliest event, but NB cannot turn that nonfixed event into >2/3 itself. Only fixed L comparison gets original strong direction. If L depth2 actual A2<L trivial. No whole size.
+
+# 2118 — true minimal b-only common mark, universal T<L upper by root
+
+Actual A3 private chain a<A2<T; exactly two true roots a,b, max incomparability degree≤9. Let L be actual common mark omitting T, exact B ancestor set {b}, with NO actual K predecessor (e.g. choose minimal among real b-only K; every K predecessor would also have B support {b}). All other K arbitrary true B/A supports and successors of L, all fullC supports arbitrary. L actual strict lower {a,b} if depth1; {a,A2,b} if depth2. Then whole original fixed inequality
+ P(T<L)≤2 P(a<b).
+Thus NB r<1/3 forces actual L→T strong, regardless true omitted common successors; NO lower P(T<L) asserted. This complements2117. Strong orientation not a balance by itself. Proof uses genuine L deletion and common scalar polynomial, no profile scan.
+
+## Exact physical L insertion
+Delete ONLY L from actual exterior V=B∪C, freeze all other labels and their literal order. First full C above T or terminal gives m actual retained labels before cut, 1≤m≤8 because T misses L plus all retained B/K in this prefix (degree≤9), b first. Let g0 actual first retained depth2 K physical rank, or m+1 sentinel, 2≤g0≤m+1; also true first retained K if any gives a cutoff. Put t=g0. Restore L into all genuine weak gaps l=1..P after b before its first actual successor (or terminal). This is exact because L has no other retained predecessor (b-only and no K predecessor, A2 if any restored separately). Its true successors, including genuinely later K, constrain P and are not discarded. L misses T and if depth1 A2, so retained incomparable names before first successor≤8 (depth2) or7 (depth1); actual physical gap bound P≤9 or8, respectively. All restored L positions valid except actual A restoration constraints fully included. We may enlarge upper cap to Pmax=7+d where d true A-depth1/2, ONLY after proving sign of every prefix of this common scalar sequence.
+
+For l≤m (active), actual cut ell=m+1, L physical lambda=l+1. For l>m L inactive, ell=m and lambda=ell+1 for T/L count. Actual first depth2 rank g is g0+[l<g0] if active (sentinel ell+1 when g0=m+1), also min with lambda if L depth2. Inactive g=g0. Actual first common rank k≤lambda may also be before L, due other K. True R=N(a<b)=Z(1,g,ell) independent of actual k≥1; actual W=N(T<L)=Z(min(k,lambda),min(g,lambda),lambda−1). Here common rank moment Z(k,g,ell) counts a weak gaps a<k, middle A2<g, T≤ell as2108. For upper W−2R only, drop any EARLIER a-cutoff from other K, replacing min(k,lambda) by min(g,lambda); R exact unchanged. This is pointwise algebraic upper of true numerator, not replacing physical slots. Retain actual g even if other K depth2 or L has successors. With B(x,j) binomial and n=m:
+ R_e(t)=t(m+2)−B(t,2); R_i(t)=t(m+1)−B(t,2).
+ A=B(t+1,2), C=B(t+1,3).
+ For l<t (always active): W_upper=B(l+3,3); R=R_e(t+1) for d1, R_e(l+1) for d2.
+ For t≤l≤m: W_upper=A(l+1)−2C; R=R_e(t).
+ For l>m: W_upper=A(m+1)−2C; R=R_i(t).
+These formulas come directly Σ_{b_gap}(b_gap+1)(T choices) after a-cut enlargement, and respect actual first depth2 cutoff. Sentinel t=m+1 has zero middle block and same formulas.
+
+## Single crossing and full-prefix bound
+For d1, W−2R upper increases with l in each block (first combinatorial W increasing, R constant; second W affine increasing, R constant). At l=t transition W increases by A and R drops, and at inactive switch W unchanged and R drops. Therefore if full Pmax prefix negative, every true prefix (including first) negative by convex cumulative sums (initial zero allowed).
+For d2, first block put x=l+1; row is x(x²+9x−12m−28)/6, whose bracket increasing in x≥2. At transition l=t R remains R_e(t) and W increases by A, subsequent linear middle and inactive jump also increasing. Thus at most one sign crossing negative to positive, so maximum cumulative prefix on 0..Pmax at endpoints. Again enough full prefix negative. If middle block empty, transition immediately inactive uses unchanged W, smaller R. For m1 cases same formulas.
+
+Let q=m+1−t≥0, x=t−2≥0, x+q≤7. Exact full upper prefix using hockey-stick and arithmetic sums:
+ S_d= B(t+3,4)−1−early_R
+ + A q(t+1+(q−1)/2)−2C q−2R_e(t)q
+ + (Pmax−m)[A(m+1)−2C−2R_i(t)],
+where early_R = 2(t−1)R_e(t+1) for d1, or 2(m+2)(A−1)−2C for d2. This is a single explicit common scalar polynomial, independent of actual supports, no native finite signs.
+
+Expand in q-binomial basis S_d=S0(x)+q S1(x)+B(q,2)S2(x). Exact algebra from above gives
+ d1 S0=−22−16x−2B(x,2)−3B(x,3)−3B(x,4);
+ d1 S1=−17−5x−B(x,2)−3B(x,3);
+ d2 S0=−22−10x+6B(x,2)−3B(x,4);
+ d2 S1=−16+2B(x,2)−3B(x,3);
+ both S2=−3−3x−B(x,2).
+All d1 coefficients negative. d2 S1=−16+x(x−1)(4−x)/2<0 (x≥4 direct; x≤3 positive term≤3). d2 S0 if x≤3, 6B(x,2)≤6x hence negative. If x≥4, multiply8: −x⁴+6x³+13x²−98x−176. Put z=x−5≥−1, expression −216−18z−47z²−14z³−z⁴. For z≥0 negative directly; for −1≤z<0 upper−216+18+14<0. Thus S_d<0 uniformly. These common polynomial identities arise just from the above closed block sums and can be expanded directly, not profile maxima.
+
+Therefore every genuine retained V and every actual true cap P signs W−2R≤0 with actual restoration weights preserved. Averaging gives original P(T<L)≤2r (indeed strict here); root NB r<1/3 forces L→T. No assumption of L upper equality or absence of actual K successors; they remain in P, only universal actual degree truncation used. Any q1 K set contains one with no K predecessor, since B-support inclusion preserves q1 downward, so such a fixed named L can be selected once by actual minimality. No whole B6 count, no lower balance claim.
