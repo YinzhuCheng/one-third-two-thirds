@@ -19112,3 +19112,308 @@ If an l column has any such possible debt, it MUST include the three exact earli
 Uniform late debt bound: for any 6≤a≤b≤8, replace x≤a by a. The coefficient of b+1 in Q(a,b,a) is negative for 6≤a≤8 (decreasing concave quadratic already negative at6), hence Q≥Q(a,8,a)=a³−(31/2)a²+(93/2)a+33. Its derivative 3a²−31a+93/2 is convex and strictly negative at both6 and8, so it decreases on [6,8], minimum −75 at a8. There are at most FOUR possible debt rows k4,5,6,7, regardless actual caps or l. The earlier reserve345 dominates even their full 4·75=300 debt. Every other row is positive or included in this bound. Thus each genuine nonempty fixed-l column has strictly positive total Q, whether it has debt or not. Summing actual l then exterior words keeps original true weights and fixed score, contradiction under source no-balance signs. All four exact 1910 pU0 M6/7 U1/U2 guards strictly proved; no native cap sign checks, no per-row reorientation.
 This is a two-mark general grouped prefix budget: actual p<e, true p cap nested in e cap gives k prefix for every fixed l, and x≤k ensures early scalar reserves when any debt occurs. The proof uses source degree only through k≤7,b≤8; widths and exact M do not otherwise occur. 
 Independent source/analytic check: original 1910 m_min1 selects genuine e∈U1/U2 with sole V ancestor p; p genuine V-min in U0, no Y successor condition added, true p/e cap nesting. For fixed e-slot l the p-slots form exactly the actual contiguous prefix. The previous scalar identities give reserve 172+109+64=345 and possible debt at most 4×75=300; independent endpoint and derivative evaluations agree. Strict common analytic replacement for the four 1910 widened M6/7 U1/U2 pU0 rows, not a claim all rows necessarily realizable. No whole-size or h0 strict upgrade.
+
+
+### 2012 common 3:4:3 real three-secondary guard: strict paper replacement
+
+Actual source is exactly 1931, not its remaining selected-C branches. In actual A1/B8, a singleton private root, b other root, three actual secondary B heads p,q,r with same strict lower set {b}. Under original no-balance, p→q→r are fixed strong directions and a→all three heads by the actual four-window lower-containment exit. Delete a,p,q,r, freeze complete actual remaining word after b. e is number of actual B followers before first actual C or sentinel, 0≤e≤4. Actual weak caps A,B,C of p,q,r in this word each≤6 by Δ≤9, missing a and the two other heads. If e>0, first retained B follower has one of these actual heads as predecessor, so min cap=0. If e=0 and first retained C waits q or r, its respective cap is zero; 1931 broader guard also permits max cap≤3. Exact proof covers these guards, including all 635 previous finite states. Transfer to actual A1/B6/B7 three-secondary source with e≤2/3, and same cap bounds and original four-window entrance, is immediate.
+
+Literal same-gap rule: restore p,q,r independently to gaps g_p∈[0,A],g_q∈[0,B],g_r∈[0,C] after b, sorted by gap; include every named tie permutation. Given a specific legal restored word, T=2+e+#{g_i≤e} is true number of a slots; N=min(g_p+rank(p)+1,T), rank(p) being 1-based among three restored heads. Actual N(a<p)=N. Let I=1_{q<p}, K=1_{r<q}. Original fixed margins F=2T−3N, H_pq=(−1+3I)T, H_qr=(−1+3K)T have strictly negative full totals. Fixed J=3F+4H_pq+3H_qr=(-1+12I+9K)T−9N. Prove positive sum in every true exterior fiber.
+
+I. Zero-cap strips. For all three heads gap0, six legal permutations give 123+57e (T=5+e and sum N=18). If exactly one head has positive gap, the other two tie. Positive p has strip contribution ≥13T≥52 (I=1, K half, N≤T); positive q contributes 16T−45≥19+16e; positive r contributes 10T−45≥−5+10e. Here T=4+e+[positive gap≤e] and N=2,3 for the latter two strips.
+- q cap0: when p,r positive, I=1,K=0, J≥2T>0 even on ties. Reserve plus lone positive strips ≥123−5C≥93. All e covered.
+- r cap0: when p,q positive, K=1; J≥8T−9T≥−T≥−9 for each orientation (indeed T≤9). For tied p,q the two terms sum ≥10T>0, with other orientation I=1 yielding ≥11T. Thus two-positive strip ≥−9AB, plus reserve and single strips ≥123+52A+19B−9AB≥111 because B≤6, A≤6. All e covered.
+- p cap0, e≥1: two-positive q,r strips, write their gaps i,j. Here N=2, T=3+e+[i≤e]+[j≤e]. If i<j, J=−T−18≥−(23+e). If i>j J=8T−18≥6+8e. Tie sum 7T−36≥−15+7e. Without loss B≤C for lower bound: swapping B,C if B>C makes the true sum smaller, since the q-only strip exceeds the r-only strip at each equal positive gap, and for every unequal pair swapping gaps makes the larger positive inversion contribution occur when q has the larger gap. The intersection square and tied cells are symmetric. Bound on whole sum:
+L=123+57e+(19+16e)B+(10e−5)C−(23+e)BC+(29+9e)B(B−1)/2+(8+8e)B.
+Its e coefficient is ≥57 (indeed −BC≥−6B and all other combined B coefficients ≥0). At e=1, if B=0 positivity immediate. If B≥1, C coefficient 5−24B<0, so C=6 gives lower bound 210−112B+19B²>0 by negative discriminant. This completes every e≥1 actual min-cap-zero fiber. For e=0, the q/r cap0 proof already covers the basic 1931 support guard. No need to handle unbounded p-cap-zero with e=0.
+
+II. e=0 and all three caps≤3. Use exact collision count on positive gaps. P(a,b)=ab+min(a,b) is number of literal two-mark arrangements. R(a,b)=sum_{i=1}^a min(i,b) counts the second mark before first (including its tie permutation), equal to a(a+1)/2 if a≤b, otherwise ab−b(b−1)/2. All-positive triple literal count Z=ABC+min(A,B)C+min(A,C)B+min(B,C)A+2min(A,B,C). Its inversion count for second before first with third bystander c is I(a,b,c)=cR(a,b)+R(min(a,c),b)+R(a,min(b,c)); follows by restoring bystander to gaps with tie placement, or splitting strict triples and the three tie conditions. The full sum J0 is exactly
+123+52A+19B−5C−21P(B,C)+27R(B,C)+6P(A,C)−3P(A,B)+36R(A,B)−20Z+24I(A,B,C)+18I(B,C,A).
+Indeed exactly-one-zero contributions for p,q,r respectively are −21P+27R, 6P, −3P+36R. All-positive T=N=2. Exactly-two-zero contributions 52,19,−5.
+
+Sort cap values as x, x+u, x+u+v, with x,u,v≥0, x+u+v≤3. The ascending orientation base polynomial is
+Jasc=123+81.5x−23xv−33xu−20xuv−11xu²+16.5x²−8x²v−10x²u+x³+6.5u−5v−7.5u²−21uv.
+The other five cap orderings minus Jasc are respective nonnegative polynomials (write ordering by index 0=lowest,1=middle,2=highest):
+021: 24xv+18xuv+6x²v+24v+27uv.
+102: 66xu+24xuv+15xu²+15x²u+46.5u+13.5u²+27uv.
+120: 24xv+96xu+18xuv+21xu²+6x²v+21x²u+79.5u+24v+22.5u²+18uv.
+201: 75xv+66xu+24xuv+15xu²+21x²v+15x²u+46.5u+57v+13.5u²+27uv.
+210: 75xv+96xu+42xuv+21xu²+21x²v+21x²u+79.5u+57v+22.5u²+54uv.
+These are direct algebraic substitution in explicit P,R,Z,I; no per-cap sign tests. Ascending coefficient of v is nonpositive; set v=3−x−u for lower bound
+108−51.5u+13.5u²+x(17.5−49u+9u²+15.5x+18xu+9x²).
+First quadratic is strictly positive by discriminant. If x=0 done; otherwise x≥1 (integer true caps), second bracket ≥42−31u+9u²>0 by discriminant. This closes actual widened e=0 cap≤3.
+
+The common true price contradiction follows, strict algebraic proof for the full 1931 guard. Remaining true C-min that omits q,r can first with cap>3 is NOT covered by this theorem unless another actual source route applies. 
+Independent source and mathematical review confirms actual 1931 caps and first-follower zero, or selected common q/r support, or e=0 max cap≤3; collision algebra and comparison of ordered cap polynomials bear the signs. No unguarded selected-C case. Transfer B6/B7 only with identical genuine entrance and cap constraints. No whole-size grade rise.
+
+### 2018 A1/B8 actual two-secondary early-head orders: strict reduction
+
+### 1. Actual source and probability convention
+
+Let \(A=\{a\}\), \(B=\{b\}\cup H\), \(|H|=7\), with actual secondary minima \(p,q\) of \(H\). Write \(F=H\setminus\{p,q\}\), so \(|F|=5\). All common names lie above both roots, and no common name precedes a private name. Assume \(\Delta\le9\).
+
+Under the no-balanced-pair hypothesis, write \(x\Rightarrow y\) for the original probability \(\Pr(x<y)>2/3\). These directions give a total order by the directed-triangle argument. Name the heads so that \(p\Rightarrow q\).
+
+Delete \(a\) and freeze the entire actual remaining linear extension \(V\). Let \(T\) be one plus the number of private names before the first common name, using the terminal gap if necessary. Then \(2\le T\le9\). Let \(N_x\) count the legal \(a\)-slots preceding \(x\).
+
+Every expectation below uses the original law, obtained by summing raw counts on these words and dividing by \(\sum_V T\). In particular the following expressions have strictly negative totals under their indicated original directions.
+
+\[
+\begin{array}{c|c}
+\text{Direction}&\text{Raw expression}\\ \hline
+p\Rightarrow a&A=3N_p-T\\
+a\Rightarrow x&B_x=2T-3N_x\\
+x\Rightarrow y&U_{xy}=T(3{\bf1}_{y<x}-1)
+\end{array}
+\]
+
+The same signs hold when a direction is physically forced.
+
+The genuine rank bounds give \(b\Rightarrow a\) and \(a\Rightarrow f\) for every \(f\in F\), since \(N_f/T\ge3/9\). The three possible head orders are therefore
+
+\[
+a\Rightarrow p\Rightarrow q,\qquad
+p\Rightarrow a\Rightarrow q,\qquad
+p\Rightarrow q\Rightarrow a.
+\]
+
+### 2. General prefix-swap inequality
+
+For any singleton private side and opposing private size \(n\ge3\), two actual secondary heads satisfy
+
+\[
+\boxed{\Pr(a<q)+\frac3{n+1}\Pr(q<p)\ge\frac4{n+1}.}
+\]
+
+Indeed, the corresponding conditional expression is nonnegative whenever \(q\) is after the first common name, has private rank at least four, or precedes \(p\). The only possible exception starts literally \(b,p,q\). Pair each such word with its legal swap \(b,q,p\), preserving every later name and \(T\). Their combined left side before subtracting the constant is
+
+\[
+\frac5T+\frac3{n+1}\ge\frac8{n+1}.
+\]
+
+This proves the inequality under the original multiplicities.
+
+At \(n=8\), \(p\Rightarrow q\) implies \(\Pr(a<q)>1/3\). Hence \(q\Rightarrow a\) is impossible.
+
+This argument uses neither width nor incomparability degree.
+
+### 3. A follower cannot lie between \(a\) and \(q\) when \(p\Rightarrow a\)
+
+Suppose \(p\Rightarrow a\Rightarrow v\Rightarrow q\) for any fixed actual follower \(v\).
+
+Delete \(a,q\). On a frozen full remaining word, let \(t\in[2,8]\) be the number of legal \(a\)-slots and \(L\) the number preceding \(v\). Thus \(L=t=2\) or \(3\le L\le t\).
+
+The actual \(q\)-slots are indexed \(j=0,\ldots,K-1\) after \(b\), with \(K\le9\) since \(q\parallel a\). On restoring \(q\),
+
+\[
+T=t+[j<t-1],\qquad
+N_v=L+[j<L-1],\qquad N_p\ge2+[j=0].
+\]
+
+Moreover \(q<v\) whenever \(j<L-1+[L=t]\). The additional slot when \(L=t\) is essential. In that case \(v\) lies after the first actual common name.
+
+Use the fixed price
+
+\[
+\boxed{5A+3B_v+4U_{vq}.}
+\]
+
+Set \(D=\min(K,t-1)\), \(E=\min(K,L-1)\), \(M=\min(K,L-1+[L=t])\). Its sum over the \(q\)-slots is at least
+
+\[
+K(30-3t-9L)+15-3D+3E+12tM.
+\]
+
+For \(K\le L-1\) this is positive immediately. For \(K\ge L\), with \(t\ge3\), its lower bound is minimized at \(K=9\), giving
+
+\[
+285-42t+(12t-78)L+12t[L=t].
+\]
+
+For \(L=t\) this is \(12(t-9/2)^2+42\). For \(L<t\) and \(t\le6\), the minimum occurs at \(L=t-1\) and equals \(3(2t-11)^2\). For \(t\ge7\), the minimum occurs at \(L=3\) and is \(51-6t\ge3\). The \(t=2\) case is positive directly.
+
+Thus \(p\Rightarrow a\Rightarrow q\) forces \(q\Rightarrow F\) in its entirety.
+
+### 4. The later head must have no private successor
+
+Continue under \(p\Rightarrow a\Rightarrow q\Rightarrow F\). Put
+
+\[
+k=|\{f\in F:f\parallel q\}|,\qquad
+U=\sum_{f\parallel q,\ f\in F}U_{qf}.
+\]
+
+Again delete \(a,q\), with \(t,K,j\) as above. If \(I\) counts incomparable followers before the restored \(q\), the actual rank and degree give
+
+\[
+I\ge\max\{0,\min(j-1,t-3),j-8+k\}.
+\]
+
+The last term follows because \(q\) misses \(a,p\) and the \(k\) followers, leaving at most \(7-k\) common incomparabilities.
+
+For \(k\le4\) use
+
+\[
+\boxed{12A+6B_q+U.}
+\]
+
+Here \(N_q=\min(j+2,T)\). On the initial \(m\le t-1\) slots its sum is at least
+
+\[
+R(m,t)=36+36m-9m(m-1)
+       +\frac{t+1}{2}(3m^2-17m+6).
+\]
+
+This is positive. For \(m\le5\) use \(t\le8\) to obtain
+
+\[
+R(m,t)\ge\frac92(m^2-7m+14)>0.
+\]
+
+For \(m\ge6\) use \(t+1\ge8\) to obtain \(R(m,t)\ge3m^2-23m+60>0\).
+
+On each subsequent slot, for \(t\ge3\), the lower bound is
+
+\[
+72-(27+k)t+3t^2+3t(j-t-5+k)_+.
+\]
+
+For \(k\le3\) the only possible negative base occurs at \(t=5\), where it is at least \(-3\), and the initial sum is at least \(30\), sufficient for all remaining slots.
+
+For \(k=4\) only \(t=4,5,6\) can have negative terms. There are at most three such slots. Adding three copies of the corresponding base to \(R(t-1,t)\) gives respectively \(33,6,4\). The \(t=2\) tail is positive directly.
+
+Consequently \(k=5\) is necessary. Every follower descends from \(p\), and \(q\) has no private successor.
+
+### 5. The isolated later head is also impossible
+
+This closes the last \(p\Rightarrow a\) regime.
+
+Let \(v\) be the first actual follower in the original strong order. Its complete strict private predecessors are \(b,p\), because \(q\) has no private successor and no follower can physically precede \(v\).
+
+Delete \(a,q,v\), retaining the full actual word. If its first common name precedes \(p\), then \(N_p=T\) throughout, and the price below is positive even using the trivial lower bounds for its other terms.
+
+Otherwise the word begins \(b,p\). Let \(h\in[1,5]\) be one plus the number of retained followers before the first common name. The \(q\)-slot count before restoring \(v\) is \(K\), where
+
+\[
+h+1\le K\le8.
+\]
+
+The lower bound follows from the absence of private successors of \(q\). The upper bound uses \(q\parallel a,v\).
+
+Insert \(v\) at the true slot indexed \(l=1,\ldots,L\) after \(b\), with \(L\le8\) because \(v\parallel a,q\). Restore \(q\) at \(j=0,\ldots,M-1\), where
+
+\[
+r=h+2+[l\le h],\qquad M=K+[l<K].
+\]
+
+The original \(a\)-slot count is \(T=r+[j<r-1]\). We have \(N_p=2+[j=0]\), \(N_q=\min(T,j+2)\), and \(v<q\) exactly when \(j>l\).
+
+At least \(i=\min(l-1,h-1)\) other followers precede \(v\). Use the fixed original price
+
+\[
+\boxed{
+19A+9B_q+7U_{qv}
++\sum_{x\in F\setminus\{v\}}U_{vx}.
+}
+\]
+
+Let
+
+\[
+D=r-1,\qquad J=r(M-1-l)_++(r-2-l)_+.
+\]
+
+Summing over all \(q\)-slots gives the lower bound
+
+\[
+g_l=
+114M+57-(12-3i)(rM+D)
+-27\left(rM-\frac{D(D-1)}2\right)+21J.
+\]
+
+It remains to prove \(\sum_{l=1}^L g_l\ge0\). This is an endpoint argument.
+
+* For \(1\le l\le h\), \(g_l\) is affine in \(l\). The minimum prefix average occurs at \(1\) or \(h\).
+* For \(h<l<K\), \(g_l\) decreases linearly.
+* For \(l\ge K\), \(g_l\) is constant. The last middle value exceeds this constant by \(114-(21-3h)(h+2)>0\).
+
+Thus it suffices to inspect prefixes \(1,h,8\). Extending the scalar bound to \(8\) here is an algebraic endpoint estimate. No additional physical slots are given weight.
+
+The first two prefix sums are affine in \(K\). Their endpoint values at \(K=h+1,8\) are
+
+\[
+\begin{array}{c|cc}
+ &h+1&8\\ \hline
+1&\frac92(-h^2+7h+12)&
+\frac32(9h^2-103h+316)\\
+h&\frac{3h}2(h^3-5h^2+2h+56)&
+\frac{9h}2(4h^2-35h+105)
+\end{array}
+\]
+
+and all are positive on \(1\le h\le5\).
+
+For the last endpoint, twice the prefix sum equals
+
+\[
+\begin{array}{c|l}
+h&2\sum_{l=1}^8g_l\\ \hline
+1&9(7K^2-17K+108)\\
+2&6(14K^2-119K+321)\\
+3&3(K-6)(35K-191)\\
+4&18(7K^2-91K+304)\\
+5&3(49K^2-679K+2664).
+\end{array}
+\]
+
+The four quadratics have negative discriminant and positive leading coefficient. The middle product is nonnegative for every integer \(K\).
+
+This proves the price is nonnegative over every actual frozen word. All of its original component directions require a strictly negative total, a contradiction.
+
+**Conclusion.** The only remaining original order is \(a\Rightarrow p\Rightarrow q\), with \(a\Rightarrow F\). Sections 2–5 establish this without any width assumption.
+
+### 6. A further strict common-minimum criterion for the remaining order
+
+Delete \(a,p,q\). On a frozen actual word after \(b\), write \(e\) for the initial number of followers before the first common name and \(c,d\le7\) for the actual naked gap caps of \(p,q\). When \(e>0\), the first retained follower descends from a head, so \(cd=0\).
+
+Use
+
+\[
+\boxed{(3-T)+3B_p+2U_{pq}.}
+\]
+
+Restore the two heads in naked gaps \(u\le c,v\le d\), counting both literal orders for equal gaps.
+
+For \(e\ge1,d=0\), the tied initial pair contributes \(12e+9\), and every other term contributes at least \(3\). For \(e\ge1,c=0\), the initial tie contributes \(12e+9\), each \(1\le v\le e\) contributes \(3e-3\), and each \(v>e\) contributes \(3e-6\). This is nonnegative even at \(e=1,d=7\).
+
+For \(e=0\), direct summation of the two triangular gap regions yields
+
+\[
+\Phi(c,d)=
+\begin{cases}
+9+3c-9d+3cd-6d^2,&c\ge d,\\
+9-6d-9cd+6c^2,&c<d.
+\end{cases}
+\]
+
+In particular \(\Phi\ge0\) whenever \(d\le1\) or \(c\ge2d\).
+
+Hence a counterexample in the remaining order requires a genuine retained word satisfying
+
+\[
+\boxed{e=0,\qquad d\ge2,\qquad c<2d.}
+\]
+
+Its first actual common minimum omits \(q\), and the next retained name also omits \(q\). The first common minimum has no follower ancestor. This improves the earlier sufficient support criterion requiring \(d=0\) at every \(e=0\) word.
+
+
+Independent analytic review of true rank windows, prefix swap preserving all actual weights, head/follower directions, fixed price sums and endpoint polynomials. This removes both early-head orders and yields the exact remaining original order a⇒p⇒q, with residual retained word e=0,d≥2,c<2d. Not a complete h2 strict proof. No whole-size grade change.
+
+### 2149 actual Y2 pX selected U1 e before y2: strict common row score
+
+Source 1910 actual p∈X, e∈U1, sole V predecessor p. Same original complete true restores k,l, a,b,x; actual a≤l, b≤8, x≤a. Use globally fixed price S+H_ey2, with source S=Σ(4+6u−3v), actual H_ey2=Σ(2Z−3Z·1[j≥l+1]), Z=8+3(u+v), u=[i=0]+[j=0], v=min(x,i) for genuine i≤j. Original no-balance requires both S and H strictly negative, as source. This proof covers both original p-before-y1 and between-y1/y2 when e→y2; p after y2 with e→y2 impossible by original transitivity and p<e.
+For each fixed actual k,l, if b≤l every literal summand S+2Z=20+12u+3v>0. If b>l let d=b−l≤8−l, then for j≤l the summand is 20+12u+3v, and for j>l is S−Z=−4+3u−6v. Row i=0 contributes exactly 44+32l−d (j0 u2, j1..l u1, late u1). Each i≥1, i≤a≤l contributes
+ (l−i+1)(20+3v_i)−d(4+6v_i)
+ ≥20(l−i+1)−4d−6di,
+since 0≤v_i≤i. This lower affine sequence strictly decreases in i, hence its prefix sums over i0..a are ≥min of zero/full prefix to l (discrete concavity). Base row positive. Full lower through l equals 44+42l+10l²−d(1+7l+3l²), ≥3l³−7l²−13l+36 using d≤8−l. This cubic at l1,2 equals19,6, respectively; for l≥3 it is increasing (derivative 9l²−14l−13>0) and at3 equals15. Thus all actual k,l aggregates strictly positive. No sign table, no p rank or cap sweep, no local choices. Exact original S+H_ey2 suffices across both M6/7 and the two actual strong p-position guards in each (four source rows). This is a common scalar prefix budget independent of p support, conditional on genuine a≤l,b≤8 and fixed e→y2. 
+Source 1910 actual e∈U1 has sole V ancestor p∈X, true p<e, original e⇒y2. Original p-before-y1/between-y1/y2 OR only. Independent row algebra and lower cubic monotonicity verified. Strict replacement for four M6/7 U1 orientation boxes, not whole h0 or size.
