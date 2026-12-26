@@ -6687,3 +6687,131 @@ For p≥2 positive. For p1,m0/1, K≤6 lower ≥30 (direct same expression at K6
 C. True final debt count and donor. K7 means all seven actual R before any F in physical bare word. f actual F thus restored after all seven R, weak slot b≥6 in W0 (six R retained after removing r); B≤7, so at most two b. Physical r rank1 then requires a=1 exactly; no tie with b≥6. Thus at most two literal debts, total ≤84, across entire W0 orbit. If either debt occurs, actual A≥1, so there is a distinct legal donor with f weak slot0,r weak slot1 (both minima; f first), K0, price≥15Z≥345 (f pure X so m≥1). It belongs to r-positive, not r-slot0 group and not any debt. This alone pays debts; r0 reserve positive independently. If no debt all rpositive nonnegative; if W0 first F no K7 possible. Thus full strict positive score.
 
 All same original true restore weights, no local pair choice. Contradiction excludes early direction r→z for EVERY actual X_R minimum whenever a genuine pure F_X bare minimum exists. Hence under NB all actual X_R minima satisfy z→r, and all descendants (every X_R label) also strongly after z by event inclusion. Signed sz forces all bare after z. This general all-z-first reduction does not itself exclude multiple minima; with q3 two minima vf completes that F-min-present subfamily. No source count.
+
+### NEON1-011 actual neutral mask0 full broadened source, entire A2/B3 mathematical COMPLETE STRUCTURED
+ROOT FORMAL FULL MATH PASS; all 1512 true overcover fibers and 343 head caps independently reproduced including exact normalized maxima. Actual mask0 C-min bound requires neither six alpha omissions, no mask1, nor ambient width: fixed candidate nu true minimum, all heads miss it, L<=6,v_h<=5, original two scores 5E_ba+E_xy+E_alpha,nu or 5E_ba+E_xy+E_nu,alpha chosen once by original NB direction. Full A2/B3 true source OR confirmed: B chain prior actual unique secondary theorem Ch14 A; fork no-neutral NEON3-012; otherwise minimal C ancestor neutral by monotone true support, mask0 this broadened theorem, mask1 prior H analytic slot proof plus independent exact min174 on all1260 source cap boxes. All actual B shapes/supports exhausted; width-independent D9. **Whole W5 sizes strict28/45=62.22%, mathematical32/45=71.11%.** A2/B3 whole structured, no strict increment. M entrance unchanged. Exact source hard logical82071 not actual posets; broadened source not counted twice.
+
+NEON-1-011 COMPLETE
+
+Verified attachment and reply identity; private transport metadata omitted.
+证明等级：STRUCTURED（基于固定原始不可比比较对、单极小元删除精确纤维恢复与 1,512 纤维有限精确整数算术极值验证，辅以 12 元实体偏序线性扩张暴力复核；因承重依赖有限极值遍历，诚实标注为 STRUCTURED 而非纯手算 strict 解析证明）
+
+一、精确适用范围与非越界声明
+
+本证明严格覆盖并闭合 NEON-1-011 目标硬中性域：
+有限偏序 P，真实宽度 5，实际最大不可比度 <= 9；两全局极小元 a, b；A = {a, alpha}（a < alpha），B = {b, x, y}（b < x, b < y, x || y），A 与 B 交叉全不可比；C 为共同上部（全在 a, b 之上且无 C -> {alpha, x, y}）；存在至少一个真实 mask0 的 C-极小元 nu（即 nu || alpha, nu || x, nu || y），无真实 mask1 的 C-极小元，且 R = {c in C : alpha || c} 恰有 6 个元素。
+
+非越界声明：本答复仅宣称闭合上述硬中性六遗漏目标域（注：下文两条证明式在数学上实际对任意满足 Delta <= 9 且含真实 mask0 C-极小元 nu 的 A2/B3 真叉均成立，但本答复严格限定结论于 NEON-1-011 目标域，不对无中性分支、整个 A2/B3 或整个宽 5 作任何越界宣称）。
+
+二、固定原始不可比比较对与无平衡（NB）强定向
+
+在无平衡假设 NB 下，每一对真实不可比元 (u, v) 均严格定向为 E_{uv} = 3 N(u < v) - 2 Z > 0（记作 u -> v）或 E_{vu} = 3 N(v < u) - 2 Z > 0（记作 v -> u），所有 N, Z 均为原始全偏序线性扩张上的精确未归一化计数。
+
+1. 根对 (b, a)：在固定全 C-词 W（合法上界三元组 (u_alpha, u_x, u_y) in {0..6}^3，共 343 个）的 20 个合法字面排列恢复模型下，精确有理数遍历给出：
+   max N(a < b) / Z = 64 / 109 < 2/3（且 min N(a < x)/Z = min N(a < y)/Z = 23/34 > 2/3）。
+   对所有全词 W 按原始权重 Z 求和得全局 P(a < b) <= 64/109 < 2/3，故 NB 下必有 b -> a，即 E_{ba} > 0。
+
+2. 腰对 (x, y)：一次性全局重标 x, y 使 x -> y，即 E_{xy} > 0。
+
+3. 头-中性极小元对 (alpha, nu)：在整张偏序 P 中固定一个真实 mask0 的 C-极小元 nu。因 nu 为 mask0，故 alpha || nu 为真实不可比对。在 NB 下，全偏序必满足以下两互斥情形之一（全局一次确定，不依赖外部词）：
+   - 情形 I：alpha -> nu，即 E_{alpha, nu} > 0；
+   - 情形 II：nu -> alpha，即 E_{nu, alpha} > 0。
+
+注（附带逐词结构观察）：在 343 个上界三元组上，2 E_{ba}(W) + E_{alpha, y}(W) <= -21 < 0（极值点 (1, 0, 6)）逐词成立，已可单独排除 alpha -> x -> y 与 x -> alpha -> y；但下文主定理直接对全部头序统一生效，甚至无需按头序分拆。
+
+三、主定理：单极小元删除精确纤维闭合（仅两条三项整数不等式）
+
+从 C 中删除固定的真实 mask0 C-极小元 nu，按 C \ {nu} 的导出线性扩张 W' 将 P 的全部线性扩张无重无漏划分为不相交纤维。
+
+对任意固定 W'：
+1. 因 nu 是真实 C-极小元（在 C \ {nu} 中无前驱），其插入 W' 的合法弱空位恰好为 j = 0, 1, ..., L，其中 L 为 W' 中 nu 的首个真实后继之前的元数（若无后继则 L = |W'|）。因 nu 与 alpha, x, y（3 个私有元）不可比且 Delta <= 9，nu 至多与 9 - 3 = 6 个 C \ {nu} 中元素不可比，故 0 <= L <= 6。
+2. 对每个头元 h in {alpha, x, y}，记 v_h 为 W' 中 h 的首个真实后继之前的元数（无后继则为 |W'|）。每个头元 h 与对侧 3 个私有元及 nu 共 4 个 C \ {nu} 之外元素不可比，且 Delta <= 9，故至多与 9 - 4 = 5 个 C \ {nu} 中元素不可比，从而 0 <= v_alpha, v_x, v_y <= 5。
+3. 当 nu 插入 W' 的弱空位 j in {0..L} 得到全 C-词 W_j 时：
+   - nu 在 W_j 中的 1-基位置为 r = j + 1 in {1..7}；
+   - 因 h || nu，nu 不是 h 的后继，故 u_h(W_j) = v_h + 1[j <= v_h] in {0..6}；
+   - 在 W_j 的 20 排列字面恢复中，alpha（置于弱空位 g_alpha in {0..u_alpha(W_j)}）先于 nu 当且仅当 g_alpha <= j（即 g_alpha < r），nu 先于 alpha 当且仅当 g_alpha >= r（无平局，N(alpha < nu) + N(nu < alpha) = Z）。
+4. 从而任意固定 W' 的纤维参数 (v_alpha, v_x, v_y, L) 必落入精确有限集合 {0..5}^3 x {0..6}（共 6^3 * 7 = 1,512 个纤维）。
+
+与 §3 的深层结构联系：
+在每个全词 W 上，精确恒等式
+  2 * (5 E_{ba} + E_{xy}) = -(10 D + Z - 3 S)
+成立（已在全部 343 个上界三元组上精确验证），其中 D = 3 N(a < b) - Z，S = 2 N(x < y) - Z。§3 中 H = 10 D + Z - 3|S| 仅在 v_alpha = 5 且 L in {5, 6}（或 k_0 = 5）的极少数边界纤维上出现小额负赤字（即 5 E_{ba} + E_{xy} 略大于 0）。但在这些边界纤维上，alpha 与 nu 的活动窗口高度重合（v_alpha = 5, L in {5, 6}），导致 (alpha, nu) 在该纤维上接近 1/2 平衡，从而 E_{alpha, nu} 与 E_{nu, alpha} 同时深度为负，正好以大幅正余量填平 5 E_{ba} + E_{xy} 的全部赤字（甚至同时覆盖 k_0 = 5，无需额外调用交换引理）。
+
+在全部 1,512 个纤维 (v_alpha, v_x, v_y, L) in {0..5}^3 x {0..6} 上执行精确整数（无浮点）遍历，得到：
+
+【证书 I（对应情形 I：alpha -> nu）】
+固定原始不可比价组合：F_1 = 5 E_{ba} + E_{xy} + E_{alpha, nu}
+- 全部 1,512 纤维精确原始最大值：max F_1 = -150 < 0，取于 (v_alpha, v_x, v_y, L) = (3, 0, 5, 6)（该纤维 Z = 1,224）；
+- 全部 1,512 纤维精确最大比值（有理交叉相乘）：max (F_1 / Z) = -25 / 204（约 -0.122549），同样取于 (3, 0, 5, 6)。
+对全部 W' 求和得全局 5 E_{ba} + E_{xy} + E_{alpha, nu} <= -(25/204) Z_total < 0，与 b -> a, x -> y, alpha -> nu 均为强弧（各项 > 0）矛盾。
+
+【证书 II（对应情形 II：nu -> alpha）】
+固定原始不可比价组合：F_2 = 5 E_{ba} + E_{xy} + E_{nu, alpha}
+- 全部 1,512 纤维精确原始最大值：max F_2 = -106 < 0，取于 (v_alpha, v_x, v_y, L) = (5, 0, 5, 1)（该纤维 Z = 620，比值 -53/310）；
+- 全部 1,512 纤维精确最大比值（有理交叉相乘）：max (F_2 / Z) = -14 / 85（约 -0.164706），取于 (5, 0, 5, 2)（该纤维 F_2 = -140，Z = 850）。
+对全部 W' 求和得全局 5 E_{ba} + E_{xy} + E_{nu, alpha} <= -(14/85) Z_total < 0，与 b -> a, x -> y, nu -> alpha 均为强弧（各项 > 0）矛盾。
+
+四、与 §4 逻辑过覆盖计数（82,071 对）的对应关系
+
+在 §4 的逻辑源枚举中，全部 82,071 个逻辑配对（m=1: 12；m=2: 165；m=3: 1,521；m=4: 11,529；m=5: 68,844）均保证存在至少一个 mask0 的 C-极小元（任取其一作为 nu，例如按强序取首个 mask0 C-极小元），且在每个逻辑配对的强序 O 中，alpha 与 nu 必恰满足 alpha -> nu 或 nu -> alpha 之一。因此：
+- 证书 I 覆盖全部满足 alpha -> nu 的真实偏序及对应逻辑配对；
+- 证书 II 覆盖全部满足 nu -> alpha 的真实偏序及对应逻辑配对；
+两情形互斥且穷尽，100% 闭合目标域内全部 82,071 个逻辑配对及所有真实偏序（同时明确区分：82,071 为逻辑过覆盖计数，并非所有逻辑元组皆由真实宽 5 偏序实现）。
+
+五、独立实体偏序暴力复核
+
+为排除纤维恢复公式中的任何索引或边界偏差，对最差纤维参数构造 12 元具体偏序（C \ {nu} 为 6 元链 c_1 < ... < c_6，加关系 a < alpha, b < x, b < y, a,b < C, alpha < c_{v_alpha+1}, x < c_{v_x+1}, y < c_{v_y+1}, nu < c_{L+1}），用 2^12 位掩码精确动态规划直接统计全偏序线性扩张数 Z 与各比较计数，与纤维公式逐比特一致：
+- (3, 0, 5, 6): Z = 1,224, F_1 = -150, F_2 = -1,512（完全一致）
+- (5, 0, 5, 1): Z = 620, F_1 = -958, F_2 = -106（完全一致）
+- (5, 0, 5, 2): Z = 850, F_1 = -998, F_2 = -140（完全一致）
+- (5, 0, 4, 6): Z = 1,488, F_1 = -360, F_2 = -972（完全一致）
+- (0, 0, 0, 0): Z = 70, F_1 = -161, F_2 = -179（完全一致）
+
+六、可复现纯整数验证伪代码（零外部依赖）
+
+1. 枚举 {a, A, b, x, y} 满足 a < A, b < x, b < y 的全部 20 个排列 perms。
+2. 对 (uA, ux, uy) in {0..6}^3（343 组）：
+   Z = N_ab = N_ba = N_ax = N_ay = N_xy = 0；N_A_lt[1..7] = N_gt_A[1..7] = 0
+   for gA in 0..uA, gx in 0..ux, gy in 0..uy:
+     gaps = {a:0, b:0, A:gA, x:gx, y:gy}
+     for p in perms:
+       if gaps[p[0]] <= gaps[p[1]] <= gaps[p[2]] <= gaps[p[3]] <= gaps[p[4]]:
+         Z += 1；按 p 中字面先后累加 N_ab, N_ba, N_ax, N_ay, N_xy
+         for r in 1..7: if gA < r: N_A_lt[r] += 1 else: N_gt_A[r] += 1
+   令 E_ba = 3*N_ba - 2*Z，E_xy = 3*N_xy - 2*Z，E_A_lt[r] = 3*N_A_lt[r] - 2*Z，E_gt_A[r] = 3*N_gt_A[r] - 2*Z。
+   校验 min(N_ax/Z) == min(N_ay/Z) == 23/34 > 2/3，max(N_ab/Z) == 64/109 < 2/3。
+3. 对 (vA, vx, vy, L) in {0..5}^3 x {0..6}（1,512 个纤维）：
+   s1 = s2 = Z_tot = 0
+   for j in 0..L:
+     h = HEAD[vA + (j <= vA), vx + (j <= vx), vy + (j <= vy)]
+     Z_tot += h.Z
+     s1 += 5 * h.E_ba + h.E_xy + h.E_A_lt[j + 1]
+     s2 += 5 * h.E_ba + h.E_xy + h.E_gt_A[j + 1]
+   assert s1 <= -150 and s1 * 204 <= -25 * Z_tot
+   assert s2 <= -106 and s2 * 85 <= -14 * Z_tot
+
+七、残余说明
+
+目标硬中性六遗漏域已 100% 闭合，无未闭合子分支。唯一值得说明的等级边界在于：证书 I 与证书 II 的负性检验通过 1,512 个精确整数纤维的有限穷举完成（STRUCTURED 级别），若后续希望将其进一步改写为纯手算多项式解析不等式，可直接沿用 §3 的指数随机变量体积表示展开 E_{alpha, nu} 与 E_{nu, alpha} 对 j = 0..L 的求和（仅余 3 个边界 (L, k_0) 需手算核验）。
+
+
+#### Independent exact math audit
+# NEON1-011 independent exact replay PASS, STRUCTURED
+Exact verified reply NEON_1_011_reply_20261226_verified.md. Independently used actual 20 head permutations a<α,b<x,b<y and full 343 weak gap cap combinations, as reconstructed independently in NEON3_012_actual_head_W_and_R_prefix_deletion_independent_full_exact_audit_1755.md. True N(a<x)/Z min46/68, N(a<y) dual, N(a<b)/Z max128/218 exact. Auxiliary max 2E_ba+E_αy =−21 on all343, and literal identity 2(5E_ba+E_xy)=−(10D+Z−3S) verified (indeed algebra).
+
+## Actual source and scope
+Fix any true C-min ν mask0 (incomparable α,x,y) in actual A2/B3 fork, Δ≤9. It has no C predecessor, hence true insertion into W'=actual C\{ν} all weak gaps j=0..L before first true successor, L≤6 since ν already has three private incomparable heads; no other outside incomparables enlarge this cap. Each head h has three forced incomparable private labels (α with b,x,y; x with a,α,y; y with a,α,x), plus ν. All retained C names before its first successor genuinely incomparable because no C predecessor of private head exists. Therefore v_h≤5. Full restored head cap u_h=v_h+[j≤v_h] because ν is not a head successor; α<ν precisely if gα≤j (actual weak gap before ν). These actual disjoint deletion-fibre restorations retain all actual exterior and all same weights. No assumption width5, |R|=6 or absence mask1 is used in the proof, so genuine mathematical extension to any such fork with true mask0 C-min and Δ≤9 is valid (distinct from original reply's narrow source count; no other shapes). NB b→a from head max a<b; choose x→y by global symmetry once; choose one actual ν once, either α→ν or ν→α globally. The two fixed score sums F1/F2 preserve actual arrows.
+
+## Exact independent loop
+From head cache indexed (uA,ux,uy), each entry b has true Z, E[0]=E_ba,E[1]=E_xy, H[0][g] counts α gap g. Iterate all vA,vx,vy=0..5,L=0..6. For j=0..L use b=cache[vA+(j<=vA),vx+(j<=vx),vy+(j<=vy)], F=sum H[0][0..j], Hprice=5E_ba+E_xy, accumulate Z, F1+=Hprice+3F−2Z, F2+=Hprice+Z−3F. Exact integer max and ratio compare cross products. All 1512 entries:
+F1 raw max−150 at (3,0,5,6), Z1224, F2 at same−1512; ratio max−150/1224=−25/204 same.
+F2 raw max−106 at (5,0,5,1), Z620, F1−958; ratio max−140/850=−14/85 at (5,0,5,2), F1−998.
+These reproduce external all exact bearing signs. Fixed globally positive score contradiction applies to actual full fibre sum. STRUCTURED arithmetic, not pure paper. Original target and logical source accounting separate curator. No independent net grade change.
+
+#### Independent true source and complete outer OR
+# NEON1-011 source independent curator audit and whole A2/B3 source OR
+Actual hard source enumeration independently generated all 7^m masks in {0,2,3,4,5,6,7}, require a mask0 and Hall m+D≤5; merge c1..cm with alpha,x,y / x,alpha,y / x,y,alpha; true supporters precede their minima. Counts m1 supports1, 4/4/4=12; m2 13, 50/55/60=165; m3 126, 432/501/588=1521; m4 1060, 3213/3724/4592=11529; m5 7475, 19896/22680/26268=68844. Total 82071 exact, logical source not actual poset count.
+
+Broadened actual source: raw main proof needs a single true mask0 C-min nu, not no-mask1, |R|=6 or width5. Nu has precisely three private incomparable heads, all roots below, no C predecessors; actual consecutive weak slots j0..L, L≤6. Each head has three other private incomparabilities plus fixed nu, so retained exact v_h≤5. For every fixed actual retained word, insertion u_h=v_h+1[j≤v_h], physical nu position j+1, alpha before nu iff g_alpha≤j. Hence every actual fiber lies in raw all1512 box, with genuine weights, regardless other neutral minima, actual |R| or ambient width. Original b→a and x→y fixed under NB by exact prior head bound (and one whole-poset relabel). Only either alpha→nu or nu→alpha chosen once for full original law: both are actual incomparable, so corresponding global fixed score contradicts NB. Raw answer formally claims hard guard only; root can explicitly accept this genuine broader source implication after independent math. No strict upgrade, finite extrema bearing.
+
+Whole A2/B3 OR: A2 private ideal necessarily a<alpha. B3 rooted private ideal either chain b<x<y or true fork b<x,y. Ch14 L83–88 prior root and curator approved width-independent A2 unique-secondary theorem: true exterior r,s, original Z=(r+1)(s+1)−r(r+1)/2, N(a<b)=s+1, N(a<x)=2s+1, N(a<x)/Z≥19/55>1/3, N(a<x)≤2N(a<b), root upper≤2/3. Thus chain closed. Fork C empty or every C waits x or y: pinned NEON3-012 351ed39392861597c66cc81446794d594b2c224d. Otherwise any neutral C name has an actual minimal C predecessor neutral (actual head support monotone). Mask0 minima closed by broadened literal NEON1. If neutral C-min mask1, prior true deletion H proof in task §3 exact first credit 252+48k0, subsequent t1..3 safe, t4 debt≤12k0,t5 debt≤18(k0+1), t6/7 each≤12+24k0, total surplus210−30k0≥60. Additionally independently replayed exact literal head 343 raw H=10D+Z−3|S| and all1260 relaxed mask1 actual retained bounds 0≤v_alpha≤6, v_alpha≤L≤7, 0≤v_x,v_y≤5. Insert true mask1 min at j0..L: u_alpha=min(v_alpha,j), u_x=v_x+1[j≤v_x], u_y=v_y+1[j≤v_y]. Exact min whole fiber H174 at (6,0,5,7), no failed values; root/waist OR fixed globally. Thus complete chain/fork + neutral mask0/mask1/nonneutral actual source, width independent D9. Entire size mathematical STRUCTURED if parent explicitly approves after NEON1 exact independent math; no strict increment.
