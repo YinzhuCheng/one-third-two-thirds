@@ -7031,3 +7031,212 @@ At K7 use actual q=Q+1/+2 when a≤Q, q=Q when a>Q, and b>m. The following are c
 
 One-initial borders: c-first only t2≤42, and when Q1 actual q=3 at t2 gives p1 upper31 by companion exact scalar; d-first v≤Q+2 and t≤6 gives no debt Q1/2, ≤17 Q3 (only possible v5; t6 raw c gap5>Q3 gives q≤4), ≤66 Q4. Square debt≤20 only Q1. Convex K interpolation now closes from K3/K7 endpoints against reserve143+17K+Q(41+7K). At K3 debt≤87,198,365,300 versus reserves256,318,380,442. At K7 debt≤347,392,459,508 versus reserves352,442,532,622. Strict both endpoints and every real intermediate K. All actual owners disjoint, no local price selection. Together companion minzero, this closes all three original R20 Sc=Sd=empty,Se=p/q/pq exact supports. No author count.
 Minor loose-column arithmetic clarification: Q2 m4 K7 bound using partial constant26 on each of first two cells is 26+26+70+70=192 (rather than189). Common Q2 upper350 unchanged. In Q1 q≤a−1 square bound at a2,k3 =53−53=0, all larger a/k nonpositive directly from common affine slope; no omitted debt.
+
+
+### A3/B6 actual two-head all K>=4 true B ancestors STRICT conditional (2100–2105)
+Root and independent 1205rl/rm math PASS. Curator exact source review: private A3 chain, B6 two real secondary H,y, previous1962 fixed root/lower a,H and1964 H→y true pure arm either singleton or y<s. T misses entire six B so actual K omitting T at most3, each K actual depth1/2. If all K have >=4 true B ancestors, active first K physical rank>=5 and <=7, actual cut before full C/T-successor; arbitrary actual mutual K comparability and supports. 2102 singleton full support>=4 current fixed score 45f−63r−12p−5; 2105 paired full support>=4 current fixed score30f−36r−9p−5, uses2104 same-price inactive and physical groups. These supersede high and intermediate homogeneous support guards without combining prices across fibers. All common scalar formulas, true rank/slot donations independently audited; strict conditional, no native signs bearing. No claim actual K≤3 B ancestors or whole B6, no W5 tally.
+
+# 2100 — A3/B6 paired weak arm, all K high B-support, complete new fixed-price proof
+
+Actual A3 chain a<A2<T, B6 exactly two true secondary heads H,y and fixed original H→y under NB, paired pure weak arm y<s. Two other B labels v,w descend H, arbitrary actual relations including s<v,w. K actual common labels omitting T, |K|≤3. Assume every K has ≥5 actual B ancestors. This is a whole true support guard (not a per-exterior choice). Allow K0, any actual A-depth1/2, any mutual K comparability. We improve 2099 and include actual s-supported Hdesc; all lower-support K remain separate.
+
+Use NEW single fixed global price for this entire guard:
+ 100 P(a<H)−140 P(a<b)−27 P(y<H)−11≤0.
+Because 140/3+27/3+11=200/3, original r,p<1/3 yield P(a<H)<2/3. True named lower ≥5/11 from1962 gives balanced fixed a,H. Both comparisons use actual a,b,H,y once before fibers. Do not mix new price with 1997/1998 old price; all active AND inactive true orders signed below using NEW price.
+
+## Active rank 6 or 7
+Fix actual full V=B∪C word, cut before first full C (first actual C above T), or terminal; ℓ≤9. First actual K inside this prefix has physical rank k≥6 by its ≥5 B ancestors, and k≤7 because only six B labels globally, all labels before earliest K are B. Genuine weak a gap j=0..k−1, exact 1998 restoration w_j=C+r(k−j)+binom(k−j+1,2), r=ℓ−k+1∈[1,10−k], 0≤C≤binom(r+1,2) genuine remaining legal both-late A2,T choices. All actual A-depth deadlines retained. Z=Σw_j, R=w0, N_i=Σ_{j<i}w_j. H before K, rank i=2,3,4; I=[i>2]. Fixed row S_i=100 N_i−140R−(11+27I)Z.
+
+At k6 elementary sums as2099: Z=56+21r+6C,R=21+6r+C,N2=36+11r+2C,N3=46+15r+3C,N4=52+18r+4C. Thus
+ S2=44+29r−6C; S3=−468−138r−68C; S4=132+162r+32C.
+First five B literal orbits as2099, same actual suffix and true w_j in every member. y present in prefix (else s absent, insufficient B); H present (else both Hdesc absent). If s absent, fix actual Hdesc relative order: one H3 and at most three H2 (all legal y placements). S3<0, and 3S2+S3=−336−51r−86C<0, so any number of H2 signs (if S2≤0 drop them).
+If s present, unique Hdesc v in prefix. If v waits s, exactly three orders after b: H,y,s,v; y,H,s,v; y,s,H,v. True sum S2+S3+S4=−292+53r−42C<0 (r≤4). If v∥s, genuine orders as2099: two or three H2, two H3, one H4. 2S3+S4=−804−114r−104C<0, and adding at most3 positive S2 gives −672−27r−122C<0. v<s impossible by pure weak arm. Thus all literal rank6 orbits signed with NEW price.
+
+At k7 all six B precede first K. Exact sums Z=84+28r+7C,R=28+7r+C,N2=49+13r+2C,N3=64+18r+3C,N4=74+22r+4C. Consequently
+ S2=56+12r−17C; S3=−712−244r−106C; S4=288+156r−6C.
+Every real H4 word b,y,s,H,... maps to genuine H3 donor b,y,H,s,... by adjacent H/s exchange, same literal suffix, k,r,C; at most one H4 inverse. Every real H2 word maps to H3 donor by moving true y immediately after b (it was already before s and first K, y is actual head); same k,r,C and genuine successors preserved. At most four H2 inverse positions after H among first six B for each H3 donor. H4 and H2 debt sources disjoint. Every H3 donor used once with its actual inverse set. S4>0 since C≤6 and r≥1; S3<0. If S2≤0 donor+H4 upper S3+S4<0; otherwise grouped bound 4S2+S3+S4=−200−40r−180C<0. This signs all k7 active orbits. No use of any old price.
+
+## No active K before first full C: free exact restoration and new donor
+If first full C (or terminal) before all actual K, then exact free A3 restoration over ℓ actual B labels, n=ℓ+3≤9, Z=binom(n,3), R=binom(n−1,2), N_i=Z−binom(n−i,3), with N_i=Z if H after cut. True H/y ordering determines I. If H after cut and I0, ℓ=1,n4, score (100−11)Z−140R<0. If H after cut and I1, ℓ≤3,n≤6, score/Z=62−420/n<0. No donor use. If H before cut i2/3/4, define exact new S_i as above with free moments.
+
+For every H2 word before cut, move actual y immediately after b. This is genuinely legal: y is true B head with sole predecessor b, every actual successor remains later. y may originally be after first full C (all active K absent); moving earlier does not move any K or full C relative to each other, so no-K-active status persists. If original y before first full C, new ℓ unchanged; if y after, new ℓ increases by one. Donor is actual H3 before cut (H after b,y, and s after y previously later than H). Every donor's y-deletion fixes the full actual exterior except y; inverse placements after H can be at most six, since y misses all three A labels, so at most six further actual incomparable retained names can precede first y successor after b. There are ≤7 weak slots after b including donor itself; at most six H2 inverse words. No artificial equal weights across changed ℓ: use exact raw fixed-price numerators per actual free word. H4 actual before-cut words map by adjacent s,H swap to an H3 donor with unchanged ℓ; at most one H4 inverse. Distinct H2 and H4 source types, unique stated maps, every H3 donor used once. Could a donor receive H2 sources originally H after cut? Those already proven separately and not mapped. If a donor receives H2 source, source ℓ equals donor ℓ or donor ℓ−1, exactly as above. If donor is paired with H4, ℓ≥4.
+
+### Common scalar donor margins
+For n=5..9 (H2 before cut), N2=(n−2)^2, so S2=(n−2)(30n−130−11n(n−1)/6). Put x=9−n∈[0,4]. Then S2=56+x(1−84x+11x²)/6≤56, since for integer x≥1 bracket≤1−40x<0. More precisely n≤6 has S2≤0: at n5 x4 gives negative and n6 x3 gives negative by the same expression (direct algebra −50,−20). n7 gives S2=15. These are common scalar rank endpoints, not shape table.
+
+S3 forward difference as n increases is −19n²+179n−460<0 for all n, discriminant 179²−4·19·460<0. Thus H3 donor n≥6 has S3≤S3(6)=−260; n≥8 has S3≤S3(8)=−468. If H4 donor exists, n≥7. Sum S3+S4 at n7 is −360, forward difference −38n²+458n−1320 (24 at n7, −88 at n8), hence for all n7..9 upper −336. These three n values are the entire physical range; the forward quadratic and its monotone derivative on n≥7 explicitly prove its maximum at n8. No table dependence.
+
+For H3 donor n6 (ℓ3), all mapped H2 sources have n≤6 and no positive debt; no H4 inverse. n7: H2 sources n≤7 owe at most15 each, so six cost≤90, paid by either S3≤−260 or combined H4+H3≤−336. n8,9: potential six H2 debts each≤56, total≤336; H3 alone≤−468, or combined H4+H3≤−336. If an H4 source has negative score it is still safe to include its exact paired sum; if no H4 use H3 bound. All actual donor costs paid once. H2 words with no donor cannot occur since y earlier is legal. Therefore entire no-active-K branch signed using NEW fixed price.
+
+Combining genuine rank6/7 and no active K gives full actual A3/B6 paired high K-support guard for any actual s B-successors, any number K≤3, all true K depths/comparabilities. This supersedes2099 within its scope, without changing prior B7/B8 proofs. No lower-support K or singleton weak-arm claim. No whole B6 count until other guards and exact source OR.
+
+
+#### Independent exact scoped audit
+# Independent mathematical audit 2100
+Actual source /agent_notes/w5_A3_B6_paired_weak_arm_all_high_K_fixed_price_true_rank_orbits_COMPLETE_2100.md. Prior signed outer 1962/1964, actual fixed H→y; lower a<H bound accepted from prior theorem, not from local fiber. No whole B6 grade or source count.
+
+Fixed 100f−140r−27p−11, NB strict and prior 1962 lower f≥5/11. True V=B∪C b first, cut before first true T successor, ℓ≤9. First active K rank k∈{6,7}; all preceding real labels B. Weak a gap j=0..k−1; w_j=C+r(k−j)+binom(k−j+1,2) counts A2 before K/T choices plus both-late A2,T possibilities C. Actual C same under initial B rearrangements, since A incomparable B and actual K suffix unchanged. Independent sums for 100-price (constant,r,C): k6 S2=(44,29,−6), S3=(−468,−138,−68), S4=(132,162,32); k7 S2=(56,12,−17), S3=(−712,−244,−106), S4=(288,156,−6). All source formulas exact. Rank6 s absent: fixed Hdesc relative order, y move before H gives one H3 with ≤3 H2; if s present unique Hdesc v, v>s gives exactly H2,H3,H4 one each; v∥s gives ≤3 H2, two H3, one H4, depending y predecessor. All source sums strict for r≤4. Rank7 all B active, literal adjacent s/H exchange for H4, y deletion/reinsert first after b for H2; inverse sets unique, ≤1 and ≤4, disjoint H3 donor group, S4 positive and S3 negative. 4S2+S3+S4=−200−40r−180C. If S2 nonpositive ignore it, S3+S4<0. Free branch H absent cut signed by ℓ bound actual weak arm size. Free H2→H3 move valid across true C/K since y is real head only predecessor b and earlier move never violates successor constraints; no change K versus full C relative order. ℓ same or increases one. D9 y misses A3 => at most6 retained incomparable labels before first y successor, ≤6 inverse after-H slots. H4 donor via adjacent s/H same ℓ, ≤1 inverse, disjoint sources. Exact free S2 at n5..9 is −50,−20,15,44,56, from displayed polynomial and x=9−n. S3 forward difference −19n²+179n−460, negative discriminant; n6 S3=−260, n8=−468. S3+S4 at n7=−360, increments24,−88 by exact quadratic, gives max−336. Thus n6 zero H2 debt, n7 ≤90, n8/9 ≤336, all jointly covered. Source prose permits nonstrict group bound at n8/9, adequate global ≤0 and NB strict contradiction. PASS STRICT.
+
+All scalar coefficients independently recomputed by literal summation w_j, no native profile search; common symbolic formulas and monotone/degree donor proof bearing, diagnostics non-bearing. Root/curator final scope required.
+
+# 2101 — A3/B6 singleton weak arm, all K high B-support, same new price
+
+Actual A3 chain a<A2<T, B6 exactly two true secondary heads H,y with fixed original H→y under NB, here singleton pure losing arm y, all other three B labels descend H. K actual common labels omitting T, |K|≤3, every K has ≥5 actual B ancestors. All true K A-depths and comparability. Use SAME NEW global price as2100:
+ 100 P(a<H)−140 P(a<b)−27 P(y<H)−11≤0.
+Original lower P(a<H)≥5/11 and root/head strict inequalities close fixed pair. No mixing prices.
+
+The active k6/7 restoration w_j and exact S2,S3 common formulas are those in2100 (H4 impossible). No active K case is exactly2100's new-price free donor proof restricted to singleton, with no H4 source; H after first full C has I0 ℓ1 or I1 ℓ≤2, both negative. The free y move and inverse≤6 remain genuine since y misses the three A labels; no changed rank weights equalized.
+
+Active first K rank6 with y BEFORE K: the five-B prefix contains H,y and two actual Hdesc, b first. Freeze the exact Hdesc relative order and all actual suffix. True y can move immediately before H (its only actual predecessor b), giving one H3 word vs at most3 H2 words in this prefix; all genuine restorations have same k,r,C. Common 3S2+S3=−336−51r−86C<0; if S2≤0 ignore their credit. Such prefix orbits disjoint from every following donor because their first K rank6 and y present.
+
+Active first K rank6 with y AFTER K: its five-B prefix consists of b,H and all three Hdesc, y omitted. (Since none of these B nonroot can occur before H, H rank2.) Move true y immediately after b, across H and any intervening actual labels. Its sole predecessor b stays before, its successors remain later. Every other label's relative order stays fixed. Original K before first full C remains before it, but now is at rank7 with all B before it; y moved into prefix, possibly from after first full C. New donor H3, k7. Its exact true restoration weight is allowed to differ, using separate raw score bounds. Each such donor can have at most TWO inverse source placements after first K: deleting y fixes every other name, all four H-wing B names preceding that K are actual incomparable to y (they were before y, y's only predecessor b), and that K also incomparable y (common K cannot below private y and here before y). Together with all three A labels, these exhaust eight actual incomparable names. At most one other genuine retained incomparable name can lie before first y successor beyond this K, hence at most two weak positions after K. Other K/C ordering unchanged. This is a true degree/slot inverse bound, not assumed equal multiplicity or old-cap census.
+
+Active k7 (all six B before first K): each H2 word maps to H3 donor by moving y immediately after b, preserving first K rank7 and true rest. At most four inverse H2 placements after H among the first-six B. These inverse sources distinct from preceding k6-source class. Every H3 donor may receive BOTH debt kinds, counted once jointly. H4 absent. From2100 common scores and 0≤C, k7 1≤r≤3:
+ S3=−712−244r−106C≤−712;
+ k7 S2≤56+12·3=92.
+ k6 S2≤44+29·4=160.
+Thus combined positive debt ≤4·92+2·160=688<712, paid by each actual H3 donor once, regardless of its actual prior A-restoration count. H2 source mapping preserves actual label law and all true weights; k6 and k7 raw numerators kept individually distinct, only uniform absolute inequalities used. No donor reuse with independent k6 prefix groups or inactive free words. This signs every active true word.
+
+Combining exact OR k6 y present/absent, k7, inactive, entire singleton losing arm all K high B support closed strictly. Together2100 paired losing arm covers entire A3/B6 two-head all-high-K guard, with same new fixed named pair upper proof and both actual pure arm possibilities (1964). K with fewer than five B ancestors still separate; no whole B6 grade. No per-profile coefficient table.
+
+
+#### Independent exact scoped audit
+# Independent mathematical audit 2101
+Actual source /agent_notes/w5_A3_B6_singleton_weak_arm_all_high_K_fixed_price_cross_rank_donor_COMPLETE_2101.md. Prior signed outer 1962/1964, actual fixed H→y; lower a<H bound accepted from prior theorem, not from local fiber. No whole B6 grade or source count.
+
+Same 100-price as2100, true singleton losing arm y, 3 other B strict Hdesc. Inactive and k6/7 moments from audited2100. H4 impossible. Rank6 y active: fixed Hdesc relative order yields one H3 and ≤3 H2; 3S2+S3<0. Rank6 y absent: prefix b,H,3 Hdesc; move y just after b gives rank7 H3 and preserves all actual K/C relative order. Actual y incomparable A3+four H-wing B+first K=8 forced distinct names, since y after them in source, y has only b predecessor, no C<B. At most one more retained incomparable before its first successor implies ≤2 after-K inverse positions per genuine donor. Rank7 H2 move gives ≤4 within-prefix inverses, disjoint; charge jointly 2·160+4·92=688<712≤−S3. Different actual r,C across rank6/7 not equalized. Free case as2100. PASS STRICT.
+
+All scalar coefficients independently recomputed by literal summation w_j, no native profile search; common symbolic formulas and monotone/degree donor proof bearing, diagnostics non-bearing. Root/curator final scope required.
+
+# 2102 — A3/B6 singleton weak arm, all K ≥4 actual B ancestors
+
+Actual A3 chain a<A2<T, B6 exactly two true secondary heads H,y with fixed original H→y under NB, here singleton pure losing arm y, all other three B nonroot names descend H. K actual common labels omitting T, |K|≤3. Suppose every K has ≥4 actual B ancestors. All true depths1/2 and mutual K relations allowed. This extends singleton2101 to lower support4. Use one NEW fixed global price for the entire current actual guard (not per V word):
+ 45 P(a<H)−63 P(a<b)−12 P(y<H)−5≤0.
+Since (63+12)/3+5=30, NB gives P(a<H)<2/3, and actual named lower≥5/11 gives balance. All source types sign below by this same new price. Does not claim paired arm or any K support≤3.
+
+## Exact rank formula
+As2100, cut true V before first full C or terminal, ℓ≤9. If any active K, first physical rank k≥5 by four actual B ancestors, k≤7 by |B|6. r=ℓ−k+1, 1≤r≤10−k. True a post-b weak slot j=0..k−1 (j0 before b); A2,T remaining choices w_j=C+r(k−j)+binom(k−j+1,2), 0≤C≤binom(r+1,2) actual both-late count. Importantly C=0 exactly if first K depth2; otherwise C≥r: first K depth1, the weak gap immediately after it is legal for A2 before any later depth2 K, and any of r true tail gaps for T at/after that gap is legal. This includes tied placements. Thus C0 means genuine first K depth2, not merely small numerical count.
+
+Z=Σw_j,R=w0,N_i=Σ_{j<i}w_j, H rank2 or3 before first K (singleton). Row fixed S_i=45 N_i−63R−(5+12[i=3])Z. Elementary sums of displayed w_j give:
+ k5: S2=5+15r+2C, S3=−145−30r−13C;
+ k6: S2=17+12r−3C, S3=−205−60r−30C;
+ k7: S2=21+4r−8C, S3=−312−107r−47C.
+These are one common rank polynomial family, no native signs.
+
+## k5, y before K
+Four-B prefix {b,H,y,v} for one Hdesc (H necessarily present); all actual orders as before: one H3 with y immediately after b, at most two H2 placements of y after H, relative exterior unchanged. Genuine equal weights r,C. Sum ≤2S2+S3=−135−9C<0. Prefix groups disjoint from cross-rank debts below (these have y after first K).
+
+## k5, y after K, mapped k6 donor
+First four B are b,H,two Hdesc, therefore H rank2. Move y immediately after b, genuinely legal since its only predecessor b and actual successors remain after it. All K/C/other B order unchanged, first K now k6 and H3; remains active. Each such target has at most three inverse positions after first K, because y misses all A3 plus three H-wing B before K and K itself =7 actual incomparables, leaving at most two further incomparable names before first y successor. At most three genuine weak slots strictly after K.
+
+Let r,C be target k6 parameters and r_s,C_s actual k5 source values. If y originally after first full C, then prefix length grows by1 while k grows by1, so r_s=r, and true suffix slot structure after first K unchanged, C_s=C. If y originally before first full C (after K), moving it before K leaves ℓ unchanged, r_s=r+1. Deleting the actual y slot from after-K suffix merges two adjacent weak holes, without changing actual A-depth order. All admissible target both-late A2,T pairs correspond to old placements avoiding one redundant hole, preserving full same constraints. The old extra count involving that hole is at most r_s: in all ordered weak pairs of r_s slots, number involving a specified hole exactly r_s, and true A2 cap only removes pairs. Hence C_s≤C+r_s≤C+r+1. First K depth unchanged; if C=0 (first K depth2), then C_s=0 exactly.
+
+Every such k6 H3 donor also may receive ≤3 genuine k6 H2 inverses by moving y later within same first-five B, same r,C. No duplicate with k5 sources. Actual donor counts joint, not separate spending.
+If C=0, each k5 source debt≤20+15r, all three≤60+45r. k6 S2 positive then standard same-rank donor score 3S2+S3=−154−24r−39C, total upper −94+21r≤−10 (r≤4).
+If C≥r, each k5 debt≤22+17r+2C, all three≤66+51r+6C. If k6 S2>0 the same-rank score plus debts≤−88+27r−33C≤−88−6r<0; if k6 S2≤0, donor S3 alone plus incoming≤−139−9r−24C<0. Every actual k6 y-present H3 word used once with both source sets. If fewer inverse words, ignoring missing positive debts only tightens. This establishes complete k6 y-before-K branch as well as all k5 y-after-K.
+
+## k6, y after K, mapped k7 donor
+All five first B are b and all four H-wing nonroot names; H rank2. Map y immediately after b to k7 H3 donor. Exactly as2101, y misses A3+four H-wing B+first K =8 actual incomparables, hence at most two inverse source positions after first K. Each k7 H3 donor receives also at most four same-rank H2 inverses (all B before K). These distinct incoming kinds jointly bounded by raw inequalities: k6 S2≤17+12·4=65, k7 S2≤21+4·3=33, k7 S3≤−312. Thus debt≤2·65+4·33=262<312. This signs all k7 words and k6 y-after-K sources. No same source or donor used in k6 y-present group; all true first K/C ordering preserved by moves. Different r,C are not equalized.
+
+## Inactive, free A3 exact restoration
+All K after first full C, free over ℓ B labels, n=ℓ+3≤9. Use same new price with Z=binom(n,3),R=binom(n−1,2),N_i=Z−binom(n−i,3). For H after cut, singleton weak arm implies if I0 ℓ1,n4, else ℓ≤2,n≤5, so score/Z respectively 40−189/n or28−189/n, both negative. If H before cut, H2 or H3. Map each H2 word to H3 donor by moving actual y immediately after b, legal and retaining no-active-K status; ℓ unchanged or grows by1 if y originally after first full C. At most six inverse H2 placements by actual y degree after paying A3 (as2100). Use distinct true raw score by actual n, not equalized cross-cut weights.
+H2 score S2=(n−2)[(27/2)n−117/2−5n(n−1)/6]. Write x=9−n∈[0,4]. Then S2=21+x(10−39x+5x²)/6≤21, since bracket≤10−19x<0 for integer x≥1. For n5/6, direct same expression gives −23/−10, nonpositive. H3 score forward difference −(17/2)n²+(161/2)n−207<0 for every n (discriminant negative). Thus H3 donor n6 has S3≤−115 and its n≤6 inverse source debts zero. Donor n≥7 S3≤−145, each incoming debt≤21, six cost≤126<145. Disjoint exact donor sets by original y-deletion. No H4 in singleton.
+
+This proves entire true A3/B6 two-head singleton arm all K≥4 B ancestors, including K0 and all actual active/inactive words, with single fixed original price and explicit degree/rank compensation. Supersedes singleton high-support2101 within current guard if independently accepted. Paired arm support4 and any actual K≤3 B ancestors remain. No whole B6 increment, no native cutoff sign table.
+
+
+#### Independent exact scoped audit
+# Independent mathematical audit 2102
+Actual source /agent_notes/w5_A3_B6_singleton_weak_arm_all_K_four_B_ancestors_fixed_price_cross_rank_donor_COMPLETE_2102.md. Prior signed outer 1962/1964, actual fixed H→y; lower a<H bound accepted from prior theorem, not from local fiber. No whole B6 grade or source count.
+
+New fixed 45f−63r−12p−5, same original comparisons. Valid globally for whole singleton guard all K≥4 B ancestors, not mixed with2100. Independent rank coefficients constant,r,C: k5 S2=(5,15,2), S3=(−145,−30,−13); k6 S2=(17,12,−3), S3=(−205,−60,−30); k7 S2=(21,4,−8), S3=(−312,−107,−47). C0 iff first K waits A2, else C≥r since A2 immediately after first K and T any of r late gaps legal. Rank5 y present true prefix four B gives one H3 ≤2 H2, 2S2+S3<0. Rank5 y absent cross to rank6 H3: y misses A3+three actual Hwing B+first K=7; ≤3 inverse after-K slots. New donor also ≤3 same-rank H2. If source y after cut then r_s=r,C_s=C; if before cut then r_s=r+1 and its old extra hole can participate in at most r_s admissible weak A2≤T slot pairs; merging adjacent holes by deleting y preserves actual constraints, so C_s≤C+r+1; first K depth2 implies both zero. Joint debts: C0 ≤−94+21r≤−10; C≥r with S2>0 ≤−88+27r−33C<0; S2≤0 ≤−139−9r−24C<0. Rank6 y absent→rank7: ≤2 cross inverse and ≤4 same rank, debt≤2·65+4·33=262<312. Distinct donor groups by rank and presence. Free H2 polynomial exactly n5..9 =−23,−10,5,17,21, with x=9−n bound sign. S3 forward difference −17n²/2+161n/2−207 has discriminant<0, n6=−115, n7=−145; no positive sources n≤6; remaining six debt≤126. H absent cut ℓ≤2 and signs as stated. PASS STRICT.
+
+All scalar coefficients independently recomputed by literal summation w_j, no native profile search; common symbolic formulas and monotone/degree donor proof bearing, diagnostics non-bearing. Root/curator final scope required.
+
+# 2103 — paired A3/B6 all K≥4, each exact4 K waits y and omits s
+
+Actual A3 chain/B6 two true heads H→y, paired weak pure arm y<s, other two B strict Hdesc arbitrary. Every K has ≥4 actual B ancestors; each exact4 K waits y but not s; each high ≥5 K arbitrary true support/depth. All actual K≤3, any mutual relations. Use SAME NEW 2100 fixed global price 100f≤140r_root+27p+11 for whole actual guard. All inactive and k6/7 cases are signed by literal orbit proofs2100, not by a different price. Their only restrictions use the first-five/six actual B prefixes, not how many B ancestors the actual first K has; the k6 proof covers v∥s AND v>s. Since the actual pure paired arm prevents y absent in any five-B prefix (only four B outside y,s), no additional k6 case. k7 all B before first K always. Inactive proof true y-deletion independent of K support. No active rank≤4 because minimum4 B ancestors.
+
+It remains k5: actual first active K must have exactly4 B ancestors, and first four labels all B. This K waits y and omits s. Hence its actual four-B ancestor set, necessarily in the four-B prefix, includes b,y,H and one strict Hdesc v: if H absent, only b,y,s possible, but s omitted; if no strict Hdesc, only b,H,y possible. Thus prefix exactly {b,H,y,v}, s absent (and v∥s by transitivity, though not needed for rank5). Fix actual prefix set and entire literal suffix. One H3 order by y immediately after b and at most two H2 placements after H; v may depend on y, which only removes some later y positions, never first. All actual equal A-restoration weights w_j=C+r(5−j)+binom(6−j,2), r=ℓ−4≤5. Same true k5 common moments Z=35+15r+5C,R=15+5r+C,N2=25+9r+2C,N3=31+12r+3C. Under 2100 price,
+ S2=15+35r+5C, S3=−330−70r−30C.
+Full genuine prefix group upper 2S2+S3=−300−20C<0. Distinct group disjoint from higher rank donors and inactive words. This completes current actual guard strictly, even if some high K waits s or the other Hdesc. No claim for exact4 K omitting y or waiting s, or any K≤3. No whole B6 increment.
+
+
+#### Independent exact scoped audit
+# Independent mathematical audit 2103
+Actual source /agent_notes/w5_A3_B6_paired_arm_four_B_ancestors_waits_y_omits_s_low_support_COMPLETE_2103.md. Prior signed outer 1962/1964, actual fixed H→y; lower a<H bound accepted from prior theorem, not from local fiber. No whole B6 grade or source count.
+
+Same 100-price as2100, whole guard every K≥4 actual B ancestors and exact4 K above y, not above s. Rank6/7 orbits from2100 require only actual first-five/six B order, not minimum K ancestor count other than determining rank. Free case unchanged. Rank5 actual first K necessarily exactly4 B ancestors, all four preceding marks B, includes y and excludes s; H required to supply any Hdesc. Thus b,H,y,v prefix, s absent, one H3 with y moved directly after b vs ≤2 H2, any y predecessor constraints on v only remove some later-y words. Equal real restoration weight. Independent moments k5 S2=(15,35,5), S3=(−330,−70,−30), hence 2S2+S3=−300−20C. No shared donor beyond group; all higher ranks and inactive use same price. PASS STRICT within exact guard.
+
+All scalar coefficients independently recomputed by literal summation w_j, no native profile search; common symbolic formulas and monotone/degree donor proof bearing, diagnostics non-bearing. Root/curator final scope required.
+
+# 2104 — paired A3/B6 all K≥4, every exact4 K waits s
+
+Actual A3 chain/B6 two true heads H→y, paired pure losing arm y<s, remaining two strict Hdesc arbitrary. Each K has ≥4 actual B ancestors; every exact4 K waits s (hence exact B ancestor set {b,H,y,s}: otherwise a strict Hdesc requires H and adds a fifth; if H omitted, only b,y,s). High ≥5 K arbitrary. All true A-depths, mutual K relations, |K|≤3. This is a separate actual support guard from2103; does NOT combine them for mixed exact4 colors. Use new SINGLE fixed global price over entire actual law:
+ 30 P(a<H)−36P(a<b)−9P(y<H)−5≤0.
+NB r,p<1/3 gives RHS<20/30=2/3 and true lower≥5/11. No mixing previous prices.
+
+## All active K
+True first active rank k5,6,7 and restoration w_j=C+r(k−j)+binom(k−j+1,2), r=ℓ−k+1≤10−k, C≥0 actual both-late count. True k/H rank and r,C as2100. Signed S_i=30N_i−36R−(5+9[i>2])Z. Common elementary moments:
+ k5: S2=35+15r−C; S3=−100−30r−16C; S4=−10+30r+14C.
+ k6: S2=44+9r−6C; S3=−160−60r−30C; S4=20+30r.
+ k7: S2=42−2r−11C; S3=−264−104r−44C; S4=36+16r−14C.
+These are direct sums from one formula, no native cap signs.
+
+At k5 first K exact4 waits H,y,s, so prefix exactly b and H,y,s. All three actual orders H,y,s; y,H,s; y,s,H before same first K and actual suffix, equal w_j. Their complete score S2+S3+S4=−75+15r−3C≤0 (r≤5). Equality allowed, original strict NB remains contradiction. k6 literal prefix orbits2100: s absent one H3 and ≤3 H2 => −28−33r−48C if S2 positive, else S3<0. s present, v waits s exactly one each => −96−21r−36C<0. v∥s two/three H2,two H3,one H4 => at most3 positive S2 +2S3+S4=−168−63r−78C<0 (if S2≤0, 2S3+S4=−300−90r−60C). These genuine orbits need no actual K-support information beyond rank, hence high/exact4 mixture inside stated guard safe. k7 all B before first K: map H2 to H3 by moving y immediately after b, ≤4 inverse; H4→H3 adjacent s,H, ≤1 inverse. Same literal r,C. If both S2,S4 positive, combined 4S2+S3+S4=−60−96r−102C<0. If S4≤0 drop it and 4S2+S3=−96−112r−88C<0. If S2≤0 use S3+max(0,S4)≤max(S3,−228−88r−58C)<0. Every actual H3 donor charged once. All active signed by NEW price.
+
+## Inactive, genuinely restore weak arm together, no cap table
+All actual K after first full C R (or terminal, K0). Delete y,s from actual V and freeze entire real retained B/C/K order. First K vs first full C order unchanged by any legal weak-arm restoration, hence every restored word remains inactive. If H after R, every restoration has H after R and we directly sign: I=[y<H]; I0 gives actual ℓ1,n4 => score/Z=25−108/n<0; I1 gives ℓ≤3,n≤6 => score/Z=16−108/n<0. No donors. If H before R, retained H is rank2 (all other retained nonroot B descend H, no K/C before R). Let n0 be retained B count before R, 2≤n0≤4. True y,s have lower b (s also y), genuine ordered weak gaps j≤l after b in retained V. Actual upper caps Y≤S, tightened Y by S where needed. Both H incomparable to y,s so physical Y,S≥2 (actual first retained successor of either cannot be H); actual both miss all A3 so Y,S≤7 by same actual degree/slot argument. All true legal weak slots satisfy exactly 1≤j≤Y,j≤l≤S. Same original y<s order fixed at ties. No C/K predecessor of B-private, no fictitious omitted supports.
+
+Actual free A3 restoration ℓ=n0+[j≤n0]+[l≤n0], n=ℓ+3. H rank i2 if j>1, rank3 if j1<l, rank4 if j=l1. True free row F_i(ℓ)=30( binom(n,3)−binom(n−i,3))−36binom(n−1,2)−(5+9[i>2])binom(n,3). In this branch ℓ∈[2,6]. F2(ℓ)≥0: factor (n−2)[12n−42−5n(n−1)/6]; inner concave on n5..9, endpoints 4/3 and6 positive (n5 60−42−100/6=4/3, n9 108−42−60=6). Hence enlarging actual Y to S can only add nonnegative rows (all added j≥2), upper-bounding true signed numerator. No physical new liberty claimed; this is explicit algebraic upper envelope.
+
+For 2≤S≤n0, all arm placements before R, exact envelope
+ P(S)=F4(n0+2)+(S−1)F3(n0+2)+binom(S,2)F2(n0+2).
+Convex in S because F2≥0, so bound by max(P(2),P(n0)). For S≥n0, let d=S−n0. Additional j1,l>n0 row has H3, ℓ=n0+1; j2..n0,l>n0 rows H2 with same ℓ; both late rows H2 ℓ=n0. Exact
+ P(S)=P(n0)+d[F3(n0+1)+(n0−1)F2(n0+1)]+binom(d+1,2)F2(n0).
+Convex in d∈[0,7−n0], hence max P(n0),P(7). Let x=n0−2 ∈{0,1,2}. Direct common binomial expansion of these three scalar endpoints (all binom(x,j)=0 for j≥3) gives
+ P(2)=−75−21x−69binom(x,2),
+ P(n0)=−75−93x−243binom(x,2),
+ P(7)=−265+177x−467binom(x,2).
+First two strictly negative by coefficients. Third equals −265+(821/2)x−(467/2)x², discriminant (821/2)^2−4*(467/2)*265<0, so negative for all real x. This proves the entire exact inactive full paired-arm orbit without actual cutoff sign tests; only common rank endpoint polynomial arithmetic. Every original V word counted once in its fixed retained projection and true weights, no grouping by favorable Q.
+
+Combining actual k5/6/7 and inactive signs establishes whole strict conditional high-support plus exact4-waits-s guard. This does not prove mixed exact4 support colors, exact4 omits y, nor any supports≤3. No whole A3/B6 increment.
+
+## Same-price exact4 colour union (stronger full guard)
+The NEW 30f≤36r+9p+5 price ALSO signs the other exact4 K type that waits y but omits s. Indeed when k5 and this true K first, its exact4 B ancestor prefix is {b,H,y,v} with strict Hdesc v, s absent. Same fixed prefix/suffix orbit has one H3 and at most two H2, and the SAME displayed k5 S2,S3 give 2S2+S3=−30−18C<0 (if S2≤0 drop their credit). Higher rank6/7 and inactive proofs already use no extra support condition. Therefore the entire actual guard EVERY K≥4 B ancestors and EVERY exact4 K waits y (optional s), high≥5 arbitrary, is now signed with this ONE global price even when exact4 types mix. This supersedes2103/2104 narrow homogeneous guards and earlier statement that mixed exact4 colours remained separate. Still excludes any exact4 K omitting y (necessarily {b,H,v,w}) or K≤3, and no whole B6 increment.
+
+
+#### Independent exact scoped audit
+# Independent audit 2104
+Same actual A3/B6 paired weak arm y<s, H→y, all K≥4 true B ancestors and exact4 K waits y. Fixed price 30f−36r−9p−5; strict NB and previously signed f≥5/11. Independent literal w_j sum yields k5 S2=(35,15,−1),S3=(−100,−30,−16),S4=(−10,30,14); k6 S2=(44,9,−6),S3=(−160,−60,−30),S4=(20,30,0); k7 S2=(42,−2,−11),S3=(−264,−104,−44),S4=(36,16,−14), tuples constant,r,C. All displayed k5–7 combined scores exact; k5 b,H,y,s orbit three words, sum−75+15r−3C≤0; b,H,y,v orbit one H3 and ≤2 H2, 2S2+S3=−30−18C<0. These exact4 first-K types can mix arbitrarily under SAME 30-price, higher rank grouping independent of actual first-K support. k6 prefix groups true as2100; k7 y-ahead and s/H swap inverse capacities4/1 and joint debt signs correct (drop negative source terms). Inactive true reduced projection deleting y,s: first K vs R unchanged, H absent retained cut signs immediate; H before cut rank2, n0=2..4. Actual weak gap caps2≤Y≤S≤7: H incomparable both, each misses A3 and ≤6 retained non-A incomparables before first successor. y<s ordered ties. F2(n)=(n−2)[12n−42−5n(n−1)/6] positive by concavity on n5..9. Enlarging Y to S adds only F2≥0, genuine raw upper not substituted law. Convex in S on both intervals, independent endpoint expansion for x=n0−2: P(2)=−75−21x−69C(x,2), P(n0)=−75−93x−243C(x,2), P(7)=−265+177x−467C(x,2). Last discriminant negative; optional diagnostic literal sums (−75,−75,−265),(−96,−168,−88),(−186,−504,−378) exactly confirm. Every restored actual word counted once; no native table bearing. Mandatory colour union same price verified. STRICT PASS.
+Source original 2104 note named by author. Prior outer1962/1964 and signed2100–2102 dependencies retained. No source count, no full B6.
+
+# 2105 — complete paired A3/B6 all K ≥4 B ancestors, all supports
+
+Actual A3 chain/B6 fixed H→y, paired pure weak arm y<s, two other B strict Hdesc v,w. Every K has at least four actual B ancestors, no restriction on weak support, depths, or mutual K relations, |K|≤3. Use SAME fixed global price as2104: 30P(a<H)≤36P(a<b)+9P(y<H)+5. Thus under original NB upper<2/3, lower≥5/11. This completes the previously missing exact4 omits-y type {b,H,v,w}, including arbitrary actual mixing with wait-y or high-support K, with no change of fixed global price.
+
+Inactive no-first-K guard remains2104 complete joint weak-arm orbit. For active first K, its rank k=5,6,7. First decide genuine reduced projection deleting y,s: does first active K follow ALL four retained B {b,H,v,w}? This condition is preserved by restoring y,s. If NOT, the old literal prefix orbit groups2104 apply: k5 cannot have both y,s absent (only <4 retained B before K); actual first K has four B ancestors, so prefix is either b,H,y,v or b,H,y,s, both signed by same price2104 and its final colour-union appendix. k6 in this branch must have both y,s before K (otherwise at most four B), with the unique retained Hdesc before K, exactly2104 literal rank6 permutation orbit. Those orbits retain reduced first-K rank and actual remaining B/C/K suffix, hence do not overlap new groups. k7 impossible if reduced K before all four retained B. Thus all genuine reduced-prefix exceptions in this branch already signed without assuming actual K support globally.
+
+## New actual joint weak-arm orbit
+Freeze genuine retained exterior order after deleting y,s, including all B,K,C true labels. First active K follows all four retained B, hence reduced prefix before first full C R (or terminal) consists b,H,v,w in some true Hdesc order, followed by q actual active K, 1≤q≤3. First K reduced rank5. Actual y,s have lower b, with y<s restored, and true caps 2≤Y≤S≤7 in retained physical weak-gap ranks after b, precisely same degree/cap argument2104 (H incomparable both and second retained; both miss A3). All genuine placements 1≤j≤Y,j≤l≤S satisfy exactly true external predecessor/successor bounds and y<s tie order. First K vs first full C order remains unchanged across this joint orbit. This includes K requiring y/s, since true upper slots clipped by their actual K successors. No invented cap or per-word choice of price.
+
+Actual first rank k=5+[j≤4]+[l≤4]. True r=ℓ−k+1=q+[4<j≤4+q]+[4<l≤4+q]. Actual H rank i2 if j>1, i3 if j1<l, i4 if j=l1. Restore true A slots with exact w_a=C+r(k−a)+binom(k−a+1,2), where C≥0 actual legal both-late A2/T count (determined by real depth2 K deadlines). No need to replace C or its measure: the signed row S_i is affine with nonpositive C coefficient in every actually possible (k,i). From2104:
+ k5 i2 only: S2=35+15r−C;
+ k6 i2/3 only: S2=44+9r−6C,S3=−160−60r−30C;
+ k7: S2=42−2r−11C,S3=−264−104r−44C,S4=36+16r−14C.
+Thus set C=0 only as an algebraic upper row bound on true already weighted numerators. This bound is nonnegative for all i2 rows (r≤5), so enlarge Y to S in the upper sum since all added j≥2 have i2. The j1 rows are retained exactly. This is not changing the actual physical posterior or switching comparisons.
+
+For 2≤S≤4 both arm marks before K, k7,r=q. Total upper
+ P(S)=S4+(S−1)S3+binom(S,2)S2
+using k7 C0 rows, hence convex in S. At S2 value −186−90q; at S4 value −504−308q. Both strictly negative, so every S2..4 signs.
+For S≥4 write d=S−4∈[0,3], m=min(d,q). Exactly m of the d extra weak gaps after K precede first full C, and other d−m after R. The added j1,l>4 rows (H3) give d(−160−60q)−60m; added j2..4,l>4 rows (H2,k6) give 3d(44+9q)+27m. Both-late ordered rows H2,k5 give binom(d+1,2)(35+15q)+15m(d+1): every one of m still-before-R gap indices occurs d+1 times as one of j,l (ties counted twice for the indicators, exactly correct). Thus
+ P(4+d)=P(4)+d(−28−33q)+binom(d+1,2)(35+15q)+m(15d−18).
+Since d≤3, binom(d+1,2)≤2d, so after P(4) the first two terms ≤d(42−3q)≤126, and last ≤3·27=81. P(4)≤−812, hence total ≤−605<0. This is a single uniform literal rank-budget inequality, no per-role sign table.
+
+All actual joint weak-arm words counted once by their true retained order. Complementary literal-prefix groups stay outside this projection class, so no donor double use. Same global fixed price throughout active/inactive and every support colour. Entire true A3/B6 paired all K≥4 B ancestors now strict conditional; together singleton2102 covers both pure-arm sizes on this support guard (each uses its own fixed score based on actual pure-arm size, not per-word). Any K≤3 B ancestors still separate. No whole B6 increment until true remaining guards solved and source OR audited.
+
+
+#### Independent exact scoped audit
+# Independent audit 2105
+Same actual paired guard and fixed30-price; every K≥4 B ancestors, arbitrary exact4 support. True projection deleting y,s separates first active K after all four retained B or before at least one. First latter case k5 b,H,y,v or b,H,y,s, k6 both y,s and three retained B, k7 impossible; literal2104 groups preserve reduced class, exact4 omits-y impossible in it. New after-all-four class genuine reduced prefix b,H,v,w then q actual K q1..3, before first full C R. Actual caps2≤Y≤S≤7 as2104, genuine y≤s weak gaps j≤l, includes exact first successor constraints. k=5+[j≤4]+[l≤4], r=q+[4<j≤4+q]+[4<l≤4+q], i2 if j>1, i3 j1<l else i4. All actually possible affine C coefficients nonpositive: k5 i2; k6 i2/3; k7 i2/3/4. Thus C0 legitimate algebraic upper on already weighted rows; no actual C weights equalized. All i2 C0 nonnegative; expand Y to S adds only i2 rows. S2..4 both active before K, P(S)=S4+(S−1)S3+C(S,2)S2, convex, endpoint−186−90q,−504−308q. For d=S−4, m=min(d,q), extra j1/l>4 H3 d(−160−60q)−60m; j2..4/l>4 H2 3d(44+9q)+27m; both late ordered weak pairs C(d+1,2)(35+15q)+15m(d+1), since each of m good gaps has d+1 occurrences across ordered multiset pair with ties twice. Sum exact P(4+d)=P4+d(−28−33q)+C(d+1,2)(35+15q)+m(15d−18). d≤3 gives additional ≤126+81, P4≤−812. Strict bound−605. Inactive and outside projection classes signed by same price2104. No double use and no actual weight alteration. Entire paired all K≥4 guard STRICT PASS. Singleton2102 separate actual arm size permits own fixed price; no whole B6.
+Source original 2105 note named by author. Prior outer1962/1964 and signed2100–2102 dependencies retained. No source count, no full B6.
