@@ -5923,3 +5923,179 @@ At A6 lower P(m) above. Thus only possible negative is m3 with extra tie and A6 
 There are at most B≤7 positive b slots; total possible debt ≤21. The b0 group when A6 contains A+2=8 literal orders each ≥15, covers all these debts; if A<6 no debt. Thus every complete W0 orbit strictly positive.
 
 All categories exhaust actual physical first bare types. Prices remain 3F+2H_yz+H_zr and exact original root weights throughout. Therefore no-balance contradictory. Combined with 1437uw, this closes ENTIRE actual unique X_R minimum h1 topology, irrespective actual number or ancestry of F_X or other R labels. Still multiple actual X_R minima with comparable descendants / ≥3 minima remain outside this theorem. No whole h1 or source count until independent audit.
+
+### A3/B7 paired both exact winner-only comparable conditional COMPLETE STRUCTURED
+Root and independent 1205re FULL MATHEMATICAL PASS: true earlier L depth1 and L<M, later M either depth, both actual B predecessors precisely b,H. Actual exceptional C prefix t≤q_s≤3 by degree, S≤5−t, fixed original score 1+21w≤45r with independently reproduced upstream fixed orientation gates e,u,w. True literal n1 separate; no native profile maxima but bearing finite shared rank-role coefficient extrema, so STRUCTURED mathematical, not strict. Current whole B7 unpromoted; pending other earlier winner-only later HY/HYS/Hdesc actual guards.
+# 2088 — genuine full closure: both exact winner-only comparable, s has exactly one H-side B successor
+
+Same exact narrow both winner-only family2083/84: L earlier depth1, L<M, both B ancestors exactly b,H, M either depth d. EXTRA actual guard: s has exactly one strict successor among the four H-side B labels. Actual s lower B={b,y}, so s misses A3 + three H-side B + both K=8. Degree≤9 implies at most one full common C incomparable s; all others comparable and necessarily above s (a<C cannot precede B-private s). This is the essential real capacity. If no incomparable fullC or if first fullC R comparable s, s<R. Otherwise R is the unique exceptional actual fullC, all other fullC strictly above s. 
+Prove SAME fixed score across BOTH actual outer parts:
+ 1+21P(T<s)≤45P(a<b).
+Under NB r<1/3, while e>2/3 (2079), u=P(L<s)>2/3 (2084) imply w=P(T<s)>2/3 by2085. Then left>15, right<15. No switching price between fibers. This completes the exact q_s=1 support guard conditional on independent audit. Other s supports not claimed.
+
+## Exact raw score and common s-beforeR groups
+At true m B before first R, active L gap j≥i=H actual B rank, M later gap l≥i,j≤l, or inactive absent; ell=m+number active, k=j+1 if L active else ell+1, q=ell except active M depth2 q=l+1. Let p=min(ell+1,h_s+[j<h_s if L active]+[l<h_s if M active]), a0=min(p−1,q), b0=min(k−1,a0), b1=min(k−1,q). Exact
+ Z=B(ell+3,3)−B(ell−b1+2,3)−(b1+1)B(ell−q+1,2),
+ T_s=B(p+2,3)−B(p−b0+1,3)−(b0+1)B(p−a0,2),
+ R0=B(ell+2,2)−B(ell−q+1,2).
+Raw V=Z+21T_s−45R0. (The standard N2/N3 probe2072, no virtual cap.) If R comparable s then s beforeR. H afterR forces m3 and s rank3 (b,y,s beforeR), both K inactive; V=20+21·10−45·10<0.
+If H beforeR, complete true weak-arm insertion group as2087, with actual Y≤S≤m−2 and identical actual late counts. Active sum A, inactive L-only U, both-inactive D computed by same V as2087, a=i. Actual N≤(9−m)n_M. Define W=U+(9−m)D. Set x=Y−1,y'=S−Y,z=m−2−S, u0=x+y'+z=m−3∈[1,4]. Substitute m=x+y'+z+3. Successive difference formula2075 gives common coefficient layer bounds (across M depths for A; exact U/W). To avoid long per-monomial lists, state maximum of each total degree layer:
+ A degrees0..4: 0, −930, −1835, −1095, 829.
+ U: 0, −680, −577, −114, 1407.
+ W: −1320, −1510, −313, 33, 1761.
+All signs strict by Vandermonde total-degree budget: A/U if u0≤3 wholly negative; if u0=4, linear reserve≥3720/2720 respectively pays the sole possible positive fourth term. W positive higher≤33B3(u0)+1761B4(u0)≤1893, paid by constant+linear (even at u0=1; at0 remainder negative). Thus the complete true s-beforeR groups signed, including any actual S.
+
+## Exceptional R incomparable s: exact joint weak-arm and R-position orbit
+Fix identity R first fullC and incomparable s. By degree it is the unique fullC incomparable s. Delete R,y,s,L,M from actual exterior. All other fullC after s, hence also after y. Let n∈{1,..,5} retained B prefix size before first other fullC (terminal if none). Remaining B word includes b,H and three actual H descendants, perhaps some after first other C. Genuine y/s lower supports b and b,y. True upper weak arm caps Y≤S≤min(n,4), because s's sole actual H-side successor restricts its insertion before that retained label, and all other C after s. (If that successor lies after first other C, still S≤n≤4; n5 would include successor.) For every ordered weak-arm gap j≤l, 1≤j≤Y,l≤S, true H rank i=2 if j>1,3 if j1<l,4 if j=l1, h_y=j+1,h_s=l+2. R's latest actual B lower ancestor among retained B has rank c∈[1,n] (b at least; if any required retained B after first other C no such R-first orbit exists). Its actual B rank after arm insertion is c'=c+[j<c]+[l<c]. R may also wait y, flag eta=1; cannot wait s (incomparable). Thus R can be inserted into EVERY actual B gap m∈[c',n+2] or [max(c',h_y),n+2] if eta1. These are precisely true R-first placements: R above actual lower B, before all other retained C, never below a B-private label, and its true K lower requirements will be enforced by their own upper caps. No unverified swap; the joint orbit is actual and disjoint when fixing retained exterior and actual R identity.
+
+Actual K late caps:
+ If R waits L, upper deadline of L is R and n_L=0; otherwise first retained actual common successor of L (or terminal) has fixed absolute exterior rank p_L, unchanged across joint orbit because y,s,R always before first retained fullC. Same M. Let C_L=p_L−1,C_M=p_M−1 for marks not awaited by R, and use 0 for awaited. Exact n_L=C_L−K,n_M=C_M−K for nonzero constants, K=max(m,i), since actual B lower support both exact b,H. If H afterR, no active K and late floor after H gives same K. Actual degree: before p_L, exactly2 retained predecessors b,H, all others incomparable to L; add two A incomparable, yields C_L≤9. Similarly M depth d gives C_M≤8+d. For positive constants, C_L≤C_M since L<M and upper supports nested, both≥n+3 (first other fullC or terminal), and if C_L=0,C_M≥0; if C_M=0 then C_L=0. R above L implies c≥2. Exact both-inactive N=n_L n_M−B(n_L,2) by2082 because true late floors identical. No artificial independent caps.
+For each actual (j,l,m), let A(m,i,h_s,d)=Σ_{r=i..m}Σ_{w=i..r}V(physical active gaps w,r), U=Σ_{w=i..m}V with M inactive, D=V both inactive. Genuine total A+n_M U+ND. Sum this across actual joint arm/R placements.
+
+## Constant endpoint reduction
+If both awaited, CL=CM=0 unique. If only L awaited, total affine CM, bound CM=n+3 or 8+d. If both not awaited, exact dependence on CL is common D_total·[CL·CM−CL(CL−1)/2] plus terms affine in CM independent CL (expand N=CL·CM−CL(CL−1)/2−CM K+B(K,2)). For each CM, CL either minimal n+3 or maximal min(CM,9), since bracket increases in CL≤CM, regardless sign D_total (negative chooses minimum). If positive D_total and maximal CL=CM≤9, resulting quadratic convex in CM; if CM≥9 linear. Thus bound by corners (n+3,n+3),(n+3,8+d),(9,9),(9,8+d). This is a true common scalar envelope, no per-absolute-cap signs.
+
+## Shared low-degree sign proof (all nine structural corner families)
+Split only actual retained rank of c relative to Y,S:
+ mode0 c≤Y≤S: x=c−1,y'=Y−c,z=S−Y,w=n−S, total u=x+y'+z+w≤4; x+y'+z≤3 since S≤4.
+ mode1 Y<c≤S: x=Y−1,y'=c−Y−1,z=S−c,w=n−S, u≤3.
+ mode2 S<c: x=Y−1,y'=S−Y,z=c−S−1,w=n−c, u≤3.
+Kind0 both awaited; kind1 only L awaited; kind2 both not awaited. For each fixed mode/kind form exact joint score polynomial at the stated cap corners and two depth flags d and eta0/1. Every coefficient in basis B(x,i)B(y',j)B(z,k)B(w,t) is supplied explicitly by successive difference of the above literal joint sum:
+ C_{ijkt}=Σ_{v≤i,a≤j,b≤k,f≤t} (−1)^(i+j+k+t−v−a−b−f) B(i,v)B(j,a)B(k,b)B(t,f) P(v,a,b,f),
+where P uses the mode substitution for n,c,Y,S and corner substitution for CL,CM. For mode0 kind0/1 actual c≥2 where required; coefficient computation extends to harmless empty active sums at c1. The following are coefficientwise maximum by TOTAL degree across all monomials, corners, d, eta, not per-cap signs:
+ mode0 kind0: 0, −930, −2765, −2930, 15557.
+ mode0 kind1: 0, −1610, −4702, 7293, 53500.
+ mode0 kind2: 0, −2310, −6081, 23046, 68122.
+ mode1 kind0: −1980, −6641, −8024, −1101.
+ mode1 kind1: −3163, −9017, −8632, 20745.
+ mode1 kind2: −3843, −9354, −4555, 23044.
+ mode2 kind0: −930, −2765, −2930, −1280.
+ mode2 kind1: −1610, −4022, −2725, 460.
+ mode2 kind2: −2040, −4271, −1155, 1302.
+For mode0 kinds1/2 additionally, all positive cubic coefficients have w-degree0; among degree4 coefficients with w-degree≥1, maxima 460/2371 respectively. (This follows from the SAME explicit difference formula, grouping only monomial role w, not evaluating cap signs.) 
+These bounds suffice analytically:
+ modes1/2 u≤3, cubic positive at most one binomial unit; mode1 kind1/2 at u3 linear+constant reserves ≥3163+3·9017 or3843+3·9354, both larger than possible positive cubic; kind0 all negative. Mode2 positive at most460 or1302, below respective constants. 
+ mode0 kind0 if u≤3 all nonpositive, if u4 positive fourth≤15557<2765·B2(4)=16590. Kind1/2 let v=x+y'+z≤3. Positive cubic≤7293 or23046 times B3(v)≤1. Fourth positive only u4, then w≥1 and coefficient≤460 or2371. If v≤2 no positive cubic, fourth easily paid by degree1/2. If v3 then u≥3: at u3 reserve kind1≥3·1610+3·4702=18936>7293, kind2≥3·2310+3·6081=25173>23046; at u4 reserve even larger (6 degree2 terms) and pays both positive layers. Thus every true group nonpositive; u0 corner n=c=Y=S=1 in mode0 gives0, permissible even if artificial c1 awaited; actual strictness not needed. No old finite cap-profile sign table; low-degree shared role polynomial envelope and Vandermonde scalar signs only.
+Together all true outer groups yield the SAME fixed score 1+21w≤45r, so NB w>2/3 impossible. Author candidate awaiting independent audit, no whole winner-only branch count.
+Actual n=1 clarification: H (second retained B) then after the first remaining fullC, hence after first R in every original word in this orbit. All K inactive and m≤3 (only b,y,s before H). V_w≤22Z−45R0<0 since free Z/R0=(m+3)/3≤2. Handle this true case directly; do NOT use physical H-rank formula i+#prefix exceptions if retained nonexceptional C could precede H. The exact joint-interval count is used only for n≥2, when H and y,s before first retained C, so its physical rank formula is literal. All n1 values in shared finite difference coefficient computation are harmless explicitly defined virtual algebraic nodes; actual sign at n1 is direct above. No change to any analytic-layer bounds for n≥2 or global score.
+
+# 2089 — complete both exact winner-only comparable K for ALL genuine s supports
+
+Actual broad within this narrow K class: A3 chain/B7 h2 paired weak arm y<s, winner H→y; earlier L depth1 and L<M, both K B-ancestor sets exactly {b,H}, M depth d1/2. No extra assumption on s's B successors. The preceding 2088 single-exception proof extends by actual exceptional prefix; this note handles t2/3 and records exact whole OR.
+
+Fixed SAME original global score in all actual outer groups:
+ 1+21w≤45r, w=P(T<s), r=P(a<b).
+Under NB r<1/3, e=P(A2<L)>2/3 (2079), u=P(L<s)>2/3 (2084), hence w>2/3 (2085), contradiction. No conditional choice of score. No new count until independent audit and actual scope reconciliation.
+
+## Real outer OR and complementary strength
+Let q_s=#actual strict H-side B successors of s; q_s∈{0,1,2,3} because s's only B lower labels b,y and H incomparable. Actual s misses A3, both K, and 4−q_s H-wing B =9−q_s. Thus at most q_s true full common C incomparable s; all other common C above s. Fix actual order of full common C (in the retained exterior). Let t be length of the prefix of this C order before the first C comparable s (terminal if none); those t are incomparable s, t≤q_s≤3. Remaining C occur after s in every true word in this C-order fiber because first remaining C is above s. This includes later incomparable C after that first comparable one: they are after s by actual exterior order, NOT by invented poset relation. 
+t0: s before first fullC R, already signed 2088 first section for arbitrary S. 
+t1: 2088 exceptional proof valid verbatim with the first incomparable C of this prefix as R, all other fullC after s by the retained actual order just explained (does NOT require globally unique incomparable C). Degree S≤5−q_s≤4, exactly needed there. Thus no artificial omission of t1 when q_s2/3.
+t2/3 treated below. In all t≥1, choose actual q_s successors; their earliest retained B rank≤6−q_s, so s's upper reinsertion gap S≤5−q_s≤5−t. This is complementary actual degree and true cutoff, not a numerical census.
+
+## Exact joint exceptional-prefix and weak-arm orbit
+Fix actual identities/order of the t exceptional fullC E1..Et before first comparable C. Delete them, y,s,L,M from exterior, retain fixed order of all other actual B/C. Let n∈[1,5] be number of retained B before first remaining fullC (terminal if no remaining C); all y,s and exceptional E must be before that first retained C. True weak arm supports give genuine caps Y≤S≤min(n,5−t), placements ordered j≤l, j=1..Y,l≤S, j≤l. True H physical B rank i=2 if j>1,3 if j1<l,4 if j=l1; s B rank h=l+2.
+Each exceptional C has actual retained B lower support; let c_j be running maximum of latest actual retained B predecessor rank for the first j exceptional C, hence 1≤c_1≤…≤c_t≤n. If an actual required predecessor after first retained C, this fiber is infeasible. If E_j waits y, take threshold e in 0..t convention: zero-based exception index k≥e must after y because first actual one waiting y is at e, later ones follow in the fixed actual order. If none waits y, e=t. No exception waits s (incomparable). Exact lower B-gap for kth exception after arm insertion is
+ L_k=max(c_k+[j<c_k]+[l<c_k], h_y=j+1 if k≥e else 0).
+Restore exceptional prefix into every ordered true weak gap m_1≤…≤m_t≤n+2, m_k≥L_k. Ties have one forced order because we conditioned actual C sequence. All these legal: no exceptional C below any B-private label, actual B predecessors enforced, all other fullC later, and K predecessors of exceptions enforced below by their upper deadlines. First fullC R=E1, so m=m_1 actual B before R. Every real extension is in exactly its fixed retained order/exceptions group; grouping actual y/s/E does not change named global comparisons.
+
+## Actual K deadlines and exact late counts
+Both-active L/M gaps after actual H and before first E, hence earlier j0≥i,l0≥i,j0≤l0. K actual B ancestors exactly b,H. For each K mark determine first exceptional C above it, index u_L,u_M∈{0,..,t−1} (zero-based), or t if no exception waits it. Since L<M, u_L≤u_M. If interior deadline, physical rank p_L=m_{u_L+1}+u_L+1 (and analogous M). If outside, p_L=C_L+1 fixed across joint group because all y,s and exceptions before the retained fullC deadline; true degree CL≤9 as in2088 (retained predecessors b,H, A-incomps2); CM≤8+d. Outside cap constants ≥N0=n+2+t (first retained fullC or terminal). L/M common late floor after R and H has actual physical rank K0=max(m_1+1, i+#exceptions with m_j<i). Exact n_L=max(0,p_L−K0),n_M=max(0,p_M−K0); n_L≤n_M by upper nesting. Exact both-inactive N=n_L n_M−B(n_L,2) (2082). Inactive M makes every allowed active L gap true; both active obey same j0/l0 range. A-depth constraints matter only in active orbit and retain original weights. 
+With actual m,i,h,d, let A(m,i,h,d)=Σ_{l0=i..m}Σ_{j0=i..l0}V, U=Σ_{j0=i..m}V with M inactive, D=V both inactive, exact V=Z+21T_s−45R0 from2088. Now full joint group
+ P=Σ_{j,l genuine}Σ_{m_1≤…≤m_t genuine} [A+n_M U+(n_L n_M−B(n_L,2))D].
+This exact finite symbolic rank sum preserves all true restoration and fixed price; no native geometry labels/tables. 
+
+## Real constant endpoints
+If both deadlines interior, kind0, no outside constants. If L interior/M outside, kind1, score affine CM, bound at N0 or 8+d. If both outside, kind2, same triangular count expansion/convexity as2088 (replace K there by K0−1); maximize over fixed corners (N0,N0),(N0,8+d),(9,9),(9,8+d). If any range empty (e.g. N0>9), actual corresponding kind absent. For shared symbolic difference formula below harmless algebraic extensions to nominal corners even if a true range empty are included as upper envelope; only actual valid vertices used in proof. Actual upper deadlines inside need no additional constants. (If an exception waits L, its true retained predecessor set contains H, already implied by actual c_j; coefficient enlargements below need not use that additional restriction.)
+
+## Shared role-gap coefficient bounds for t2/3
+Order the t+2 real retained ranks Y,S,c_1,…,c_t in any nondecreasing order preserving Y≤S and c1≤…≤ct; ties may choose any consistent order and give same values. Thus only 6 (t2) or 10 (t3) rank-role interleavings, not poset profiles. Let v_0=first−1, each successive v_i=rank difference, final v_{t+2}=n−last. Nonnegative common gaps, u=Σv_i=n−1≤4. Let prefix indices end at the S role in this order. Then a=Σprefix v_i=S−1≤4−t and b=Σremaining v_i=n−S, a+b≤4. Real complementary bound is small prefix degree even with increasing exception count.
+Expand P in basis ∏B(v_i,k_i). Exact coefficient formula at any role ordering and any fixed depth, e, deadline type/corner:
+ C_k=Σ_{0≤j_i≤k_i} (−1)^(Σ(k_i−j_i)) ∏ B(k_i,j_i) P(j),
+where P(j) substitutes rank roles by prefix sums of j_i starting at1, then n=1+Σj_i, and uses exactly the actual rank sums displayed above with nominal corner constants. If a coefficient monomial's prefix degree p exceeds 4−t it vanishes on real guard; only total degree≤4 needed. 
+The following coefficientwise maxima across role orderings, all true y-threshold e, both depth flags, actual interior deadline indices u_L≤u_M and nominal outside corners, grouped by total degree D and prefix degree p. Rows are D0..4, entries p0..4−t truncated at D. This is a shared symbolic coefficient envelope, not signs of actual cap profiles:
+ t2 kind0:
+ (0); (−930,−1824); (−1835,−5720,−3974); (−1095,−4171,−7502); (38,−1859,1490).
+ t2 kind1:
+ (0); (−2290,−4044); (−1318,−9992,4395); (180,−1853,−9735); (1816,3638,33638).
+ t2 kind2:
+ (0); (−3580,−6114); (127,−10076,17100); (658,−256,−10544); (3266,7206,45435).
+ t3 kind0:
+ (0); (−930,−1668); (−1835,−5876); (−1095,−4015); (481,−1801).
+ t3 kind1:
+ (0); (−2970,−4779); (85,−11408); (180,−1216); (3266,12124).
+ t3 kind2:
+ (0); (−5550,−8979); (1392,−9719); (72,−445); (5004,21008).
+For t2 kind2 only at total gap budget a2,b0 the coarse maxima combine unrelated role coefficients. Retain same-order coefficient correlation in this degree2 slice: let C^+_k be the maximum for that SAME role ordering and exponent k across depths,e,deadline/corners (no mixing of different rank-role orders). For any prefix coordinate i, common maximum of 2C^+_{e_i}+C^+_{2e_i}≤−2578; any two distinct prefix coordinates i,j common maximum of C^+_{e_i}+C^+_{e_j}+C^+_{e_i+e_j}≤−20426. These two aggregate coefficient bounds follow directly from above difference formula, grouping only pure versus mixed prefix degree2; they are not tests of each cap profile. This signs the only small correlated boundary, and all other signs follow from pooled envelopes.
+
+## Paper sign of the shared envelopes
+Vandermonde gives upper Σ_{D,p} maxCoeff(D,p) B(a,p)B(b,D−p). Use a≤2 for t2, a≤1 for t3, a+b≤4.
+ t2 kind0 and t3 kind0: only possible positive fourth coefficients at most1490 or481, pay by linear at u4 (≥4·930). All other nonconstant coefficients nonpositive.
+ t2 kind1: p0 polynomial −2290b−1318B2(b)+180B3(b)+1816B4(b)<0 for b>0 because B3≤b,B4≤b/4. If a1, add −4044−9992b−1853B2+3638B3, negative since b≤3,B3≤b/3. If a2,b≤2, add twice that p1 polynomial and p2 (4395−9735b+33638B2); combined constant −3693 and net b cost at least 2·9992+9735−33638/2>0, strict.
+ t2 kind2: p0 −3580b+127B2+658B3+3266B4<0 for b>0 (B2≤1.5b,B3≤b,B4≤b/4). a1 adds −6114−10076b−256B2+7206B3, negative b≤3. a2,b≤2 adds twice p1 plus p2 (17100−10544b+45435B2), constant4872 but net b cost≥2·10076+10544−45435/2=7978.5; strict when b≥1. For b0 use correlated same-role pure/mixed bounds just above, exactly exhaustive exponent support at a2.
+ t3 kind1: p0 −2970b+85B2+180B3+3266B4<0 by same bounds. a1 adds −4779−11408b−1216B2+12124B3, negative b≤3.
+ t3 kind2: p0 −5550b+1392B2+72B3+5004B4<0 since positive≤(2088+72+1251)b. a1 adds −8979−9719b−445B2+21008B3, negative b≤3. 
+At a=b=0 constant0 allowed (actual active group may be empty); all true groups nonpositive. The algebraic degree/sign proof uses common coefficient bounds only, no geometry enumeration as bearing step.
+
+Together t0,1,2,3 actual outer OR, all genuine both exact winner-only comparable with earlier depth1 and M either depth now author-complete. This does NOT close other M supports (M requiring y/s/Hdesc). Independent audit of exact group partition, role coefficients and degree signs pending.
+Actual n=1 clarification: H (second retained B) then after the first remaining fullC, hence after first R in every original word in this orbit. All K inactive and m≤3 (only b,y,s before H). V_w≤22Z−45R0<0 since free Z/R0=(m+3)/3≤2. Handle this true case directly; do NOT use physical H-rank formula i+#prefix exceptions if retained nonexceptional C could precede H. The exact joint-interval count is used only for n≥2, when H and y,s before first retained C, so its physical rank formula is literal. All n1 values in shared finite difference coefficient computation are harmless explicitly defined virtual algebraic nodes; actual sign at n1 is direct above. No change to any analytic-layer bounds for n≥2 or global score.
+
+# Independent 2088/2089 complete true prefix orbit and coefficient replay (1205re)
+Sources /agent_notes/w5_A3_B7_paired_comparable_both_winner_only_s_one_B_successor_joint_R_arm_orbit_complete_2088.md, /agent_notes/w5_A3_B7_paired_comparable_both_winner_only_all_s_support_exception_prefix_joint_orbit_COMPLETE_2089.md, raw probe /agent_notes/general_true_A3_two_K_fixed_B_probe_rank_formulas_and_orientation_2072.md. Independent FULL mathematical PASS of rank/outer OR and all shared coefficient arrays; upstream e,u,w orientation dependencies being appended separately. No whole B7 count.
+
+Actual narrow class: A3 chain, B7 paired weak arm y<s, H strong before y, L<M actual comparable two K marks omitting A tail, both exact B ancestor sets {b,H}, L depth1, M depth1/2. Other full C lie above A tail, so cannot precede L/M (which omit tail); strict retained B ancestors exactly b,H. K upper deadlines first genuine full-C successors or terminal with nested order. This narrow class only, not any nonwinner extra K support.
+
+## True outer prefix and rank accounting
+s has q_s actual strict B successors among four H-side B labels, H itself incomparable; q_s≤3. s misses actual A3, both K, 4−q_s H-side B so actual degree consumes 9−q_s, leaving ≤q_s full C incomparable s. No full C can be below B-private s. Freeze actual full-C order, take exceptional initial prefix E1..Et before first C above s, terminal if none. Hence t≤q_s≤3, and all later full C after s by this genuine order even if also incomparable to s. t0 true s-before-R; t1 2088 proof requires only one initial exception, not globally unique incomparable C. For t≥1 actual earliest one of q_s B successors of s in retained B order has rank≤6−q_s, hence true s gap S≤5−q_s≤5−t. Genuine source budget, not cap scan.
+
+Freeze identities and actual order of exceptional prefix, delete them and y,s,L,M from exterior, retain genuine order of all other B/C. n retained B before first remaining fullC (terminal if none), n≤5. y,s and those exceptional fullC must before first remaining fullC in this allowed order. Weak-arm gaps 1≤j≤Y,j≤l≤S≤min(n,5−t) are true actual placements: y/s actual lower b and b,y; any actual B successors impose true upper caps, and remaining fullC waits in actual fixed order. Actual H rank i=2 if j>1,3 if j=1<l,4 if j=l=1 (for n≥2). s B rank h=l+2. Exceptions each have actual retained B predecessor latest rank; running max c_k enforces their actual common order, true c_k≥1 (b), nondecreasing. If any demanded predecessor outside retained prefix, no such actual orbit. Restoring y/s shifts latest retained B rank by [j<c_k]+[l<c_k]. If first exception waiting y at zero-based e, every later exception follows y in true prefix, so actual threshold max with j+1 for k≥e; no waits s. Restore all sorted m_1..m_t between respective actual thresholds and n+2. Each genuine exterior appears exactly in fixed retained order + fixed exception order + these gap positions. No cross-branch weight sharing.
+
+Both-active K weak gaps i≤j0≤l0≤m=m1, true after H before first fullC R=E1; active L-only j0≤m. Actual nested first exception waiting K indices u_L≤u_M. Interior deadline physical p=m_{u+1}+u+1 one-based, outside p=C+1 fixed because all y,s,E before first retained fullC and genuine C order thereafter. Outside C_L≤9 from degree: before first retained upper successor, exactly b,H comparable retained predecessors, all other retained names incomparable; add two actual A incomparables. C_M≤8+d using 3−d A incomparables. Also ≥N0=n+2+t, CL≤CM actual. Physical common late floor after R and H has index K0=max(m1+1,i+#exceptions with m_j<i); exact n_L=max(0,p_L−K0), n_M analogous, nested nL≤nM. Both-inactive ordered weak late placements count N=nL*nM−binom(nL,2), including same gap tie L<M once. Partial active M without L impossible by real L<M, and each L-active/M-inactive count nM true. For t1 this reduces K=max(m,i) with outside n=C−K. n1 actual exception: H lies after first remaining fullC and all exceptions; both K inactive, m≤3. Direct free A3 restoration ratio Z/R0=(m+3)/3≤2, V=Z+21T_s−45R0≤22Z−45R0<0. No literal H-rank formula needed at n1. Explicit virtual n1 evaluations in finite-difference coefficient formulas reproduce author exact algebra but are not real source fibers.
+
+## Raw V formula independent literal check
+For m B before R, active gaps j0,l0 (absent −1), ell=m+#active, first K rank k=j0+1 if active else ell+1, actual A2 cap q=ell except depth2 active M q=l0+1. Probe s rank p=min(ell+1,h+[active L gap<h]+[active M gap<h]). Enumerate true A3 weak gaps 0≤a≤b≤c≤ell, a<k,b≤q. Z=count, T_s=count c<p, R0=count a=0. Independent brute enumeration over all m1..7,h1..m+1,d1/2, every permitted active ordered j0,l0 including inactive, matches all 2088 formulas exactly (zero mismatches). V=Z+21T_s−45R0 original fixed price. Group sums A=Σ both active V,U=Σ L active V,D0=both inactive V. True total A+nM U+N D0, no switch of price.
+
+Outside corners: kind0 no outside constants. kind1 total affine in CM (nL fixed per inner orbit), bound endpoints N0 or8+d. Kind2 nL=CL−K,nM=CM−K with K=K0−1, valid for actual CL,CM≥N0 because n≥2 implies K0≤N0. Expand N=CL CM−CL(CL−1)/2−CM K+binom(K,2), so fixed aggregate D0_total multiplies bracket monotone in CL≤CM. If D0_total negative take CL=N0, remaining CM affine. If positive take CL=min(CM,9), quadratic convex until9 then linear. True endpoint maxima among (N0,N0),(N0,8+d),(9,9),(9,8+d), omitting absent corners; virtual algebraic endpoints included only in shared coefficient bound. t1 same with N0=n+3. t0 actual H-beforeR late counts constant through weak-arm group; N≤(9−m)nM. If aggregate D0_total≥0 take U+(9−m)D0, else use N≥0 and U. BOTH envelopes signed; this sign choice affects upper-bound algebra only, never original score. H-afterR t0 direct m3 s rank3, no active K.
+
+## Independent exact role-coefficient replay
+Computed V via displayed formulas confirmed by raw loops above. For each m,i,h,d precompute A,U,D0 exactly. For each true role mode, depth, y threshold, deadline indices and outer cap corner, compute literal joint orbit value P at every nonnegative prefix-gap node of total degree≤4. Then exact coefficient forward difference Σ_{j≤k}(−1)^(|k|−|j|)∏binom(k_i,j_i)P(j). This is independent code; no copied coefficient signs. All coefficient arrays below equal source verbatim.
+
+2088 t0 degree maxima A: (0,−930,−1835,−1095,829); U:(0,−680,−577,−114,1407); W:(−1320,−1510,−313,33,1761).
+2088 t1 mode0 kind0/1/2 respectively:
+(0,−930,−2765,−2930,15557);
+(0,−1610,−4702,7293,53500);
+(0,−2310,−6081,23046,68122).
+Mode0 special w-degree≥1 cubic maxima kind1 −2725,kind2 −1155 (hence all positive cubic w-degree0), fourth 460/2371 exactly.
+Mode1: (−1980,−6641,−8024,−1101); (−3163,−9017,−8632,20745); (−3843,−9354,−4555,23044).
+Mode2: (−930,−2765,−2930,−1280); (−1610,−4022,−2725,460); (−2040,−4271,−1155,1302).
+2089 t2 pooled D,p rows:
+kind0 [(0),(−930,−1824),(−1835,−5720,−3974),(−1095,−4171,−7502),(38,−1859,1490)];
+kind1 [(0),(−2290,−4044),(−1318,−9992,4395),(180,−1853,−9735),(1816,3638,33638)];
+kind2 [(0),(−3580,−6114),(127,−10076,17100),(658,−256,−10544),(3266,7206,45435)].
+Same-order kind2 correlated pure/mixed prefix degree2 maxima exactly −2578 and −20426.
+2089 t3:
+kind0 [(0),(−930,−1668),(−1835,−5876),(−1095,−4015),(481,−1801)];
+kind1 [(0),(−2970,−4779),(85,−11408),(180,−1216),(3266,12124)];
+kind2 [(0),(−5550,−8979),(1392,−9719),(72,−445),(5004,21008)].
+Independent evaluated all 6/10 rank-role interleavings preserving Y≤S and c1≤...≤ct; each virtual role evaluated actual formulas with all nominal endpoints, matching source. Correlated boundary computed per same order max coefficients then pure/mixed sums; no conflation different role orders.
+
+## Scalar signs and grade
+All shared Vandermonde inequalities in 2088/2089 independently checked: t0 A/U positive fourth ≤829/1407 paid linear4*930/680; W constant+linear ≥2830 pays at most33*4+1761=1893 when u≥1, at0 negative. t1 modes1/2 degree3 positive only u3 and single top unit, reserves as stated; mode0 kind0 fourth15557<6*2765=16590. Mode0 kind1/2 positive cubic only w-degree0, prefix v≤3; at v3 linear+quadratic u3 reserves18936/25173 exceed7293/23046; at u4 increased reserve pays fourth≤460/2371 too. t2/3 kind0 only positive degree4 units ≤1490/481 paid linear4*930. t2 kind1 p0 negative, a1 p1 negative, a2 constant −3693 and b reserve strictly negative since b≤2. t2 kind2 p0 negative, a1 negative; a2,b≥1 constant4872 paid by b net≥2*10076+10544−45435/2=7978.5; b0 correlated pure/mixed negative as independently reproduced. t3 kind1/2 p0 negative and a1 p1 negative by B3(b)≤b/3 for b≤3. All nonconstant true groups nonpositive even virtual zero corner. Actual n1 strict direct.
+
+Mathematical result: same fixed original 1+21P(T<s)≤45P(a<b) over all actual groups t0..3, no chart-adaptive comparison; contradiction conditional upstream orientation e,u,w. **Proof uses shared finite difference coefficient maxima across small explicit role orders, support thresholds, depth and nominal cap corners, followed by analytical signs, not enumeration of native poset cases.** Under strict exclusion of any bearing finite coefficient maximum these arrays are structured finite; root/curator may distinguish this from per-native table, but do not call purely non-bearing without an analytic bound for stated maxima. No whole B7 count.
+
+## Upstream fixed orientation gates: independent full coefficient replay PASS
+Exact sources:
+2079 w5_A3_B7_paired_comparable_winner_only_depth1_earlier_alternating_global_gate_2079.md;
+2084 w5_A3_B7_paired_comparable_both_winner_only_L_s_gate_2084.md;
+2085 w5_A3_B7_paired_comparable_winner_only_earlier_T_s_global_transfer_2085.md;
+2090 w5_A3_B7_original_NB_root_H_y_direction_provenance_2090.md.
+2090 records signed 1962/1964 provenance true root reverse r=P(a<b)<1/3, true strong H→y (p=P(y<H)<1/3), H actual physical B rank2/3/4 because only b,y,s can precede H. This is prior actual global orientation, not new local choice.
+
+2079 e=P(A2<L)>1/3 directly: active L after actual H has k≥3, t≤7; exact 2E−kC lower k[(k+1)t+(k+1)(k+2)/3−t(t+1)/2]>0 by concavity t0,7 at k3. L inactive e=1. NB forces e>2/3. For g=P(T<L), compute same actual raw V=(7−9I)Z−114R0+51G with G=N(T<L)=binom(k+2,3) active else Z, using 2072 counts independently. For each i2/3/4, a=i+x,m=a+z, d1/2, exact ordered active sums and inactive U,W=U+(9−m)D, finite-difference coefficients independently reproduced **all** arrays of 2079 (including mixed positives and U/W signs). Analytical reserve checked: i2 degree3/4/5 positives ≤(208+190+18.6)u<1503u, i3/4 only last positive layer paid constant. U/W stated bounds correct, including B3(v)≥(2/3)B2(v) at v4/5. For H after R inactive m≤3, negative by Z/R≤2. True late counts for arbitrary later support N≤(9−m)nM, use endpoint of D sign as above. Fixed 7+51g≤114r+9p + r,p<1/3 forces g<1/3 by NB.
+
+2084 true same u=P(L<s) gate: raw V=(4−3I)Z−3U−3R0−3G, U=Z if active L gap before s else0 for s-beforeR, actual physical rank. s afterR upper valid dropping inactive u negative term; active U=Z, m≤6,k3..7, t≤9−k. Explicit expansion coefficients and bounds at k3,4/5,6/7 all correct; inactive D≤0 using Z/R=(m+3)/3≤3. For s-beforeR/H-beforeR, exact pooled weak arm j≤l and all active gaps with i genuine H rank, m4..7, endpoints A,A+cM U,A+cM(U+cL D) by 0≤N≤cL nM, nM≤cM; exact linear triangle, no count double reuse. Replayed all shared coefficient arrays m4/5/6/7 verbatim. Scalar signs: m6 cubic375≤125u, m7 cubic420≤420u, fourth1860<417B2(4)=2502. Fixed 4≤3(r+g+p+u) with r,g,p<1/3 forces u>2/3 by NB.
+
+2085 transfer fixed 12e+15u−15w≤13, w=P(T<s). Raw V=12E+15U−15T_s−13Z, E=N(A2<L), true 2072 probe. s afterR or both inactive signed directly V≤−Z; H afterR inactive. For active s,H actual rank i2/3 has h_s≥4, i4 h_s=3. Independently replayed all U0(i2,3,4), A0(i2 a2/3,i3 a3), three-variable 4≤a≤h for i2/3, a>h≥4 cones, i4 h3 cone. **All displayed coefficient rows exact**, zero mismatch. Mixed-sign budget cases x/z/y checked: total≤3 bounds each positive term as listed and negative constant/linear/quadratic reserves sufficient; no omitted actual a cutoff with a≥i, a≤m when both active. Genuine inactive pools separately signed. NB e,u>2/3 and w<1/3 would force LHS>13, contradiction, hence w>2/3. Thus 2088/89 global fixed price 1+21w≤45r contradicts r<1/3,w>2/3 on the exact narrow both-winner-only guard.
+
+Conclusion: full needed orientation dependencies independently checked mathematically, with prior 2090 original direction provenance used as signed source. Shared coefficient arrays are finite role-coefficient maxima as explicitly disclosed; no whole size net and no strict upgrade beyond established proof policy.
