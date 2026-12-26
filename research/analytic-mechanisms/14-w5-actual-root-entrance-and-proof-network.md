@@ -5647,3 +5647,195 @@ True c0,d=b positive border q cap1, p≥2 since raw P≥1 and c initial before d
 If b>S, s_D=S+1≤b and this is 45m+51+(3m−69)s_D, decreasing S, ≤51m−87 since S≥1. If b≤S≤5, s_D=S+2≥b+2, and bound ≤297m+51−(33m+69)(b+1) by increasing S to5. For b>m, b≤n≤6, take positive part of either affine expression (latter only possible b≤5). Common integer column ownership sums: m1 only b2 positive≤42; m2 b3≤105 plus at most3 columns≤15, total150; m3 b4≤102 plus at most2 columns≤66,total234; m4 at most2 columns≤117,total234; m5 b6≤168. All strictly below 57m(m+1)/2, paid by distinct common square donors. If n≤m, no excess d late, all common pairs negative. All unused c0/d-positive borders negative by 51−69min≤−87.
 
 True d0/c positive borders have p0,q1 (d initial true support), same old C15 F_minus with v1, strictly negative. Actual both-initial tie pair has original p caps1/0, q cap2,s cap S+2≥3 and old exact negative I(2,K)=−153−3K. No donor reused, all true reduced exterior words handled. This extends C15 across the sole new actual first-retained-e guard, hence exact R20 (empty,p,q) group strictly covered without native cap sign tests, no author net count.
+
+### NEON4-011 edge C5 COMPLETE structured; whole A1/B4 mathematical
+ROOT FORMAL FULL MATH PASS; independent source audit rebuilt all 7776 masks, 6461 Hall supports, 168 global strong orders, 62260 compatible pairs and every one of 17 disjoint rule counts, zero invalid fixed arcs. True support ideals are six downsets of p<s and q. Hall min support q,s and distinct matching follows from actual width5. Actual sigma: k_t<=2+|S_t|, min(k)=0; v_p<=v_s, v_h<=k_t if supported; actual u=min(v+number restored gaps <=v, earliest supported physical position). Lower bound L_h from leading unsupported true minima before first supporter; no synthetic equal weights. Independent 1205 exact integer proof supports all relaxed and 264 coupled residual source pairs. **Structured**, no net strict; raw level1 not independently paperized. Source OR with historical complete unique-second B chain/lower fork, all three nonunique B shapes C1–4 mathematical, C5 star/fork Hall and now edge Hall: all actual C-min counts 0..5 and B shapes exhausted. **Whole W5 sizes 28/45 strict (62.22%), 30/45 mathematical (66.67%)**; A1/B4 mathematical only, actual M ledger unchanged. Logical pairs not actual poset counts.
+
+NEON-4-011 COMPLETE
+
+Verified attachment and reply identity; private transport metadata omitted.
+
+一、结论与证明等级披露
+
+在宽 <= 5、Delta <= 9、恰有两个全局极小元 a, b、A = {a}、B = {b, p, q, s}（b < p < s, b < q, q 与 p, s 不可比）、C = P \ (A U B) 恰有 5 个不可比极小元 c_1, c_2, c_3, c_4, c_5（按无平衡强序重标为 c_1 -> c_2 -> c_3 -> c_4 -> c_5）及任意后缀 sigma 的真实守卫下，结合宽度 <= 5 推出的头反链 Hall 非亏条件（|N(s)| >= 1, |N(q)| >= 1, |N(q) U N(s)| >= 2，且 N(s) <= N(p)），本证明完整封闭了该几何下的全部 62,260 个相容“(支持理想5元组, 全局强序)”逻辑对，从而证明不存在无平衡真实偏序集。
+
+证明等级严格分层披露如下（绝不混淆逻辑对/松弛包络与真实偏序集，且所有定价边均按全局强序与支持5元组固定，不依赖具体 sigma 或 W）：
+
+1. 第一级（逐固定 W 解析/逐点证明，不依赖 sigma 纤维平均与 Hall 条件）：覆盖 26,017 / 62,260 对（41.8%），涵盖 B2、B3a、B3b、B4a、B5a 五个分支。
+2. 第二级（通用 Hall 异源支撑对 5 维松弛包络，不依赖精确 v_h 耦合与非支撑前缀下界 L_h，且将全部 k_t 松弛到 5）：覆盖 18,122 / 62,260 对（29.1%），涵盖整个 B1 分支（s -> q）。
+3. 第三级（结构化 Hall 首支撑 5 维前缀和包络，使用精确整数运算遍历 {0..5}^5 上全部 30,240 个恢复字，固定 W 盒 [L_h, U_h] 独立取最大值）：覆盖 17,857 / 62,260 对（28.7%），涵盖 B4b、B4c、B5b、B5c、B5d、B5e1 及 B5e2/B5f/B5g 中绝大多数对。
+4. 第四级（精确 sigma 纤维耦合验证，严格按真实公式 u_h = min(v_h + sum_{t=1}^5 1[i_t <= v_h], min_{t in N(h)} r[t]) 与度数上界 v_p <= 2+|N(p)|, v_s <= 2+|N(s)|, v_q <= 1+|N(q)|, 0 <= v_p <= v_s, v_h <= k_t (h in S_t), min(k_1..k_5)=0 对全部合法 (v_p, v_q, v_s, k_1..k_5) 做精确 5 维前缀和极大值验证）：覆盖余下 264 / 62,260 对（0.42%，即 B5e2 中 51 对、B5f 中 163 对、B5g 中 50 对），全部严格 < 0。
+
+二、逻辑空间、真实守卫与外包络严谨性
+
+1. 逻辑空间统计：
+   每个极小元 c_t 的支持理想 S_t = {h in {p,q,s} : h < c_t} 取自 6 个下集：空集, {p}, {q}, {p,q}, {p,s}, {p,q,s}。
+   6^5 = 7,776 个支持 5 元组中，满足 Hall 非亏条件（|N(s)| >= 1, |N(q)| >= 1, |N(q) U N(s)| >= 2）的恰有 6,461 个（按 c_1..c_5 置换对称共 176 个对称类）。
+   集合 {p, q, s, c_1..c_5} 上满足 p < s 且 c_1 < c_2 < c_3 < c_4 < c_5 的线性序恰有 8! / (2! * 5!) = 168 个。
+   要求对所有 h in S_t 均有强序 h -> c_t 后，相容“(支持5元组, 全局强序)”逻辑对总计 62,260 个。
+   每一个真实偏序集 P 必对应唯一的相容逻辑对，且其每条 sigma 纤维必落在对应的真实 (v_p, v_q, v_s, k_1..k_5) 参数域内；因此逻辑对集合与 5 维松弛包络均为真实偏序集集合的严格外包络（上界）。
+
+2. 固定 W 精确整数表与全局强序必然弧：
+   对全部 252 组满足 0 <= u_p <= u_s <= 7 且 0 <= u_q <= 6 的整数三元组，精确枚举 (g_p, g_q, g_s) 及同间隙内满足 b < p < s, b < q 的排列，计算线性扩张数 Z(u_p, u_q, u_s) 及 E_{uv} = 3 N(u < v) - 2 Z。
+   逐点核验显示：
+   P(b < a) in [0.5828, 0.8000] > 1/3，
+   P(a < p) in [0.4667, 0.8821] > 1/3，
+   P(a < q) in [0.6000, 0.9272] > 1/3，
+   P(a < s) in [0.7333, 0.9868] > 2/3。
+   因此在无平衡假设下，b -> a, a -> p, a -> q, a -> s 在全部 62,260 个分支中恒为合法不可比强弧。
+
+3. 5 维前缀和包络的上界证明：
+   固定后缀 sigma 及其间隙上界 k_t <= 2 + |S_t|（min(k_1..k_5) = 0），sigma 纤维中的线性扩张 W 由插入间隙向量 i = (i_1..i_5) in prod [0, k_t] 及同间隙内 c_t 的全排列唯一决定，共有 30,240 个恢复字（含同间隙排列）落在 {0..5}^5 内。
+   对任意恢复字 W，令 r[t] 为 c_t 在 W 中的 0 基位置，pref(W) 为 W 中位于首部且全由 {c_1..c_5} 组成的极大前缀（其中元素必满足 i_t = 0 <= v_h）。
+   记 U_h(W) = min(cap_h, min_{t in N(h)} r[t])（cap_p = cap_s = 7, cap_q = 6），L_h(W) 为 pref(W) 中在首个 N(h) 元素之前连续出现的非 N(h) 元素个数。
+   由于 pref(W) 前 L_h(W) 个元素均满足 i_t = 0 <= v_h 且均不在 N(h) 中，故真实位置 u_h(W) 必满足 L_h(W) <= u_h(W) <= U_h(W) 且 u_p(W) <= u_s(W)。
+   对给定固定价格 Phi，令 val(W) = max_{u in Box(W)} Phi(W, u)，将同一间隙向量 i 下的所有同间隙排列之 val(W) 求和记入 5 维数组 grid[i]，再做 5 维前缀和 ps[k] = sum_{0 <= i <= k} grid[i]。
+   则对任意满足 0 <= k_t <= 2+|S_t| 且 min(k_1..k_5) = 0 的真实 sigma 纤维，其精确和必 <= max_{min(k)=0, k <= k_max} ps[k]。
+   若该上界严格 < 0，则对所有合法 sigma 纤维及任意真实偏序集均有 sum_e alpha_e E_e(P) < 0，与无平衡强序要求全部定价边 E_e(P) > 0 矛盾。
+
+三、全部 17 个互不相交分支的固定价格与精确极大值
+
+以下 17 个分支构成全部 62,260 个相容逻辑对的完备互斥划分（总计 18122 + 10574 + 2359 + 2359 + 5221 + 8962 + 80 + 64 + 96 + 5504 + 2495 + 155 + 3811 + 1086 + 32 + 1092 + 248 = 62,260）。以下用 c-chain 表示 E_{c_1 c_2} + E_{c_2 c_3} + E_{c_3 c_4} + E_{c_4 c_5}。
+
+【第一级：逐固定 W 逐点封闭，共 26,017 对】
+
+1. B2（q -> s 且 c_1 -> p；10,574 对）
+   定价：E_{ba} + E_{c_1 p}
+   合法性：c_1 -> p 说明 p not in S_1，且 r[0] = 0 时必有 i_0 = 0 <= v_p 从而 u_p >= 1。
+   精确极大值：整数上界 -24，归一化比值上界 -0.201325（全部 252*10 合法点严格 < 0）。
+
+2. B3a（q -> s, p -> c_1 -> q 且 p in S_1；2,359 对，沿用 NEON-4-010 纯解析定理）
+   定价：E_{ap} + E_{qs} + E_{c_1 q}
+   合法性：c_1 -> q 说明 q not in S_1；p in S_1 给出 u_p <= r[0]，且 r[0] = 0 时 u_q >= 1。
+   精确极大值：整数上界 -9，归一化比值上界 -0.024324。
+
+3. B3b（q -> s, p -> c_1 -> q 且 p not in S_1；2,359 对，沿用 NEON-4-010 纯解析定理）
+   定价：29 E_{ba} + 5 E_{qs} + 10 E_{c_1 q}
+   合法性：r[0] = 0 时由 p, q not in S_1 得 u_p >= 1 且 u_q >= 1。
+   精确极大值：整数上界 -8，归一化比值上界 -0.024540。
+
+4. B4a（q -> p -> c_1，记 m 为强序中位于 s 之前的 c_t 个数，存在 t in {1..m} 满足 p in S_t；5,221 对）
+   定价：E_{qp} + E_{c_t s}（取最小的满足 p in S_t 的 t <= m）
+   合法性：c_t -> s 说明 s not in S_t；p in S_t 给出 u_p <= r[t-1]，且 r[t-1] = 0 时 u_s >= 1。
+   精确极大值：整数上界 -8，归一化比值上界 -2/23 = -0.086957。
+
+5. B5a（p -> q -> c_1，存在 t in {1..m} 满足 q in S_t；5,504 对）
+   定价：2 E_{pq} + 2 E_{c_t s} + E_{ap}（取最小的满足 q in S_t 的 t <= m）
+   合法性：c_t -> s 说明 s not in S_t；q in S_t 给出 u_q <= r[t-1]，且 r[t-1] = 0 时 u_s >= 1。
+   精确极大值：整数上界 -18，归一化比值上界 -9/50 = -0.180000。
+
+【第二级：通用 Hall 异源支撑对 5 维松弛包络，共 18,122 对】
+
+6. B1（s -> q；18,122 对）
+   定价：3 E_{sq} + 2 E_{ap}
+   松弛原理：由 Hall 非亏条件 |N(s)| >= 1, |N(q)| >= 1, |N(q) U N(s)| >= 2，必存在一对互异极小元 (c_i, c_j) 满足 c_i in N(s) <= N(p) 且 c_j in N(q)。由纯头边定价关于 c_1..c_5 置换的对称性，将支持集松弛到仅保留该异源对 N(p) = N(s) = {c_1}, N(q) = {c_2}，取消下界（L_h = 0）并将全部 k_t 松弛到 5，即构成全部 18,122 对的统一外包络。
+   精确极大值：-5,640 < 0。
+
+【第三级与第四级：结构化 5 维包络 + 264 对精确 sigma 纤维验证，共 18,121 对】
+
+7. B4b（B4 余项，且不满足“|N(p)| = |N(s)| = 1 且 |N(q)| >= 3”；8,962 对，含 6,381 个独立支持5元组）
+   定价：E_{qp}
+   精确极大值（5 维包络）：-1,548 < 0（0 失败）。
+
+8. B4c_m0（B4 余项，m = 0，|N(p)| = |N(s)| = 1 且 |N(q)| >= 3，记唯一支撑元为 c_k；80 对）
+   定价：5 E_{qp} + sum_{t != k} E_{s c_t}
+   精确极大值（5 维包络）：-8,280 < 0（0 失败）。
+
+9. B4c_m1（B4 余项，m = 1，|N(p)| = |N(s)| = 1 且 |N(q)| >= 3，必有 k >= 2；64 对）
+   定价：7 E_{qp} + E_{aq} + sum_{t >= 2, t != k} E_{s c_t}
+   精确极大值（5 维包络）：-11,100 < 0（0 失败）。
+
+10. B4c_m234（B4 余项，m in {2, 3, 4}，|N(p)| = |N(s)| = 1 且 |N(q)| >= 3，必有 k > m；96 对）
+    定价：5 E_{qp} + E_{c_m s} + sum_{i=1}^{m-1} E_{c_i c_{i+1}} + sum_{t > m, t != k} E_{s c_t}
+    精确极大值（5 维包络）：-14,760 < 0（m=2: -14,760, m=3: -16,920, m=4: -19,080；0 失败）。
+
+11. B5b（B5 余项，m = 0 且 s in S_1；2,495 对）
+    定价：E_{ap} + E_{ba} + c-chain
+    精确极大值（5 维包络）：-3,960 < 0（0 失败）。
+
+12. B5e1（B5 余项，m = 0, s not in S_1, {c_2, c_3, c_5} <= N(s) 且 |N(p)| >= 4；155 对）
+    定价：E_{ap} + E_{c_2 c_3} + E_{c_3 c_4} + E_{c_4 c_5}
+    精确极大值（5 维包络）：-4,092 < 0（0 失败）。
+
+13. B5e2（B5 余项，m = 0, s not in S_1 且不属 B5e1；3,811 对）
+    定价：E_{s c_1} + c-chain
+    结果：3,760 对由 5 维包络直接封闭（< 0）；余下 51 对由精确 sigma 纤维耦合验证全部严格 < 0，精确极大值 -506 < 0（0 失败）。
+
+14. B5c（B5 余项，m in {1, 2, 3} 且 s in S_{m+1}；1,086 对，其中 m=1: 794, m=2: 236, m=3: 56）
+    定价：E_{c_m s} + sum_{i in {1..4}\{m}} E_{c_i c_{i+1}}
+    精确极大值（5 维包络）：m=1 为 -6,804，m=2 为 -8,658，m=3 为 -11,952（0 失败）。
+
+15. B5d（B5 余项，m = 3 且 s not in S_4；32 对，此时必有 N(s) = {c_5}）
+    定价：E_{c_3 s} + E_{c_1 c_2} + E_{c_2 c_3}
+    精确极大值（5 维包络）：-11,448 < 0（0 失败）。
+
+16. B5f（B5 余项，m = 1 且 s not in S_2；1,092 对）
+    定价：E_{c_1 s} + E_{s c_2} + E_{c_2 c_3} + E_{c_3 c_4} + E_{c_4 c_5}
+    结果：929 对由 5 维包络直接封闭（< 0）；余下 163 对由精确 sigma 纤维耦合验证全部严格 < 0，精确极大值 -5,388 < 0（0 失败）。
+
+17. B5g（B5 余项，m = 2 且 s not in S_3；248 对）
+    定价：E_{c_2 s} + E_{s c_3} + E_{c_1 c_2} + E_{c_3 c_4} + E_{c_4 c_5}
+    结果：198 对由 5 维包络直接封闭（< 0）；余下 50 对由精确 sigma 纤维耦合验证全部严格 < 0，精确极大值 -7,361 < 0（0 失败）。
+
+注：B5 余项中 m = 4 情形为空（0 对），因 q, s not in S_1..S_4 会推出 N(q) U N(s) <= {c_5}，直接违反 Hall 非亏条件 |N(q) U N(s)| >= 2。
+
+四、可复现验证算法说明
+
+全量验证程序（纯精确 64 位整数运算，无浮点误差，总耗时约 191 秒）流程如下：
+1. 枚举 252 组固定 W 参数 (u_p, u_q, u_s) 及全部间隙排列，精确构造 Z 与 E_{uv}, E_{h c_t}(r), E_{c_t h}(r) 整数查找表。
+2. 枚举 {0..5}^5 中全部 30,240 个恢复字（含同间隙排列），记录间隙向量 iv、0 基位置 r[0..4] 及首部 c-前缀 pref。
+3. 枚举全部 6,461 个 Hall 合法支持 5 元组与 168 个线性序，筛选 62,260 个相容对并划入上述 17 个互斥分支，对每对逐边断言定价边严格不可比且严格同向于全局强序。
+4. 第一级直接检验固定 W 整数表最大值 < 0；第二/三级计算 5 维前缀和包络 max_{min(k)=0, k <= k_max} ps[k] < 0；第四级对 B5e2(51)/B5f(163)/B5g(50) 共 264 对枚举全部合法 (v_p, v_q, v_s)（0 <= v_p <= v_s <= 2+|N(s)|, v_p <= 2+|N(p)|, 0 <= v_q <= 1+|N(q)|），按精确公式计算 u_h 并求满足 k_t >= max_{h in S_t} v_h 且 min(k)=0 的 5 维前缀和极大值，全部严格 < 0（0/62,260 失败）。
+
+五、声明
+
+本次任务未修改任何 GitHub 或 Notion 内容，亦未向任务邮件原发件人之外的任何地址发送邮件。
+
+#### Independent 1205 audit
+# NEON-4-011 exact independent whole mathematical audit (1205rd)
+Verified reply NEON_4_011_reply_20261226_verified.md. FULL mathematical PASS of exact C5 edge-plus-isolated Hall family, **STRUCTURED finite**, not full strict paper. No own net or lane disposition.
+
+## Actual scope and guards
+Finite true width≤5, Δ≤9, exactly two minima a,b; A={a}, B={b,p,q,s}, actual b<p<s,b<q, q∥p,s, A∥B; C above both and no C below B, exactly five actual pairwise incomparable C minima. Real support downideal mask p1,q2,s4 in {0,1,2,3,5,7}. Width5 forces Hall N(s),N(q) nonempty and |N(s)∪N(q)|≥2 by actual antichain {q,s} and unsupported C minima; N(s)⊆N(p) by true p<s, so other head antichain Hall follows. This is actual full C5 family only, not other shell or B type. Under NB true comparabilities plus strong tournament transitive (cyclic triangle has ≤2 expected forward count). Fix C labels in original global strong order. Head strong order pqs,psq,qps, always p<s true. Actual a weights w=2+#head initial gap0, N(b<a)=w−1, N(a<h)≥2w/5; hence NB forces b→a and a→all heads.
+
+Fixed W exact cap p,s≤7 (miss a,q), q≤6 (miss a,p,s), p≤s true actual cap order. Restore gp≤gs, gq and all sorted p<s literal ties; a initial-index vote exact. Actual supported h before c imposes u_h≤zero-based pos r[c]. If c first W and h unsupported, then u_h≥1. General restored W prefix consists of consecutive initial c minima in true gap0; exact L_h count before first supporter in this prefix, U_h=min(degree cap, min supporter pos). Since all prefix i=0≤v_h and before actual h successor, genuine u_h≥L_h. If no supporter in prefix, all prefix counted. True relaxed pointwise box L≤u≤U and u_p≤u_s contains all actual heads (even if additional v constraints lost). Every price fixed by actual global order/support before W.
+
+True sigma (C minus five minima): k_t≤2+|S_t| due four other incomparable minima and unsupported heads. min k=0 by first actual remaining name above some C-min (empty all0). v_p≤2+|N(p)|,v_s≤2+|N(s)|,v_q≤1+|N(q)|, vp≤vs; true h supporter implies v_h≤k_t, because every successor of c_t also successor h. Hall ensures each head supportive, so genuine v_h≤5 (some k supporter≤5); same holds for any relaxed valid sigma cap profile under k0 lower bound. Restore all weak gaps i≤k with all tie permutations; 30,240 words in 6^5 box. Exact u_h=min(v_h+#{i≤v_h}, supporter zero-based pos). Optional degree clamp is equality on actual fibers; true cap overcover used only for bounds. Raw weight never normalized per W.
+
+## Independent exact source and W replay
+Using separate literal JS head restoration, exact 252 head cap triples, actual probability endpoints match reply (ba .582781...–.8, ap .466666...–.882119..., aq .6–.927152..., as .733333...–.986754...). Enumerated 6461 Hall tuples of7776, 176 support-multiset classes, 168 strong orders and 62,260 compatible logical pairs. These are not actual poset counts. All exact 17 branch counts in reply order: 18122,10574,2359,2359,5221,8962,80,64,96,5504,2495,155,3811,1086,32,1092,248. Independently classified actual strong order plus first support exactly as reply. For **every** matched pair checked each fixed price edge is genuine incomparable and points along original strong order: 154,447 active-arrow instances all valid. B4b has 6,381 distinct supports as stated.
+
+Direct actual W pointwise integer checks (r=0..9, saturation allowed), with stated real support/lower guards:
+B2 raw max−24, exact ratio E/Z=−152/755; 2464 admissible rows.
+B3a −9,−9/370;1924 rows.
+B3b −8,−4/163;2436 rows.
+B4a −8,−2/23;1925 rows.
+B5a −18,−9/50;1763 rows.
+All reported raw and decimal maxima match (exact ratio comparison by integer products). **This alone is fixed-W finite verification, not pure paper.** B3a/b explicitly invoke prior NEON4-010 strict analytic proof; any strict credit must use independently signed same genuine guard (root/curator). B2/B4a/B5a also pointwise but finite extrema bearing in this reply, not inherently analytic. No strict 26,017 count inference.
+
+B1 universal Hall distinct-support pair: if all s/q support pairs identical, both support union singleton contradict Hall. Select real distinct c_i supporting s (also p), c_j supporting q; head-only price invariant under renaming c minima, so relax other supports, all k≤5, L=0. Independent 30,240 literal restoration words, per word max over caps u_s≤first s-support pos,u_q≤q-support pos, all 6^5 prefixes min(k)=0. Exact maximum−5640 at k all zero. True overcover only; fixed 3E_sq+2E_ap active s→q in B1.
+
+## Independent full support-specific Box envelope replay
+Precompute all 30,240 true gap permutations and positions/prefixes over 6^5. For each support bitmask N⊆{c1..c5} precompute per restored word Upos = minimum supporter position (sentinel10 if none), Lpref = consecutive prefix of zero-gap minima before first supporter; actual h U=min(cap,Upos). For each fixed price (including m,k selector), decompose into valuation of head-only coefficients, signed c-order multiples of Z, and s/c terms (reverse E_cs=−E_sc−Z). Precompute each raw context score for all252 cap rows. Context depends only c-order signs and positions of priced s/c pairs, never actual word-specific price. Enumerate candidate heads in exact Box L≤u≤U, p≤s; memo maximum by (context,Box). Thus pointwise true upper bound.
+For each exact S, grid dimensions d_t=3+|S_t|; retain every true restored word within i_t<d_t, accumulate its Box maximum in literal gap cell, 5D prefix and scan min(k)=0. Pure head B4b price E_qp invariant under any C relabel, so evaluate canonical support multisets once (171 orbits for6381 actual distinct supports), propagate result to identical unlabeled envelope by permutation; all other support-dependent fixed branches evaluated directly (total9330 distinct price/support groups). Exact output:
+B4b 8962 pass max−1548;
+B4c0 80 pass max−8280;
+B4c1 64 pass max−11100;
+B4c234 96 pass max−14760 (aggregate);
+B5b 2495 pass max−3960;
+B5e1 155 pass max−4092;
+B5c 1086 pass max−6804 (aggregate);
+B5d 32 pass max−11448;
+B5e2 3760 pass,51 fail relaxed (largest relaxed max40061);
+B5f 929 pass,163 fail relaxed (largest relaxed max95987);
+B5g 198 pass,50 fail relaxed (largest relaxed max113873).
+All aggregate reported maxima and all exact pass/fail counts match. Thus 17,857 Box-closed,264 genuine residual logical pairs (failed upper relaxation only, NOT poset counterexamples). Every actual cap profile bound used, all prices fixed globally.
+
+## Independent full exact sigma-coupled 264 residual replay
+For each remaining pair support tuple (all distinct within branch), same grid dimensions. For each head, v=0..5, restoration word, precompute exact cap u=min(v+#{i≤v}, actual supporter r, real degree cap). Enumerate v_s≤min(5,2+|N(s)|), v_p≤min(v_s,2+|N(p)|), v_q≤min(5,1+|N(q)|). Set k0_t=max({v_h:h supported}∪{0}); skip if any k0 exceeds max or all k0>0. For each triple, accumulate exact raw fixed price of each literal word using its true coupled caps; 5D prefix and scan all k≥k0,min k=0. No box maximum in this layer. All integer values exact safe (even loose max head mass≤8*7*8*3*5=6720, 30,240 words, sum coefficients≤44, abs total<2e10, well below2^53), exact maxima no floating comparisons.
+Independent results:
+B5e2 51 supports,422,924 admissible fibers, max−506 witness S=(1,1,5,5,7), v=(0,2,0), k=(0,0,0,2,5);
+B5f 163 supports,1,272,148 fibers, max−5388 witness S=(0,3,7,7,7),v0,k0;
+B5g 50 supports,389,112 fibers, max−7361 witness S=(0,1,3,7,7),v0,k0.
+All match reply claimed maxima exactly; total2,084,184 coupled fibers with zero nonnegative.
+Thus source coverage 26,017 fixed-W +18,122 B1 +17,857 Box +264 exact coupled=62,260/62,260. Positive original fixed strong-arc price contradicted by strictly negative actual fiber sums. Entire exact C5 edge+isolated Hall mathematical family complete, STRUCTURED finite; no new strict claim based on this audit. Whole A1/B4 and width5 accounting belongs root/curator only.
