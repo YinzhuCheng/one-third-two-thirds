@@ -12977,3 +12977,432 @@ At S1 square pair i≥2 K1 gives Z=28, i1<j K2 actual p1,q≥2 gives pair H0+H1�
 
 ## Prospective mechanism use record (from 19:12 JST)
 Map 44105a5b7caa8162b07cf4806ae4fd62. L0 原反设与固定方向 + L1 阻挡容量与真实支持: actual fixed s→c,c→t and true retained-first empty guard, substantive proof input; L2 同一原概率律、真实插位与 Gamma 矩: exact fork head histogram and literal c/t tie restoration; L5 统一付款与覆盖: direct cross-use of prior general_true_rank_orbit_unit_path_monotone_slot_slope_1755.md (originally edge+isolated, now true fork-up) with new degree-constrained H slope and actual border reserve. Successful author strict proof for two distinct new original R11 groups; cross-head-graph extension of same monotone theorem, no count until independent. Failed simpler per-column price negativity (true reduced t-column may be positive); entire common square price and slope reserve needed. Do not count numerical diagnostic as mechanism success.
+
+## A1/B6 three heads two incomparable followers entire mathematical structured
+
+Root independent exact math and curator genuine source PASS. Actual h3 secondary minima p,q,r, remaining s,t genuine incomparable, each exact head support nonempty seven subsets; 49 ordered (S,T), canonical original p→q→r,s→t, true merges i<=j, i>=max(S), j>=max(T). Independently counted 90 original orders (74/13/3 three fixed price families). D_secondary=4+number followers supporting, D_s/t=4+|support|, true nesting only on actual support, no s/t monotonicity. All actual full C words and literal private weak-gap weights, no C min restriction; root bounds exact force actual a→p and all charged comparisons original incomparable. Special S1,T1/2/3 true r∥s, signs fixed globally. Exact common finite caps maxima−175/−286/−324, no per-word adaptive price. Entire actual h3 A1/B6 now mathematical STRUCTURED with previously signed chained follower topology, C arbitrary. h1/h2 remain unresolved; no whole A1/B6 or size change.
+
+### Mathematical proof
+# A1/B6 with three secondary heads and two incomparable followers
+
+**COMPLETE for this actual topology, subject to independent review.** Proof grade **STRUCTURED**.
+
+Three fixed original comparison inequalities close all **49 ordered support pairs and 90 compatible strong head orders**, with arbitrary genuine \(C\). The proof works pointwise on each full physical \(C\)-word and therefore requires no restriction on its number of minima.
+
+The proof differs from the chained-follower argument in a useful way. The incomparability of the two followers supplies an additional genuine comparison \(s\to t\). This makes the full-word inequalities sufficient without deleting any minimum.
+
+## 1. Actual source and canonical naming
+
+Let \(P\) have maximum incomparability degree at most nine, with the actual private parts
+\[
+A=\{a\},\qquad B=\{b,p,q,r,s,t\}.
+\]
+
+Assume the following actual structural conditions.
+
+- \(a\) is incomparable with every member of \(B\).
+- \(b\) lies below all five private heads.
+- \(p,q,r\) are exactly the three minima of \(B-\{b\}\).
+- The remaining two heads \(s,t\) are incomparable.
+- Every member of \(C\) lies above both roots, and no member of \(C\) lies below a private head.
+
+Under NB, fix the global strong order first. Every incomparable pair has an orientation of probability greater than \(2/3\). Together with the genuine comparable orientations these give a transitive order, since any directed triangle would require the sum of its three forward probabilities to exceed two.
+
+Name the three actual secondary heads according to their original strong order
+\[
+p\to q\to r.
+\]
+Independently name the two actual followers according to
+\[
+s\to t.
+\]
+
+These are fixed labels of the original poset.
+
+Let
+\[
+S=T_s=\{x\in\{p,q,r\}:x<s\},\qquad
+T=T_t=\{x\in\{p,q,r\}:x<t\}.
+\]
+
+Encode the secondary names by bits \(1,2,4\).
+
+Both \(S,T\) are nonempty. Otherwise the corresponding follower would be an additional genuine secondary minimum. Because \(s\parallel t\), neither support is required to contain the other.
+
+Consequently the complete ordered support domain is
+\[
+\boxed{(S,T)\in\{1,\ldots,7\}^2.}
+\]
+
+There are 49 ordered support pairs. The true induced relations on the five heads are exactly those specified by these two supports.
+
+This covers equal supports, strictly nested supports, intersecting nonnested supports and disjoint supports. Nested supports here do not imply comparable followers.
+
+### Compatible original strong orders
+
+Write \(i\) for the number of secondary names preceding \(s\) strongly and \(j\) for the number preceding \(t\) strongly.
+
+The global strong order is a merge of \(p,q,r\) and \(s,t\). Hence its necessary and sufficient support compatibility conditions are
+\[
+\ell(S)\le i\le j\le3,\qquad \ell(T)\le j,
+\tag{1}
+\]
+where \(\ell(M)\) is the largest one-based index represented in \(M\).
+
+For fixed \(S,T\), the number of logical strong head orders is
+\[
+n(S,T)=
+\sum_{i=\ell(S)}^3
+\left(4-\max(i,\ell(T))\right).
+\]
+
+The complete table is
+
+| \(S\backslash T\) | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 6 | 5 | 5 | 3 | 3 | 3 | 3 |
+| 2 | 3 | 3 | 3 | 2 | 2 | 2 | 2 |
+| 3 | 3 | 3 | 3 | 2 | 2 | 2 | 2 |
+| 4 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 5 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 6 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+| 7 | 1 | 1 | 1 | 1 | 1 | 1 | 1 |
+
+Thus there are exactly
+\[
+\boxed{\sum_{S,T}n(S,T)=90}
+\]
+canonical support/order branches.
+
+This is the logical head domain. It does not count actual posets.
+
+## 2. True supports of common names
+
+For any genuine \(c\in C\), define its private support
+\[
+M_c=\{h\in H:h<c\},\qquad H=(p,q,r,s,t).
+\]
+
+Use bits \(1,2,4,8,16\) in that order.
+
+For the current \(S,T\), the exact private ideal domain is
+\[
+\mathcal I(S,T)=
+\left\{
+M\subseteq H:
+\begin{array}{l}
+s\in M\Rightarrow S\subseteq M,\\
+t\in M\Rightarrow T\subseteq M
+\end{array}
+\right\}.
+\tag{2}
+\]
+
+In particular the number of such ideals is
+\[
+\boxed{
+8+2^{3-|S|}+2^{3-|T|}+2^{3-|S\cup T|}.
+}
+\tag{3}
+\]
+
+This follows by splitting according to whether neither follower, \(s\) alone, \(t\) alone, or both followers occur in the ideal.
+
+For actual minima \(c_1,\ldots,c_m\) of \(C\), the real Hall guard is still
+\[
+|J|-\#\{i:M_{c_i}\cap J\ne\varnothing\}\le5-m
+\tag{4}
+\]
+for every true head antichain \(J\).
+
+Here a head subset is an antichain precisely when including \(s\) excludes all of \(S\), and including \(t\) excludes all of \(T\).
+
+The reason for (4) is that the actual minima omitting \(J\), together with \(J\), form a genuine antichain of \(P\).
+
+The proof below covers the larger domain of all genuine \(C\)-words satisfying the degree and order caps. In particular every true Hall-admissible support/order source is covered. There is no need to assert that every profile in this larger domain is realizable.
+
+## 3. Degree bounds and the real private law
+
+Write
+\[
+d_x=\mathbf1_{\{x\in S\}}+\mathbf1_{\{x\in T\}}
+\qquad(x=p,q,r).
+\]
+
+A secondary head \(x\) is privately incomparable with \(a\), its two fellow secondary heads, and the \(2-d_x\) followers omitting it.
+
+Its private incomparability count is therefore \(5-d_x\).
+
+Follower \(s\) is privately incomparable with \(a,t\) and the \(3-|S|\) omitted secondary heads, totaling \(5-|S|\). The corresponding count for \(t\) is \(5-|T|\).
+
+Thus the exact residual degree caps are
+\[
+\boxed{
+D=(4+d_p,\ 4+d_q,\ 4+d_r,\ 4+|S|,\ 4+|T|).
+}
+\tag{5}
+\]
+
+In particular the first three coordinates lie between 4 and 6, and the last two between 5 and 7.
+
+Freeze a genuine full physical word \(W\in\operatorname{LE}(C)\). Define \(u_h\) as the number of letters before the first true successor of \(h\) in \(W\), or the full length if there is no successor.
+
+These initial letters are incomparable with \(h\) because there is no \(C\)-letter below a head.
+
+Therefore
+\[
+0\le u_h\le D_h.
+\]
+
+The genuine predecessor relations impose
+\[
+u_x\le u_s\quad(x\in S),\qquad
+u_x\le u_t\quad(x\in T).
+\tag{6}
+\]
+
+There is no inequality between \(u_s\) and \(u_t\) unless supplied by some additional actual fact. None is used.
+
+Let \(\mathcal U(S,T)\) consist of all integer vectors satisfying (5)–(6).
+
+### Exact completion multiplicities
+
+Enumerate the literal permutations \(w\) of the seven private names respecting the true relations
+\[
+b<p,q,r,\qquad x<s\ (x\in S),\qquad
+x<t\ (x\in T).
+\]
+
+These imply \(b<s,t\) automatically.
+
+For each such literal permutation assign weak gaps \(g_y\), with
+\[
+g_a=g_b=0,\qquad
+0\le g_h\le u_h\quad(h\in H),
+\]
+and with gaps nondecreasing along the literal permutation.
+
+Each full extension restricting to \(W\) gives exactly one such permutation and gap assignment by restricting to the private names and counting preceding \(C\)-letters.
+
+Conversely, every such assignment produces a valid extension by placing the private names in their indicated gaps in literal order. All private relations are respected, and every head precedes its first genuine successor.
+
+This is a bijection. In particular, every physical tie order is included with its true multiplicity. No strong-order constraint is imposed on the private permutation or on \(W\).
+
+Let \(Z_{S,T}(u)\) count completions and \(N_{xy;S,T}(u)\) count those with \(x\) before \(y\). Suppress the support subscripts when convenient.
+
+Use
+\[
+E_{xy}(u)=3N_{xy}(u)-2Z(u).
+\tag{7}
+\]
+
+For any fixed named pair,
+\[
+N_{xy}(P)=\sum_WN_{xy}(u(W)),
+\qquad e(P)=\sum_W Z(u(W)).
+\tag{8}
+\]
+
+All inequalities below concern these raw counts.
+
+## 4. Root guards
+
+The shared cap computation verifies the following exact bounds throughout all 49 support pairs and all their nested cap vectors.
+\[
+\begin{aligned}
+\min\frac{N_{ap}}Z
+&=\min\frac{N_{aq}}Z
+=\min\frac{N_{ar}}Z=\frac5{14},\\
+\min\frac{N_{as}}Z
+&=\min\frac{N_{at}}Z=\frac{19}{28},\\
+\max\frac{N_{ab}}Z&=\frac{14}{37}.
+\end{aligned}
+\tag{9}
+\]
+
+The minima and maximum are over the shared cap domains.
+
+Since \(5/14>1/3\), the reverse orientations \(p,q,r\to a\) are impossible under NB. The same holds for \(s,t\to a\). Since \(14/37<2/3\), the orientation \(a\to b\) is impossible under NB.
+
+Equation (8) preserves these bounds under the actual full completion weights, so the original NB order must have
+\[
+b\to a\to H.
+\]
+
+Only \(a\to p\) from these root guards is needed for the three scores.
+
+## 5. Three fixed original inequalities
+
+The following three families are disjoint and exhaustive.
+
+Define the exceptional support condition
+\[
+\mathcal X:\quad S=\{p\},\qquad r\notin T.
+\tag{10}
+\]
+
+Because \(T\ne\varnothing\), this is exactly
+\[
+(S,T)\in\{(1,1),(1,2),(1,3)\}.
+\]
+
+Outside \(\mathcal X\), no comparison between \(s\) and \(r\) is needed.
+
+Inside \(\mathcal X\), \(r\parallel s\) is a genuine incomparability, and its global strong direction gives the remaining two cases.
+
+### Family I — outside \(\mathcal X\)
+
+There are 46 support pairs and 74 compatible strong head orders.
+
+Use
+\[
+\boxed{
+F_1=4E_{ap}+7E_{pq}+7E_{qr}+E_{st}.
+}
+\tag{11}
+\]
+
+All four terms are original forward incomparable comparisons.
+
+The exact common rank inequality is
+\[
+\boxed{
+\max_{\substack{(S,T)\notin\mathcal X\\u\in\mathcal U(S,T)}}F_1(u)
+=-175.
+}
+\tag{12}
+\]
+
+The maximum occurs at \(S=T=3\) and
+\[
+u=(0,3,4,4,6).
+\]
+
+At this cap,
+\[
+Z=4886,\qquad
+(E_{ap},E_{pq},E_{qr},E_{st})
+=(-1078,-88,770,-637).
+\]
+
+Indeed
+\[
+4(-1078)+7(-88)+7(770)-637=-175.
+\]
+
+### Family II — \(\mathcal X\) with \(s\to r\)
+
+The three exceptional support pairs have altogether 16 compatible head orders.
+
+For each pair exactly one has \(r\to s\), namely \(pqrst\). The other 13 have \(s\to r\).
+
+Use
+\[
+\boxed{F_2=E_{ap}+E_{sr}.}
+\tag{13}
+\]
+
+Both comparisons are actual original forward incomparable pairs.
+
+For computation one may use
+\[
+E_{sr}=-Z-E_{rs},
+\]
+which follows from \(N_{sr}+N_{rs}=Z\). This is an exact counting identity, so the underlying original price remains the positive forward sum (13).
+
+The exact rank inequality is
+\[
+\boxed{
+\max_{\substack{(S,T)\in\mathcal X\\u\in\mathcal U(S,T)}}
+F_2(u)=-286.
+}
+\tag{14}
+\]
+
+The maximum occurs at \(S=1,T=3\) and
+\[
+u=(0,0,4,0,0).
+\]
+
+Here \(Z=295\), \(E_{ap}=-245\), and \(E_{rs}=-254\), giving \(E_{sr}=-41\).
+
+### Family III — \(\mathcal X\) with \(r\to s\)
+
+There are three compatible strong head orders, one for each exceptional support pair.
+
+Use
+\[
+\boxed{
+F_3=E_{ap}+2E_{pq}+3E_{qr}+E_{st}+2E_{rs}.
+}
+\tag{15}
+\]
+
+Every comparison is an actual original forward incomparable pair.
+
+The exact rank inequality is
+\[
+\boxed{
+\max_{\substack{(S,T)\in\mathcal X\\u\in\mathcal U(S,T)}}
+F_3(u)=-324.
+}
+\tag{16}
+\]
+
+The maximum occurs at \(S=1,T=3\) and the all-zero cap.
+
+Here
+\[
+Z=175,\qquad
+(E_{ap},E_{pq},E_{qr},E_{st},E_{rs})
+=(-149,-35,-14,-35,-14),
+\]
+which gives
+\[
+-149-70-42-35-28=-324.
+\]
+
+### Why this proves closure
+
+Fix the actual support and original strong order of \(P\) before freezing any physical word. The relevant one of (11), (13), (15) is now fixed.
+
+For every genuine full \(C\)-word its score is strictly negative by the corresponding common rank inequality.
+
+Summing with (8) gives
+\[
+F_j(P)=\sum_{W\in\operatorname{LE}(C)}
+F_j(u(W))<0.
+\]
+
+Under NB every term in the selected original score has probability greater than \(2/3\). Its raw comparison score is therefore positive. All coefficients in the selected original sum are positive.
+
+This is a contradiction.
+
+The same proof would exclude the weak assumption that all the selected forward comparisons have probability at least \(2/3\).
+
+## 6. Exact coverage accounting
+
+| Family | Support guard | Strong head orders | Distinct support/cap tests | Expanded order/cap tests | Maximum |
+|---|---|---:|---:|---:|---:|
+| I | Outside \(\mathcal X\) | 74 | 128919 | 201838 | −175 |
+| II | \(\mathcal X,\ s\to r\) | 13 | 6965 | 30135 | −286 |
+| III | \(\mathcal X,\ r\to s\) | 3 | 6965 | 6965 | −324 |
+| **Total** | Exhaustive | **90** | **142849 score tests** | **238938** | |
+
+The underlying private tables have
+\[
+128919+6965=135884
+\]
+distinct support/cap entries. The 6,965 exceptional entries are reused for both of their possible strong-direction families.
+
+The distinction between support/cap tests and expanded order/cap tests is important. Neither count is an actual-poset count.
+
+The proof covers \(C=\varnothing\) as well, by the zero cap and its sole exterior word. For nonempty \(C\), it simultaneously covers all possible numbers of actual minima, all compatible common support ideals, every permitted strong merge and every genuine suffix.
+
+**Residual within the specified topology is empty.**
+
+
+
+### Independent root exact arithmetic
+# Root independent exact arithmetic A1/B6 h3 incomparable two actual followers
+Independent author final. Independently generated all49 actual ordered nonempty head support pairs S,T⊆{p,q,r}, true p/q/r actual antichain and s∥t, original canonical strong p→q→r,s→t merge 90. Actual residual degree D_h=4+[h∈S]+[h∈T] for secondary, D_s=4+|S|,D_t=4+|T|, true support cap nesting only, no artificial s/t. Literal physical five-head orders respecting only genuine supports; exact root gap-zero a insertion w=2+#initial head and raw pair counts. 5D exact prefix all nested caps, root orientation bounds exactly min a→p/q/r 5/14, a→s/t19/28, max a<b14/37. Three fixed original price families: outside special S=1,T∈{1,2,3}, F1=4Eap+7Epq+7Eqr+Est, 74 orders/128919 support-cap tests,201838 expanded,max−175 at S=T3,u=(0,3,4,4,6). Special r∥s, original s→r F2=Eap+Esr,13 orders/6965/30135,max−286 S1,T3,u=(0,0,4,0,0); r→s F3=Eap+2Epq+3Eqr+Est+2Ers,3 orders/6965/6965,max−324 at zero S1,T3. All exact match, no LP dependence. Mathematical STRUCTURED PASS full real h3 incomparable follower source, arbitrary genuine C. Curator exact source and entire h3 OR with prior chained topology, no whole A1/B6 yet. Prospective child mechanism L0 actual order, L1 degree/support, L2 literal multiplicity, L5 fixed prices, original base repeated not usage.
