@@ -10561,3 +10561,431 @@ X,5,7,4,4,2; X,5,7,4,4,3; X,5,7,4,4,4; X,5,7,4,4,5; X,5,7,5,4,2; X,5,7,5,4,3; X,
 
 # Heterogeneous h2 zero chain earliest d 289 actual scalar guards ROOT independent exact replay
 Source /agent_notes/W5_D9_A1B3_h2_chain_earliest_d_289_scalar_guard_prices.md. Recreated literal root Zcap/Nxy (8 if both gap0, 3 if one gap0, 4 if tied positive, 2 distinct positive; split x<y exactly), true d slot k and z1≤z2 weak gaps i,j including actual chain tie order, zero caps a0,b0,C with true q=h and variant2 overlap cut, same R1/R2 when sizes equal, actual first X/Y/U run. Raw Fw=2Z−3Nxy, H_yz1 using actual y cap truncated at i, true H_z1d and H_dz2 from physical ranks; H_d count all q incomparable labels, H_dR1 conservative visible overlap lower, D_g mismatch bound with absent d original-before adds 2 when j≥g but j≤k. Exact independent enumeration for each fixed supplied nonnegative integer price, no LP reliance; all 289 scalar counts/minima match, total305180 scalar cap states across fixed parameter groups (not actual posets), global min+4, discrepancies0. Mathematical STRUCTURED finite conditional only, all r2=6 and 193 r2=7 structural parameter groups, 67 r2=7 remain under current source. Curator source guard and actual original count audit required (particularly true d earliest and all original margins). No whole h2/A1B3 claim.
+
+## COMPLETE actual h2 heterogeneous zero chain mathematical STRUCTURED OR; whole positive h≥1 source
+
+Root formal math acceptance and curator source audit. Previous actual 289 parameter guards leave precisely67 hard s7 tuples. Independently generated true 402=67×3 donor e types×2 original orientations; 385 listed exact disjoint, remaining17 exact keys match all dX,r1=5/6,eU globally before z2. True alternative bare min e exists by descend in actual R1 ideal from d-incomparable h≥3; cannot reach d, so genuine distinct minimum. Actual d/e caps and R1 overlap, fixed original D_g symmetric difference bound with known mismatches a,b, exact true literal ties. If any alternative e non-U or after z2 passes preceding donor, hence all remaining alternatives U before z2. Unique e: all h actual R1 d-misses descend e, so ell=r1−h−1∈{0,1} cap; retained first pure R1 cannot descend U so must descend d, Y-first impossible, X-first cap C0 if a0>0. Multiple e,f: true distinct bare minima pairwise incomparable with d, fixed actual d→e,e→f,f→z2, actual degree C≤4,E/G≤5, a0≤3,b0≤4, exact joint restore. Root independent all385 and last17 numeric replay exact, triple enlarged box25200 min2792, unique e min556/295. Every hard chain guard covered, finite bearing STRUCTURED. Earlier signed h2 chain isolated, R2≤5 or R1≤3, h2 incomparable strict, all h3 five shapes strict, actual h≥4 strict heterogeneous ql, and unique ALL-zero h1 mathematical0345f5... together complete all actual positive zero h≥1 mathematical source. No whole A1/B3 yet: h0 true nozero short Y-chain2 early U residual remains. A1/B3 B-chain true unique secondary strict independent. No size increment or actual poset counts.
+
+# Heterogeneous h2 zero chain: actual second-minimum donor, 385/402 residual parameter subtypes
+Inherit exact hard-source guard and 67 failed r2=7 parameter cases from /agent_notes/W5_D9_A1B3_h2_chain_earliest_d_289_scalar_guard_prices.md. d globally earliest true bare min, d∈R1, z1→d→z2, dX/U, q actual bare misses,h actual other R1 missed by d≥3, g original R2 before z2. Choose fixed genuine other bare minimum e∈R1 incomparable d: choose a true R1 label incomparable d, descend to actual bare min (R1 ideal), cannot reach d else label above d. Actual d→e original strong, z1→e original strong by rl, e∥z2 and global eb=1 if e→z2 else0. e type pure X/Y/U known. This selection by real whole-poset structure, never fiber.
+Delete d,e,z1,z2 and freeze true V. a0≤r1−2,b0≤r2−2,a0≤b0, r1=r2⇒a0=b0. d cap C≤q−1 (misses e), e cap E≤5 if pure or6 if U (misses d,both zeros, opposite waist if pure). If q=h then C≤a0; if a0>h−1 then C≤h−1; if h=r1−1 then C≥a0. Initial V pure run n≤5−[dX]−[eX] for winning X, n≤5−[eY] for losing Y, U n0. Insert d weak k0..C and then e weak l0..E+[k≤E] since actual incomparable bare minima, no retained predecessors. True zero caps a=a0+[k≤a0],b=b0+[k≤b0], then aa=a+[l≤a],bb=b+[l≤b]. Physical d pos p=k+1+[l≤k], e pos w=l+1 (1-index). Initial pure-run update per inserting a mark of type v at weak c into current first type ty, run m: c0 gives v first, run0 if U, else1+[ty=v]m; c>0 same pure extends if c≤m, otherwise opposite/U truncates to min(m,c) with first type unchanged. Apply d then e.
+Restore actual zero weak i≤j,i0..aa,j=i..bb. r=#zero gap0, M=m+[i≤m]+[j≤m], true waist caps (x,y)=(r,M) if winning or neutral, swapped if losing. Original exact root table Zcap from preceding note. Q coordinates numbered0..9: Fw,H_yz1,H_z1d,H_dz2,H_d,H_dR1,D_g,H_z1e,H_{e,z2} oriented by eb,H_de. Exact Fw,Hy1 as previous. Hz1d=(−1 if i<p else2)Z; Hdz2=(2 if j<p else−1)Z; Hd=(3(p−1)−q)Z. HdR1 lower=(3max(min(k,a0)+[l≤k],p−1−(q−h))−h)Z, since e actual R1 and all prior bare incomparable d. For D_g let a=[j<p]+[eb1 and j<w] known global-before physically-after, b=[eb0 and j≥w] known global-after physically-before; true j prior R2 total, g global. Mismatch count≥a+b+|j−g−(b−a)|. Thus D_g lower that count×3Z−r2 Z. H_z1e=(−1 if i<w else2)Z; H_ez2 if eb1=(2 if j<w else−1)Z, else reverse; H_de=(2 if w<p else−1)Z. All fixed actual margins negative by source.
+Exact scalar loop Vtype/n ranges, a0,b0 as above, E0..cap, C0..q−1 with true guards, sum all genuine k,l,i,j; each actual integer price checked over all rows, LP only nonbearing candidate search. 385/402 structural donor-type guards pass; they refine only previously failed67 source parameter tuples, not additive actual source counts. Row format dt,r1,r2,q,h,g,et,eb | ten-coordinate fixed vector | scalar tuple count | exact minimum. All STRUCTURED FINITE pending root/curator replay. 
+X,5,7,4,4,2,X,0 | 0,4,0,0,0,0,0,0,6,0 | 972 | 1104
+X,5,7,4,4,2,X,1 | 44,43,0,0,0,0,2,0,0,11 | 972 | 6832
+X,5,7,4,4,2,Y,0 | 5,4,0,0,0,0,0,0,1,0 | 972 | 1023
+X,5,7,4,4,2,Y,1 | 12,17,0,0,0,0,1,0,0,0 | 972 | 1125
+X,5,7,4,4,2,U,0 | 5,5,0,0,0,0,0,0,1,0 | 1260 | 665
+X,5,7,4,4,2,U,1 | 11,14,0,0,0,0,1,0,0,4 | 1260 | 447
+X,5,7,4,4,3,X,0 | 4,4,0,0,0,0,0,0,2,0 | 972 | 1258
+X,5,7,4,4,3,X,1 | 8,7,0,0,0,0,0,0,7,7 | 972 | 202
+X,5,7,4,4,3,Y,0 | 121,172,0,0,7,0,0,0,0,0 | 972 | 4059
+X,5,7,4,4,3,Y,1 | 15,13,0,0,1,0,0,0,1,0 | 972 | 2088
+X,5,7,4,4,3,U,0 | 3,5,0,0,0,0,0,0,2,0 | 1260 | 661
+X,5,7,4,4,3,U,1 | 225,188,382,0,5,0,0,0,94,106 | 1260 | 4412
+X,5,7,4,4,4,X,0 | 0,1,0,0,0,0,1,0,8,0 | 972 | 2365
+X,5,7,4,4,4,X,1 | 3,3,0,0,0,0,0,0,2,2 | 972 | 491
+X,5,7,4,4,4,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 972 | 996
+X,5,7,4,4,4,Y,1 | 4,3,0,0,0,0,0,0,1,2 | 972 | 948
+X,5,7,4,4,4,U,0 | 2,4,0,0,0,0,0,0,3,0 | 1260 | 612
+X,5,7,4,4,4,U,1 | 225,188,382,0,5,0,0,0,94,106 | 1260 | 4412
+X,5,7,4,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 972 | 27520
+X,5,7,4,4,5,X,1 | 3,3,0,0,0,0,0,0,2,2 | 972 | 491
+X,5,7,4,4,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 972 | 3060
+X,5,7,4,4,5,Y,1 | 3,3,0,0,0,0,0,0,2,2 | 972 | 774
+X,5,7,4,4,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 1260 | 2557
+X,5,7,5,4,2,X,0 | 3,4,0,0,0,0,0,0,3,0 | 3672 | 1564
+X,5,7,5,4,2,X,1 | 12,13,0,0,0,0,1,0,0,3 | 3672 | 1332
+X,5,7,5,4,2,Y,0 | 4,5,0,0,0,0,0,0,1,0 | 3672 | 942
+X,5,7,5,4,2,Y,1 | 12,18,0,0,0,0,1,0,0,0 | 3672 | 1152
+X,5,7,5,4,2,U,0 | 4,5,0,0,0,0,0,0,1,0 | 4760 | 613
+X,5,7,5,4,2,U,1 | 18,11,0,0,0,0,1,0,0,0 | 4760 | 534
+X,5,7,5,4,3,X,0 | 3,4,0,0,0,0,0,0,2,0 | 3672 | 1326
+X,5,7,5,4,3,X,1 | 3,3,0,0,0,0,0,0,2,2 | 3672 | 491
+X,5,7,5,4,3,Y,0 | 121,172,0,0,0,7,0,0,0,0 | 3672 | 4059
+X,5,7,5,4,3,Y,1 | 14,15,0,0,0,1,0,0,0,0 | 3672 | 1953
+X,5,7,5,4,3,U,0 | 3,5,0,0,0,0,0,0,2,0 | 4760 | 661
+X,5,7,5,4,4,X,0 | 0,2,0,0,0,0,1,0,7,0 | 3672 | 3088
+X,5,7,5,4,4,X,1 | 3,3,0,0,0,0,0,0,2,2 | 3672 | 491
+X,5,7,5,4,4,Y,0 | 2,4,0,0,0,0,0,0,4,0 | 3672 | 654
+X,5,7,5,4,4,Y,1 | 4,3,0,0,0,0,0,0,1,2 | 3672 | 948
+X,5,7,5,4,4,U,0 | 2,4,0,0,0,0,0,0,3,0 | 4760 | 612
+X,5,7,5,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 3672 | 27520
+X,5,7,5,4,5,X,1 | 3,3,0,0,0,0,0,0,2,2 | 3672 | 491
+X,5,7,5,4,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 3672 | 3060
+X,5,7,5,4,5,Y,1 | 3,3,0,0,0,0,0,0,2,2 | 3672 | 774
+X,5,7,5,4,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 4760 | 2557
+X,5,7,6,4,2,X,0 | 4,3,0,0,0,0,0,0,3,0 | 4644 | 955
+X,5,7,6,4,2,X,1 | 10,9,0,0,0,0,1,0,3,8 | 4644 | 710
+X,5,7,6,4,2,Y,0 | 4,5,0,0,0,0,0,0,1,0 | 4644 | 942
+X,5,7,6,4,2,Y,1 | 12,18,0,0,0,0,1,0,0,0 | 4644 | 1152
+X,5,7,6,4,2,U,0 | 4,5,0,0,0,0,0,0,2,0 | 6020 | 713
+X,5,7,6,4,2,U,1 | 18,11,0,0,0,0,1,0,0,0 | 6020 | 534
+X,5,7,6,4,3,X,0 | 3,4,0,0,0,0,0,0,3,0 | 4644 | 1564
+X,5,7,6,4,3,X,1 | 24,34,0,0,0,0,0,0,14,29 | 4644 | 1261
+X,5,7,6,4,3,Y,0 | 121,172,0,0,0,7,0,0,0,0 | 4644 | 4059
+X,5,7,6,4,3,Y,1 | 14,15,0,0,0,1,0,0,0,0 | 4644 | 1953
+X,5,7,6,4,3,U,0 | 3,5,0,0,0,0,0,0,2,0 | 6020 | 661
+X,5,7,6,4,4,X,0 | 0,2,0,0,0,0,1,0,7,0 | 4644 | 3088
+X,5,7,6,4,4,X,1 | 3,3,0,0,0,0,0,0,2,2 | 4644 | 491
+X,5,7,6,4,4,Y,0 | 1,3,0,0,0,0,1,0,6,0 | 4644 | 2379
+X,5,7,6,4,4,Y,1 | 4,3,0,0,0,0,0,0,1,2 | 4644 | 948
+X,5,7,6,4,4,U,0 | 2,4,0,0,0,0,0,0,3,0 | 6020 | 612
+X,5,7,6,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 4644 | 27520
+X,5,7,6,4,5,X,1 | 3,3,0,0,0,0,0,0,2,2 | 4644 | 491
+X,5,7,6,4,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 4644 | 3060
+X,5,7,6,4,5,Y,1 | 3,3,0,0,0,0,0,0,2,2 | 4644 | 774
+X,5,7,6,4,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 6020 | 2557
+X,6,7,4,4,2,X,0 | 0,4,0,0,0,0,0,0,6,0 | 2592 | 1104
+X,6,7,4,4,2,X,1 | 3,5,11,0,0,0,0,0,5,6 | 2592 | 30
+X,6,7,4,4,2,Y,0 | 3,5,0,0,0,0,0,0,3,0 | 2592 | 1128
+X,6,7,4,4,2,Y,1 | 3,2,2,0,0,0,0,0,1,1 | 2592 | 525
+X,6,7,4,4,2,U,0 | 39,37,16,0,0,0,0,0,7,0 | 3360 | 1092
+X,6,7,4,4,2,U,1 | 37,35,16,0,0,0,2,0,4,5 | 3360 | 1266
+X,6,7,4,4,3,X,0 | 0,3,0,0,0,0,0,0,7,0 | 2592 | 498
+X,6,7,4,4,3,X,1 | 5,7,7,0,0,0,0,0,5,6 | 2592 | 1398
+X,6,7,4,4,3,Y,0 | 3,4,2,0,0,0,0,0,1,0 | 2592 | 549
+X,6,7,4,4,3,Y,1 | 26,21,22,0,0,0,2,0,15,16 | 2592 | 3015
+X,6,7,4,4,3,U,0 | 11,11,5,0,0,0,0,0,3,0 | 3360 | 780
+X,6,7,4,4,3,U,1 | 225,188,382,0,5,0,0,0,94,106 | 3360 | 4412
+X,6,7,4,4,4,X,0 | 4,4,0,0,0,0,0,0,2,0 | 2592 | 1258
+X,6,7,4,4,4,X,1 | 4,7,7,0,0,0,0,0,4,7 | 2592 | 519
+X,6,7,4,4,4,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 2592 | 996
+X,6,7,4,4,4,Y,1 | 3,3,2,0,0,0,0,0,1,1 | 2592 | 576
+X,6,7,4,4,4,U,0 | 3,5,0,0,0,0,0,0,2,0 | 3360 | 661
+X,6,7,4,4,4,U,1 | 87,69,101,0,4,0,0,0,20,19 | 3360 | 1767
+X,6,7,4,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 2592 | 8570
+X,6,7,4,4,5,X,1 | 6,5,7,0,0,0,0,0,5,6 | 2592 | 217
+X,6,7,4,4,5,Y,0 | 0,0,2,0,0,0,1,0,7,0 | 2592 | 2136
+X,6,7,4,4,5,Y,1 | 3,2,2,0,0,0,0,0,2,2 | 2592 | 454
+X,6,7,4,4,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 3360 | 2557
+X,6,7,4,4,5,U,1 | 85,70,102,0,4,0,0,0,20,20 | 3360 | 1617
+X,6,7,5,4,2,X,0 | 3,4,0,0,0,0,0,0,3,0 | 5292 | 1564
+X,6,7,5,4,2,X,1 | 2,3,2,0,0,0,0,0,1,2 | 5292 | 197
+X,6,7,5,4,2,Y,0 | 3,4,1,0,0,0,0,0,2,0 | 5292 | 813
+X,6,7,5,4,2,Y,1 | 17,10,2,0,0,0,1,0,0,0 | 5292 | 1434
+X,6,7,5,4,2,U,0 | 24,38,5,0,0,0,0,0,33,0 | 6860 | 2306
+X,6,7,5,4,2,U,1 | 26,36,18,0,0,0,2,0,8,10 | 6860 | 494
+X,6,7,5,4,3,X,0 | 3,4,0,0,0,0,0,0,3,0 | 5292 | 1564
+X,6,7,5,4,3,X,1 | 4,8,7,0,0,0,0,0,5,6 | 5292 | 393
+X,6,7,5,4,3,Y,0 | 3,4,2,0,0,0,0,0,1,0 | 5292 | 549
+X,6,7,5,4,3,Y,1 | 3,2,2,0,0,0,0,0,2,2 | 5292 | 454
+X,6,7,5,4,3,U,0 | 3,4,0,0,0,0,0,0,3,0 | 6860 | 651
+X,6,7,5,4,4,X,0 | 0,1,0,0,0,0,1,0,7,0 | 5292 | 2532
+X,6,7,5,4,4,X,1 | 6,8,7,0,0,0,0,0,5,5 | 5292 | 1538
+X,6,7,5,4,4,Y,0 | 3,4,2,0,0,0,0,0,1,0 | 5292 | 549
+X,6,7,5,4,4,Y,1 | 13,9,6,0,0,1,0,0,1,0 | 5292 | 990
+X,6,7,5,4,4,U,0 | 2,4,0,0,0,0,0,0,4,0 | 6860 | 8
+X,6,7,5,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 5292 | 8570
+X,6,7,5,4,5,X,1 | 6,6,7,0,0,0,0,0,5,6 | 5292 | 849
+X,6,7,5,4,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 5292 | 3060
+X,6,7,5,4,5,Y,1 | 13,10,6,0,0,1,0,0,1,0 | 5292 | 1041
+X,6,7,5,4,5,U,0 | 0,2,0,0,0,0,1,0,8,0 | 6860 | 2567
+X,6,7,5,5,2,X,0 | 4,4,0,0,0,0,0,0,3,0 | 1080 | 1511
+X,6,7,5,5,2,X,1 | 0,33,0,0,0,0,6,0,23,37 | 1080 | 1350
+X,6,7,5,5,2,Y,0 | 5,4,0,0,0,0,0,0,1,0 | 1080 | 1023
+X,6,7,5,5,2,Y,1 | 10,18,0,0,0,0,1,0,0,1 | 1080 | 972
+X,6,7,5,5,2,U,0 | 3,4,0,0,0,0,0,0,3,0 | 1400 | 682
+X,6,7,5,5,2,U,1 | 19,11,0,0,0,0,1,0,0,0 | 1400 | 606
+X,6,7,5,5,3,X,0 | 4,5,0,0,0,0,0,0,1,0 | 1080 | 1261
+X,6,7,5,5,3,X,1 | 4,4,0,0,0,0,0,0,1,2 | 1080 | 1187
+X,6,7,5,5,3,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 1080 | 996
+X,6,7,5,5,3,Y,1 | 3,3,0,0,0,0,0,0,2,2 | 1080 | 774
+X,6,7,5,5,3,U,0 | 3,5,0,0,0,0,0,0,2,0 | 1400 | 661
+X,6,7,5,5,3,U,1 | 20,19,33,0,0,0,0,0,13,14 | 1400 | 162
+X,6,7,5,5,4,X,0 | 0,1,0,0,0,0,1,0,8,0 | 1080 | 2365
+X,6,7,5,5,4,X,1 | 3,3,0,0,0,0,0,0,2,2 | 1080 | 491
+X,6,7,5,5,4,Y,0 | 3,4,0,0,0,0,0,0,3,0 | 1080 | 1062
+X,6,7,5,5,4,Y,1 | 4,3,0,0,0,0,0,0,1,2 | 1080 | 948
+X,6,7,5,5,4,U,0 | 2,4,0,0,0,0,0,0,4,0 | 1400 | 92
+X,6,7,5,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 1080 | 16750
+X,6,7,5,5,5,X,1 | 3,3,0,0,0,0,0,0,2,2 | 1080 | 491
+X,6,7,5,5,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 1080 | 3060
+X,6,7,5,5,5,Y,1 | 30,34,0,0,0,0,0,0,11,25 | 1080 | 6487
+X,6,7,5,5,5,U,0 | 0,21,0,0,0,0,5,0,75,0 | 1400 | 3056
+X,6,7,5,5,5,U,1 | 20,19,33,0,0,0,0,0,13,14 | 1400 | 162
+X,6,7,6,4,2,X,0 | 3,4,0,0,0,0,0,0,3,0 | 6264 | 1564
+X,6,7,6,4,2,X,1 | 2,3,2,0,0,0,0,0,1,2 | 6264 | 197
+X,6,7,6,4,2,Y,0 | 3,4,1,0,0,0,0,0,2,0 | 6264 | 813
+X,6,7,6,4,2,Y,1 | 15,10,3,0,0,0,1,0,0,0 | 6264 | 1065
+X,6,7,6,4,2,U,0 | 2,4,0,0,0,0,0,0,3,0 | 8120 | 534
+X,6,7,6,4,2,U,1 | 27,36,18,0,0,0,2,0,7,10 | 8120 | 684
+X,6,7,6,4,3,X,0 | 3,4,0,0,0,0,0,0,3,0 | 6264 | 1564
+X,6,7,6,4,3,X,1 | 3,2,2,0,0,0,0,0,1,2 | 6264 | 232
+X,6,7,6,4,3,Y,0 | 1,5,0,0,0,0,0,0,4,0 | 6264 | 858
+X,6,7,6,4,3,Y,1 | 36,21,18,0,0,0,2,0,11,12 | 6264 | 5652
+X,6,7,6,4,3,U,0 | 3,4,0,0,0,0,0,0,3,0 | 8120 | 651
+X,6,7,6,4,4,X,0 | 0,1,0,0,0,0,1,0,7,0 | 6264 | 2532
+X,6,7,6,4,4,X,1 | 2,2,2,0,0,0,0,0,1,2 | 6264 | 381
+X,6,7,6,4,4,Y,0 | 10,12,5,0,0,0,0,0,4,0 | 6264 | 2043
+X,6,7,6,4,4,Y,1 | 3,2,2,0,0,0,0,0,2,2 | 6264 | 454
+X,6,7,6,4,4,U,0 | 2,5,0,0,0,0,0,0,3,0 | 8120 | 709
+X,6,7,6,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 6264 | 8570
+X,6,7,6,4,5,X,1 | 2,2,2,0,0,0,0,0,1,2 | 6264 | 381
+X,6,7,6,4,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 6264 | 3060
+X,6,7,6,4,5,Y,1 | 3,2,2,0,0,0,0,0,2,2 | 6264 | 454
+X,6,7,6,4,5,U,0 | 0,1,0,0,0,0,1,0,8,0 | 8120 | 2146
+X,6,7,6,5,2,X,0 | 3,4,0,0,0,0,0,0,3,0 | 4860 | 1564
+X,6,7,6,5,2,X,1 | 10,9,0,0,0,0,1,0,3,8 | 4860 | 710
+X,6,7,6,5,2,Y,0 | 4,5,0,0,0,0,0,0,1,0 | 4860 | 942
+X,6,7,6,5,2,Y,1 | 12,14,0,0,0,0,1,0,0,3 | 4860 | 1584
+X,6,7,6,5,2,U,0 | 4,5,0,0,0,0,0,0,2,0 | 6300 | 713
+X,6,7,6,5,2,U,1 | 18,11,0,0,0,0,1,0,0,0 | 6300 | 534
+X,6,7,6,5,3,X,0 | 3,4,0,0,0,0,0,0,2,0 | 4860 | 1326
+X,6,7,6,5,3,X,1 | 3,4,0,0,0,0,0,0,1,2 | 4860 | 416
+X,6,7,6,5,3,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 4860 | 996
+X,6,7,6,5,3,Y,1 | 3,3,0,0,0,0,0,0,2,2 | 4860 | 774
+X,6,7,6,5,3,U,0 | 3,5,0,0,0,0,0,0,2,0 | 6300 | 661
+X,6,7,6,5,4,X,0 | 0,0,0,0,0,0,2,0,8,0 | 4860 | 4954
+X,6,7,6,5,4,X,1 | 3,3,0,0,0,0,0,0,2,2 | 4860 | 491
+X,6,7,6,5,4,Y,0 | 1,3,0,0,0,0,1,0,6,0 | 4860 | 2379
+X,6,7,6,5,4,Y,1 | 4,3,0,0,0,0,0,0,1,2 | 4860 | 948
+X,6,7,6,5,4,U,0 | 3,4,0,0,0,0,0,0,3,0 | 6300 | 682
+X,6,7,6,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 4860 | 16750
+X,6,7,6,5,5,X,1 | 3,3,0,0,0,0,0,0,2,2 | 4860 | 491
+X,6,7,6,5,5,Y,0 | 0,1,0,0,0,0,1,0,8,0 | 4860 | 3060
+X,6,7,6,5,5,Y,1 | 30,34,0,0,0,0,0,0,11,25 | 4860 | 6487
+X,6,7,6,5,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 6300 | 2557
+X,7,7,5,5,2,X,0 | 4,4,0,0,0,0,0,0,3,0 | 1080 | 1511
+X,7,7,5,5,2,X,1 | 1,0,4,0,0,0,0,0,3,3 | 1080 | 305
+X,7,7,5,5,2,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 1080 | 996
+X,7,7,5,5,2,Y,1 | 0,0,10,0,0,0,0,0,8,11 | 1080 | 1242
+X,7,7,5,5,2,U,0 | 11,10,1,0,0,0,0,0,8,0 | 1400 | 1476
+X,7,7,5,5,2,U,1 | 0,0,4,0,0,0,0,0,3,3 | 1400 | 224
+X,7,7,5,5,3,X,0 | 0,3,0,0,0,0,0,0,7,0 | 1080 | 498
+X,7,7,5,5,3,X,1 | 0,1,3,0,0,0,0,0,2,3 | 1080 | 642
+X,7,7,5,5,3,Y,0 | 3,4,2,0,0,0,0,0,1,0 | 1080 | 549
+X,7,7,5,5,3,Y,1 | 0,1,4,0,0,0,0,0,2,3 | 1080 | 237
+X,7,7,5,5,3,U,0 | 2,4,0,0,0,0,0,0,4,0 | 1400 | 92
+X,7,7,5,5,3,U,1 | 0,0,4,0,0,0,0,0,3,3 | 1400 | 224
+X,7,7,5,5,4,X,0 | 1,0,0,0,0,0,1,0,8,0 | 1080 | 1756
+X,7,7,5,5,4,X,1 | 2,1,10,0,0,0,0,0,9,9 | 1080 | 1447
+X,7,7,5,5,4,Y,0 | 2,5,0,0,0,0,0,0,3,0 | 1080 | 996
+X,7,7,5,5,4,Y,1 | 0,0,4,0,0,0,0,0,3,3 | 1080 | 291
+X,7,7,5,5,4,U,0 | 3,4,1,0,0,0,0,0,2,0 | 1400 | 526
+X,7,7,5,5,4,U,1 | 0,0,4,0,0,0,0,0,3,3 | 1400 | 224
+X,7,7,5,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 1080 | 6020
+X,7,7,5,5,5,X,1 | 0,0,3,0,0,0,0,0,3,3 | 1080 | 477
+X,7,7,5,5,5,Y,0 | 0,0,1,0,0,0,1,0,7,0 | 1080 | 2490
+X,7,7,5,5,5,Y,1 | 0,0,4,0,0,0,0,0,3,3 | 1080 | 291
+X,7,7,5,5,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 1400 | 2557
+X,7,7,5,5,5,U,1 | 0,0,4,0,0,0,0,0,3,3 | 1400 | 224
+X,7,7,6,5,2,X,0 | 3,4,0,0,0,0,0,0,3,0 | 1890 | 1564
+X,7,7,6,5,2,X,1 | 1,1,4,0,0,0,0,0,2,3 | 1890 | 470
+X,7,7,6,5,2,Y,0 | 3,4,1,0,0,0,0,0,2,0 | 1890 | 813
+X,7,7,6,5,2,Y,1 | 0,0,3,0,0,0,0,0,3,3 | 1890 | 387
+X,7,7,6,5,2,U,0 | 6,13,0,2,0,0,0,0,9,0 | 2450 | 420
+X,7,7,6,5,2,U,1 | 1,0,4,0,0,0,0,0,3,2 | 2450 | 203
+X,7,7,6,5,3,X,0 | 3,4,0,0,0,0,0,0,3,0 | 1890 | 1564
+X,7,7,6,5,3,X,1 | 0,1,3,0,0,0,0,0,2,3 | 1890 | 642
+X,7,7,6,5,3,Y,0 | 1,5,0,1,0,0,0,0,4,0 | 1890 | 870
+X,7,7,6,5,3,Y,1 | 0,0,10,0,0,0,0,0,9,11 | 1890 | 1347
+X,7,7,6,5,3,U,0 | 2,4,0,0,0,0,0,0,3,0 | 2450 | 534
+X,7,7,6,5,3,U,1 | 1,0,4,0,0,0,0,0,3,2 | 2450 | 203
+X,7,7,6,5,4,X,0 | 0,1,0,0,0,0,1,0,7,0 | 1890 | 2532
+X,7,7,6,5,4,X,1 | 2,1,10,0,0,0,0,0,9,9 | 1890 | 1447
+X,7,7,6,5,4,Y,0 | 2,4,0,0,0,0,0,0,3,0 | 1890 | 915
+X,7,7,6,5,4,Y,1 | 3,0,12,0,0,0,0,0,7,8 | 1890 | 756
+X,7,7,6,5,4,U,0 | 3,4,0,0,0,0,0,0,2,0 | 2450 | 600
+X,7,7,6,5,4,U,1 | 1,0,4,0,0,0,0,0,3,2 | 2450 | 203
+X,7,7,6,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 1890 | 6020
+X,7,7,6,5,5,X,1 | 2,1,10,0,0,0,0,0,9,9 | 1890 | 1447
+X,7,7,6,5,5,Y,0 | 0,0,1,0,0,0,1,0,7,0 | 1890 | 2490
+X,7,7,6,5,5,Y,1 | 0,0,42,0,0,0,1,0,25,32 | 1890 | 3705
+X,7,7,6,5,5,U,0 | 0,2,0,0,0,0,1,0,7,0 | 2450 | 2557
+X,7,7,6,5,5,U,1 | 0,0,4,0,0,0,0,0,3,3 | 2450 | 224
+U,6,7,5,5,3,X,0 | 13,0,0,0,0,0,0,0,17,0 | 1200 | 300
+U,6,7,5,5,3,X,1 | 4,0,0,0,0,0,0,0,3,3 | 1200 | 925
+U,6,7,5,5,3,Y,0 | 6,0,0,0,0,0,0,0,4,0 | 1200 | 1370
+U,6,7,5,5,3,Y,1 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,6,7,5,5,3,U,0 | 7,0,0,0,0,0,0,0,3,0 | 1540 | 938
+U,6,7,5,5,3,U,1 | 5,0,0,0,0,0,0,0,3,1 | 1540 | 810
+U,6,7,5,5,4,X,0 | 2,0,0,0,0,0,1,0,7,0 | 1200 | 1700
+U,6,7,5,5,4,X,1 | 5,0,0,0,0,0,0,0,1,4 | 1200 | 1015
+U,6,7,5,5,4,Y,0 | 0,0,0,0,0,0,1,0,9,0 | 1200 | 1040
+U,6,7,5,5,4,Y,1 | 7,0,0,0,0,0,0,0,3,0 | 1200 | 1405
+U,6,7,5,5,4,U,0 | 3,0,0,3,0,0,0,0,4,0 | 1540 | 493
+U,6,7,5,5,4,U,1 | 3,0,0,0,0,0,0,0,4,3 | 1540 | 387
+U,6,7,5,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 1200 | 11300
+U,6,7,5,5,5,X,1 | 3,0,0,0,0,0,0,0,4,3 | 1200 | 361
+U,6,7,5,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 1200 | 11300
+U,6,7,5,5,5,Y,1 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,6,7,5,5,5,U,0 | 0,0,0,0,0,0,1,0,9,0 | 1540 | 1538
+U,6,7,5,5,5,U,1 | 5,0,0,0,0,0,0,0,2,3 | 1540 | 908
+U,6,7,6,4,3,X,0 | 4,0,0,3,0,0,0,0,2,0 | 6960 | 894
+U,6,7,6,4,3,X,1 | 5,0,0,0,0,0,0,0,2,3 | 6960 | 910
+U,6,7,6,4,3,Y,0 | 22,0,0,0,0,0,0,0,8,0 | 6960 | 1200
+U,6,7,6,4,3,Y,1 | 9,0,0,0,0,1,0,0,0,0 | 6960 | 458
+U,6,7,6,4,3,U,0 | 24,0,0,4,0,1,0,0,0,0 | 8932 | 2092
+U,6,7,6,4,3,U,1 | 24,0,0,0,0,1,0,0,5,0 | 8932 | 2178
+U,6,7,6,4,4,X,0 | 2,0,0,0,0,0,1,0,6,0 | 6960 | 1833
+U,6,7,6,4,4,X,1 | 5,0,0,0,0,0,0,0,1,4 | 6960 | 1015
+U,6,7,6,4,4,Y,0 | 0,0,0,0,0,0,2,0,8,0 | 6960 | 3410
+U,6,7,6,4,4,Y,1 | 8,0,0,0,0,1,0,0,1,0 | 6960 | 943
+U,6,7,6,4,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 8932 | 692
+U,6,7,6,4,4,U,1 | 26,0,0,0,0,2,0,0,2,0 | 8932 | 1644
+U,6,7,6,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 6960 | 9810
+U,6,7,6,4,5,X,1 | 15,0,0,0,0,0,0,0,8,7 | 6960 | 2520
+U,6,7,6,4,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 6960 | 9810
+U,6,7,6,4,5,Y,1 | 9,0,0,0,0,1,0,0,0,0 | 6960 | 458
+U,6,7,6,4,5,U,0 | 0,0,0,0,0,0,1,0,8,0 | 8932 | 1788
+U,6,7,6,4,5,U,1 | 23,0,0,0,0,2,0,0,6,0 | 8932 | 1712
+U,6,7,6,5,3,X,0 | 4,0,0,3,0,0,0,0,2,0 | 5400 | 894
+U,6,7,6,5,3,X,1 | 4,0,0,0,0,0,0,0,3,3 | 5400 | 925
+U,6,7,6,5,3,Y,0 | 4,0,0,2,0,0,0,0,4,0 | 5400 | 1364
+U,6,7,6,5,3,Y,1 | 5,0,0,0,0,0,0,0,4,1 | 5400 | 1300
+U,6,7,6,5,3,U,0 | 17,0,0,4,0,0,0,0,9,0 | 6930 | 2790
+U,6,7,6,5,3,U,1 | 5,0,0,0,0,0,0,0,2,2 | 6930 | 816
+U,6,7,6,5,4,X,0 | 2,0,0,0,0,0,1,0,7,0 | 5400 | 1700
+U,6,7,6,5,4,X,1 | 5,0,0,0,0,0,0,0,1,4 | 5400 | 1015
+U,6,7,6,5,4,Y,0 | 0,0,0,1,0,0,1,0,8,0 | 5400 | 1487
+U,6,7,6,5,4,Y,1 | 7,0,0,0,0,0,0,0,3,0 | 5400 | 1405
+U,6,7,6,5,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 6930 | 692
+U,6,7,6,5,4,U,1 | 3,0,0,0,0,0,0,0,4,3 | 6930 | 387
+U,6,7,6,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 5400 | 11300
+U,6,7,6,5,5,X,1 | 3,0,0,0,0,0,0,0,4,3 | 5400 | 361
+U,6,7,6,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 5400 | 11300
+U,6,7,6,5,5,Y,1 | 25,0,0,0,0,2,0,0,3,0 | 5400 | 3053
+U,6,7,6,5,5,U,0 | 0,0,0,0,0,0,1,0,9,0 | 6930 | 1538
+U,6,7,6,5,5,U,1 | 5,0,0,0,0,0,0,0,2,3 | 6930 | 908
+U,6,7,7,4,3,X,0 | 1,0,0,3,0,0,0,0,5,0 | 8040 | 246
+U,6,7,7,4,3,X,1 | 5,0,0,0,0,0,0,0,2,2 | 8040 | 738
+U,6,7,7,4,3,Y,0 | 8,0,0,0,0,0,0,0,2,0 | 8040 | 838
+U,6,7,7,4,3,Y,1 | 28,0,0,0,0,2,0,0,0,0 | 8040 | 3816
+U,6,7,7,4,3,U,0 | 25,0,0,4,0,1,0,0,0,0 | 10318 | 2184
+U,6,7,7,4,3,U,1 | 5,0,0,0,0,0,0,0,3,2 | 10318 | 902
+U,6,7,7,4,4,X,0 | 2,0,0,0,0,0,1,0,6,0 | 8040 | 1833
+U,6,7,7,4,4,X,1 | 5,0,0,0,0,0,0,0,1,4 | 8040 | 1015
+U,6,7,7,4,4,Y,0 | 0,0,0,0,0,0,2,0,8,0 | 8040 | 3410
+U,6,7,7,4,4,Y,1 | 25,0,0,0,0,2,0,0,3,0 | 8040 | 3501
+U,6,7,7,4,4,U,0 | 3,0,0,3,0,0,0,0,5,0 | 10318 | 235
+U,6,7,7,4,4,U,1 | 6,0,0,0,0,0,0,0,3,2 | 10318 | 994
+U,6,7,7,4,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 8040 | 9810
+U,6,7,7,4,5,X,1 | 15,0,0,0,0,0,0,0,8,7 | 8040 | 2520
+U,6,7,7,4,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 8040 | 9810
+U,6,7,7,4,5,Y,1 | 28,0,0,0,0,2,0,0,0,0 | 8040 | 3816
+U,6,7,7,4,5,U,0 | 0,0,0,0,0,0,1,0,8,0 | 10318 | 1788
+U,6,7,7,4,5,U,1 | 6,0,0,0,0,0,0,0,1,3 | 10318 | 914
+U,6,7,7,5,3,X,0 | 6,0,0,1,0,0,0,0,0,3 | 6600 | 591
+U,6,7,7,5,3,X,1 | 4,0,0,0,0,0,0,0,3,3 | 6600 | 925
+U,6,7,7,5,3,Y,0 | 4,0,0,2,0,0,0,0,4,0 | 6600 | 1364
+U,6,7,7,5,3,Y,1 | 4,0,0,0,0,0,0,0,4,2 | 6600 | 1300
+U,6,7,7,5,3,U,0 | 17,0,0,4,0,0,0,0,8,0 | 8470 | 2692
+U,6,7,7,5,3,U,1 | 4,0,0,0,0,0,0,0,3,3 | 8470 | 902
+U,6,7,7,5,4,X,0 | 1,0,0,0,0,0,1,0,7,0 | 6600 | 1503
+U,6,7,7,5,4,X,1 | 5,0,0,0,0,0,0,0,1,4 | 6600 | 1015
+U,6,7,7,5,4,Y,0 | 0,0,0,1,0,0,1,0,8,0 | 6600 | 1487
+U,6,7,7,5,4,Y,1 | 7,0,0,0,0,0,0,0,3,0 | 6600 | 1405
+U,6,7,7,5,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 8470 | 692
+U,6,7,7,5,4,U,1 | 3,0,0,0,0,0,0,0,4,3 | 8470 | 387
+U,6,7,7,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 6600 | 11300
+U,6,7,7,5,5,X,1 | 3,0,0,0,0,0,0,0,4,3 | 6600 | 361
+U,6,7,7,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 6600 | 11300
+U,6,7,7,5,5,Y,1 | 26,0,0,0,0,2,0,0,3,0 | 6600 | 3225
+U,6,7,7,5,5,U,0 | 0,0,0,0,0,0,1,0,9,0 | 8470 | 1538
+U,6,7,7,5,5,U,1 | 5,0,0,0,0,0,0,0,2,3 | 8470 | 908
+U,7,7,5,5,2,X,0 | 4,0,0,3,0,0,0,0,3,0 | 1200 | 1051
+U,7,7,5,5,2,X,1 | 6,0,0,0,0,0,0,0,0,3 | 1200 | 828
+U,7,7,5,5,2,Y,0 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,7,7,5,5,2,Y,1 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,7,7,5,5,2,U,0 | 4,0,0,3,0,0,0,0,3,0 | 1540 | 920
+U,7,7,5,5,2,U,1 | 5,0,0,0,0,0,0,0,2,2 | 1540 | 816
+U,7,7,5,5,3,X,0 | 5,0,0,1,0,0,0,0,4,0 | 1200 | 767
+U,7,7,5,5,3,X,1 | 0,0,3,0,0,0,0,0,3,3 | 1200 | 360
+U,7,7,5,5,3,Y,0 | 8,0,0,2,0,0,0,0,0,0 | 1200 | 1624
+U,7,7,5,5,3,Y,1 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,7,7,5,5,3,U,0 | 6,0,0,0,0,0,0,0,4,0 | 1540 | 596
+U,7,7,5,5,3,U,1 | 4,0,0,0,0,0,0,0,2,3 | 1540 | 708
+U,7,7,5,5,4,X,0 | 2,0,0,0,0,0,1,0,7,0 | 1200 | 1700
+U,7,7,5,5,4,X,1 | 3,0,2,0,0,0,0,0,2,4 | 1200 | 740
+U,7,7,5,5,4,Y,0 | 0,0,0,0,0,0,1,0,9,0 | 1200 | 1040
+U,7,7,5,5,4,Y,1 | 10,0,0,0,0,0,0,0,0,0 | 1200 | 1720
+U,7,7,5,5,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 1540 | 692
+U,7,7,5,5,4,U,1 | 26,0,0,0,2,0,0,0,2,1 | 1540 | 1368
+U,7,7,5,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 1200 | 3350
+U,7,7,5,5,5,X,1 | 0,0,3,0,0,0,0,0,3,3 | 1200 | 360
+U,7,7,5,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 1200 | 3350
+U,7,7,5,5,5,Y,1 | 8,0,0,0,1,0,0,0,1,0 | 1200 | 719
+U,7,7,5,5,5,U,0 | 0,0,0,0,0,0,1,0,8,0 | 1540 | 1788
+U,7,7,5,5,5,U,1 | 4,0,0,0,0,0,0,0,3,3 | 1540 | 170
+U,7,7,6,5,2,X,0 | 17,0,0,4,0,0,0,0,9,0 | 2100 | 2793
+U,7,7,6,5,2,X,1 | 6,0,0,0,0,0,0,0,0,3 | 2100 | 828
+U,7,7,6,5,2,Y,0 | 5,0,0,1,0,0,0,0,4,0 | 2100 | 1367
+U,7,7,6,5,2,Y,1 | 19,0,0,0,0,0,2,0,0,9 | 2100 | 1743
+U,7,7,6,5,2,U,0 | 87,0,0,0,0,6,0,0,7,0 | 2695 | 2748
+U,7,7,6,5,2,U,1 | 19,0,0,0,0,0,1,0,9,0 | 2695 | 1430
+U,7,7,6,5,3,X,0 | 3,0,0,3,0,0,0,0,4,0 | 2100 | 919
+U,7,7,6,5,3,X,1 | 5,0,0,0,0,0,0,0,2,3 | 2100 | 910
+U,7,7,6,5,3,Y,0 | 8,0,0,2,0,0,0,0,0,0 | 2100 | 1624
+U,7,7,6,5,3,Y,1 | 8,0,0,0,0,0,0,0,2,0 | 2100 | 1510
+U,7,7,6,5,3,U,0 | 5,0,0,2,0,0,0,0,3,0 | 2695 | 926
+U,7,7,6,5,3,U,1 | 24,0,0,0,0,1,0,0,4,0 | 2695 | 1908
+U,7,7,6,5,4,X,0 | 2,0,0,0,0,0,1,0,7,0 | 2100 | 1700
+U,7,7,6,5,4,X,1 | 3,0,2,0,0,0,0,0,2,4 | 2100 | 740
+U,7,7,6,5,4,Y,0 | 0,0,0,2,0,0,1,0,7,0 | 2100 | 1934
+U,7,7,6,5,4,Y,1 | 6,0,0,0,0,0,0,0,4,0 | 2100 | 448
+U,7,7,6,5,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 2695 | 692
+U,7,7,6,5,4,U,1 | 26,0,0,0,0,2,0,0,2,1 | 2695 | 1368
+U,7,7,6,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 2100 | 3350
+U,7,7,6,5,5,X,1 | 1,0,3,0,0,0,0,0,3,3 | 2100 | 412
+U,7,7,6,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 2100 | 3350
+U,7,7,6,5,5,Y,1 | 8,0,0,0,0,1,0,0,1,0 | 2100 | 719
+U,7,7,6,5,5,U,0 | 0,0,0,0,0,0,1,0,8,0 | 2695 | 1788
+U,7,7,6,5,5,U,1 | 4,0,0,0,0,0,0,0,3,3 | 2695 | 170
+U,7,7,7,5,2,X,0 | 17,0,0,4,0,0,0,0,9,0 | 2400 | 2556
+U,7,7,7,5,2,X,1 | 7,0,0,0,0,0,0,0,0,3 | 2400 | 880
+U,7,7,7,5,2,Y,0 | 6,0,0,3,0,0,0,0,1,0 | 2400 | 1561
+U,7,7,7,5,2,Y,1 | 7,0,0,0,0,0,1,0,0,3 | 2400 | 256
+U,7,7,7,5,2,U,0 | 5,0,0,2,0,0,0,0,3,0 | 3080 | 926
+U,7,7,7,5,2,U,1 | 6,0,0,0,0,0,0,0,2,2 | 3080 | 908
+U,7,7,7,5,3,X,0 | 3,0,0,3,0,0,0,0,4,0 | 2400 | 919
+U,7,7,7,5,3,X,1 | 17,0,0,0,0,0,1,0,5,7 | 2400 | 1911
+U,7,7,7,5,3,Y,0 | 8,0,0,2,0,0,0,0,0,0 | 2400 | 1624
+U,7,7,7,5,3,Y,1 | 8,0,0,0,0,0,0,0,2,0 | 2400 | 1510
+U,7,7,7,5,3,U,0 | 5,0,0,2,0,0,0,0,3,0 | 3080 | 926
+U,7,7,7,5,3,U,1 | 5,0,0,0,0,0,0,0,3,2 | 3080 | 902
+U,7,7,7,5,4,X,0 | 2,0,0,0,0,0,1,0,7,0 | 2400 | 1700
+U,7,7,7,5,4,X,1 | 3,0,2,0,0,0,0,0,2,4 | 2400 | 740
+U,7,7,7,5,4,Y,0 | 0,0,0,2,0,0,1,0,7,0 | 2400 | 1934
+U,7,7,7,5,4,Y,1 | 6,0,0,0,0,0,0,0,4,0 | 2400 | 448
+U,7,7,7,5,4,U,0 | 4,0,0,2,0,0,0,0,4,0 | 3080 | 692
+U,7,7,7,5,4,U,1 | 26,0,0,0,0,2,0,0,2,1 | 3080 | 1368
+U,7,7,7,5,5,X,0 | 0,0,0,0,0,0,10,0,0,0 | 2400 | 3350
+U,7,7,7,5,5,X,1 | 1,0,3,0,0,0,0,0,3,3 | 2400 | 412
+U,7,7,7,5,5,Y,0 | 0,0,0,0,0,0,10,0,0,0 | 2400 | 3350
+U,7,7,7,5,5,Y,1 | 8,0,0,0,0,0,0,0,1,0 | 2400 | 1443
+U,7,7,7,5,5,U,0 | 0,0,0,0,0,0,1,0,8,0 | 3080 | 1788
+U,7,7,7,5,5,U,1 | 4,0,0,0,0,0,0,0,3,3 | 3080 | 170
+
+17 unresolved donor-type guards:
+X,5,7,4,4,5,U,1; X,5,7,5,4,3,U,1; X,5,7,5,4,4,U,1; X,5,7,5,4,5,U,1; X,5,7,6,4,3,U,1; X,5,7,6,4,4,U,1; X,5,7,6,4,5,U,1; X,6,7,5,4,3,U,1; X,6,7,5,4,4,U,1; X,6,7,5,4,5,U,1; X,6,7,5,5,4,U,1; X,6,7,6,4,3,U,1; X,6,7,6,4,4,U,1; X,6,7,6,4,5,U,1; X,6,7,6,5,3,U,1; X,6,7,6,5,4,U,1; X,6,7,6,5,5,U,1
+All unresolved require dX,r1=5/6,r2=7 and eU globally before z2; since e chosen actual once, remaining actual source must have EVERY other actual bare minimum in R1 incomparable d mixed U before z2. This is a stronger true structural guard, NOT merely an unproven cap combination. No full h2 or size claim.
+
+
+# Heterogeneous h2 chain s7 second-min d/e donor 385 fixed scalar guard independent ROOT replay
+Source /agent_notes/W5_D9_A1B3_h2_chain_s7_second_min_385_guard_prices.md. Independently grouped 385 fixed price parameter rows by same physical dt,r1,r2,q,h,et (54 genuine scalar loop groups), NOT mixing different global strong e/z2 signs or g. Enumerated every true weak slot k of d, l of e, exact both zero chain placements i≤j, actual first-type run update and original root/waist caps, physical p/e ranks. Exact root pair Zcap/Nxy by literal b<x,y and a-free root permutation/gap count, signs of H_z1d,H_dz2,H_z1e,H_ez2,H_de, actual d overlap lower, true D_g bound with both d,e known before/after. Aggregate common physical moment vector per cap and separately histogram Z by (physical j, d after z2 indicator, e after z2 indicator); for each fixed original g,eb compute its own mismatch lower and e-z2 sign. This grouping only shares identical raw arithmetic, never chooses price per word or changes labels. All 385 author exact scalar counts/minima reproduced with zero discrepancies, 1,459,396 scalar cap states when counted for every fixed price group; min+8. Source parameter tuples are necessary structural guards, NOT actual poset counts. Root math numeric PASS structured finite bearing, pending independent curator source/true d/e actual minimum/true cap and mismatch guard. Only the 67 residual s7 source tuples refined by actual second donor; 17 remaining types addressed by later 445 source pending independent replay. No whole h2 or A1/B3 size claim.
+
+# Last 17 mixed-donor guards: unique e branch independently replayed
+Inherit exact source and all previous negative margins of the 289 and 385 guard notes. For remaining 17 source parameter cases use e the unique actual other bare minimum in R1 incomparable d. Every h R1 label incomparable d descends e: actual R1 is an ideal, any minimal predecessor cannot be d, and e is the unique alternative. Thus e misses at most ell=r1-h-1 of the retained R1. Since all alternative minima are U, any pure R1 must descend d (a mixed U cannot have a pure successor, since support is monotone); if a0>0, V cannot begin with Y, and if it begins X the true d cap is C=0. The first a0 V labels are R1, so if a0>ell then E≤ell. E otherwise ≤6. Keep all original two-mark cap guards. Fixed comparison weights ell=0: 6 Fw+4 Hyz1; ell=1: 5 Fw+3 Hyz1+2 Hz1d. Original exact multiplicity Z(x,y)=8+5p+(3+2p)b, p=min(x,y),b=max(x,y); Nxy=4+3y+2∑_{i=1}^x max(0,y-i+1). This is direct four-label order count: b before x,y, a free, both roots gap zero; if both x,y positive, two root orders, physical weak ties count both x,y orders. Fw=2Z−3Nxy. Hyz1=2Z−3Z(x,min(y,i)). Other formulas and restoration as in 385 note. Enumerate first type X with n1..4, Y n1..5, U n0; a0=0..r1−2,b0=a0..5; C=0..q−1 with q=h⇒C≤a0, a0>h−1⇒C≤h−1,h=r1−1⇒C≥a0. If a0>0 exclude Y and X with C>0. E=0..6, if a0>ell restrict E≤ell. Each scalar tuple sum actual k=0..C,l=0..E+[k≤E], updated zero caps as in previous note, and all legal i≤j. All fixed comparisons are actual and prices fixed by ell, not the fiber. Counts and exact minima below; rows indexed (r1,q,h,g | scalar tuple count | minimum):
+5,4,4,5 |432|556
+5,5,4,3/4/5 |2138 each|556
+5,6,4,3/4/5 |2570 each|556
+6,5,4,3/4/5 |2573 each|295
+6,5,5,4 |434|556
+6,6,4,3/4/5 |3042 each|295
+6,6,5,3/4/5 |2574 each|556
+Independent exact integer replay, structured finite only, no actual poset-count credit. Multiple-e branch still being rederived.
+
+# Exact three-bare-minimum common guard for last 17 heterogeneous h2 source cases
+Inherit the actual source and original fixed Q from the 289/385 notes, and 17 residual guards listed at end of latter. d pure X, r1=5 or6,r2=7, q≤6 actual other bare incomparable names, and every other actual bare minimum in R1 incomparable d is mixed U with fixed original strong e→z2. If there are at least two such actual minima, choose two once in original Q and call them e,f so e→f is original strong. They are genuinely pairwise incomparable d,e,f (distinct actual minima in bare poset), all belong to R1⊆R2, all globally before z2, and d→e,d→f original strong. All required comparisons in following fixed price are therefore original negative margins. Deleting d,e,f,z1,z2 and fixing actual entire remaining bare word V does not rechoose Q or physical comparisons. 
+Actual weak caps C,E,G for d,e,f in V: C≤4 since q≤6 and two actual removed incomparable other bare labels e,f; E,G≤5 since each mixed U misses other two actual bare minima and both actual zero names under max degree9. a0≤r1−3≤3,b0≤r2−3=4,a0≤b0 true retained z1,z2 caps (R1⊆R2). Widen these ranges deliberately to independent 0≤C≤4,0≤E,G≤5,0≤a0≤3,a0≤b0≤4, no h or g assumptions. Initial V type/run X n1..4, Y n1..5, U n=0. 
+Restore d actual weak k=0..C; e actual weak l=0..E+[k≤E]; f actual weak t=0..G+[k≤G]+[l≤G+[k≤G]]. Each is true bare minimum, so no omitted lower deadline; all three pairwise incomparable, so adding one increases another cap exactly when insertion weak slot is ≤ its current cap. Each distinct triple k,l,t yields one distinct ordered marked bare word, every real extension counted once. Sequentially update a0,b0 by a←a+[slot≤a],b←b+[slot≤b] at each insertion. Likewise update first type/run by rule mark(v,n,w,c): if c=0, output w, n'=0 if w=U otherwise 1+[v=w]n; if c>0 and w=v pure, output v,n+[c≤n]; otherwise v,min(n,c). Insert types X,U,U. With final cap a,b and type/run v,m, physical marks p=k+1+[l≤k], w=l+1, then set p←p+[t<p],w←w+[t<w],s=t+1 (positions 1-based, f=s). Restore zeros z1<z2 at weak 0≤i≤a,i≤j≤b. Let r=[i=0]+[j=0],M=m+[i≤m]+[j≤m]; waist caps x=r,y=M if winning or neutral, swapped if losing. For each genuine bare/zero word, root extension multiplicity Z(x,y)=8+5min(x,y)+(3+2min(x,y))max(x,y), Nxy=4+3y+2∑_{u=1}^x max(0,y-u+1), literal 4-label root permutations with b before x,y and a free, both roots weak gap0. Fw=2Z−3Nxy.
+Universal short fixed original price:
+J=4Fw + H_de + 2H_fz2 + 3H_ef,
+where H_de=(2 if w<p else −1)Z, H_fz2=(2 if j<s else −1)Z and H_ef=(2 if s<w else −1)Z. These margins each count original reversal correctly: e before d, z2 before f, f before e. No global D_g aggregate required. For each scalar tuple sum J over all genuine k,l,t,i,j; exact integer minima from deliberately enlarged scalar box (10 possible initial run states × 14 cap pairs ×5 C ×6 E ×6 G =25200 tuples) equals 2792>0. Uniform fixed price independent of g,h,q, physical V, and even r1. Hence all 17 cases with ≥2 alternative minima closed as structured finite, subject to independent audit.
+Replay pseudocode: use exact comparisons and integer Z/N above; loop initial (v,n) values listed; for a0=0..3,b0=a0..4,C=0..4,E=0..5,G=0..5 set total=0; loop k=0..C,l=0..E+I(k<=E),t=0..G+I(k<=G)+I(l<=G+I(k<=G)); update the two zero caps and type/run sequentially; loop i=0..a,j=i..b; total += 4*(2*Z−3*Nxy)+(2 if w<p else −1)*Z+2*(2 if j<s else −1)*Z+3*(2 if s<w else −1)*Z. Record min total. Actual Q margins of any counterexample are strictly negative, but every literal V fiber has positive sum by uniform guard. No source-count inference before curator review.
+The complementary unique-e branch was independently replayed and frozen in /agent_notes/W5_D9_A1B3_h2_chain_last17_unique_e_replay_1828.md. At least one alternative minimum exists by rt (actual h≥3 names incomparable d in R1, descend to another actual minimum). Thus unique vs multiple is exhaustive as an actual structural partition, not merely a local cap partition. This does not yet certify whole A1/B3 without independent scope/selector audit.
+Attaining widened-box tuple (v,n,a0,b0,C,E,G)=(X,1,3,4,0,1,3): component sums Fw=1238,H_de=−2128,H_fz2=440,H_ef=−304, hence J=2792. This witness is only for the enlarged scalar box, not an alleged actual-poset extremizer.
+
+# Last 17 heterogeneous h2 actual guard root exact replay
+Independently implemented true sequential insertion and cap restoration, physical mark positions, root multiplicities and fixed original comparisons from the two 1828/1832 author notes. Triple minimum case entire enlarged 25,200-box exact min 2792 at (X,1,a0=3,b0=4,C=0,E=1,G=3). Unique alternative minimum all 17 exact source tuples reproduce every count and minimum: ell0 556, ell1 295. Fixed J unchanged across all V fibers; no per-word Q reselection. Root mathematical finite arithmetic PASS only, original source and actual cap/structural exhaustion curator independent review still required. No strict-paper or whole A1/B3 claim until source closure.
