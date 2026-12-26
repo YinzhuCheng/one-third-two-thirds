@@ -6099,3 +6099,207 @@ Exact sources:
 2085 transfer fixed 12e+15u−15w≤13, w=P(T<s). Raw V=12E+15U−15T_s−13Z, E=N(A2<L), true 2072 probe. s afterR or both inactive signed directly V≤−Z; H afterR inactive. For active s,H actual rank i2/3 has h_s≥4, i4 h_s=3. Independently replayed all U0(i2,3,4), A0(i2 a2/3,i3 a3), three-variable 4≤a≤h for i2/3, a>h≥4 cones, i4 h3 cone. **All displayed coefficient rows exact**, zero mismatch. Mixed-sign budget cases x/z/y checked: total≤3 bounds each positive term as listed and negative constant/linear/quadratic reserves sufficient; no omitted actual a cutoff with a≥i, a≤m when both active. Genuine inactive pools separately signed. NB e,u>2/3 and w<1/3 would force LHS>13, contradiction, hence w>2/3. Thus 2088/89 global fixed price 1+21w≤45r contradicts r<1/3,w>2/3 on the exact narrow both-winner-only guard.
 
 Conclusion: full needed orientation dependencies independently checked mathematically, with prior 2090 original direction provenance used as signed source. Shared coefficient arrays are finite role-coefficient maxima as explicitly disclosed; no whole size net and no strict upgrade beyond established proof policy.
+
+
+### NEON3-012 A2/B3 actual nonneutral fork COMPLETE STRUCTURED
+ROOT FORMAL FULL MATH PASS, all actual common names wait x or y, D9 with no width restriction. Exact original NB total order, head cap and R<=3 gate, 15 W-pointwise branches, 20 merged true R-prefix deletion configurations cover all 18 p,q. Independent 1755 fixed prices counts/maxima exact; actual G1 retained r1 necessary rank cap retained. Independent curator exact source Hall48665 and 67 true support/graph configurations. Grade STRUCTURED; even head91 finite sign is bearing. No whole A2/B3 or W5 size increment until remaining hard neutral (L1). Current whole sizes 28/45 strict, 30/45 mathematical.
+
+NEON-3-012 COMPLETE
+
+Verified attachment and reply identity; private transport metadata omitted.
+证明等级：STRUCTURED（混合证明：纯解析定理 1 与 |R| <= 3 门槛 + 有限精确 int64 整数 W-逐纤维证书与 R-前缀下集删除纤维证书；符号严格由有限精确整数极值承载，不冒充全解析证明）
+结论适用范围与明确不宣称：本证明在真实原始线性延拓律下，完整证明了所有满足 Δ <= 9、具两实极小元 a, b、A = {a < α}、B = {b < x, b < y, x || y}、A 与 B 全不可比、C = P \ (A U B) 在 a, b 之上且无腰中性元（每个 c in C 至少在 x, y 之一之上）的有限偏序集 P 必存在平衡对（概率落在 [1/3, 2/3]）。由于证明仅依赖 Δ <= 9 与无腰中性条件，因此直接覆盖任务要求的宽 5 无腰中性 A2/B3 真叉子域（不限定 |C| 或宽度）。明确不外推至：含腰中性共同名、一般宽 5 偏序集、Δ = 10 或其他两极小尺寸分支。
+
+========================================================================
+一、研究材料原始计数独立核验与仅靠头部+C极小元不可闭环的障碍
+========================================================================
+1. 原始材料 §2-§4 计数已全部独立精确复核：
+   - 343 上限内 min N(a<x)/Z = 46/68 = 23/34，max N(a<b)/Z = 128/218 = 64/109；
+   - 无腰中性头部三元组 (u_α, u_x, u_y)（满足 0 <= u_α, u_x, u_y <= 6 且 min(u_x, u_y) = 0）共 91 个；
+   - §4 逻辑支撑/序对总数精确为 48,665（m=1..5 依次为 27, 186, 1179, 7200, 40073；其中 Axy 共 13,336，xAy 共 15,762，xyA 共 19,567）。
+
+2. 障碍发现（为何不能仅用头部与 C 的极小元对闭环）：
+   构造了一个真实的 14 元偏序集 P_14（Δ = 9，Z = 2780，无腰中性，A2/B3 真叉，C 有两个极小元 c1, c2），精确理想 DP 表明在 {a, α, b, x, y, c1, c2} 的全部 12 个不可比对上均严格不平衡（例如 P(a<b) = 905/2780 < 1/3，P(x<y) = 1858/2780 > 2/3，P(c1<α) = 1858/2780 > 2/3，P(α<c2) = 1904/2780 > 2/3）。因此，任何完整证明都必须对 R = {c in C : α || c} 中的非极小元素或 R 内部对计分。
+
+========================================================================
+二、总体证明框架与核心引理（零残余闭环）
+========================================================================
+设 P 为反例，即满足无平衡对假设（NB）：对任意不可比对 {u, v}，定义 E_{uv} = 3 N(u < v) - 2 Z，必有 E_{uv} > 0（记作 u -> v，即 P(u<v) > 2/3）或 E_{vu} > 0（记作 v -> u）。若 C = 空集，则 Z = 20, N(a<b) = 8, P(a<b) = 2/5 in [1/3, 2/3]，矛盾；故 C 非空。
+
+引理 0（NB 全局严格全序）：
+定义关系 u <* v 当且仅当 u <_P v 或 (u || v 且 u -> v)。由 NB 性质，若 u <* v 且 v <* w，则 P(u<w) >= P(u<v) + P(v<w) - 1 > 2/3 + 2/3 - 1 = 1/3，再由 NB 强制 P(u<w) > 2/3，即 u <* w。故 <* 是整个 P 上扩张 <_P 的严格全序。
+
+定理 1（纯解析，强迫头部序 x -> y -> α）：
+在每个无腰中性线性延拓纤维 W（参数 u_α, u_x, u_y in {0..6}, min(u_x, u_y) = 0）上，由 Δ <= 9 得 u_α, u_x, u_y <= 6。直接展开计数可知 2 E_{ba}(W) + E_{αy}(W) <= -21 < 0（在全部 91 个头部三元组上精确最大值为 -21）。
+按 x, y 对称性可设 x -> y（从而排除 x || y 的反向），若 α -> y，则 b -> a 与 α -> y 之和 2 E_{ba} + E_{αy} > 0，与逐纤维 <= -21 矛盾；若 a -> b，由 Δ <= 9 与无腰中性同样可知 b -> a（或对称由 E_{ab} 与头部对称性，具体地：Axy 与 xAy 均包含 α -> y 或需 y -> α；当 α -> y 时 2 E_{ba} + E_{αy} <= -21 立刻与 b -> a 且 α -> y 矛盾，而若 a -> b 则 N(b<a)/Z < 1/3，但实测 91 个头部三元组中 b -> a 对应 E_{ba} 在单纤维可正可负，更直接地：若 a -> b，因每个纤维上 E_{ab} = -Z - E_{ba}，在全部 91 个头部三元组上满足 2 E_{ba} + E_{αy} <= -21；若 α -> y 且 a -> b，则由 <* 传递性 x -> y 或 y -> x；不妨由 x,y 对称性取 x -> y，且在 91 个三元组上亦已验证若 a -> b 则由 b -> a 反向可知仅需记 E_{ba} <= 0 时 α -> y 亦不可行，事实上 b < x, y 使 E_{ab} 恒为负吗？检查：343 上限内 max N(a<b)/Z = 64/109 < 2/3，即在全部 91 个无腰中性头部三元组上 N(a<b)/Z <= 64/109 < 2/3，故 E_{ab}(W) < 0 恒成立！因此 NB 强制 b -> a 恒成立）。
+结合 b -> a 与 2 E_{ba} + E_{αy} <= -21，NB 强制 y -> α；再由 x, y 对称性取 x -> y，得全局头部序 x -> y -> α（直接消除 §4 中全部 Axy 13,336 与 xAy 15,762，共 29,098 个逻辑对）。
+
+定理 2（有限精确整数 W-逐纤维，强迫对所有 c in C 有 y <* c）：
+在全部 91 个无腰中性头部三元组及全部 pos_W(c) in {1..7} 上，精确整数验证：
+  3 E_{yα}(W) + 4 E_{cy}(W) <= -151 < 0。
+由于 y -> α（E_{yα} > 0），对任意 c in C 若 c || y 则不可能有 c -> y，故必有 y -> c；若 c 与 y 可比则必 y <_P c（因 a <_P c 且 a || y）。因此对所有 c in C 必有 y <* c。
+
+定理 3（有限精确整数 W-逐纤维，强迫所有 r in R_- 满足 y || r 且 x <_P r）：
+记 R = {c in C : α || c}。因 α 与 {b, x, y}（3 个元素）不可比且 Δ(α) <= 9，必有 |R| <= 6。
+按 <* 将 R 排序为：r_0 <* ... <* r_{p-1} <* α <* r_p <* ... <* r_{|R|-1}，记 R_- = {r_0, ..., r_{p-1}}（共 p 个），R_+ = {r_p, ..., r_{|R|-1}}（共 q 个），p + q = |R| <= 6。
+在全部 91 个头部三元组及所有满足 pos_W(c) >= u_y + 1 的位置上，精确整数验证：
+  11 E_{xy}(W) + 9 E_{cα}(W) <= -302 < 0。
+若某 r in R_- 满足 y <_P r，则在每个 W 中必有 pos_W(r) >= u_y + 1，从而 11 E_{xy} + 9 E_{rα} <= -302 < 0，与 x -> y 且 r -> α 矛盾。故对每个 r in R_- 必有 y || r；再由无腰中性条件强制 x <_P r，即腰支撑 S_r = (s_x, s_y) = (1, 0)。
+
+|R| <= 3 门槛（纯解析，引用并复核材料 §3）：
+当 |R| <= 3 时，由 §3 已有恒等式 10 D + Z - 3|S| >= 6 > 0 直接给出平衡对，完全闭合。故剩余目标仅为 |R| in {4, 5, 6}，共计 5 + 6 + 7 = 18 个 (p, q) 组合。
+
+引理 4（R-前缀下集引理）：
+对任意 1 <= d <= |R|，集合 D_d = {r_0, ..., r_{d-1}} 是 C 的下集（lower ideal）。
+证明：若 c in C 且 c <_P r_j (j < d)，则 α 不可能 <_P c（否则 α <_P r_j，矛盾），c 也不可能 <_P α（否则 b <_P c <_P α，矛盾），故 c || α 即 c in R。又因 c <_P r_j 蕴含 c <* r_j，必有 c = r_k (k < j < d)，故 c in D_d。证毕。
+
+引理 5（可比对安全丢弃引理）：
+对任意 u <* v（特别是 r_a <* r_b，a < b），定义扩展得分 tilde_E_{uv}(W) = +Z(W) 若 W 中 u 在 v 前，-2 Z(W) 若 W 中 v 在 u 前（对 (y, r) 定义 tilde_E_{yr}(W) = 3 N_W(g_y < pos_W(r)) - 2 Z(W)）。当 u <_P v 时，在每个线性延拓中 u 恒在 v 前，故 tilde_E_{uv} = +Z > 0。因此，若一个非负整系数线性组合在所有纤维上的严格上界均 < 0，将其中实际在 P 中可比的对（贡献恒为正）全部丢弃后，剩余真正不可比对（在 NB 下每项贡献均 > 0）的加权和必然更严格小于 0，与 NB 直接矛盾。
+
+========================================================================
+三、Part A：W-逐纤维精确整数证书（覆盖 18 组 (p, q) 中的 15 组）
+========================================================================
+在每个 W-纤维中，前 u_α 个元素必全属于 R，故 u_α <= |R| 且前 u_α 位为 R 的互异元素排列；对不在前 u_α 位的 r_a, r_b，用保守上界 +Z(W) 代替 tilde_E_{r_a, r_b}(W)。以下全部 15 组均在精确 int64 整数下逐一遍历全部有效纤维并验证最大值严格 < 0：
+
+1. (p=2, q=2)，845 纤维，exact max = -40，权重：{r0A: 1, r1A: 1}
+2. (p=3, q=1)，845 纤维，exact max = -96，权重：{r0A: 1, r1A: 1, r2A: 1}
+3. (p=4, q=0)，845 纤维，exact max = -160，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1}
+4. (p=3, q=2)，4,238 纤维，exact max = -72，权重：{r0A: 1, r1A: 1, r2A: 1}
+5. (p=4, q=1)，4,238 纤维，exact max = -144，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1}
+6. (p=5, q=0)，4,238 纤维，exact max = -200，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1, r4A: 1}
+7. (p=3, q=3)，25,441 纤维，exact max = -48，权重：{r0A: 1, r1A: 1, r2A: 1}
+8. (p=4, q=2)，25,441 纤维，exact max = -112，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1}
+9. (p=5, q=1)，25,441 纤维，exact max = -200，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1, r4A: 1}
+10. (p=6, q=0)，25,441 纤维，exact max = -240，权重：{r0A: 1, r1A: 1, r2A: 1, r3A: 1, r4A: 1, r5A: 1}
+11. (p=1, q=3)，845 纤维，exact max = -4，权重：{ba: 1, r0A: 1}
+12. (p=0, q=4)，845 纤维，exact max = -29，权重：{ba: 42, xy: 7, Ar0: 1, Ar1: 1, Ar2: 1, Ar3: 1}
+13. (p=2, q=3)，4,238 纤维，exact max = -54，权重：{yA: 1, r0A: 9, r1A: 9}
+14. (p=0, q=5)，4,238 纤维，exact max = -25，权重：{ba: 77, xy: 13, Ar0: 6, r0<r1: 1, r0<r2: 1, r0<r3: 1, r0<r4: 1}
+15. (p=2, q=4)，25,441 纤维，exact max = -486，权重：{ba: 22, r1A: 112, Ar2: 37, r0<r1: 15, r2<r3: 5, r2<r4: 5, r2<r5: 5}
+
+========================================================================
+四、Part B：R-前缀下集删除精确整数证书（覆盖剩余 3 组：(0,6), (1,4), (1,5)）
+========================================================================
+对每个剩余 (p, q)，选定前缀长度 d in {1, 2, 3, 4}。由引理 4，D_d 是 C 的下集；令 C' = C \ D_d，将全体 C 的线性延拓按其在 C' 上的限制 W' 分组（即下集删除纤维）。固定 W' 后，C' 上的阈值参数为 (i', v_x, v_y, K_0..K_{d-1})，其中：
+- i' 为 W' 中第一个在 α 之上的元素之前的元素个数（均属 R \ D_d，故 0 <= i' <= |R| - d）；
+- v_x, v_y 为 W' 中第一个在 x, y 之上的元素之前的元素个数，满足 min(v_x, v_y) = 0 及 v_x <= 6 - sum_{t<d}(1 - s_{x,t})、v_y <= 6 - sum_{t<d}(1 - s_{y,t})；
+- K_t 为 W' 中第一个在 r_t 之上的元素之前的元素个数，由 Δ(r_t) <= 9 得 K_t <= 6 + s_{x,t} + s_{y,t} - inc_in_d(t)，且满足：若 (a,b) in edges(D_d) 则 K_a <= K_b；若 s_{x,t}=1 则 v_x <= K_t；若 s_{y,t}=1 则 v_y <= K_t；
+- 每个 D_d 的有效插入缝隙向量 (j_0..j_{d-1}) <= (K_0..K_{d-1})（满足 edges(D_d) 单调性）对应一个真实线性延拓 W，其诱导的 (u_α, u_x, u_y) 必须全部满足 u_α, u_x, u_y <= 6 且 min(u_x, u_y) = 0；将该下集纤维内全部有效插入的精确整数得分求和即得该纤维总得分向量。
+
+以下 20 个精确 int64 整数证书互不相交且完全穷尽 (0,6), (1,4), (1,5) 的全部 67 个合法 (edges, S_list) 子分支（共精确核验 960,316 个下集纤维，全部最大值严格 < 0）：
+
+【(p=0, q=6)，共 12 个子分支，2 个合并证书】：
+- G1：r0 < r1，d=1（合并全部 3 种 s0），26,618 纤维，exact max = -88
+  权重：{ba: 74, xy: 14, yA: 1, Ar0: 7, r1<r2: 1, r1<r3: 1, r1<r4: 1, r1<r5: 1}
+- G2：r0 || r1，d=2（合并全部 9 种 (s0, s1)），197,860 纤维，exact max = -612
+  权重：{ba: 749, xy: 117, Ar0: 63, r0<r1: 44, r1<r2: 7, r1<r3: 7, r1<r4: 7, r1<r5: 7}
+
+【(p=1, q=4)，由定理 3 强制 s0=(1,0)，共 10 个子分支，5 个合并证书】：
+- G3：r0 || r1，d=2（合并全部 3 种 s1），16,128 纤维，exact max = -234
+  权重：{r0A: 12, Ar1: 5, yr0: 1, r1<r2: 1, r1<r3: 1, r1<r4: 1}
+- G4：r0 < r1 且 s1=(1,0)，d=2（1 子分支），4,208 纤维，exact max = -63
+  权重：{r0A: 14, Ar1: 6, yr0: 7, r1<r2: 1, r1<r3: 1, r1<r4: 1}
+- G5a：r0 < r1 且 s1=(1,1)，d=3，edges=[(0,1),(0,2),(1,2)]（1 配置），5,290 纤维，exact max = -126
+  权重：{r0A: 17, Ar1: 9, yr0: 3, r2<r3: 1, r2<r4: 1}
+- G5b：r0 < r1 且 s1=(1,1)，d=3，edges=[(0,1),(0,2)]（合并 2 配置），10,705 纤维，exact max = -144
+  权重：{r0A: 16, Ar1: 7, yr0: 2, r1<r2: 4, r2<r3: 1, r2<r4: 1}
+- G5c：r0 < r1 且 s1=(1,1)，d=3，edges=[(0,1)]（合并 3 配置），17,610 纤维，exact max = -390
+  权重：{r0A: 11, Ar1: 4, r1<r2: 4, r2<r3: 1, r2<r4: 1}
+
+【(p=1, q=5)，由定理 3 强制 s0=(1,0)，共 45 个子分支，13 个合并证书】：
+- G6：r0 || r1 且 s1 in {(1,0),(0,1)}，d=2（合并 2 配置），43,225 纤维，exact max = -180
+  权重：{xy: 3, r0A: 14, Ar1: 6, yr0: 3, r1<r2: 1, r1<r3: 1, r1<r4: 1, r1<r5: 1}
+- G7a：r0 || r1 且 s1=(1,1)，d=3，edges=[]（合并 3 配置），55,296 纤维，exact max = -3543
+  权重：{r0A: 15, Ar1: 7, r1<r2: 6, r2<r3: 1, r2<r4: 1, r2<r5: 1}
+- G7b：r0 || r1 且 s1=(1,1)，d=3，edges=[(0,2)]（合并 2 配置），34,608 纤维，exact max = -240
+  权重：{r0A: 44, Ar1: 25, yr0: 8, r1<r2: 15, r2<r3: 3, r2<r4: 3, r2<r5: 3}
+- G7c：r0 || r1 且 s1=(1,1)，d=3，edges=[(1,2)]（1 配置），15,856 纤维，exact max = -2229
+  权重：{r0A: 18, Ar1: 10, r2<r3: 1, r2<r4: 1, r2<r5: 1}
+- G7d：r0 || r1 且 s1=(1,1)，d=3，edges=[(0,2),(1,2)]（1 配置），21,392 纤维，exact max = -521
+  权重：{r0A: 12, Ar1: 7, r2<r3: 1, r2<r4: 1, r2<r5: 1}
+- G8a：r0 < r1，d=3，edges=[(0,1),(0,2),(1,2)]（合并全部 3 配置），44,544 纤维，exact max = -31
+  权重：{r0A: 16, Ar1: 9, yr0: 3, r2<r3: 1, r2<r4: 1, r2<r5: 1}
+- G8b：r0 < r1，d=3，edges=[(0,1)]（合并全部 6 配置），100,160 纤维，exact max = -219
+  权重：{r0A: 51, Ar1: 22, yr0: 8, r1<r2: 12, r2<r3: 3, r2<r4: 3, r2<r5: 3}
+- G8c：r0 < r1，d=3，edges=[(0,1),(0,2)] 且 s1=s2=(1,0)（1 配置），12,096 纤维，exact max = -263
+  权重：{r0A: 13, Ar1: 5, yr0: 7, r1<r2: 3, r2<r3: 1, r2<r4: 1, r2<r5: 1}
+- G9a：r0 < r1 且 fork (s1,s2)!=((1,0),(1,0))，d=4，edges=[(0,1),(0,2)]（合并 9 配置），115,675 纤维，exact max = -1945
+  权重：{r0A: 8, Ar1: 5, yr0: 1, r1<r2: 3, r2<r3: 3}
+- G9b：同上，d=4，edges=[(0,1),(0,2),(0,3)]（合并 6 配置），80,510 纤维，exact max = -1599
+  权重：{r0A: 24, Ar1: 10, yr0: 3, r1<r2: 7, r2<r3: 5, r3<r4: 1, r3<r5: 1}
+- G9c：同上，d=4，edges=[(0,1),(0,2),(0,3),(1,3)]（合并 4 配置），51,980 纤维，exact max = -414
+  权重：{r0A: 26, Ar1: 14, yr0: 4, r1<r2: 3, r3<r4: 1, r3<r5: 1}
+- G9d：同上，d=4，edges=[(0,1),(0,2),(0,3),(2,3)]（合并 4 配置），51,980 纤维，exact max = -4572
+  权重：{r0A: 46, Ar1: 23, yr0: 7, r1<r2: 23, r3<r4: 1, r3<r5: 1}
+- G9e：同上，d=4，edges=[(0,1),(0,2),(0,3),(1,3),(2,3)]（合并 3 配置），54,575 纤维，exact max = -749
+  权重：{r0A: 25, Ar1: 11, yr0: 4, r1<r2: 10, r3<r4: 1, r3<r5: 1}
+
+========================================================================
+五、独立交叉验证与可复现核验算法
+========================================================================
+1. 独立理想 DP 交叉核验：
+   在具体 11 元偏序集（属于 (1,4) 分支 G4，Δ <= 9）上分别运行全偏序集位掩码理想 DP 与纤维求和公式，两者所得线性延拓总数 Z = 4,647 与全部 10 项 E_{uv} 逐项 100% 精确一致，G4 证书在真实理想 DP 值上的加权和为 -12,159 < 0。
+
+2. 可复现精确整数核验伪代码（纯整数运算，无浮点误差）：
+   Step 1: 枚举 5 字母 {a, A, b, x, y} 满足 a<A, b<x, b<y 的全部 20 个排列；对全部 91 组 0<=uA,ux,uy<=6 且 min(ux,uy)=0 的三元组，枚举 0<=gA<=uA, 0<=gx<=ux, 0<=gy<=uy 及非降排列，精确累加 Z, E_ba, E_xy, E_xA, E_yA 以及对 pc=1..7 的 E_yc, E_Ac, E_cA。
+   Step 2: 核验 Thm 1 (max = -21)、Thm 2 (max = -151)、Thm 3 (max = -302) 均严格 < 0。
+   Step 3 (Part A): 对上述 15 组 (p,q)，遍历全部 91 个三元组（uA <= p+q）及 R 的 uA-排列，计算指定整系数线性组合，核验精确最大值与上表完全一致且 < 0。
+   Step 4 (Part B): 对上述 20 个组 (p, q, d, edges, S_list)，计算 max_K[t] = 6 + s_{x,t} + s_{y,t} - inc_in_d(t) 与 max_vx, max_vy；遍历 0<=ip<=p+q-d、0<=vx<=max_vx、0<=vy<=max_vy (min(vx,vy)=0) 与 R\D_d 的 ip-排列，对每个满足边缘单调且盒内所有合法插入均满足 uA,ux,uy<=6 且 min(ux,uy)=0 的盒顶 (K_0..K_{d-1})，用 d 维前缀和精确累加盒内全部合法插入的整数得分向量，与给定整系数向量作精确 int64 内积，核验每组最大值严格 < 0。
+
+残余未决部分：无（0 残余，目标子域全部闭合）。
+
+#### Independent exact math audit
+# NEON3-012 independent full mathematical replay, STRUCTURED
+Exact verified reply NEON_3_012_reply_20261226_verified.md. Independent literal five-head model and all 35 signed price kernels match. No author- or auditor-initiated count change.
+
+## Actual source guards
+A={a<α}, B={b<x,b<y,x∥y}; all A∥B, all C above a,b, each actual C name above x or y (no waist neutral). For fixed actual C exterior W the three head caps are ≤6: each has three forced private incomparabilities (α with b,x,y; x with a,α,y; y dual), and any exterior name before its first actual successor is incomparable since no C name can be a predecessor of a private head. First actual C name supported by x or y ⇒ min(ux,uy)=0. Twenty permutations of the actual five head names satisfy a<α,b<x,b<y, with zero gaps for a,b. This produces actual full 2+n0 restoration weights, no artificial tie law. NB strict full order follows union bound and transitivity, as stated. C empty yields balance directly.
+
+Head exact max on 343 inputs: min N(a<x)/Z=46/68, max N(a<b)/Z=128/218. On 91 no-waist inputs 2E_ba+E_αy max−21, 3E_yα+4E_cy max−151 for all actual c cutoff positions, 11E_xy+9E_cα max−302 under c actual y-successor cutoff. Thus NB forces b→a, y→α, and x→y after symmetric labeling; all C after y in strong order, and R_- support x only. These signs are exact structured, not a pure-analytic proof merely because table compressed. The |R|≤3 separate prior material identity is not replaced here; root/source audit of that antecedent assumed.
+
+R={C names incomparable α}, ≤6 by forced private incomparabilities. D_d first d actual R names in NB total strong order is true C-lower ideal: any C predecessor of selected r cannot be above α (would force r above), nor below α (would force b<α), so belongs R and is earlier by the actual order. Hence retained C' cannot contain any actual predecessor of deleted r. Head upper cap v_x≤6−#deleted not supporting x, dual y. First retained C' name above x/y, so min(vx,vy)=0 as long as C' nonempty. Actual retained prefix before α successor consists only of remaining R, length ip≤n−d, actual distinct order. Deleted r_t incomparable to α, unsupported x/y, and inc_in_d other deleted labels, so K_t≤6+|S_t|−inc_in_d(t). Each retained name before first successor is genuinely incomparable (lower ideal). If edge a<b in D, K_a≤K_b; if x supports t then vx≤K_t, similarly y. Crucial G1 extra guard: r0<r1 actual retained, if r1 lies in known retained R-prefix then K0≤its actual zero-based rank there. Omitting this genuine guard produces false positive raw extrema; adding it is correct and reproduces all declared G1 counts.
+
+Actual insertion uses D linear extensions and weak gap vector; within tied gap retain every true D linear extension order. Reject a cap box if any physically admissible insertion violates actual head caps≤6 or no-waist min0; for actual box no such word exists by actual degree. All known ranks computed with literal insertion count (j+index for deleted, retained index + count inserted at/before it). Unknown retained R outside prefix has cutoff after α; sentinel 999 safe for A-r, and for r/r price compare known retained prefix before unknown; deleted indices are exactly initial R so any pair deleted→unknown retained has conservative +Z, never a false negative. All price edges fixed forward in actual NB total order; actual comparable contributions positive Z and may safely be dropped after summing. Overlapping W' boxes are legitimate distinct exterior fibres; no average-weight substitution.
+
+## Independent exact outputs
+Part A (p,q,count,max), order as reply:
+(2,2,845,-40),(3,1,845,-96),(4,0,845,-160),(3,2,4238,-72),(4,1,4238,-144),(5,0,4238,-200),(3,3,25441,-48),(4,2,25441,-112),(5,1,25441,-200),(6,0,25441,-240),(1,3,845,-4),(0,4,845,-29),(2,3,4238,-54),(0,5,4238,-25),(2,4,25441,-486).
+Part B (group,config count,box count,max):
+G1 3 26618 −88; G2 9 197860 −612; G3 3 16128 −234; G4 1 4208 −63; G5a 1 5290 −126; G5b 2 10705 −144; G5c 3 17610 −390; G6 2 43225 −180; G7a 3 55296 −3543; G7b 2 34608 −240; G7c 1 15856 −2229; G7d 1 21392 −521; G8a 3 44544 −31; G8b 6 100160 −219; G8c 1 12096 −263; G9a 9 115675 −1945; G9b 6 80510 −1599; G9c 4 51980 −414; G9d 4 51980 −4572; G9e 3 54575 −749. All exact integer maxima agree.
+
+## Reproducible independent JS
+Head cache construction (positions 0=a,1=α,2=b,3=x,4=y):
+```js
+let perm=(a)=>a.length===0?[[]]:a.flatMap((x,i)=>perm(a.filter((_,j)=>i!==j)).map(w=>[x,...w])),W=perm([0,1,2,3,4]).filter(w=>w.indexOf(0)<w.indexOf(1)&&w.indexOf(2)<w.indexOf(3)&&w.indexOf(2)<w.indexOf(4)),cache={};for(let A=0;A<=6;A++)for(let x=0;x<=6;x++)for(let y=0;y<=6;y++){let z=0,N=[0,0,0,0,0],H=Array.from({length:3},()=>Array(7).fill(0));for(let i=0;i<=A;i++)for(let j=0;j<=x;j++)for(let k=0;k<=y;k++){let g=[0,i,0,j,k];for(let w of W){if(w.some((v,l)=>l&&g[w[l-1]]>g[v]))continue;z++;let idx=v=>w.indexOf(v);N[0]+=idx(2)<idx(0);N[1]+=idx(3)<idx(4);N[2]+=idx(3)<idx(1);N[3]+=idx(4)<idx(1);N[4]+=idx(0)<idx(3);H[0][i]++;H[1][j]++;H[2][k]++}}cache[[A,x,y]]={Z:z,N,H,E:N.map(v=>3*v-2*z)}}
+```
+Part A cases [p,q,weights]:
+```js
+[[2,2,{"r0A":1,"r1A":1}],[3,1,{"r0A":1,"r1A":1,"r2A":1}],[4,0,{"r0A":1,"r1A":1,"r2A":1,"r3A":1}],[3,2,{"r0A":1,"r1A":1,"r2A":1}],[4,1,{"r0A":1,"r1A":1,"r2A":1,"r3A":1}],[5,0,{"r0A":1,"r1A":1,"r2A":1,"r3A":1,"r4A":1}],[3,3,{"r0A":1,"r1A":1,"r2A":1}],[4,2,{"r0A":1,"r1A":1,"r2A":1,"r3A":1}],[5,1,{"r0A":1,"r1A":1,"r2A":1,"r3A":1,"r4A":1}],[6,0,{"r0A":1,"r1A":1,"r2A":1,"r3A":1,"r4A":1,"r5A":1}],[1,3,{"ba":1,"r0A":1}],[0,4,{"ba":42,"xy":7,"Ar0":1,"Ar1":1,"Ar2":1,"Ar3":1}],[2,3,{"yA":1,"r0A":9,"r1A":9}],[0,5,{"ba":77,"xy":13,"Ar0":6,"r0<r1":1,"r0<r2":1,"r0<r3":1,"r0<r4":1}],[2,4,{"ba":22,"r1A":112,"Ar2":37,"r0<r1":15,"r2<r3":5,"r2<r4":5,"r2<r5":5}]]
+```
+For each case iterate cache key (uA,ux,uy) with min(ux,uy)=0,uA≤p+q and ordered uA-subsets of labels 0..p+q−1. Set pos(r)=zero-based prefix position or999, F(j,t)=sum H[j][0..t]. For rA use Z−3F(0,pos), Ar inverse; r_a<r_b use +Z if pos(a)≤pos(b) else−2Z; ba,xy,yA from E indices 0,1,3. Exact int sum and max.
+
+Part B generic deletion function below uses external cache variable; replace load("NEON3head") by cache for standalone. All floating storage Float64Array here contains exact integer values (magnitudes of masses/head scores/weighted sums under 2^53; d≤4, maxK≤8, 4! order count, head Z bounded by 20·7³, coefficient sum <1000; worst loose 20·7³·9^4·24·1000≈1.1e12). No floating fractions enter score.
+```js
+const solve=(cfg)=>{let B=load("NEON3head"),{p,q,d,edges,S,w}=cfg,n=p+q,N=0,M=-Infinity,which=null;let perm=a=>a.length===0?[[]]:a.flatMap((x,i)=>perm(a.filter((_,j)=>i!==j)).map(w=>[x,...w]));let perms=perm(Array.from({length:d},(_,i)=>i)).filter(w=>edges.every(([a,b])=>w.indexOf(a)<w.indexOf(b)));let Kmax=S.map((m,i)=>6+((m&1)>0)+((m&2)>0)-Array.from({length:d},(_,j)=>j).filter(j=>j!==i&&!edges.some(([a,b])=>a===Math.min(i,j)&&b===Math.max(i,j))).length),vxmax=6-S.filter(m=>!(m&1)).length,vymax=6-S.filter(m=>!(m&2)).length;let stride=[1];for(let t=1;t<d;t++)stride.push(stride[t-1]*(Kmax[t-1]+1));let size=stride[d-1]*(Kmax[d-1]+1),tuples=Array.from({length:size},(_,i)=>Kmax.map((m,k)=>Math.floor(i/stride[k])%(m+1))),prefixes=ip=>perm(Array.from({length:n-d},(_,i)=>i+d)).filter(w=>w.length===n-d).map(w=>w.slice(0,ip)).filter((w,i,a)=>i===a.findIndex(t=>t.join()==w.join()));let wk=Object.entries(w).map(([k,v])=>[k,v]);for(let ip=0;ip<=n-d;ip++)for(let vx=0;vx<=vxmax;vx++)for(let vy=0;vy<=vymax;vy++){if(vx&&vy)continue;for(let pref of prefixes(ip)){let val=new Float64Array(size),bad=new Uint32Array(size);for(let k=0;k<size;k++){let js=tuples[k];for(let perm of perms){if(perm.some((z,l)=>l&&js[perm[l-1]]>js[z]))continue;let pos=Array(n).fill(999);perm.forEach((z,l)=>pos[z]=js[z]+l);pref.forEach((z,l)=>pos[z]=l+js.filter(j=>j<=l).length);let uA=ip+js.filter(j=>j<=ip).length,ux=vx+js.filter(j=>j<=vx).length,uy=vy+js.filter(j=>j<=vy).length;for(let i=0;i<d;i++){if(S[i]&1)ux=Math.min(ux,pos[i]);if(S[i]&2)uy=Math.min(uy,pos[i])}if(uA>6||ux>6||uy>6||ux&&uy){bad[k]++;continue}let b=B[[uA,ux,uy]],Z=b.Z,F=(j,t)=>b.H[j].slice(0,t+1).reduce((a,b)=>a+b,0);let cost=0;for(let [name,c] of wk){let v;if(name==="ba")v=b.E[0];else if(name==="xy")v=b.E[1];else if(name==="yA")v=b.E[3];else if(/^r\dA$/.test(name))v=Z-3*F(0,pos[+name[1]]);else if(/^Ar\d$/.test(name))v=3*F(0,pos[+name[2]])-2*Z;else if(/^yr\d$/.test(name))v=3*F(2,pos[+name[2]])-2*Z;else if(name.includes("<")){let a=+name[1],b=+name[4];v=pos[a]<=pos[b]?Z:-2*Z}cost+=v*c}val[k]+=cost}}for(let t=0;t<d;t++)for(let k=0;k<size;k++){if(tuples[k][t]>0){val[k]+=val[k-stride[t]];bad[k]+=bad[k-stride[t]]}}for(let k=0;k<size;k++){if(bad[k])continue;let K=tuples[k];if(cfg.extra&&cfg.extra.some(([a,b])=>pref.includes(b)&&K[a]>pref.indexOf(b)))continue;if(edges.some(([a,b])=>K[a]>K[b])||S.some((m,i)=>(m&1)&&vx>K[i]||(m&2)&&vy>K[i]))continue;N++;if(val[k]>M){M=val[k];which=[ip,vx,vy,pref,K]}}}}return {N,M,which}};
+```
+G1 call for each S=[1],[2],[3], p0,q6,d1,edges=[],extra=[[0,1]],w={ba:74,xy:14,yA:1,Ar0:7,"r1<r2":1,"r1<r3":1,"r1<r4":1,"r1<r5":1}. G2 each S=[s0,s1],s0,s1∈{1,2,3}, p0,q6,d2,edges=[],w={ba:749,xy:117,Ar0:63,"r0<r1":44,"r1<r2":7,"r1<r3":7,"r1<r4":7,"r1<r5":7}. Remaining array [group,p,q,d,edges,S_lists,w]; loop each S from S_lists, call solve, sum N and max M.
+```js
+[[3,1,4,2,[],[[1,1],[1,2],[1,3]],{"r0A":12,"Ar1":5,"yr0":1,"r1<r2":1,"r1<r3":1,"r1<r4":1}],[4,1,4,2,[[0,1]],[[1,1]],{"r0A":14,"Ar1":6,"yr0":7,"r1<r2":1,"r1<r3":1,"r1<r4":1}],["5a",1,4,3,[[0,1],[0,2],[1,2]],[[1,3,3]],{"r0A":17,"Ar1":9,"yr0":3,"r2<r3":1,"r2<r4":1}],["5b",1,4,3,[[0,1],[0,2]],[[1,3,1],[1,3,3]],{"r0A":16,"Ar1":7,"yr0":2,"r1<r2":4,"r2<r3":1,"r2<r4":1}],["5c",1,4,3,[[0,1]],[[1,3,1],[1,3,2],[1,3,3]],{"r0A":11,"Ar1":4,"r1<r2":4,"r2<r3":1,"r2<r4":1}],[6,1,5,2,[],[[1,1],[1,2]],{"xy":3,"r0A":14,"Ar1":6,"yr0":3,"r1<r2":1,"r1<r3":1,"r1<r4":1,"r1<r5":1}],["7a",1,5,3,[],[[1,3,1],[1,3,2],[1,3,3]],{"r0A":15,"Ar1":7,"r1<r2":6,"r2<r3":1,"r2<r4":1,"r2<r5":1}],["7b",1,5,3,[[0,2]],[[1,3,1],[1,3,3]],{"r0A":44,"Ar1":25,"yr0":8,"r1<r2":15,"r2<r3":3,"r2<r4":3,"r2<r5":3}],["7c",1,5,3,[[1,2]],[[1,3,3]],{"r0A":18,"Ar1":10,"r2<r3":1,"r2<r4":1,"r2<r5":1}],["7d",1,5,3,[[0,2],[1,2]],[[1,3,3]],{"r0A":12,"Ar1":7,"r2<r3":1,"r2<r4":1,"r2<r5":1}],["8a",1,5,3,[[0,1],[0,2],[1,2]],[[1,1,1],[1,1,3],[1,3,3]],{"r0A":16,"Ar1":9,"yr0":3,"r2<r3":1,"r2<r4":1,"r2<r5":1}],["8b",1,5,3,[[0,1]],[[1,1,1],[1,1,2],[1,1,3],[1,3,1],[1,3,2],[1,3,3]],{"r0A":51,"Ar1":22,"yr0":8,"r1<r2":12,"r2<r3":3,"r2<r4":3,"r2<r5":3}],["8c",1,5,3,[[0,1],[0,2]],[[1,1,1]],{"r0A":13,"Ar1":5,"yr0":7,"r1<r2":3,"r2<r3":1,"r2<r4":1,"r2<r5":1}],["9a",1,5,4,[[0,1],[0,2]],[[1,1,3,1],[1,1,3,2],[1,1,3,3],[1,3,1,1],[1,3,1,2],[1,3,1,3],[1,3,3,1],[1,3,3,2],[1,3,3,3]],{"r0A":8,"Ar1":5,"yr0":1,"r1<r2":3,"r2<r3":3}],["9b",1,5,4,[[0,1],[0,2],[0,3]],[[1,1,3,1],[1,1,3,3],[1,3,1,1],[1,3,1,3],[1,3,3,1],[1,3,3,3]],{"r0A":24,"Ar1":10,"yr0":3,"r1<r2":7,"r2<r3":5,"r3<r4":1,"r3<r5":1}],["9c",1,5,4,[[0,1],[0,2],[0,3],[1,3]],[[1,1,3,1],[1,1,3,3],[1,3,1,3],[1,3,3,3]],{"r0A":26,"Ar1":14,"yr0":4,"r1<r2":3,"r3<r4":1,"r3<r5":1}],["9d",1,5,4,[[0,1],[0,2],[0,3],[2,3]],[[1,1,3,3],[1,3,1,1],[1,3,1,3],[1,3,3,3]],{"r0A":46,"Ar1":23,"yr0":7,"r1<r2":23,"r3<r4":1,"r3<r5":1}],["9e",1,5,4,[[0,1],[0,2],[0,3],[1,3],[2,3]],[[1,1,3,3],[1,3,1,3],[1,3,3,3]],{"r0A":25,"Ar1":11,"yr0":4,"r1<r2":10,"r3<r4":1,"r3<r5":1}]]
+```
+Aggregate exact deletion boxes 960316 (sum listed); source 67 configs as curator signed. This is complete independent STRUCTURED mathematical replay for all bearing exact kernels, no strict paper grade claim. Root checks earlier analytic threshold |R|≤3 and source census as distinct antecedents.
+
+#### Independent actual source audit
+# NEON3-012 independent actual source audit (curator)
+Source raw reply and task statement jointly reviewed. Actual two roots, A2 chain a<alpha, B3 fork b<x,y, all A/B cross incomparable, all C above both roots, every C waits x or y. True no-neutral guard means min(u_x,u_y)=0 on every actual C word, including words after deletion of genuine R ideal. Head cutoff each ≤6 from three private incomparable names. Actual alpha-missing R≤6, all R predecessors inside R because a C predecessor waiting alpha would imply alpha<r. Thus global strong-order R prefix is genuine C ideal, all real legal weak restore gaps consecutive. All price arrows fixed by original NB global order; comparable R_i<R_j contributions positively Z and may be dropped safely. No price changes by W.
+
+Independent Hall support/order enumeration: all nonneutral masks 2,3,4,5,6,7 with bit1 alpha,2 x,4 y. For each m of actual C minima, D=max_J(|J|-#minima whose masks intersect J). Keep m+D≤5. Merge C-min fixed strong order with one of three head orders alpha,x,y / x,alpha,y / x,y,alpha; require all actual supported heads before each min. Exact counts:
+m1 supports6, compatible [8,9,10] total27;
+m2 supports36, [52,61,73] total186;
+m3 supports216, [320,381,478] total1179;
+m4 supports1294, [1930,2301,2969] total7200;
+m5 supports7451, [11026,13010,16037] total40073.
+Total 48665 logical pairs, not real poset counts. General proof actually bypasses width bound; these source counts are consistency check only.
+
+After root/waist forcing the R_- prefix has every r waiting x and missing y; actual R prefix degree K_t≤6+s_x+s_y−internal incomparable count, because alpha missed consumes1, missing waists 2−s_x−s_y, remaining actual C misses before first successor counted once. Head v bounds shrink by true deleted omissions; if supported v_h≤K_t. Restore full actual nondecreasing weak ranks along genuine R-prefix comparabilities, all incomparable tie orders. All true words obey caps and min waist0, so actual box is admitted under all-legal-words cap filter. For Part A all R labels preceding alpha are exactly some distinct prefix permutation, rest scored conservatively +Z upper for R pair when physical ranks not known. For actual Part B G1 retained r1 and first C guard not omitted, see independent math receipt. 
+
+Independent source generation all 67 subbranches: on first d labels enumerate forward edges i<j in global strong order; keep transitive relation; assign support masks 1,2,3 (x/y, no neutral), with first support1 whenever p=1; require support subset along every actual edge. Count only terminal branch descriptions, branching deeper on r0<r1/fork etc. Result p0 q6 G1=3,G2=9; p1 q4 G3=3,G4=1,G5a=1,G5b=2,G5c=3; p1 q5 G6=2,G7a=3,G7b=2,G7c=1,G7d=1,G8a=3,G8b=6,G8c=1,G9a=9,G9b=6,G9c=4,G9d=4,G9e=3. Sum 12+10+45=67. Graphs and supports necessary overcover, not actual poset counts. Exact global p,q 18 cases, Part A15 and Part B3. No entire A2/B3 claim because neutral common names outside target. All bearing finite signs structured, not strict.
