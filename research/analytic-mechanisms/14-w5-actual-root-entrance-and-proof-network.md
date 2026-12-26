@@ -13449,3 +13449,1651 @@ Coefficient of K strictly negative by discriminant−119. Since K≥r+1, it is b
 Both selected raw positive, actual first retained c3 forces raw P=Q0,S≥0. Both selected positive actual p=q0 and q<c1 always. At p=q0, Epq=−Z/2, so base7Epq+4Eqc1=Z/2. Actual chronology J=(5/2)Z, reverse−(7/2)Z. Matched weak square swaps c1/c2, same actual head caps p=q0 and shared s (neither supports s), hence pair−Z. Unmatched reverse negative; excess c2 later debt bounded (n−m)_+ m(65+20S) since Z=10+8s≤10+8(S+2).
 Actual one-initial c1 first, c2 positive: p=q1,K=S+1+[j≤S], literal J=25−39K≤−14−39S. Actual c2 first,c1 positive reverse: p0,q1,K≥S+1, q all before c1, J=7Epq=−35−7K≤−42−7S. True both initial tie q2,K=S+2: chronology p1 exact20−34K, reverse p0 Fq prefix1 exact−20−22K, sum−56K=−112−56S. Hence distinct borders/corner reserve≥m(42+7S)+n(14+39S)+112+56S.
 If S0 positive grid p=q=s0, forward price25, total excess debt≤150<168 minimum border+corner reserve. If S≥1,n>m, debt−reserve affine n, maximum at n=m or5; n=m negative. At n5 coefficient in S is20m(5−m)−7m−251<0, so max S1. There exact difference upper −85m²+376m−433<0 by negative discriminant. Common square unused negative. n≤m immediately strict. Same fixed original price on all actual guards; no native profile signs. Two exact R13 logical groups strictly analytic candidate.
+
+
+## Three whole actual sizes A1/B5, A1/B6, A1/B7 — independent source OR and exact mathematical closure
+
+Root independent exact arithmetic and curator full actual source audit PASS, 2026-12-26. Three mathematical STRUCTURED whole sizes, **40/45**, strict remains 28/45. All true A/B cross-incomparable, B unique root b and all common C above roots, no C below B. The bare private H=B−{b} has at least one actual minimum and at most four in width5 (adjoin a). For ≥4 use signed width-independent 1961/common-lower stopping (all complete strict lower sets {b}).
+
+A1/B5: h1 ordinal actual second rank, N=5, strict by original fixed rank law. h3 sole follower: nonempty true support T, C empty two exchangeable heads, otherwise m1–3 NEON2/3 and C4–5 NEON4 and single-support Astra A, all other original orders already all C. h2 all 14 ordered follower support/relation configurations and 21 original merges: T≤6 and each true B nonroot rank≥2 forces a→all H. Two follower supports nonempty, relation r<s entails X⊆Y; p→q and r→s original strong order (not imposed physically). W/N/U/D/S/A/P/T actual zero and p-only minimum OR: nozero implies first retained letter has marked real predecessor; unique zero or all selected zero implies same after deletion, and unique p-only selected/absent excludes p as sole predecessor. If first retained letter has deleted minimum predecessor then that marked cutoff is zero; no artificial minzero for U/D. These are true marked full-law cutoff guards. Exactly 86 fixed-price guards independently replayed 268283 states, max −3, sums F−2256559331,Z1905543100. All incomparable original charges. Full mathematical whole size.
+
+A1/B6: h1 true unique second p, under NB p→a since P(a<p)=2P(a<b)<2/3; every other actual private head rank≥3,T≤7 forces a→R. Strict fixed score 10E_pa+5E_av+sum E_vw as given below. h2 two true secondary minima, at most one before a by combined truncated rank≥5T/7; one-before analytic, all-after 99 true support and transitive follower configurations,159 strong merges. D_h=4+d_h, actual supported selected minima lower k and unsupported degree subtract, literal ties. If unique eligible p-omitting min and k>0, retained first is original minimum above p, or exception unique actual minimum k0. Multiple eligible minima covered by two-name selection; no minzero forced. Independent stages 141/310537/−19,18/14776/−3,190/1097763/−4,11/30582/−27,16/167014/−19. h3 C empty or true s<t all original C covered prior chain; incomparable follower 49 masks/90 true orders all C. h≥4 strict actual quartet. Full mathematical whole size.
+
+A1/B7: T≤8, original full projected T-weighted law gives P(a,i)≥1/4+P(0,i)/8>1/3 for i>0 in strong private order, hence only first private head 0 can precede a. h1 unique actual second forces 0→a; h3 signed strong-winner lower containment on {a,three true heads} forces a→heads; h≥4 quartet. Enumerated transitive natural masks (not physical strong constraints), 4114 true mask tuples,5866 original slots, full degree cap L_i=3+actual comparable neighbors. Remaining direct prices valid on min0; hence only true C-min omitting all six can survive. Such actual c has cutoff≤3 and two incomparable selected minima ≤2, others remain in exterior, ordinary support omitted means increment by true i≤cap. Unique all-omitting c with positive cutoff forces retained first true minimum above some head, min retained cap0. Double exact physical ties counted once each. All 86 original fixed-price bank independently exact: direct5841/29832176 max0, nozero25/84223 −12, one173/2035068 −14, unique2/15540 −96, two2/25452 −615. No W4 width assumption. Full mathematical whole size.
+
+### A1/B5 exact reproducible certificate
+
+**A1/B5 h2 certificate — 86/86 guards, 268,283 cutoff cases, STRUCTURED.** I reran the independent insertion replay against the exact file before transcribing it.
+
+The original `certificate.txt` is 3,782 bytes, ASCII, one space between fields, LF line endings including the final LF, without a header.
+
+SHA-256 `27c2ee7c6943fe6cec74ad0fd6c3e1acf1e27aa00d27d0b924aa30e993b1b36b`
+
+## 1. Exact machine-readable certificate
+
+The schema is `guard case_count max_F sum_F sum_Z term...`. Every term `wxy` denotes \(w(3N(x<y)-2Z)\). The original strong order is encoded losslessly in the guard, decoded in §2.
+
+```text
+1100N 385 -30 -186942 169484 1rs 2ap
+1100U0 2730 -254 -13648548 9371994 1cp
+1100U1 2730 -33 -7457466 9371994 1qr 1rs 1pc 1cq
+1100U2 2730 -5 -5924898 9371994 1pq 1rs 1ap 1qc 1cr
+1100U3 2730 -156 -8205642 9371994 1ap 1rc 1cs
+1100U4 2730 -213 -10647534 9371994 1rs 1ap 1sc
+1101W 840 -74 -708926 709592 1rq 1ap
+1102W 840 -74 -708926 709592 1rq 1ap
+1110N 300 -17 -61381 99479 1pq 3ap
+1110U0 2520 -127 -9251969 6742015 1cp
+1110U1 2520 -57 -4019367 6742015 1qr 1pc 1cq
+1110U2 2520 -21 -4023294 6742015 1pq 1qc 1cr
+1110U4 2520 -86 -7948489 6742015 1ap 1sc
+1110D33 5600 -93 -43218147 56447884 1ap 1rc 1cd
+1110S3 1400 -114 -1969701 2001504 2pq 1qr 4ap 2rc
+1111W 720 -28 -1064944 477328 3rq 2ap
+1112W 720 -28 -1064944 477328 3rq 2ap
+1200N 343 -90 -91497 135618 1pq 3ap
+1200U0 2646 -165 -10145025 8409738 1cp
+1200U1 2646 -165 -10145025 8409738 1cq
+1200U3 2646 -114 -18290007 8409738 2pq 2qr 2ap 3rc 2cs
+1200U4 2646 -135 -9161190 8409738 1rs 1ap 1sc
+1200D22 5625 -567 -60146237 68147704 1rs 1qc 1dr 1cd
+1200A 1146 -135 -2865360 1712240 3pq 2qc 1cr
+1200P1 3650 -696 -41163993 25944690 1dq
+1200P2 3650 -210 -30540894 25944690 1cr 1dc
+1200P3 3650 -315 -22438194 25944690 1rs 1qc 1dr 1cd
+1200P4 3650 -347 -21760293 25944690 1qc 1cr 1rd 1ds
+1200P5 3650 -193 -44796459 25944690 3pq 2sd
+1201W 784 -78 -772110 612576 1rq 1ap
+1300N 357 -78 -106155 148827 1pq 3ap
+1300U0 2982 -152 -13391938 10030730 1cp
+1300U1 2982 -132 -18007908 10030730 1pc 2cq
+1300U4 2982 -81 -10185351 10030730 1rs 1ap 1sc
+1300D22 6625 -271 -65859800 84360916 1pq 1qc 1dr 1cd
+1300D23 6625 -240 -95940245 84360916 1pq 1qc 1cr 1rd
+1300D33 6625 -477 -88446573 84360916 1ap 1rc 1cd
+1300S3 1657 -210 -4281144 2990263 2pq 1qr 4ap 2rc
+1300A 1157 -102 -960942 1678726 3pq 4ap 2qc
+1300P1 4368 -596 -49326507 33286665 1dq
+1300P2 4368 -174 -39536952 33286665 1cr 1dc
+1300P3 4368 -139 -23738901 33286665 1pq 1rs 1qc 1dr 1cd
+1300P4 4368 -351 -21986652 33286665 2pq 2ap 2qc 1cr 1rd 1ds
+1300P5 4368 -163 -32612307 33286665 1pq 1rs 1qc 1cr 1sd
+1301W 854 -66 -844746 708990 1rq 1ap
+1310N 364 -84 -176190 139286 2pq 7ap
+1310U0 3612 -93 -15086731 11747468 1cp
+1310U1 3612 -84 -21554398 11747468 1qr 4ba 2cq
+1310U4 3612 -69 -15450704 11747468 1ap 1sc
+1310D22 8750 -186 -50917770 106532348 1pq 1qc 1cr
+1310D23 8750 -186 -50917770 106532348 1pq 1qc 1cr
+1310D33 8750 -105 -92537634 106532348 1ap 1rc 1cd
+1310S3 1862 -108 -2998519 3050426 2pq 1qr 5ap 2rc
+1310A 1287 -48 -755310 1658458 3pq 4ap 2qc
+1310P1 5136 -329 -47452157 35704759 1dq
+1310P2 5136 -376 -49926376 35704759 1cr 1dc
+1310P3 5136 -275 -33451646 35704759 1pq 1qc 1dr 1cd
+1310P4 3736 -108 -19396067 19604183 3pq 2qc 2cr 1rd
+1310T 9216 -3 -276685506 252933338 1cr 1rd 1de
+1310P5 5136 -421 -62768122 35704759 1cr 1sd
+1311W 966 -33 -673200 781452 1rq 1ap
+2100W 784 -36 -612576 612576 1pq 1rs
+2200W 840 -84 -1178468 709592 1pq 1rs
+2210W 720 -45 -774216 477328 2pq 1ap
+2300W 854 -21 -873792 708990 2pq 1ap
+2310N 364 -10 -107408 139286 1pq 1ap
+2310U0 3612 -93 -15086731 11747468 1cq
+2310U1 3612 -93 -15086731 11747468 1cq
+2310U2 3612 -3 -70657555 11747468 6pq 1cr
+2310U3 3612 -69 -19370927 11747468 1pq 1rc
+2310U4 3612 -18 -12544070 11747468 1ap 1sc
+3100W 854 -48 -651024 708990 1pq 1rs 1ap
+3200W 854 -18 -1247928 708990 1pq 1rs
+3300W 876 -51 -903012 768504 2pq 1rs 1ap
+3310N 283 -33 -52135 92240 1pq 3ap
+3310U0 3150 -79 -14509995 8971404 1pq 1cp
+3310U1 3150 -99 -18995697 8971404 1pc 2cq
+3310U3 3150 -4 -13816878 8971404 1pq 1rc
+3310U4 3150 -37 -11148051 8971404 1ap 1sc
+3310D22 8075 -223 -72691368 85677204 1pq 1qc 1dr 1cd
+3310A 1120 -48 -2500248 1380207 3pq 2qc 1cr
+3310P1 4197 -267 -38927702 23816956 1dq
+3310P2 4197 -36 -162967035 23816956 7cr 3qd 8dc
+3310P3 4197 -204 -35346611 23816956 3pq 3qc 2dr 2cd
+3310P4 4197 -378 -63950064 23816956 5pq 1cr 3rd
+3310P5 4197 -386 -84157486 23816956 3pq 2sd
+```
+
+## 2. Complete guard and original-order decoder
+
+The first four characters of every guard are `XYfl`.
+
+- `X` and `Y` are the actual head predecessor masks of `r` and `s`, respectively. Bit 1 is `p`, bit 2 is `q`.
+- `f=1` means the actual relation `r<s`. Require `X & ~Y == 0` in this case.
+- `f=0` means actual incomparability `r||s`.
+- `l=0,1,2` selects the original strong order on \(H\) from `pqrs`, `prqs`, `prsq`.
+- For `l>=1` require that `X` excludes `q`. For `l=2` require that `Y` excludes `q` as well.
+
+Every complete marked original order starts with `ba`. These two characters indicate the strong direction of the incomparable roots. They are never imposed as a literal permutation constraint.
+
+Here is executable Python decoding each original strong order and constructing the full true marked relation. The returned ordered list `variables` also fixes the coordinate convention for the cutoff box.
+
+```python
+def decode(key):
+    X, Y, f, ell = map(int, key[:4])
+    kind = key[4]
+    horder = ("pqrs", "prqs", "prsq")[ell]
+
+    assert X in (1, 2, 3) and Y in (1, 2, 3)
+    assert f in (0, 1)
+    assert not f or not (X & ~Y)
+    assert ell < 1 or not (X & 2)
+    assert ell < 2 or not (Y & 2)
+
+    def insert(word, i, x):
+        return word[:i] + x + word[i:]
+
+    if kind in "WN":
+        order = horder
+    elif kind == "U":
+        order = insert(horder, int(key[5]), "c")
+    elif kind == "D":
+        i, j = map(int, key[5:7])
+        assert i <= j
+        order = insert(insert(horder, j, "d"), i, "c")
+    elif kind == "S":
+        assert key[5:] == "3"
+        order = "pqrcs"
+    elif kind == "A":
+        order = "pqcrs"
+    elif kind == "P":
+        order = insert("pqcrs", int(key[5]), "d")
+    elif kind == "T":
+        assert key == "1310T"
+        order = "pqcrdes"
+    else:
+        raise ValueError(key)
+
+    selected = "".join(x for x in "cde" if x in order)
+    variables = "pqrs" + selected
+    labels = variables + "ab"
+    strong = "ba" + order
+
+    # Complete actual strict relation, including transitive pairs.
+    R = {("b", x) for x in variables}
+    for i, h in enumerate("pq"):
+        if X & (1 << i):
+            R.add((h, "r"))
+        if Y & (1 << i):
+            R.add((h, "s"))
+    if f:
+        R.add(("r", "s"))
+    for x in selected:
+        R.add(("a", x))
+        if kind in "PT" and x in "de":
+            R.add(("p", x))
+
+    assert all(strong.index(x) < strong.index(y) for x, y in R)
+    assert all((x, z) in R
+               for x, y in R for h, z in R if y == h)
+
+    return variables, labels, strong, R
+```
+
+For clarity, all suffix orders occurring beyond W and N are listed here with the leading `ba` included.
+
+```text
+U0 bacpqrs
+U1 bapcqrs
+U2 bapqcrs
+U3 bapqrcs
+U4 bapqrsc
+D22 bapqcdrs
+D23 bapqcrds
+D33 bapqrcds
+S3 bapqrcs
+A bapqcrs
+P1 bapdqcrs
+P2 bapqdcrs
+P3 bapqcdrs
+P4 bapqcrds
+P5 bapqcrsd
+T bapqcrdes
+```
+
+Identical strong orders in this list can have different actual supports or different cutoff guards.
+
+## 3. Actual support selection and exhaustive OR
+
+A zero minimum is an **actual minimum of \(C\)** with empty \(H\)-predecessor set. A p-only minimum is an actual minimum of \(C\) with exact \(H\)-predecessor set \(\{p\}\). The full support set is used, including genuine transitive predecessors.
+
+The exceptional-slot dictionary in the original verifier is
+
+```python
+harder = {
+    "1100": "",
+    "1110": "3",
+    "1200": "2",
+    "1300": "23",
+    "1310": "23",
+    "2310": "",
+    "3310": "2",
+}
+```
+
+A string such as `"23"` represents the set of two exceptional slots \(\{2,3\}\). All slots are zero-based counts of preceding labels in the specified original merged order.
+
+Apply the following disjoint priority rules.
+
+1. **W** applies to every compatible four-digit code outside `harder`. No C label is selected.
+2. **N** applies to a code in `harder` having no actual zero minimum. No C label is selected.
+3. **Ui** applies if a zero minimum occurs outside its exceptional-slot set. Select the first such minimum `c` in original strong order. Its slot `i` is relative to `pqrs`.
+4. **Dij** applies if at least two zero minima exist and all their slots are exceptional. Select the first two `c,d` in original order, with `i<=j` relative to `pqrs`. Both have empty support. Other zero minima may remain outside.
+5. **S3** applies if exactly one zero minimum `c` exists and its slot is 3.
+6. The remaining cases have exactly one zero minimum `c` in slot 2. The merged order is `pqcrs`. **A** applies if there is no actual p-only minimum.
+7. **Pi** applies when at least one p-only minimum `d` exists. Its slot is relative to `pqcrs`, hence \(1\le i\le5\). For codes other than `1310`, select the first such `d` in original strong order.
+8. For `1310`, prioritize a p-only minimum outside slot 4 if one exists. Otherwise, when all p-only minima have slot 4, use **1310P4** for exactly one such minimum and **1310T** for at least two. In T select the first two such minima `d,e` in original order.
+
+All other true minima and their actual support relations remain in the exterior. None are artificially removed or assigned zero cutoff.
+
+The selected C support masks are therefore exactly
+
+```python
+selected_masks = {
+    "W": (),
+    "N": (),
+    "U": (0,),
+    "D": (0, 0),
+    "S": (0,),
+    "A": (0,),
+    "P": (0, 1),
+    "T": (0, 1, 1),
+}
+```
+
+In particular, **D and P can have identical merged orders while representing different actual marked posets**.
+
+## 4. Exact cutoff domain
+
+Let `variables`, `labels`, `strong`, `R` be returned by `decode`. The following code reproduces the exact domain over which each row's statistics were computed.
+
+```python
+from itertools import product
+
+def cutoff_domain(key):
+    variables, labels, strong, R = decode(key)
+    kind = key[4]
+
+    upper = {
+        x: 9 - sum(
+            y != x and (x, y) not in R and (y, x) not in R
+            for y in labels
+        )
+        for x in variables
+    }
+
+    for values in product(*(range(upper[x] + 1)
+                            for x in variables)):
+        u = dict(zip(variables, values))
+
+        if any(u[x] > u[y] for x, y in R
+               if x in u and y in u):
+            continue
+
+        if kind not in "WUD" and min(values) != 0:
+            continue
+
+        if kind == "A" or key == "1310P4":
+            if min(u[x] for x in variables if x != "p") != 0:
+                continue
+
+        yield values
+```
+
+The rectangular degree bounds subtract every actual incomparable among the marked labels, including `a` and selected C minima.
+
+The extra first-letter tests are justified as follows.
+
+- In N, S, A, P and T, all actual zero minima are marked. The first remaining exterior letter must have a marked nonroot predecessor. Otherwise it would be an unselected actual zero minimum. Thus at least one nonroot cutoff vanishes.
+- In A and `1310P4`, every p-only minimum is also either absent or marked. If `p` alone had cutoff zero, the first exterior letter would be an unselected actual p-only minimum. Thus at least one cutoff other than `p` vanishes.
+- An empty exterior has every cutoff zero.
+- W, U and D require neither test. In particular, the D rows include every nested cutoff with all coordinates positive.
+
+## 5. Literal direct replay algorithm
+
+For independent reconstruction, the following executable reference implementation uses only Python's standard library. It expresses the same mathematics as the optimized C++ verifier. It is intended for transparent reconstruction, with the C++ implementation preferable for speed.
+
+```python
+from itertools import permutations, product
+from math import prod
+
+def verify_row(line):
+    key, count, maximum, sum_f, sum_z, *terms = line.split()
+    expected = tuple(map(int, (count, maximum, sum_f, sum_z)))
+    variables, labels, strong, R = decode(key)
+
+    price = [(int(t[:-2]), t[-2], t[-1]) for t in terms]
+    assert price
+
+    for w, x, y in price:
+        assert w > 0
+        assert strong.index(x) < strong.index(y)
+        assert (x, y) not in R
+        assert (y, x) not in R
+
+    upper = [
+        9 - sum(y != x and (x, y) not in R and (y, x) not in R
+                for y in labels)
+        for x in variables
+    ]
+    radix = [u + 1 for u in upper]
+    stride = [prod(radix[:j]) for j in range(len(radix))]
+    size = prod(radix)
+    F = [0] * size
+    Z = [0] * size
+
+    for pi in permutations(labels):
+        pos = {x: i for i, x in enumerate(pi)}
+
+        if any(pos[x] > pos[y] for x, y in R):
+            continue
+
+        f = sum(w * (3 * int(pos[x] < pos[y]) - 2)
+                for w, x, y in price)
+
+        def gap_visit(j, low, idx):
+            if j == len(pi):
+                F[idx] += f
+                Z[idx] += 1
+                return
+
+            x = pi[j]
+
+            if x in "ab":
+                if low == 0:
+                    gap_visit(j + 1, 0, idx)
+                return
+
+            h = variables.index(x)
+            for g in range(low, radix[h]):
+                gap_visit(j + 1, g, idx + g * stride[h])
+
+        gap_visit(0, 0, 0)
+
+    # Prefix sums on the FULL rectangular domain.
+    # Apply nesting and first-letter filters only afterward.
+    for step, rad in zip(stride, radix):
+        for i in range(step, size):
+            if (i // step) % rad:
+                F[i] += F[i - step]
+                Z[i] += Z[i - step]
+
+    scores = []
+    masses = []
+
+    for u in cutoff_domain(key):
+        idx = sum(g * t for g, t in zip(u, stride))
+        assert Z[idx] > 0, (key, u, Z[idx])
+        assert F[idx] < 0, (key, u, F[idx])
+        scores.append(F[idx])
+        masses.append(Z[idx])
+
+    actual = len(scores), max(scores), sum(scores), sum(masses)
+    assert actual == expected, (key, actual, expected)
+    return actual
+```
+
+The literal permutations impose only the true marked relation `R`. Neither `ba` nor the global strong order restricts the physical permutations. Roots always have gap zero. Weak ties receive every compatible literal ordering exactly once.
+
+For each cutoff \(u\), \(Z[u]\) is the full marked extension count over a retained exterior word and \(F[u]\) is the raw, unnormalized price. `sum_F` and `sum_Z` are sums over the relaxed cutoff domain for audit purposes. The mathematical contradiction uses the same fixed price summed over actual retained words.
+
+## 6. Exhaustive guard generator and checksums
+
+This reproduces the complete set of row identifiers independently of the supplied certificate.
+
+```python
+from itertools import product, combinations_with_replacement
+
+def all_keys():
+    for X, Y, f, ell in product(
+            range(1, 4), range(1, 4), range(2), range(3)):
+
+        if f and (X & ~Y):
+            continue
+        if ell >= 1 and (X & 2):
+            continue
+        if ell == 2 and (Y & 2):
+            continue
+
+        k = f"{X}{Y}{f}{ell}"
+
+        if k not in harder:
+            yield k + "W"
+            continue
+
+        L = harder[k]
+        yield k + "N"
+
+        for i in range(5):
+            if str(i) not in L:
+                yield k + "U" + str(i)
+
+        for i, j in combinations_with_replacement(L, 2):
+            yield k + "D" + i + j
+
+        if "3" in L:
+            yield k + "S3"
+
+        if "2" in L:
+            yield k + "A"
+            for i in range(1, 6):
+                yield k + "P" + str(i)
+
+            if k == "1310":
+                yield k + "T"
+
+
+with open("certificate.txt", encoding="ascii") as source:
+    lines = source.read().splitlines()
+
+keys = [line.split()[0] for line in lines]
+assert len(keys) == len(set(keys)) == 86
+assert set(keys) == set(all_keys())
+assert len(set(k[:4] for k in keys)) == 21
+
+results = [verify_row(line) for line in lines]
+assert sum(x[0] for x in results) == 268283
+assert max(x[1] for x in results) == -3
+assert sum(x[2] for x in results) == -2256559331
+assert sum(x[3] for x in results) == 1905543100
+```
+
+Expected group-level output from the optimized direct verifier is reproduced here.
+
+```text
+group rows cases maximum sum_F sum_Z
+A 4 4710 -48 -7081860 6429631
+D 9 65425 -93 -620675544 782952584
+N 7 2396 -10 -781708 924220
+P 20 85355 -36 -926244418 577664774
+S 3 4919 -108 -9249364 8042193
+T 1 9216 -3 -276685506 252933338
+U 28 84756 -3 -403762119 267424532
+W 14 11506 -18 -12078812 9171828
+PASS 21 private orders, 86 guards, 268283 cutoff cases, sum_F -2256559331, sum_Z 1905543100
+```
+
+The independent two-stage insertion calculation additionally gives
+
+```text
+PASS 86 guards, 268283 cutoff cases
+minimum -F/(weight sum times mass) 1/41745 1310T
+```
+
+
+
+### A1/B6 author mathematical proof (independent exact arithmetic accepted)
+
+# A1/B6 actual h2 and h1 results
+
+**Both assigned sources are complete, pending independent review.**
+
+| Actual source | Result | Proof grade |
+|---|---|---|
+| Exactly two genuine secondary heads, h2 | All private topologies, all original strong orders, arbitrary genuine \(C\) | **STRUCTURED**, with a strict analytic first branch |
+| Unique genuine secondary head, h1 | All remaining four-name topologies, arbitrary genuine \(C\) | **STRICT**, width- and degree-independent |
+
+The h2 proof uses 99 canonical private relations, 159 compatible strong orders of the five heads, and a common restoration procedure involving at most two actual \(C\)-minima. The h1 proof uses a single fixed rank inequality.
+
+## 1. Shared actual source and comparison convention
+
+Let \(A=\{a\}\), with \(B\) consisting of a root \(b\) and five nonroot names. Every \(A/B\) pair is incomparable. Every common name in \(C\) lies above both roots and none lies below a private head.
+
+Under NB, fix the original global strong order once. It is transitive because every directed triangle would require its three forward probabilities to sum to more than two.
+
+For any original comparison, use raw scores
+\[
+E_{xy}=3N(x<y)-2Z.
+\]
+
+An original forward incomparable arrow has positive total score under NB. An actual forward comparable pair contributes \(+Z\). It is therefore permissible to retain the latter in a nonnegative combination.
+
+For opposite orientations the exact counting identity is
+\[
+E_{yx}=-Z-E_{xy}.
+\tag{1}
+\]
+
+Every reversal used below is determined by the original strong order. No physical word determines a comparison direction.
+
+## 2. A common STRICT lemma for the branch with one private nonroot before \(a\)
+
+This lemma applies to h1 and h2. It does not require a width or degree bound.
+
+Suppose \(p\) is the unique private nonroot strongly before \(a\). Let \(R\) comprise the four other private nonroots, all strongly after \(a\). Thus
+\[
+p\to a\to R.
+\]
+
+In particular \(p\) is a true minimal element of \(B-\{b\}\). Choose \(v\) once as the first actual \(R\)-name in the original strong order. It is minimal in \(R\).
+
+Let \(k\) be the number of genuine \(R\)-incomparables of \(v\), so \(0\le k\le3\). Define
+\[
+X=E_{pa},\qquad A_v=E_{av},\qquad
+U=\sum_{\substack{w\in R\\w\parallel v}}E_{vw}.
+\]
+
+The single fixed score is
+\[
+\boxed{G=10X+5A_v+U.}
+\tag{2}
+\]
+
+I prove \(G\le0\) under the original full extension counts.
+
+### 2.1 Genuine prefix decomposition
+
+Delete \(a\). Every true remaining extension starts with \(b\). Let \(I\) be its private prefix before the first common name, or the full private part if \(C\) is empty. Write
+\[
+T=|I|+1,\qquad 2\le T\le7.
+\]
+
+There are exactly \(T\) legal positions for restoring \(a\).
+
+Freeze the actual ideal \(I\) and the exact remaining suffix. The private prefix now ranges uniformly over the literal extensions of \(I\). Every such extension has exactly the same \(T\) restoration positions.
+
+For this conditional calculation, use raw scores per prefix word, taking their mean over the uniform extensions of \(I\). Restoring original multiplicity simply multiplies the resulting inequalities by the number of these prefix words.
+
+If \(p\notin I\), then \(X=-2T\), while \(A_v\le T\) and \(U\le3T\). Hence \(G\le-12T\).
+
+Suppose henceforth \(p\in I\). Put
+\[
+J=I\cap R,\qquad s=|J|=T-3.
+\]
+
+Since the actual private position of \(p\) is at least two,
+\[
+X\le T-6.
+\tag{3}
+\]
+
+### 2.2 The selected \(v\) is absent from the prefix
+
+If \(v\notin J\), all \(s\) included \(R\)-names are incomparable with \(v\), since \(v\) is minimal in \(R\) and \(I\) is an ideal.
+
+Thus
+\[
+A_v=T,\qquad U\le T(k-3s).
+\]
+
+Using \(k\le3\) and (3),
+\[
+\begin{aligned}
+G
+&\le10(T-6)+5T+T(3-3s)\\
+&=-3(T-4)(T-5)\le0.
+\end{aligned}
+\tag{4}
+\]
+
+The last inequality uses the integrality of \(T\).
+
+### 2.3 The selected \(v\) is present
+
+Let \(\rho\) be the mean rank of \(v\) within the projected \(J\)-word under the genuine uniform extension law on \(I\).
+
+Every \(R\)-name preceding \(v\) is incomparable with it. The \(a\)-restoration count before \(v\) is bounded above by \(2+\rho\), allowing \(b\) and possibly \(p\) before \(v\).
+
+Consequently
+\[
+A_v\le3(2+\rho)-2T,\qquad
+U=T(k+3-3\rho).
+\]
+
+Substitution into (2) gives
+\[
+G\le -30+T(k+3)+3(5-T)\rho.
+\tag{5}
+\]
+
+Here \(4\le T\le7\).
+
+When \(T=4\), \(\rho=1\) and the bound is at most \(-3\). When \(T=5\), it is at most zero.
+
+For \(T=6,7\) and \(k\le2\), use \(\rho\ge1\). Equation (5) is then at most \(-3\) and \(-1\), respectively.
+
+It remains to handle \(k=3\), meaning that \(v\) is isolated in the actual induced \(R\).
+
+**If \(p<v\)**, delete \(v\) inside the conditional prefix. For each fixed remaining prefix order, \(v\) may be restored in every position after \(p\). Its rank within \(J\) is therefore uniform on a terminal interval of \(1,\ldots,s\). Thus
+\[
+\rho\ge(s+1)/2=(T-2)/2.
+\]
+Equation (5), for \(T=6,7\), gives
+\[
+G\le-\frac32(T-5)(T-6)\le0.
+\tag{6}
+\]
+
+**If \(p\parallel v\)**, then \(v\) is isolated in the prefix after removing \(b\). Its rank among \(p\) and the \(s\) members of \(J\) is uniform on \(1,\ldots,s+1\).
+
+Write \(\theta=\Pr(v<p)\) in the genuine conditional prefix. We have
+\[
+\theta\ge\frac1{s+1},\qquad
+\rho=\frac{s+2}{2}-\Pr(p<v)=\frac{s}{2}+\theta.
+\]
+
+The occurrence of \(v<p\) also improves (3) to
+\[
+X\le T-6-3\theta,
+\]
+because \(p\) then has private position at least three.
+
+For \(T=6\), equation (5) with this additional slack gives
+\[
+G\le\frac32-33\theta<0.
+\]
+For \(T=7\), it gives
+\[
+G\le-36\theta<0.
+\]
+
+These cases exhaust the actual relation between \(p\) and \(v\).
+
+Every genuine conditional sector has \(G\le0\). Summing with its exact positive multiplicity preserves the inequality. All comparisons in (2) are original forward incomparable pairs, contradicting NB.
+
+This proves the common lemma.
+
+## 3. Root-order reduction for h2
+
+In h2 name the true secondary minima \(p,q\) according to their globally fixed strong order \(p\to q\). Name the three remaining private nonroots \(r,s,t\) in their original strong order \(r\to s\to t\).
+
+The names \(r,s,t\) need not be physically comparable.
+
+Again delete \(a\) and use the genuine \(T\) restoration positions.
+
+Every nonsecondary private nonroot has at least two genuine private predecessors including \(b\). Its actual rank is at least three, so
+\[
+\Pr(a<h)\ge\frac37>\frac13,\qquad h=r,s,t.
+\]
+
+Under NB these three names strongly follow \(a\).
+
+The two secondary names have distinct ranks at least two and three in some order. Their combined truncated ranks satisfy
+\[
+\min(j_p,T)+\min(j_q,T)\ge\frac57 T.
+\]
+For \(T=2\) this is immediate. For \(T\ge3\), the left side is at least five.
+
+Summing over genuine deleted words,
+\[
+\Pr(a<p)+\Pr(a<q)\ge\frac57>\frac23.
+\]
+
+Both secondary names therefore cannot strongly precede \(a\).
+
+Since \(p\to q\), there are only two possibilities.
+
+1. \(p\to a\to q,r,s,t\), closed by the strict lemma of Section 2.
+2. \(a\to p\to q\), with all five private nonroots strongly after \(a\).
+
+The remaining h2 proof concerns the second possibility.
+
+## 4. Exact h2 topology and canonical strong source
+
+For \(h=r,s,t\), let \(T_h\) be its complete true secondary support in \(\{p,q\}\). Use masks
+\[
+1=\{p\},\quad2=\{q\},\quad3=\{p,q\}.
+\]
+Each support is nonempty because these are genuine nonminimal private heads.
+
+Encode the actual private relations among the three followers by
+\[
+m=[r<s]+2[r<t]+4[s<t].
+\]
+
+The transitive possibilities are
+\[
+m\in\{0,1,2,3,4,6,7\}.
+\]
+
+For any true follower relation \(h<h'\), require
+\[
+T_h\subseteq T_{h'}.
+\tag{7}
+\]
+
+These conditions are sufficient for the true private order as well as necessary. There are no unlisted possible relations because \(p,q\) are precisely the secondary minima, and the follower names have already been ordered by the original strong order.
+
+Use a key \((m,ijk)\), where \(i,j,k\) are the three support masks of \(r,s,t\), respectively.
+
+The complete canonical source is
+
+| Follower-relation mask \(m\) | Support triples | \(pq\,rst\) | \(prq\,st\) | \(prs\,qt\) | \(prstq\) |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 27 | 27 | 9 | 3 | 1 |
+| 1 | 15 | 15 | 6 | 3 | 1 |
+| 2 | 15 | 15 | 6 | 2 | 1 |
+| 3 | 9 | 9 | 4 | 2 | 1 |
+| 4 | 15 | 15 | 5 | 2 | 1 |
+| 6 | 11 | 11 | 4 | 2 | 1 |
+| 7 | 7 | 7 | 3 | 2 | 1 |
+| **Total** | **99** | **99** | **37** | **16** | **7** |
+
+Indeed \(p\) must strongly precede every follower, since every follower is genuinely above \(p\) or \(q\), and \(p\to q\). The sole additional freedom is the location of \(q\) among the fixed \(r,s,t\) order. The first followers preceding \(q\) must omit \(q\) from their true support.
+
+Thus there are
+\[
+\boxed{99\text{ canonical private relations},\qquad159\text{ compatible five-head orders}.}
+\]
+
+These are logical private support/order sources, not actual-poset counts.
+
+## 5. True head cap law for h2
+
+Let \(H=(p,q,r,s,t)\) and let \(E\) denote the entire transitive private relation on \(H\).
+
+The head \(h\) is incomparable with \(a\) and with precisely \(4-d_h\) other heads, where \(d_h\) is its number of comparable neighbors in \(H\). Therefore its remaining degree cap is
+\[
+\boxed{D_h=4+d_h.}
+\tag{8}
+\]
+
+Freeze a genuine full word \(W\in\operatorname{LE}(C)\). As before let \(u_h\) count the letters before its first true successor of \(h\), or the full length if there is no successor.
+
+Then
+\[
+0\le u_h\le D_h,\qquad
+u_h\le u_j\quad\text{for every }h<j\text{ in }E.
+\tag{9}
+\]
+
+Write \(\mathcal U(E)\) for this integer cap domain.
+
+### Private completion histogram
+
+For every physical extension \(\pi\) of \(H\), assign weakly increasing gaps in its literal order within their caps. If exactly \(j\) heads occupy gap zero, then \(b\) precedes these heads and \(a\) can be placed in exactly
+\[
+z=j+2
+\]
+positions among \(b\) and those \(j\) heads.
+
+There are exactly
+\[
+n_{ap}=\min(z,2+\operatorname{index}_{\pi}(p))
+\]
+such positions putting \(a\) before \(p\), with zero-based indexing.
+
+For two heads, the count for their physical comparison is \(z\) times the corresponding indicator in \(\pi\).
+
+This counts each physical private extension and tie order once. Inclusive five-dimensional prefix sums convert the exact-gap histograms into the raw cap tables.
+
+Only the actual relations of \(E\) constrain physical \(\pi\). The original strong order never constrains this enumeration.
+
+For every fixed original score \(F\),
+\[
+F(P)=\sum_{W\in\operatorname{LE}(C)}F(u(W)).
+\tag{10}
+\]
+
+## 6. h2 source reduction and the actual omission guard
+
+The pointwise cap calculation supplies a fixed negative score for 141 of the 159 five-head branches.
+
+The remaining 18 all have the original order \(pqrst\). Their precise keys are
+\[
+\begin{gathered}
+(0,113),\\
+(2,111),(2,113),(2,121),(2,123),(2,131),(2,133),\\
+(3,113),(3,131),(3,133),\\
+(4,133),\\
+(6,113),(6,123),(6,133),\\
+(7,111),(7,113),(7,133),(7,333).
+\end{gathered}
+\tag{11}
+\]
+
+For each of these 18 branches there is a common negative score on the subdomain \(u_p=0\).
+
+Consequently the source is closed if \(C=\varnothing\) or every genuine \(C\)-minimum is above \(p\). In either situation every actual word has \(u_p=0\).
+
+Otherwise fix the actual set
+\[
+K=\{c\in\min C:p\parallel c\}.
+\]
+It is nonempty.
+
+The essential new restoration distinction is between one and several genuine members of this set.
+
+### 6.1 Common support ideals
+
+For each actual \(C\)-minimum \(x\), let
+\[
+S_x=\{h\in H:h<x\},
+\]
+using head bit order \(1,2,4,8,16\).
+
+The exact ideal domain consists of all masks such that
+\[
+j\in S_x,\ h<j\text{ in }E
+\quad\Longrightarrow\quad h\in S_x.
+\tag{12}
+\]
+
+Since all 18 branches have strong head order \(pqrst\), the strong slot \(i\) of \(x\) is the number of these five names strongly before it.
+
+Compatibility requires
+\[
+\operatorname{bitlength}(S_x)\le i\le5,
+\tag{13}
+\]
+with bit length zero for the empty mask.
+
+For all branches except \((7,333)\), the selected names come from \(K\), so their mask omits bit \(1\).
+
+For \((7,333)\) the selection below instead considers all actual \(C\)-minima. This is a separate structural guard addressing the exceptional surviving support.
+
+### 6.2 Exact one- and two-name restoration
+
+Choose \(n\in\{1,2\}\) genuine minima \(x_1,\ldots,x_n\). Delete exactly these names, retaining every other label of \(C\), and freeze a genuine remaining word \(V\).
+
+Let \(v_h\) be its private caps. Let \(k_j\) be the prefix length before the first true successor of \(x_j\) in \(V\), with the terminal convention.
+
+The exact necessary bounds are
+\[
+v_h\le D_h-\#\{j:h\notin S_j\},
+\tag{14}
+\]
+\[
+\max_{h\in S_j}v_h\le k_j\le5-n+|S_j|,
+\tag{15}
+\]
+with a zero lower bound for an empty maximum.
+
+For (14), every deleted unsupported name is a real incomparability of \(h\) beyond the incomparable prefix in \(V\).
+
+For (15), each selected minimum has \(5-|S_j|\) unsupported private heads and \(n-1\) incomparable selected companions. Its first \(k_j\) remaining letters are also incomparable with it. Their sum is at most nine.
+
+If \(h\in S_j\), every successor of \(x_j\) is a successor of \(h\), giving the lower bound.
+
+Restore each \(x_j\) at every weak placement \(i_j=0,\ldots,k_j\). When two placements tie, include both physical orders. Otherwise use the unique placement-compatible order.
+
+For a physical order \(\pi\) of the restored names, their zero-based full \(C\)-ranks are
+\[
+r_j=i_j+\operatorname{index}_{\pi}(j).
+\]
+
+The full cap formula is
+\[
+\boxed{
+u_h=\min\left(
+v_h+\sum_j\mathbf1_{\{i_j\le v_h\}},
+\min_{j:h\in S_j}r_j
+\right).
+}
+\tag{16}
+\]
+
+An empty second minimum is omitted.
+
+The raw count for \(h<x_j\) is obtained by clipping the single coordinate \(u_h\) to \(\min(u_h,r_j)\) in the private completion table. The count for a selected pair uses its literal physical order times \(Z\).
+
+Every full extension gives a unique retained word, placement vector, tie order, and private completion. Conversely every restored combination is physically valid. Hence the complete rectangular sum preserves the original law, without any equalization of exterior words.
+
+### 6.3 The surviving single-name types
+
+A type is denoted by \((S_x,i)\), meaning its actual private support and globally fixed strong slot.
+
+Among 201 selected logical types arising from (11)–(13), 190 have a fixed negative price on the unrestricted one-name restoration domain.
+
+The remaining types are exactly
+
+| Private key | Remaining single-name types |
+|---|---|
+| \((2,113)\) | \((2,4)\) |
+| \((2,133)\) | \((0,2),(0,3)\) |
+| \((3,113)\) | \((0,3)\) |
+| \((3,133)\) | \((0,3)\) |
+| \((6,133)\) | \((0,2)\) |
+| \((7,113)\) | \((0,3)\) |
+| \((7,133)\) | \((0,3),(2,3)\) |
+| \((7,333)\) | \((0,2),(1,2)\) |
+
+There are 11 remaining types. The other ten private keys in (11) have no remaining selected type.
+
+### 6.4 Exactly one eligible minimum
+
+Outside the exceptional key, suppose \(K=\{x\}\).
+
+In the one-name deletion model, if \(k_x>0\), the first retained letter is a genuine original \(C\)-minimum.
+
+Indeed, if it had a predecessor in the original \(C\), its only possible predecessor would be the deleted \(x\). That would make it a successor of \(x\), contradicting \(k_x>0\).
+
+Since \(x\) was the only original minimum omitting \(p\), the first retained letter must be above \(p\). Therefore \(v_p=0\).
+
+This proves the genuine restricted guard
+\[
+\boxed{k_x=0\quad\text{or}\quad v_p=0.}
+\tag{17}
+\]
+
+It does not require that \(k_x=0\) always.
+
+For the exceptional key \((7,333)\), when there is exactly one actual \(C\)-minimum, deleting that unique minimum gives \(k_x=0\).
+
+The verifier closes every one of the 11 surviving types on its respective restricted domain.
+
+### 6.5 At least two eligible minima
+
+Outside the exceptional key, choose two actual members of \(K\) in their original strong order \(x\to y\).
+
+For the exceptional key choose two actual \(C\)-minima in their original strong order.
+
+If either has an already closed type, the one-name argument suffices. Otherwise both belong to the corresponding row of the remaining-type table.
+
+Their strong slots satisfy \(i_x\le i_y\). Both possible support orders are included when the slots tie. This yields exactly 16 ordered type-pair tests across the eight remaining private keys, including repetitions of a type because two distinct actual minima can have the same support and strong slot.
+
+The exact two-name restoration (14)–(16), without assuming that the smaller cutoff is zero, supplies a fixed negative score on every one of these 16 pair domains.
+
+This closes all multiple-minimum cases.
+
+### 6.6 Exhaustion
+
+The structural OR is now complete.
+
+- The \(p\to a\) branch is closed analytically.
+- Of the 159 orders with \(a\to p\), 141 are closed on their full cap domains.
+- The other 18 close when \(u_p=0\) on every word.
+- Otherwise select the genuine eligible minimum set.
+- A single unrestricted type certificate closes every applicable occurrence of the 190 types.
+- The remaining 11 types close when there is one eligible minimum by (17), or by the unique genuine minimum condition of the exceptional key.
+- The 16 ordered type-pair certificates close all cases with at least two eligible minima.
+
+No actual minimum is discarded without either retaining it in the physical word or summing over every legal placement.
+
+**There is no remaining h2 source.**
+
+## 7. Exact integer verification results
+
+The proof uses a library of 59 small positive integer scores. A score is admitted only when all its named directions are consistent with the original source guard.
+
+For each fixed guard, a single score must be negative over its entire matrix of physical parameters.
+
+The algorithm never selects a score for an individual matrix row.
+
+| Verification stage | Successful source tests | Integer parameter rows | Largest certified maximum |
+|---|---:|---:|---:|
+| Full five-head cap domain | 141 | 310537 | −19 |
+| Remaining private orders, \(u_p=0\) | 18 | 14776 | −3 |
+| Unrestricted single-minimum types | 190 | 1097763 | −4 |
+| Restricted single-minimum types | 11 | 30582 | −27 |
+| Ordered selected pairs | 16 | 167014 | −19 |
+
+These are proof-domain counts with different guards, not additive actual-poset counts.
+
+## 8. Full self-contained h2 verifier
+
+The following program uses Python and NumPy. It requires no optimization package and no external data. It performs solely integer certificate verification.
+
+A code such as `ap2pqrs` means \(E_{ap}+2E_{pq}+E_{rs}\). The name `x` denotes the first restored genuine minimum and `y` the second.
+
+```python
+from itertools import (
+    combinations, combinations_with_replacement,
+    permutations, product
+)
+from collections import Counter
+import re
+import numpy as np
+
+H = 'pqrst'
+
+gaps = np.array(
+    list(combinations_with_replacement(range(9), 5)),
+    dtype=np.int64
+)
+
+codes = """
+aprsst apqr2rs2st rq xp xq pqrsstqxxr aprxxs aprssx pqxr aprssxxt
+2aprsst2tx ap2pqst pqrs apqrst apst ap2pq2qrst qrrspxxq pqqxxr aprq
+ap appqrsqxxr appqqrstrxxs rsxt appq appqqrrxxs apstrxxs 3ap2pq2qxxr
+2aprx appqxs appqsx rxxy appqrs ap2pqrs qrpxxq qrsx ap2pqstxs apsxxt
+apsttx qrrxxy appqqrst2rxxs strxysxy aprs apqr2rs ap2pq ap2pq2rs3qx2xr
+3apqr3rs 3apqr5rs 14ap9pq6rs11qx6xr apqr2rx2xs pqqxyrxy appqqr2rxxs
+2ap2pqxs ap2pq2qrsx 12ap23pq11xs qrrxysxy 2ap2pqrxysxy pq appqrx appqrxxs
+""".split()
+
+prices = [
+    [(p, int(k or 1))
+     for k, p in re.findall(r'(\d*)([a-z]{2})', c)]
+    for c in codes
+]
+
+assert len(prices) == 59
+
+stats = Counter()
+worst = [-10**12] * 5
+rows = Counter()
+
+
+def prove(stage, Q, M):
+    # Q contains fixed ORIGINAL comparison directions.
+    # One price must work for ALL rows of M.
+    assert M.shape[1] == len(Q) and len(M) > 0
+
+    for price in prices:
+        if all(p in Q for p, k in price):
+            b = sum(
+                k * M[:, Q.index(p)]
+                for p, k in price
+            )
+
+            if b.max() < 0:
+                stats[stage] += 1
+                rows[stage] += len(M)
+                worst[stage] = max(
+                    worst[stage], int(b.max())
+                )
+                return True
+
+    return False
+
+
+def source():
+    # Followers r,s,t are named in original strong order.
+    # E contains the full true transitive relations.
+    for m in range(8):
+        F = [
+            e for i, e in enumerate(['rs', 'rt', 'st'])
+            if m >> i & 1
+        ]
+
+        for a in product([1, 2, 3], repeat=3):
+            E = F + [
+                x + y
+                for y, b in zip('rst', a)
+                for i, x in enumerate('pq')
+                if b >> i & 1
+            ]
+
+            if all(
+                x + t in E
+                for x, y in E
+                for z, t in E
+                if y == z
+            ):
+                yield (
+                    m,
+                    100*a[0] + 10*a[1] + a[2]
+                ), E
+
+
+def table(E):
+    # True incomparability degree caps.
+    D = np.array([
+        4 + sum(x in p for p in E)
+        for x in H
+    ])
+
+    U = np.array(
+        list(product(*(range(d+1) for d in D))),
+        dtype=np.int64
+    )
+
+    U = U[np.logical_and.reduce([
+        U[:, H.index(x)] <= U[:, H.index(y)]
+        for x, y in E
+    ])]
+
+    # Column zero is Z.
+    # Other columns are raw E scores for ap
+    # and all ten unordered private pairs.
+    A = np.zeros(
+        tuple(D+1) + (12,),
+        dtype=np.int64
+    )
+
+    labels = ['ap'] + [
+        x+y for x, y in combinations(H, 2)
+    ]
+
+    for w in permutations(H):
+        # Physical permutations use only true relations.
+        if any(w.index(x) > w.index(y) for x, y in E):
+            continue
+
+        # Convert monotone physical gaps to pqrst coordinates.
+        g = gaps[:, [w.index(x) for x in H]]
+        g = g[(g <= D).all(axis=1)]
+
+        # Number of placements of a in gap zero.
+        z = (g == 0).sum(axis=1) + 2
+
+        def raw(x, y):
+            if x == 'a':
+                n = np.minimum(z, 2+w.index(y))
+            else:
+                n = z * (w.index(x) < w.index(y))
+            return 3*n - 2*z
+
+        A[tuple(g.T)] += np.column_stack(
+            [z] + [raw(x, y) for x, y in labels]
+        )
+
+    # Inclusive five-axis prefix sums.
+    for j in range(5):
+        A = A.cumsum(j)
+
+    return D, U, A, labels
+
+
+def core(A, U, L, Q):
+    X = A[tuple(U.T)]
+
+    return np.column_stack(
+        [X[:, 0]] + [
+            X[:, 1+L.index(p)]
+            if p in L
+            else -X[:, 0] - X[:, 1+L.index(p[::-1])]
+            for p in Q
+        ]
+    )
+
+
+def restore(D, U, A, L, Q, masks):
+    # masks has length one or two.
+    I = np.array([
+        [bool(s >> j & 1) for j in range(5)]
+        for s in masks
+    ])
+
+    n = len(I)
+
+    # Remaining private degree budget.
+    V = U[(U + (~I).sum(axis=0) <= D).all(axis=1)]
+
+    # True selected-minimum cutoff bounds.
+    hi = [5-n+s.bit_count() for s in masks]
+    dims = tuple(k+1 for k in hi)
+
+    lo = np.array([
+        (V*e).max(axis=1)
+        for e in I
+    ]).T
+
+    ok = (lo <= hi).all(axis=1)
+    V, lo = V[ok], lo[ok]
+
+    # Dimensions are the selected physical slots,
+    # the retained private cap vector and comparison columns.
+    R = np.zeros(
+        dims + (len(V), 1+len(Q)+5*n+n-1),
+        dtype=np.int64
+    )
+
+    for slots in np.ndindex(dims):
+        # Both literal orders are included at equal slots.
+        for w in permutations(range(n)):
+            if n == 2 and slots[w[0]] > slots[w[1]]:
+                continue
+
+            rank = [
+                slots[j] + w.index(j)
+                for j in range(n)
+            ]
+
+            u = V + sum(i <= V for i in slots)
+
+            for e, r in zip(I, rank):
+                u = np.where(
+                    e,
+                    np.minimum(u, r),
+                    u
+                )
+
+            X = core(A, u, L, Q)
+            z = X[:, 0]
+
+            F = []
+
+            # Raw head-before-selected-minimum scores.
+            for r in rank:
+                for h in range(5):
+                    W = u.copy()
+                    W[:, h] = np.minimum(W[:, h], r)
+
+                    F.append(
+                        3*A[tuple(W.T)][:, 0] - 2*z
+                    )
+
+            # Literal physical x versus y.
+            if n == 2:
+                F.append(z * (1 if w[0] == 0 else -2))
+
+            R[slots] += np.column_stack([X] + F)
+
+    # Complete rectangular restoration.
+    for j in range(n):
+        R = R.cumsum(j)
+
+    blocks = []
+
+    for k in np.ndindex(dims):
+        ok = (lo <= k).all(axis=1)
+
+        # First two columns retain k_x and v_p,
+        # followed by Z and the raw scores.
+        blocks.append(
+            np.column_stack([
+                np.full(len(V), k[0]),
+                V[:, 0],
+                R[k]
+            ])[ok]
+        )
+
+    return np.vstack(blocks)
+
+
+def orient(Q, M, slots):
+    # slots now means ORIGINAL strong slots.
+    P = Q.copy()
+    Y = M[:, 3:].copy()
+
+    for j, i in enumerate(slots):
+        for h, x in enumerate(H):
+            y = 'xy'[j]
+
+            P.append(x+y if h < i else y+x)
+
+            if h >= i:
+                k = len(Q) + 5*j + h
+                Y[:, k] = -M[:, 2] - Y[:, k]
+
+    if len(slots) == 2:
+        P.append('xy')
+
+    return P, Y
+
+
+def run(key, E):
+    D, U, A, L = table(E)
+
+    ideals = [
+        s for s in range(32)
+        if all(
+            not s >> H.index(y) & 1
+            or s >> H.index(x) & 1
+            for x, y in E
+        )
+    ]
+
+    for i in range(4):
+        # Global strong order with a first.
+        w = 'ap' + 'rst'[:i] + 'q' + 'rst'[i:]
+
+        if any(w.index(x) > w.index(y) for x, y in E):
+            continue
+
+        # Actual incomparable private strong pairs.
+        Q = ['ap'] + [
+            x+y
+            for x, y in combinations(w[1:], 2)
+            if x+y not in E
+        ]
+
+        X = core(A, U, L, Q)
+
+        # Stage zero, full cap domain.
+        if prove(0, Q, X[:, 1:]):
+            continue
+
+        # All remaining private orders must be pqrst.
+        assert i == 0
+
+        # Stage one, no p-omitting minimum.
+        assert prove(1, Q, X[U[:, 0] == 0, 1:])
+
+        special = key == (7, 333)
+        left = []
+
+        for s in ideals:
+            # Outside the exceptional source, select
+            # only actual minima omitting p.
+            if not special and s & 1:
+                continue
+
+            M = restore(D, U, A, L, Q, [s])
+
+            for i in range(s.bit_length(), 6):
+                P, Y = orient(Q, M, [i])
+
+                # Stage two, unrestricted single.
+                if prove(2, P, Y):
+                    continue
+
+                left.append((s, i))
+
+                # Stage three, genuine unique eligible
+                # minimum forces k=0 or v_p=0.
+                if special:
+                    cut = M[:, 0] == 0
+                else:
+                    cut = (M[:, 0] == 0) | (M[:, 1] == 0)
+
+                assert prove(3, P, Y[cut])
+
+        # Stage four, any two distinct eligible minima,
+        # ordered by their original strong order.
+        for s, i in left:
+            for t, j in left:
+                if i > j:
+                    continue
+
+                M = restore(D, U, A, L, Q, [s, t])
+                P, Y = orient(Q, M, [i, j])
+
+                assert prove(4, P, Y)
+
+        print(key, left)
+
+
+catalog = list(source())
+assert len(catalog) == 99
+
+for key, E in catalog:
+    run(key, E)
+
+assert [stats[i] for i in range(5)] == [
+    141, 18, 190, 11, 16
+]
+
+assert [rows[i] for i in range(5)] == [
+    310537, 14776, 1097763, 30582, 167014
+]
+
+assert worst == [-19, -3, -4, -27, -19]
+
+print(stats)
+print(rows)
+print(worst)
+```
+
+The execution reproduced
+
+```text
+(0, 113) []
+(2, 111) []
+(2, 113) [(2, 4)]
+(2, 121) []
+(2, 123) []
+(2, 131) []
+(2, 133) [(0, 2), (0, 3)]
+(3, 113) [(0, 3)]
+(3, 131) []
+(3, 133) [(0, 3)]
+(4, 133) []
+(6, 113) []
+(6, 123) []
+(6, 133) [(0, 2)]
+(7, 111) []
+(7, 113) [(0, 3)]
+(7, 133) [(0, 3), (2, 3)]
+(7, 333) [(0, 2), (1, 2)]
+Counter({2: 190, 0: 141, 1: 18, 4: 16, 3: 11})
+Counter({2: 1097763, 0: 310537, 4: 167014,
+         3: 30582, 1: 14776})
+[-19, -3, -4, -27, -19]
+```
+
+The numerical bound is comfortably within signed 64-bit arithmetic. There are at most \(120\cdot9^5\cdot7\) private completions in the coarse box, and at most 162 placement/order possibilities for two selected minima. The largest coefficient sum in the supplied price library is 46. Even using twice the total completion count to bound each absolute raw score gives a bound below \(10^{12}\).
+
+The price library was discovered computationally. Its validation above uses only the stated integer counts and inequalities.
+
+## 9. Separate h1 result — unique genuine secondary head
+
+Suppose \(B=\{b,p\}\cup R\), with \(|R|=4\), and \(p\) the unique genuine secondary minimum. Then
+\[
+b<p<R
+\]
+in the true order, with arbitrary induced relations on \(R\).
+
+Delete \(a\) and use the same genuine restoration variable \(T\) from Section 2. Write
+\[
+\mu=\mathbb E_{\operatorname{LE}(P-a)} T.
+\]
+
+Every deleted word has exactly one restoration before \(b\) and exactly two before \(p\), including the case where a common letter intervenes before \(p\). Therefore
+\[
+\Pr(a<b)=\frac1\mu,\qquad
+\Pr(a<p)=\frac2\mu.
+\]
+
+If \(\mu\le3\), the root pair is balanced.
+
+If \(3<\mu\le6\), the pair \(a,p\) is balanced.
+
+If \(\mu>6\), then \(p\to a\) under NB. Every \(v\in R\) has genuine private rank at least three, so
+\[
+\Pr(a<v)\ge\frac37>\frac13.
+\]
+Thus \(a\to R\) under NB.
+
+The strict fixed-score lemma of Section 2 now applies verbatim.
+
+This covers all possible actual relations on \(R\), including the four-element antichain that cannot be excluded by a width-four argument. There are no restrictions on common supports or exterior words.
+
+Consequently the entire h1 source is **STRICT**, without a degree or width assumption.
+
+## 10. Mechanism usage and source audit
+
+The relevant earlier mechanisms are the unified map’s L0/L1/L2/L5 layers, Chapter 14’s A1 fixed-rank and first-after-\(a\) lemmas, [Chapter 04’s earlier unique-second 1270 replacement](https://github.com/YinzhuCheng/one-third-two-thirds/blob/be7c66ec41248449f201be35aa136fb225888e8d/research/analytic-mechanisms/04-d9-non-w5-coverage-dependency-matrix.md), and the [Chapter 14 prior selected-minimum restoration](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ca04f843c3385e1d3bb4ae16a993381301f8b53a/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md).
+
+### Successful new applications
+
+| Established mechanism | Distinct actual target and guard | Outcome |
+|---|---|---|
+| Ch14 genuine A1 rank formula and ordinal-prefix guard | Unique-secondary N6 with four unrestricted remaining private labels | **STRICT success.** All h1 sources, independent of width and degree |
+| Ch04 1270 conditional prefix rank and Ch14 first-after-\(a\) comparison | Exactly one arbitrary original private nonroot before \(a\), including \(p\parallel v\) and the isolated-\(v\) case | **STRICT success.** One common price \(10X+5A_v+U\), with explicit conditional rank compensation |
+| Map L0/L1, global order and genuine support capacity | Exactly two secondary heads and three further private names | **Success.** 99 canonical private relations and 159 compatible head orders |
+| Map L2/L5 and earlier genuine private cap law | Arbitrary true \(C\)-word in the h2 source | **STRUCTURED success.** 141 full private-order branches |
+| Selected-minimum restoration from Ch14 | Nonempty actual set of \(p\)-omitting minima, including a unique member whose retained cutoff need not vanish | **STRUCTURED success.** New guard \(k=0\) or \(v_p=0\) for the unique eligible member |
+| Ch14 multi-minimum restoration and fixed original prices | Two selected actual minima with arbitrary retained minima and all literal tie orders | **STRUCTURED success.** 16 residual ordered type-pair domains |
+
+### Conditional or insufficient attempts
+
+The private-head pointwise score search left the 18 orders listed in (11). Those were incomplete price domains, not counterexamples.
+
+Unrestricted single-minimum restoration left 11 logical types. Their failure motivated the actual unique-eligible and double-selected guards.
+
+The chained-follower numerical prices were not automatically transferred. The h2 source has different genuine relations, degree budgets, and surviving original comparisons.
+
+The previous h3 proof was not reverified or counted again.
+
+### Transfer and scope
+
+The strict lemma applies across widths and incomparability degrees. The h2 cap and restoration calculation uses \(\Delta\le9\), but imposes no additional width condition.
+
+This yields a new width-independent actual h2 result at D9 and a separate unrestricted h1 result. The structured and strict proof grades remain distinct.
+
+**No residual remains in either assigned source.** I have not independently assembled or promoted the entire A1/B6 size class, which also requires the coordinator’s existing coverage of the other genuine secondary counts and topologies.
+
+No repository or Notion writes were made. The complete verifier is supplied inline for independent mathematical and source review.
+
+### A1/B7 exact reproducible mathematical proof
+
+**A1/B7 is mathematically complete, STRUCTURED finite.** The proof covers every actual rooted B topology and every actual common filter. It works without a width restriction. The degree bound is needed only on the six private B nonroots and on actual C-minima with no support among those six.
+
+The full integer-only replay passed, independently reconstructing the original weights from eight-name private permutations. It uses 86 shared nonnegative comparison prices. No repository or Notion writes were made.
+
+## 1. Actual source audit
+
+Write \(H=B\setminus\{b\}\), so \(|H|=6\), and \(h=|\min H|\). The exact unlabeled topology census is as follows. Columns give \(h\).
+
+| \(w(H)\) | 1 | 2 | 3 | 4 | 5 | 6 |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 | 1 | | | | | |
+| 2 | 25 | 49 | | | | |
+| 3 | 29 | 68 | 73 | | | |
+| 4 | 7 | 16 | 14 | 26 | | |
+| 5 | 1 | 1 | 1 | 1 | 5 | |
+| 6 | | | | | | 1 |
+
+The W5 source consists of **308 genuine B topologies**, with head counts \(62,133,87,26\). The old W4 source had 245 topologies. Each W5-compatible bare topology is realizable by adding five common upper names in an antichain.
+
+For the census, generate six strict predecessor masks \(P_i\subseteq\{0,\ldots,i-1\}\) with \(P_j\subseteq P_i\) whenever \(j\in P_i\). Compute width by examining all 64 subsets. For isomorphism normalization, use the lexicographically least predecessor-mask tuple obtained by relabeling along each genuine linear extension of \(H\).
+
+The [W4 common-minima OR](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b7-full-original-common-minima-or) used \(w(H)\le3\), at most four actual C-minima, and its mixed-antichain condition on selected minima. None of these restrictions is imported here.
+
+## 2. Original strong-order and rank reductions
+
+Under no balance, the original strict directions form a total order extending the physical order, by exclusion of directed triangles.
+
+Freeze the complete genuine word of \(B\cup C\) after deleting \(a\). Write \(T=1+\#B\) before the first common name, with end sentinel, so \(2\le T\le8\). Exactly \(T\) equally weighted restorations of \(a\) are legal. Thus \(p(a,b)\le1/2\), giving \(b\Rightarrow a\) under no balance.
+
+Normalize the original strong order within \(H\) as \(0,1,\ldots,5\). For \(i\ge1\), let \(E\) indicate that physical label 0 precedes \(i\) in the projected word. Then for the conditional original restoration law,
+\[
+p(a,i\mid W)=\frac{\min(j_i,T)}T
+\ge \frac14+\frac18{\bf1}_E.
+\]
+Indeed \(j_i\), the B rank, is at least two and at least three on \(E\). Averaging under the original projected weights gives
+\[
+p(a,i)\ge\frac14+\frac18p(0,i)>\frac13.
+\]
+Hence only 0 can strongly precede \(a\).
+
+This is a useful general rank transfer. For actual A1/B\(N\), the same proof gives \((2+p(0,i))/(N+1)\) for \(i\ne0\). Its threshold here is precisely \(N=7\).
+
+If \(h=1\), physical label 0 is the unique second, and \(p(a,0)=2p(a,b)<2/3\), forcing \(0\Rightarrow a\).
+
+If \(h\ge4\), the four-window stopping theorem of [Ch14, actual secondary heads](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md) closes by the identical strict lower set \(\{b\}\). If \(h=3\), that theorem applied to \(a\) and the three secondary heads forces \(a\) strongly before every head.
+
+Consequently let \(r\) denote the strong slot of \(a\) among the six private names. The only required slots are
+
+- \(h=1\), \(r=1\).
+- \(h=2\), \(r=0,1\).
+- \(h=3\), \(r=0\).
+
+The six-mask generator without a width filter yields respectively 357, 1,752 and 2,005 naturally ordered physical mask tuples. Thus there are exactly \(357+2(1752)+2005=5866\) original strong-order cases in the finite part.
+
+## 3. Common degree reduction
+
+For \(i\in H\), let \(e_i\) count actual H comparabilities with \(i\) in either direction. It misses \(a\) and \(5-e_i\) other H names. Its literal first-successor cap in any fixed C word therefore obeys
+\[
+0\le d_i\le L_i=3+e_i,\qquad d_i\le d_j\quad(i<_Hj).
+\]
+
+The direct test over these caps closes 5,841 cases. In each of the remaining 25 cases the same test restricted to \(\min_i d_i=0\) closes. Hence **every remaining original poset must have a real C-minimum omitting all six H names**. Empty C has all caps zero and is covered.
+
+Call such a genuine minimum \(c\). Since it misses the six H names and its only predecessors are \(a,b\), after deleting \(c\) its first-successor gap bound is \(U\le3\). If there are two such distinct minima \(c,d\), each misses the other too, so their bounds are \(U,V\le2\). This degree reduction replaces enumeration of the full C-minimum support multisets and has no width condition.
+
+For the actual projected C word after deleting \(c\), enumerate true nested private cutoffs \(g_i\in[0,L_i-1]\). Every restoration gap \(j=0,\ldots,U\) contributes
+\[
+d_i=g_i+{\bf1}_{j\le g_i}.
+\]
+Count all restorations together. Fix \(c\)'s strong slot among \(H\) globally, one of \(0,\ldots,6\).
+
+Of the 175 resulting cases, 173 close. The two remaining cases are exactly
+\[
+(P_0,\ldots,P_5)=(0,0,1,7,7,15),\quad(0,0,1,7,15,31),
+\qquad r=0,\quad \operatorname{slot}(c)=3.
+\]
+In both, every all-omitting C-minimum must have this same strong slot.
+
+If \(c\) is unique of this kind, retain \(\min_i g_i=0\) whenever \(U>0\). The first projected C then is another actual C-minimum, and it must support some H name. For \(U=0\) there is no such requirement. Both cases close with the same original score
+\[
+2S_{a,0}+S_{2,c}\le0,\qquad S_{u,v}=3N_{u<v}-2Z.
+\]
+
+Otherwise select two such real minima \(c\Rightarrow d\) in original strong order. Their projected caps satisfy \(g_i\le L_i-2\). For every \(j\in[0,U],k\in[0,V]\), restore
+\[
+d_i=g_i+{\bf1}_{j\le g_i}+{\bf1}_{k\le g_i}.
+\]
+Use zero-based marker ranks \((j,k+1)\) if \(j\le k\), and \((j+1,k)\) if \(k\le j\), including both literal orders on ties. Both cases close with the same original score
+\[
+S_{2,c}+S_{d,3}+S_{c,d}\le0.
+\]
+
+The terminal exact maxima were as follows.
+
+| Physical tuple | Unique rows | Maximum | Two-marker rows | Maximum |
+|---|---:|---:|---:|---:|
+| 0017715 | 7,182 | −288 | 10,206 | −1,503 |
+| 00171531 | 8,358 | −96 | 15,246 | −615 |
+
+The four scores contradict the strict global directions. There is no assumption on other C-minima, their support distribution, or the unbounded common tail.
+
+## 4. Complete reproducible integer certificate
+
+The following finite recipe specifies all prices and all owner rows. Floating-point search is unnecessary for replay.
+
+For each normalized physical mask tuple construct a rectangular count table indexed by \(0\le d_i\le L_i\), including nonmonotone entries for restricted counts.
+
+1. Enumerate the actual topological permutations of \(a,b,0,\ldots,5\), imposing only \(b<H\) and the six actual predecessor masks.
+2. For each permutation enumerate weakly increasing nonnegative gap numbers along it. Both roots have gap zero. Each H name \(i\) has gap at most \(L_i\). Increment the exact-gap histogram at the resulting H vector by one for \(Z\), and by one for each realized directed private pair.
+3. Take the six inclusive axis prefix sums, obtaining \(T(d)\). This is the exact original count for a fixed C word of those caps. Long forced tails have a unique continuation. When the true C word is shorter, its genuine end caps prevent any artificial private slots.
+4. For a restored marker at zero-based C rank \(l\), count \(N(i<c)\) using \(T(d\text{ with }d_i\leftarrow\min(d_i,l)).Z\). Take the complement for the reverse. Use \(Z{\bf1}_{l_c<l_d}\) for the marker pair.
+5. For marker owners add the raw \(Z,N\) over every legal gap restoration specified in §3. Never average conditional probabilities.
+
+Use the following base-36 character indices for the prices.
+
+- Index 0 is \(b\Rightarrow a\).
+- Indices 1 through 6 compare \(a\) with labels 0 through 5, orienting by \(r\).
+- Indices 7 through 21 are H pairs in lexicographic order \(01,02,03,04,05,12,13,14,15,23,24,25,34,35,45\).
+- Indices 22 through 27 compare labels \(0,\ldots,5\) with \(c\). Indices 28 through 33 do the same with \(d\). Orient according to the nominated strong slots.
+- Index 34 is \(c\Rightarrow d\).
+
+Each word is the sum of the corresponding \(S\) scores. Repetition is multiplicity. The three brace expressions below specify repeated characters to avoid transcription ambiguity.
+
+```text
+7 c g j 12 d l h 8 7c 1 1j
+1g k 1l cg gj cj 7g cl 1c 12c 7j 1jl
+gl 1gj m 1p r 1cg 7cg cgj n 7no 1gl 17
+112 7l 1q 1cj 2jl 17j 17c 112c gjl 177l 1op 1jop
+cgg 17cl 177j cgjl 1gjl 17g 11122c cn 17p 177ccj 111122c 177c
+177cc 1cgj 12j 177 177jl 11o ovy 177ccgg {1:13,g:14,j:12,l:13} 1cggjj 11cl 11cggg
+{1:16,c:5,g:10} 111cgggg cggn 11777g 77777nnnnooooo 7gggnnoo 1177gl 7gno 1coopp {1:5,7:7,c:8,l:1} 1177ccoop 11cjjoooopp
+1cloopp mn
+```
+
+For each case test words in the printed order, skipping words that reference absent markers. Accept the first word whose raw score is nonpositive on **every** owner. A forward physical comparison contributes \(+Z\), so its inclusion is safe.
+
+```text
+for P in all transitively closed natural six-mask tuples:
+    h = number of empty masks
+    if h >= 4: continue
+    construct T by the private permutation histogram
+    for r in the allowed slots:
+        if accept(all nested d within L): continue
+        assert r == 0
+        assert accept(all nested d within L with minimum 0)
+        for u in 0..6:
+            if accept(all single-marker owners, slot u): continue
+            assert u == 3
+            assert accept(all unique-marker owners, slot u)
+            assert accept(all two-marker owners, slots u,u, c before d)
+```
+
+The exact integer-only verifier returned
+
+```text
+direct  5841  29832176    0
+nozero    25     84223  -12
+one      173   2035068  -14
+unique     2     15540  -96
+two        2     25452 -615
+```
+
+These are 6,043 fixed-price tests and 31,992,459 owner exposures. They count finite proof rows only. The uncompressed price file, with a single space between words and one terminal newline, has SHA-256 `53df18f92724aede2d8cc68ec700be3ee3bdee256cbd97782fe87d854e6083be`.
+
+## 5. Mechanism application report
+
+I consulted the [unified Notion mechanism map](https://app.notion.com/p/44105a5b7caa8162b07cf4806ae4fd62) and current Ch14.
+
+| Mechanism | Actual guard and outcome |
+|---|---|
+| L0 fixed original strong order, L5 unified payment | Successful reuse for all genuine physical H tuples and selected original comparison slots. Every accepted word is fixed over its whole owner domain. |
+| Ch14 A1 fixed-rank exact formula | New application to the original second and later strong labels. The \(1/4+p(0,i)/8\) lower bound forces \(a\Rightarrow i\) for all \(i\ge1\), reducing the entire entrance to two possible slots. |
+| Ch14 four-window stopping and strong-winner lower containment | Successful established transfer to \(h\ge4\) and to the forbidden first-head-before-\(a\) case at \(h=3\). No additional width hypothesis. |
+| L1 degree capacity and real support | New common source reduction. All 25 direct residuals require an all-omitting true C-minimum. Its true first-successor cap is at most three, or two when a second such minimum is selected. |
+| L2 original insertion windows and actual multiplicity | Successful extension of the selected-marker method to the entire physical topology source. The unique-zero and same-slot two-zero branches have uniform short prices for both terminal shapes. |
+| W4 A1/B7 whole support OR | Source audit only. Its width-specific hereditary inequalities and four-minimum ceiling do not transfer. The new proof bypasses them. |
+| A2/B4 successor-cover inequality | Considered as an alternative. The new proof does not depend on it. |
+
+**Final scope:** all 308 W5-compatible B topologies, arbitrary true common filter, no unresolved shape, support, or degree subcase within the assignment. The proof also covers wider B tails under the stated local degree bounds. This is one full mathematical size bucket, pending the parent’s independent review and archival. It does not establish a new strict whole-bucket grade or any historical-key count.
