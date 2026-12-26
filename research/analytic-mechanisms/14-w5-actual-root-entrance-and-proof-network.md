@@ -3746,3 +3746,121 @@ Actual exact2 winning X_R r,s, r→z→s, Yempty,no F bare min. **tw** if genuin
 **2066** both omit y,s; incomparable exact winner-only O support {b,H} depth2 and M strict Hdesc depth1, both wait H, paired y<s. One global price3000f≤4548r+786p+222, same actual root/head. Free/late negative, actual literal B triple O lower2/3/4, M unchanged strict Hdesc rank≥5. Single active exact common polynomials negative; both active pool BOTH literal incomparable orientations (not when comparable), common polynomial all negative coefficients. Nontriple O-first C0 real y inverse same k≤k−3, shifted k−1≤9−k, shifted t+1 if before R, else t, all true affine k4..8 scores negative. M-first actual latest B cutoff a≥4, later O cutoff redundant, true complete W_i(m,a;e) over ordered j/l. y misses active K and A3, retained inverse cap7/6 one/both active; if m7 actual y cannot rank m (y<s), if both active m≥6 genuine capacity forces s before R (≥10 misses otherwise). True after-R source m−1 and shifted a−1; only negative W2 source m'3,c3,e0 yields positive-part correction≤2304 paid by raw constant−13740. Exact common pooled one-active Newton constant−13740 (positive linear882 and quadratic3186 total≤12204), two-active constant−7320, positive linear≤7020 at u=x+y≤2; u3 degree2 negative magnitude multiplied u−2 dominates every positive degree3 coefficient by ≥21630, pays remaining linear/constant. Actual donors disjoint, true signs strict.
 **2068** both depth2 both miss y, at least one exact winner-only, other winner-only or Hdesc, any actual comparability. Same price2066, C0 all active; nontriple actual first rank≥4 and same 2066 pointwise bounds, H-late/free unchanged. Literal triple one winner-only or both winner-only complete common polynomials −24144−4164v+1656B2−9096B3 and −39030−20706v+4008B2−11160B3 negative, each actual relative order separately. With other Hdesc, single Hdesc, winner-only-first, Hdesc-first all common degree≤2 coefficients negative (constants−6714/−22620/−3576). No pooling forced incompatible order. These close additional both-miss-y mixed-colour actual low-support branch and both-depth2 winner-only any support; earlier winner-only depth1 comparable and b-only remain separate.
 **2067** earlier b-only L depth1 actual L<M, later exact Y-only M {b,y} either depth, paired y<s. New single global composite3f+6e+14≤60r with e=P(A2<L), f=P(a<H),r=P(a<b). True 2040 nested-lower directional guard yields e≥1/3, hence e>2/3 under NB, f>2/3,r<1/3 contradiction. Delete both K freeze real exterior, true ordered active weak gaps j1..m,l≥actual y rank a, j≤l. Actual w_h=C+t(k−h)+binom(k−h+1,2), Z,R0,F true sums, E=e numerator t binom(k+1,2)+binom(k+2,3), V=3F+6E+14Z−60R0. M-inactive grouped actual upper A+n_M[U+(8−m)(D)_+], A full both-active sum,U whole L-active per real M late slot,D both-inactive free; n_M≤9−m/10−m by actual depth, n_L≤8−m. All actual retained multiplicities (do not separately discard U reserve). For m≤6 common U/G polynomials negative by binomial bounds; G worst≤−781+140v≤−81,v=m−1≤5. Both-active row i=4 upper, x=l−2,y=m−l,x+y≤4, depth1 pure-x≤−638+118x plus max53, depth2 pure-x≤−603+89x, true y mixed coefficients nonpositive except one controlled case. Thus all strict. m7 winning H2 actual y rank3..6, complete A+inactive upper depth1 −5470+2440x−250B2−390B3, depth2 −4695+1900x+90B2−470B3, x=a−3≤3; sole x3 debt710/805. Actual y penultimate and s last, promote y before H in full K-deleted exterior (only true incomparable crossings), actual H3 target full score including its own inactive group≤−2522, unique inverse y last-before-s rank6. Pays≤805 without reuse. Losing H3/4 all negative complete actual groups. Root exact common polynomial replay and curator source, capacity, analytic signs PASS. This extends earlier b-only depth1 comparable to later EXACT Y-only, not arbitrary Y support. No whole paired or B7/size increment.
+
+
+## NEON1-009 C5 star and NEON3-011 C4 fork-up shell5 — complete mathematical STRUCTURED, dual independent audit
+
+Only mathematical grade; finite extrema bear proof. Logical support/order pairs not actual posets. No new size count. C4 fork old shell≤4 plus shell5 closes whole C4 mathematically. C5 star Hall necessary guard is exhaustive under actual W5.
+
+# NEON-1-009 independent source and arithmetic audit (1205qk)
+Sources: verified original task and response.
+
+Actual two minima a,b, A={a}, B={b,p,q,r} true star, C above both roots, no C below B. Exactly five true C-mins. For J subset of the three B heads, J and all C-mins omitting J are actual antichain, hence width5 gives Hall |N(J)|≥|J|. This is necessary, not a claim any logical support tuple realizes an actual poset. Under no balance strong arrows and genuine comparabilities form total order (a cyclic triangle would have expected sum of three forward indicators ≤2, incompatible with all >2/3). Relabel true heads and mins once.
+
+Freeze full C word. Every head misses a and other two heads, so actual C cap≤6. Restore heads in weak gaps, counting all sorted literal permutations including ties. b physically before all heads, a inserted into exactly w=2+#head gap0 slots before first C: one before b, all other slots after b. Thus b<a conditional prob≥1/2. For a<head, if head not initial all w slots valid, else initial zero-based literal index j gives j+2 slots, ratio≥2/5. Under no balance these original comparisons force b→a and a→all heads. No independent normalization.
+
+Freeze true sigma=C minus five minima. Each min has 4 other incomparable minima plus 3−|S| unsupported heads, so actual gap cap k≤2+|S|. Nonempty sigma first element above some actual C-min by descent, so min k=0 (empty all zero). Restore all five independently within actual gaps and count all tie permutations; correct bijection because minima are pairwise incomparable, no predecessor from sigma. Positions i_t+1+#earlier restored mins. Head cap formula min(s_h+#{i_t≤s_h}, supporter positions−1) exact, where s_h true first successor gap in sigma, including sentinel. Finite overcover may ignore latter restrictions, valid because maximizing exact raw signed score for each actual C-word. Suffix sums preserve actual weights.
+
+Fixed price first branches: E_pq,E_qr,E_ap and E_minpair are genuine strong incomparable (actual a/head relation incomparable). Case1 c2→r forces r∉S2 (and S1 by order). Case2 c1→q forces q∉S1. Case3a q∉S1,r∉S1 prices q→c1 and c1→r, true incomparable; Case3b q∈S1 prices only E_pq and E_c1r, the actual comparable q<c1 is used only as cap u_q≤pos(c1)−1. Case4 all heads before all mins: first r supporter t exists by Hall; every earlier min lacks r, cap≤4; supporter cap r≤pos(c_t)−1. Price E_rc1 only when t>1, true incomparable. Thus price chosen once by actual global order/supports, not exterior word. Cases 1/2/3a/3b/4 partition all real orders, with 3a/3b split by actual q support; 52+2+1+1=56 orders with case3 counted once.
+
+Independent literal JS replay, exact Number integer arithmetic (all magnitudes far below 2^53):
+* For each (P,Q,R)∈0..6³, loop (gp,gq,gr) each within its cap and six permutations of heads; keep permutation iff gaps nondecreasing. Add w to Z, each relevant head-order count and gap histogram; add j+2 for Nap if gp0 else w. For 1-based pos i compute E_hc(i)=3 Σ_{g<i}H_h(g)−2Z, reverse E_ch=−Z−E_hc. E_ap,E_pq,E_qr likewise.
+* Compute four literal maxima of prices given in reply. For Case1 use c1<c2 sign +Z when pos2≥2, otherwise −2Z; negative sign at same pos only smaller. Cases2/3a loop pos1=1..8; Case3b only pos1≥Q+1. Independent maxima/witness (P,Q,R,pos) = −63 (4,6,6,2), −314 (2,4,6,1), −36 (0,1,6,2), −51 (0,0,6,1). Position≥7 clips all head comparisons. Relative sign of minima retained.
+* Count Hall: each support from three-bit mask 0..7, five masks via 15-bit integer. For each nonzero mask J count masks intersecting J and compare popcount. Hall 29,206/32,768. Enumerate each of 56 head-position triples among positions 0..7 (remaining five minima). Disallow any actual supporter h later than its c_t. classify c2<r first, then c1<q, then c1<r split q∈S1, else t_r. Independent nine counts [20740,9786,6661,7349,15196,7555,3738,1833,884], total 73742. These are abstract compatible support/order pairs, not distinct actual posets.
+* Case4 coefficient rows (Eap,Epq,Eqr, Ec1c2,Ec2c3,Ec3c4,Ec4c5,Erc1):
+[0,2,3,2,2,2,2,0], [0,3,5,3,3,2,2,2], [1,5,7,3,3,3,2,4], [2,6,9,4,3,2,2,5], [2,7,10,4,3,2,2,6].
+For each t=0..4 use grid dimension d_j=5 for j<t else6 (gap bounds4/5). Row-major strides s_j=product of later d. For every grid gap vector g and all 120 literal min permutations, keep sorted gaps. Position p_j=g_j+1+index(j). Compute signed coefficient B=Σ b_j*(p_j<p_{j+1}?1:−2). Max fixed raw price over all precomputed caps P,Q≤6,R≤min(6,p_t−1), with r/c1 position clipped at7. Memo by (B,Rmax,clippos1). Add this pointwise envelope to grid cell A[g]. Then for j=0..4, iterate row-major increasing index I; if g_j>0, add A[I−s_j] to A[I]. This gives exact all-fiber prefix envelope. Scan only min(g)=0. Independent output:
+t 1 count4651 max−21802 witness [0,0,0,0,0];
+t 2 count3980 max−19532 witness [0,3,5,0,5];
+t 3 count3400 max−24235 witness [0,0,0,0,0];
+t 4 count2900 max−22365 witness [0,1,3,5,5];
+t 5 count2470 max−7800 witness [3,4,4,0,5].
+All match reply exactly. The prefix grid visits all k vectors within the relaxed caps, not only actual support-specific ones; this enlarges test domain without changing source weights. Every true suffix receives strictly negative fixed raw sum, contradiction to no balance. All arithmetic remains within safe integer precision: one raw head cap row has at most 343*6*5=10290 mass, absolute weighted price <10^6, at most 6^5*120 actual C-min words in enlarged entire grid, total <10^12. No floating approximations used.
+
+No mathematical flaw found; count no grade personally. Four pointwise head inequalities and 17,401 fiber extrema remain bearing finite arithmetic, so no strict grade. True exact scope C5 only, actual width5 and degree≤9 two minima A1/B4 star, Hall follows real width. No claim C4 or whole A1/B4 or W5.
+
+# NEON3-011 independent full structured exact audit
+Candidate grade: complete STRUCTURED finite common-coordinate exact integer proof for true W5 D9 A1/B4 fork-up, four actual C minima and actual active shell width5 only. No strict claim, no shell4/C5/whole W5 claim. Independent source and complete burden-bearing arithmetic PASS.
+
+**Source geometry.** Actual fork b<p,q<s with p||q. Head antichains exactly ∅,{p},{q},{s},{p,q}; true c-min head predecessor ideals S_t∈{0,1,2,3,7}. For each head antichain J and all c minima unsupported by J, mixed antichain size 4+|J|−|N(J)|; any mixed shell antichain of no a,b bounded by this. a/b cannot increase (a below all C, b below all heads/C, a incomparable heads/b; max with a at most3). Actual shell width5 iff D=1 (true global width5 separately stipulated). All five masks and all actual head antichains included. If s supports any min, p,q also support it. For D1 with N(s) nonempty, no head empty, so union N(p)∪N(q) must size1; therefore precisely one S_t=7, other three zero. If N(s) empty, D1 except union N(p)∪N(q) empty (D2). 
+
+**Strong directions and source counts.** Under NB, all original strong incomparable directions >2/3; add true comparable directions, tournament transitive by directed triangle bound. p,q labeled once by actual p→q; p<s,q<s genuine comparable, strong order heads p,q,s. Four c mins labeled once by original c1→...→c4. Exactly35 shuffles, support h∈S_t before c_t required, no reorientation per word. b→a forced from b first except a insertion one slot before b and w≥2; a→each head from ≥2 insertion slots before each head and w≤5, yielding P(a<h)≥2/5>1/3. Under NB these are fixed real directions. Independent mask/antichain-defect enumeration of all 625 tuples reproduced D0/D1/D2 counts365/259/1; D1 subtypes N(s)empty union≥2:243, N(s)empty union1:12, singleton s support:4. Independent shuffle and literal support compatibility counts F1 1250, F2a–e 255 each, F3a6, F3b4, total2535. If c1 precedes q, 30 possible orders F1; else p,q before c1 and s in five positions. N(s)empty means all s/min comparisons real incomparable; singleton s-support only F3 prices on head p/q and c-min internals, no comparable scored. F1 c1→q real incomparable due literal support constraint, and b→a,p→q fixed. F2 all stated directions respect each actual order and absent s-support. F3 price independent of interleaving, all arcs always real incomparable.
+
+**Actual weights and rank guards.** Delete a,p,q,s and freeze actual complete C word W, b fixed before all C. h cap u_h counts names before first actual h-successor in C or sentinel. All these incomparable with h since no C→B; p/q also incomparable a/opposite head, hence cap≤7; s incomparable a only, cap≤8. p,q<s implies u_p,u_q≤u_s. Actual weak gap restoration requires g_p,g_q≤g_s; enumerate only permutations (p,q,s),(q,p,s) with nondecreasing gaps and literal tie order. This generates every genuine restored head word exactly once including tied s-last condition. a insertion exact w=2+n0; N(b<a)=w−1, N(a<h)=w if positive gap else 2+zero-based index among initial heads. h<c_t iff g_h<π_t (one-based W position). Exact true multiplicities preserved, arbitrary C suffix.
+
+Delete exactly four actual C minima, freeze genuine suffix σ. k_t counts names before first actual successor or sentinel, min k=0 since first suffix name above some actual min (empty same), k_t≤3+|S_t| by 3 other minima and unsupported 3−|S_t| heads. v_p,v_q≤3+|N(h)| and v_s≤4+|N(s)| (degree residual after unsupported actual minima), v_p,v_q≤v_s from true containment of s-successors; support implies v_h≤k_t. Enumerate all four minima weak gaps i_t≤k_t, all 24 literal tie-permutation patterns; zero-based position pos_t=i_t+rank_tau(t). Exact u_h=min(v_h+Σ1[i_t≤v_h], all supported pos_t). If no supported min before first h successor in suffix, count added only unsupported; otherwise earliest supported min preceded by only unsupported minima and ≤v_h suffix points. Hence cap≤7 for p/q,≤8 for s, and monotone because true predecessor ideal S_t and v_p/v_q≤v_s (p/q support contains s support). Independent replay also asserted these for every relaxed prefix state. Sorted four weak gaps 0..6 with all literal permutations yield 5040 states, each unique actual restored min word when caps met. Four-dimensional prefix sums exact componentwise state inclusion, no unnamed or omitted source. Relaxed rank tuples need not all realizable; actual ones all included.
+
+**Independent exact W replay.** Enumerated all 268 valid caps and two fork-up permutations with nondecreasing weak gaps, raw w; aggregate D, E_ba,E_pq, each h weighted gap cumulative hist. Direct F1 max 5E_ba+E_pq+6(D−3H_q(0)) = −87 at (1,7,8), same author. π1≥1 implies weaker upper bound by hist0. Max raw head D over caps exactly732.
+
+**Independent complete suffix prefix replay.** Fresh V8 implementation (not original author's code), all 259 masks and all v triples satisfying source monotone/cap and lower_k=max supported v. Skip v if lower_k>cap_k or all lower_k>0. Precompute literal state min-position caps and count_i≤v. For each state calculate actual u and raw fixed prices from head table: E_{s,c_i}=3H_s(pos_i^0)−2D, reverse E_{c_i,s}=−D−E_{s,c_i}; minute c pair sign times D is1 or−2 from actual pos; head E_ba/E_pq direct. Add each of seven source fixed price combinations into flat actual i-cell, prefix four dimensions, scan all k between lower and cap with min k=0. For N(s)empty same rank set counted separately by each of five original strong orders; singleton s support F3a/b uses one shared price for respective compatible orders, no double logical order counting. Every raw numerator exact integer: |L| per cell≤2*33*D, max D732, ≤5040*732*66=243,492,480<2^31 over whole prefix. Prefix intermediate sums over disjoint subsets bounded same; V8 Number exact within2^53, stored Int32 exact. No floating rounding.
+Results across every relaxed legal tuple, independent exact:
+F2a–e each 1,281,383 (v triples 11,133);
+F3a 29,496 (v triples240), F3b9,832 (v triples80).
+Total6,446,243. Maxima and witnesses exactly author:
+F2a −3888 S(3,3,3,3), k=v=0.
+F2b −672 S(3,0,3,3),k(5,0,1,5),v0.
+F2c −1272 S(0,0,3,3),k(0,0,1,5),v0.
+F2d −4674 S(0,1,1,3),k(0,0,1,5),v(0,2,2).
+F2e −6912 S(0,0,0,3),k(0,1,1,3),v(3,3,4).
+F3a −5184 S(0,0,7,0),k(0,0,0,3),v0.
+F3b −18600 S(0,0,0,7),k=v0.
+All actual fibers mapped with original fixed prices, exact unnormalized true weights; all signs strictly negative. Complete mathematical contradiction under NB for source2535 logical (order,S) pairs, not actual poset count. Yet finite integer verification bears proof in both parts; grade STRUCTURED, not strict. Root and independent curator approve this mathematical grade.
+
+# NEON3-011 actual independent exact V8 replay kernel
+Source and safe integer bound in companion audit note. This code runs fresh independent arithmetic, not external author's implementation.
+```js
+function headTable(){
+
+let T=(function p(a){return a.length?a.flatMap((x,i)=>p(a.filter((_,j)=>i!==j)).map(t=>[x,...t])):[[]]})([0,1,2,3]);
+let heads=Array(576).fill(null),count=0,max=-Infinity,arg;
+for(let a=0;a<8;a++)for(let b=0;b<8;b++)for(let c=Math.max(a,b);c<9;c++){
+let caps=[a,b,c],D=0,npq=0,nba=0,hist=Array.from({length:3},()=>Array(10).fill(0));count++;
+for(let p of [[0,1,2],[1,0,2]])for(let i=0;i<=caps[p[0]];i++)for(let j=i;j<=caps[p[1]];j++)for(let k=j;k<=c;k++){let g=[i,j,k],w=2+g.filter(x=>x===0).length;D+=w;nba+=w-1;if(p[0]==0)npq+=w;for(let h=0;h<3;h++)hist[h][g[p.indexOf(h)]]+=w;}
+for(let h=0;h<3;h++)for(let j=1;j<10;j++)hist[h][j]+=hist[h][j-1];
+let epq=3*npq-2*D,eba=3*nba-2*D;heads[72*a+9*b+c]={D,epq,eba,hist};
+let L=5*eba+epq+6*(D-3*hist[1][0]);if(L>max){max=L;arg=[a,b,c]}}
+return {heads,T,count,max,arg}
+}
+function replay(start,end,heads,T,graphs){
+
+const pop=m=>((m&1)>0)+((m&2)>0)+((m&4)>0);
+const all=[];for(let p of T)for(let a=0;a<7;a++)for(let b=a;b<7;b++)for(let c=b;c<7;c++)for(let d=c;d<7;d++){let i=Array(4),pos=Array(4),ct=Array(9);[a,b,c,d].forEach((x,j)=>{i[p[j]]=x;pos[p[j]]=x+j});for(let s=0;s<9;s++)ct[s]=(a<=s)+(b<=s)+(c<=s)+(d<=s);let e=[0,1,2].map(t=>pos[t]<pos[t+1]?1:-2);all.push({i,pos,ct,e})}
+let max=Array(7).fill(-1e15),arg=Array(7).fill(null),count=Array(7).fill(0),sCount=Array(7).fill(0);
+const D=Int32Array.from(heads.map(h=>h?h.D:0)),EQ=Int32Array.from(heads.map(h=>h?h.epq:0)),BA=Int32Array.from(heads.map(h=>h?h.eba:0)),SCORE=Int32Array.from(heads.flatMap(h=>h?h.hist[2].map(n=>3*n-2*h.D):Array(10).fill(0)));
+for(let gi=start;gi<end;gi++){
+let S=graphs[gi],f=S.some(m=>m&4)?(S[3]&4?6:5):0,fams=f?[f]:[0,1,2,3,4],cap=S.map(m=>3+pop(m)),sz=cap.map(x=>x+1),st=[sz[1]*sz[2]*sz[3],sz[2]*sz[3],sz[3],1],n=sz[0]*st[0],ns=[0,0,0];for(let m of S)for(let h=0;h<3;h++)if(m&(1<<h))ns[h]++;
+let ix=[],ct=[],m0=[],m1=[],m2=[],pos=[],C=[];
+for(let w of all){if(w.i.some((x,t)=>x>cap[t]))continue;ix.push(w.i.reduce((x,j,t)=>x+j*st[t],0));ct.push(...w.ct);let m=[12,12,12];for(let t=0;t<4;t++)for(let h=0;h<3;h++)if(S[t]&(1<<h))m[h]=Math.min(m[h],w.pos[t]);m0.push(m[0]);m1.push(m[1]);m2.push(m[2]);pos.push(...w.pos);let [e1,e2,e3]=w.e;C.push(3*e1+2*e2+e3,2*e2+2*e3,e1+6*e3,2*e1+2*e2,4*e1+5*e2+8*e3,2*e1+3*e2+3*e3,e2+2*e3);}
+let nn=ix.length,arr=fams.map(()=>new Int32Array(n));
+for(let c=0;c<=4+ns[2];c++)for(let a=0;a<=Math.min(3+ns[0],c);a++)for(let b=0;b<=Math.min(3+ns[1],c);b++){
+let s=[a,b,c],lo=S.map(m=>Math.max(0,...s.filter((_,h)=>m&(1<<h))));if(lo.some((x,t)=>x>cap[t])||lo.every(x=>x>0))continue;for(let i of fams)sCount[i]++;for(let ar of arr)ar.fill(0);
+for(let j=0;j<nn;j++){let u0=Math.min(a+ct[9*j+a],m0[j]),u1=Math.min(b+ct[9*j+b],m1[j]),u2=Math.min(c+ct[9*j+c],m2[j]);if(u0>7||u1>7||u2>8||u0>u2||u1>u2)throw Error("cap");let ii=72*u0+9*u1+u2,D0=D[ii],q=EQ[ii],ba=BA[ii],e0=SCORE[10*ii+pos[4*j]],e1=SCORE[10*ii+pos[4*j+1]],e2=SCORE[10*ii+pos[4*j+2]],e3=SCORE[10*ii+pos[4*j+3]],k=7*j,idx=ix[j];if(f==5)arr[0][idx]+=2*q+C[k+5]*D0;else if(f==6)arr[0][idx]+=30*q+C[k+6]*D0;else{
+arr[0][idx]+=C[k]*D0+2*e0;
+arr[1][idx]+=C[k+1]*D0+e1;
+arr[2][idx]+=C[k+2]*D0+2*(-D0-e1)+4*e2;
+arr[3][idx]+=C[k+3]*D0+2*q+2*(-D0-e2)+3*e3;
+arr[4][idx]+=C[k+4]*D0+3*ba+5*(-D0-e3);
+}}
+for(let ar of arr)for(let t=0;t<4;t++){let d=st[t],block=d*sz[t];for(let i=0;i<n;i+=block)for(let j=i+d;j<i+block;j++)ar[j]+=ar[j-d];}
+for(let k0=lo[0];k0<=cap[0];k0++)for(let k1=lo[1];k1<=cap[1];k1++)for(let k2=lo[2];k2<=cap[2];k2++)for(let k3=lo[3];k3<=cap[3];k3++){if(k0&&k1&&k2&&k3)continue;let idx=k0*st[0]+k1*st[1]+k2*st[2]+k3;for(let t=0;t<fams.length;t++){let f0=fams[t];count[f0]++;let v=arr[t][idx];if(v>max[f0]){max[f0]=v;arg[f0]={S,k:[k0,k1,k2,k3],s}}}}
+}
+}
+return {max,arg,count,sCount,start,end}
+}
+function graphTable(){
+ let graphs=[],masks=[0,1,2,3,7];
+ for(let I=0;I<625;I++){
+ let S=[0,1,2,3].map(t=>masks[Math.floor(I/(5**t))%5]),ns=[0,0,0];
+ for(let t=0;t<4;t++)for(let h=0;h<3;h++)if(S[t]&(1<<h))ns[h]|=1<<t;
+ let pop=m=>[0,1,2,3].filter(t=>m&(1<<t)).length,D=Math.max(0,...ns.map(n=>1-pop(n)),2-pop(ns[0]|ns[1]));if(D===1)graphs.push(S);
+ }
+ return graphs;
+}
+let {heads,T,count:headcount,max:headmax,arg:headarg}=headTable(),graphs=graphTable(),max=Array(7).fill(-1e15),arg=Array(7).fill(null),count=Array(7).fill(0),sCount=Array(7).fill(0);
+for(let start=0;start<graphs.length;start+=50){
+ let end=Math.min(graphs.length,start+50),r=replay(start,end,heads,T,graphs);
+ for(let i=0;i<7;i++){if(r.max[i]>max[i]){max[i]=r.max[i];arg[i]=r.arg[i]}count[i]+=r.count[i];sCount[i]+=r.sCount[i]}
+}
+console.log({headcount,headmax,headarg,max,arg,count,sCount});
+```
+Observed headcount268 headmax−87 witness(1,7,8). Exact seven max −3888,−672,−1272,−4674,−6912,−5184,−18600, all witnesses as companion audit. Counts 1281383 ×5,29496,9832.
