@@ -12712,3 +12712,187 @@ Mechanism usage receipt (prospective from19:12 JST): actual Notion D9 机制证�
 ### W5_A1B3_h0_M6_M7_all_final_root_independent_exact_1917.md
 # Root independent exact final h0 Y-chain2 M6/7 mathematical replay
 Sources W5_D9_A1B3_h0_M6_M7_mmin1_one_actual_predecessor_partial_1910.md, ...mmin1_last_orientation_three_mark_COMPLETE_1920.md, ...mmin0_U2_two_X_min_three_mark_COMPLETE_1923.md. For 1910 independently recomputed actual V-min/sole predecessor marked placements as weak slots in W and literal physical order; original S,A,Q/H_waist and fixed other-X aggregate. All 4 U0 predecessor counts/mins, ten U1 X predecessor prices, four U2 p original y-chain orientation prices, p→y impossible min63, four g0/1 prices exactly reproduce author; counts3696/6188/6240,3486/5684/3528/5831 etc. 107 narrower intermediate g guards superseded by final three-mark proof, not needed. For 1920/1923 independent literal three-mark restore using weak gaps directly in original W, all six physical tie orders, actual p<e restriction only m_min1, p/q true X minima and actual e selector. 3D prefix of raw original S/A/Z/physical marked comparisons over actual cap tuples, no reweighting. m_min1 15600/16185, all12 fixed original prices exact minima [3150,1014,1116,8043,3165,2145] M6 and [3150,1014,1116,732,3165,2145] M7. m_min0 U2 16000/16600, all30 exact original merge prices match, min243, M6 min1125. Zero discrepancy. Root mathematical STRUCTURED PASS all final scopes; curate source actual cap/degree guards and exhaustive original h0 OR with previous M≤4/M5, actual unique-X-minimum old signed width-independent proof, m_min≥2, m_min0 U1, m_min1 ordinary. No whole A1/B3 until also verify h0 outer alternatives (Y size1 or antichain/fork etc) and h≥1 prior complete source. Mechanism record prospective final two distinct genuine proof targets M0/M2/M3 and T1 named actual restore; intermediate rescores not new usage.
+
+## A2/B4 whole actual five shapes mathematical STRUCTURED 37 of 45
+
+ROOT independent exact mathematics and curator exhaustive actual source OR PASS. B root+3 nonroots exactly five induced unlabeled shapes. Chain and down-fork true unique physical second via prior width-free1437qf. Star true cap vector [0,5]^4 includes all1296, no width4 forced zero; minima156/126/117/75. Edge plus singleton12 strong core orders: nine direct, axyAz !2 forces actual support2 min (slots2..5, only5 remains, unique or repeated support pair), ayxAz !4 mirror (slots2..5, only3 remains), axyzA has either actual min missing both y,z support0/1/2/3 (all legal slots certified) or every C-min waits y/z so true U(x) subset U(y)∪↑z and original fixed x→y→z impossible by successor-cover. Diamond fixed x→y, four strong core orders, three direct; remaining axyAz !2 true min support2, slots3/4 after other exclusions, repeated-support three enlarged pairs or unique slot4 excluded; unique support2 u slot3, if every other min waits y then true U(x) subset U(y)∪↑u, x<u and x→y→u impossible. Otherwise another true min misses y, supports0/1/3 (2 excluded by uniqueness, z implies y); exact single support0/1 all slots and pair support3 enlarged slots5/6. No old width4 assertion support6 forces two C-min. Actual U>0 after deleting unique-support u means first projected C another actual min; U=0 successor or empty; projected deadline truncations safe as actual selected supported marker clips earlier; unsupported actual degree subtract1/2, true two-marker literal ties distinct. All original fixed signs and raw weights exact. Whole A2/B4 mathematical STRUCTURED +1 to37/45=82.22%, strict28/45 unchanged. Strict old conditional subguards retained. No M duplicate.
+
+### Mathematical proof and common exact counter
+**A2/B4 is mathematically complete for all five true B shapes, with a structured finite proof.** The proof below requires no width bound. It applies in particular to width exactly five and \(\Delta\le9\). It does not raise the strict paper-proof grade. The two independent integer counting routines agreed on every minimum in the reduced proof.
+
+The new reduction uses only **seven two-marker cases**, two for edge plus singleton and five for diamond. The diamond proof entirely avoids the old width-four assertion about support 6 forcing exactly two C-minima.
+
+## 1. Setup and two general lemmas
+
+Use \(A=\{a<\alpha\}\), \(B=\{b,x,y,z\}\), and \(C\) as in the assignment. Write \(p(u,v)=\Pr(u\text{ precedes }v)\) in the uniform original linear-extension law.
+
+Assume no balanced pair. Write \(u\Rightarrow v\) for \(p(u,v)>2/3\). These directions give one strict total order extending all actual comparisons. Indeed a directed triangle would require an expected number of realized edges greater than two, impossible in any linear order.
+
+**Root and first-slot lemma.** Delete \(b\). Its legal restoration gaps number \(1+L_0\), where \(L_0\le2\) is the initial run of actual A names. Consequently \(p(a,b)\le2/3\), and no balance implies \(b\Rightarrow a\).
+
+Freeze an actual complete word \(V\) of \(B\cup C\). Let \(\ell\) be the number of names before the first genuine successor of \(\alpha\), or the actual length if absent. These names all miss \(\alpha\), so \(\ell\le9\). Let \(m\) be the initial B run before the first C, truncated to \(\ell\). Legal A insertions are exactly the gap pairs \(0\le r\le m,\ r\le s\le\ell\). Thus the number with \(a\) in one of the first two gaps is \(2\ell+1\), out of at most \((\ell+1)(\ell+2)/2\). Both gaps precede every B nonroot. Therefore
+\[
+p(a,q)\ge19/55>1/3\qquad(q=x,y,z).
+\]
+Under no balance, \(a\Rightarrow q\) for all three. These original orientations hold before any further projection.
+
+**Successor-cover lemma.** Suppose \(u,v\) are incomparable, have identical strict predecessor sets, \(u<w\) physically, and
+\[
+U(u)\subseteq U(v)\cup\uparrow w,
+\]
+where \(U\) means strict successors. Then
+\[
+2p(u,v)+p(v,w)\le2. \tag{1}
+\]
+For the applications \(v\parallel w\). Freeze every order-polytope coordinate except \(u,v\). Their two independent conditional intervals start at the same \(L\) and end at \(X,Y\). The hypotheses imply \(X\ge\min(Y,t_w)\) and \(X\le t_w\). If \(X\le Y\), then \(p(u,v\mid\cdot)=1-(X-L)/(2(Y-L))\), while \(p(v,w\mid\cdot)\le(X-L)/(Y-L)\). Indeed when \(X<Y\), necessarily \(X=t_w\). If \(X\ge Y\), the first probability is at most \(1/2\). Integrate under the original induced law. Thus \(u\Rightarrow v\Rightarrow w\) is impossible.
+
+## 2. Unique second and star
+
+**Chain and down-fork.** Both have a unique physical second \(x\). In the first-slot calculation, \(a<x\) is exactly the event \(r\le1\). If the second exterior name is common, \(m=1\) and this event is certain. Consequently
+\[
+19/55\le p(a,x)\le(19/10)p(a,b).
+\]
+The mirror rank argument in [1437qf, original proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01cdf38477b4c74000526eefdac579d39a5dd68b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12891-L12913) uses the first actual common successor of the final physical B name in its fixed internal word. Its cutoff is at most nine. The first B position is at most three because C must await \(b\), and the physical B-to-exterior constraints form a left-closed family of position subsets. The acceptance probability conditional on first B position is nonincreasing by the uniform ordered-subset coupling that deletes the earliest remaining seat. Thus \(p(b,a)\ge10/27\). The original fixed candidates \((a,b),(a,x)\) give at least \(10/29\). No width or common-degree hypothesis enters that theorem.
+
+**Three-leaf star.** Freeze the complete C word and measure \(d_i\) by the number of C names before the first actual successor of \(i\), using the genuine end sentinel, for \(i=(\alpha,x,y,z)\). Each has four private incomparable names, so all \(6^4=1296\) vectors in \([0,5]^4\) can be retained. Normalize the original strong order of the leaves as \(x,y,z\), and insert \(\alpha\) in its four possible positions. Use the sum of the three adjacent scores \(2Z-3N\) in that fixed order. The exact minima are respectively
+\[
+156,\quad126,\quad117,\quad75.
+\]
+This includes all 625 all-positive vectors omitted by the width-four guard. Equivalently delete `if(!d.includes(0))continue;` in the [old star replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-b4-true-three-leaf-star). I independently obtained the same minima using the gap histogram described below.
+
+## 3. Exact finite proof conventions
+
+For the rest use `A` for \(\alpha\), `u,v` for two fresh, distinct actual C-minima. In particular neither is a private label. Set the private order to `abAxyz`. The true predecessor masks are
+
+| Shape | Masks | Cap vector in `Axyz` order |
+|---|---|---|
+| Edge plus singleton E | \(0,0,1,2,2,10\) | \(5,6,5,6\) |
+| Diamond D | \(0,0,1,2,2,26\) | \(5,6,6,7\) |
+
+Require \(d_x\le d_z\) for E, and \(\max(d_x,d_y)\le d_z\) for D. These are only physical-order and degree consequences. Zero masks use bits \(1,2,4,8\) for `Axyz` respectively.
+
+Each certificate line below gives a strong core order \(O\) excluding \(b\), optional marker support and slot integers, a list of prices, the number of owner rows and the minimum integer score. For example, `axyAz 2 5 2 6 Ay Az zu uv` means insert `u` of support 2 after five labels of \(O\), then `v` of support 2 after six labels of the enlarged order. Prepend \(b\). Each printed two-letter price always takes the **earlier to later direction in that final strong order**, regardless of printed letter order. Its score is \(2Z-3N\) for that direction; a prefixed integer multiplies it. Thus `ab` is \(3N_{a<b}-Z\). All prices are fixed nonzero nonnegative sums over the entire original domain.
+
+A `!m` attached to \(O\) excludes first-C zero mask \(m\). A `!` after a single marker slot means that this marker is the **unique C-minimum with its support**, not necessarily the unique C-minimum.
+
+**Owner construction.** With no markers take all cap vectors specified above. For one genuine minimum of support \(m\), delete it from the complete C word and let \(U\) be its number of projected C names before its first successor, or actual end. Take \(0\le U\le5+\operatorname{popcount}(m)\). Its legal gaps are exactly \(0,\ldots,U\). For projected private deadlines \(p_i\), enumerate
+\[
+0\le p_i\le
+\begin{cases}
+\min(L_i+1,U+1)& i\in m,\\
+L_i-1&i\notin m.
+\end{cases}
+\]
+For a unique-support marker, if \(U>0\) require \(\operatorname{zero}(p)\ne m\). The first projected C is another true C-minimum. If \(U=0\) require \(\operatorname{zero}(p)\supseteq m\), since the first projected C awaits the marker or the projected word is empty. For each gap \(j\), restore
+\[
+d_i=\begin{cases}
+\min(j,p_i)&i\in m,\\
+p_i+{\bf1}_{j\le p_i}&i\notin m.
+\end{cases}
+\]
+
+For two distinct C-minima of supports \(m,n\), use \(0\le U\le4+\operatorname{popcount}(m)\), \(0\le V\le4+\operatorname{popcount}(n)\). Each physically misses the other. Enumerate
+\[
+0\le p_i\le
+\begin{cases}
+\min(L_i+1,\max(U,V)+1)&i\in m\cup n,\\
+L_i-2&i\notin m\cup n.
+\end{cases}
+\]
+For every \(0\le j\le U,\ 0\le k\le V\), use \((l,r)=(j,k+1)\) if \(j\le k\) and \((l,r)=(j+1,k)\) if \(k\le j\), retaining **both** on ties. Restore
+\[
+d_i=\min\big(p_i+{\bf1}_{j\le p_i}+{\bf1}_{k\le p_i},
+\ l\text{ if }i\in m,\ r\text{ if }i\in n\big).
+\]
+
+The bounds on projected deadlines for marks awaited by a selected marker are harmless truncations. A projected deadline beyond both marker gaps cannot precede the earliest restored marker awaiting it. Upper bounds for unawaited marks debit each deleted incomparable. Reject an owner if any restoration violates physical cap bounds or true monotonicity. Every actual owner survives because every legal C restoration is a C extension and admits the all-private-first extension. Sum all literal restorations before checking the price. These are original counts, not uniform averages of conditional probabilities.
+
+**Reproducible exact counter.** Here is an independent algorithm that uses only integer additions. Let \(T(d)\) store \(Z\) and all ordered private pair counts.
+
+* Initialize a zero histogram \(H(g)\) for \(0\le g_i\le L_i\). For every legal permutation \(W\) of the six actual private names, let \(r\) be the later root position (one-based). Give its first \(r\) names gap zero and its remaining names every weakly increasing sequence of gaps from \(0\) to \(\max L_i\). Let \(g_i\) be the resulting gap of private mark \(i\). If \(g\le L\), increment \(H(g).Z\) and all ordered pair counts realized by \(W\).
+* Compute \(T(d)=\sum_{g\le d}H(g)\) by four successive inclusive prefix sums. Keep this whole rectangular array, including indices that need not be physically monotone, for evaluating restricted counts. Only physically monotone \(d\) are owner rows.
+* For a selected marker whose restored zero-based C rank is \(l\), \(N(i<u)=T(d\text{ with }d_i\leftarrow\min(d_i,l)).Z\). For the other direction take the complement. For a pair of markers use \(Z{\bf1}_{l<r}\). This evaluates every printed price.
+* For each owner sum its restoration scores and take the minimum. C beyond the last admissible private gap has a unique continuation in the fixed C word. When C ends sooner the true end cap prevents artificial additional private gaps.
+
+This counter and a separate forward/backward ideal DP agreed exactly on all the following minima.
+
+## 4. Edge plus singleton complete OR
+
+Nine of the twelve possible core orders clear directly. For `axyAz` and `ayxAz`, respectively, there must be an actual C-minimum of support 2 or 4 by the `!m` cases. Fix such a marker. The single-marker cases eliminate all slots except 5 or 3 respectively. If it is unique with its support, the marked `!` case eliminates it. If at least two share its support, both must occupy the same surviving core slot. Choose them in their fixed original strong order and apply the repeated-support pair case.
+
+For `axyzA`, if there is a C-minimum awaiting neither \(y\) nor \(z\), it has support \(0,1,2,3\). Its possible slots are eliminated below. Otherwise all C names await \(y\) or \(z\). Apply (1) with \((u,v,w)=(x,y,z)\). This also handles empty C.
+
+```text
+aAxyz ab Ax                         1008 54
+axAyz 4ab Ay yz                     1008 33
+aAxzy ab Ax                         1008 54
+axAzy 3ab Az yz                     1008 47
+axzAy Ay Az ax                      1008 51
+axzyA Ay yz ax                      1008 57
+aAyxz 2ab Ay xy                     1008 78
+ayAxz ab Ax                         1008 54
+ayxzA Az xy                         1008 78
+axyAz!2 2ab Ay Az 2xy                858 15
+axyAz 2 2 Ay Az yu                  3325 234
+axyAz 2 3 5Az 5Au yu                3325 200
+axyAz 2 4 Ay xy Au zu               3325 1
+axyAz 2 5! ab 2Ay 2Az 3xy zu        2695 144
+axyAz 2 5 2 6 Ay Az zu uv          12080 972
+ayxAz!4 ab xy                        903 45
+ayxAz 4 2 xu                        3465 177
+ayxAz 4 3! 3xy Au 2xu               3000 3
+ayxAz 4 4 11ab Ax 2xy 2Au 2zu       3465 132
+ayxAz 4 5 xy zu                     3465 105
+ayxAz 4 3 4 4 Av uv                11820 433
+axyzA 0 1 xu                        3150 114
+axyzA 0 2 Az yz yu                  3150 279
+axyzA 0 3 Az xy yu zu               3150 171
+axyzA 0 4 Au zu                     3150 105
+axyzA 0 5 Az ax Au                  3150 51
+axyzA 1 5 Az ax                     3465 105
+axyzA 2 2 Az yz yu                  3325 258
+axyzA 2 3 Az zu                     3325 104
+axyzA 2 4 ax Au zu                  3325 105
+axyzA 2 5 13Az 2yz 10ax 7Au         3325 35
+axyzA 3 5 Az ax                     3955 90
+```
+
+Exact output is **32 certificates, 97,268 owner exposures, minimum 1**.
+
+## 5. Diamond complete OR
+
+Normalize the two physically symmetric heads by their original strong order \(x\Rightarrow y\). Three of four core orders clear directly. The survivor `axyAz` must have a C-minimum of support 2. Every such minimum has slot 3 or 4, since slots 2 and 5 clear. If at least two exist, choose them in original strong order. Their enlarged slots are precisely \((3,4),(3,5),(4,5)\). All three clear.
+
+There is therefore exactly one such minimum \(u\), and the unique-support check eliminates slot 4. Hence \(x\Rightarrow y\Rightarrow u\). If every other C-minimum awaits \(y\), then every common name awaits \(y\) or lies above \(u\), and the physical \(z\) awaits \(y\). Apply (1) with \((x,y,u)\). This includes the unique-C-minimum case without an investigation of its next minima.
+
+Otherwise another minimum misses \(y\), so its support is \(0,1,2,3\) by the true diamond edges. Support 2 has already been excluded by uniqueness. Supports 0 and 1 clear in all slots by their single-marker checks. Support 3 must be after \(\alpha\), giving enlarged slots 5 or 6. The last two pair checks close.
+
+```text
+aAxyz 2ab Ax                         1134 33
+axAyz ab Ay                          1134 33
+axyzA Az xy                          1134 20
+axyAz!2 ab xy                         999 15
+axyAz 2 2 yu                         3815 137
+axyAz 2 5 Az 9xy 7zu                 3815 47
+axyAz 2 4! 3ab Ay 3xy Au             3200 28
+axyAz 0 1 2ab xu                     3810 177
+axyAz 0 2 2ab yu                     3810 177
+axyAz 0 3 3ab xy Au                  3810 84
+axyAz 0 4 4ab xy Au                  3810 51
+axyAz 0 5 xy zu                      3810 125
+axyAz 1 4 Ay xy zu                   4191 87
+axyAz 1 5 4ab Ay 2xy                 4191 5
+axyAz 2 3 2 4 Av uv                 14164 373
+axyAz 2 3 2 5 2Au yu 2Av zv         14164 573
+axyAz 2 4 2 5 Ay xy Au zv uv        14164 71
+axyAz 2 3 3 5 Au                    22957 300
+axyAz 2 3 3 6 Au                    22957 300
+```
+
+Exact output is **19 certificates, 131,069 owner exposures, minimum 5**.
+
+
+
+### Independent root exact replay
+# Root independent exact A2/B4 five-shape cloud proof arithmetic review
+Independent author proof includes 5 true B shapes, chain/downfork old unique second route; star no zero-cap assumption; edge+isolated 32 and diamond19 fixed price certificates; new successor-cover lemma for residual. Independently built actual six-private-name legal permutations and weak gaps with roots actual gap0, signed all private pair counts; four-dimensional exact prefix histogram. Star all6^4=1296 cap vectors, four original α slots exact minima156,126,117,75. Edge all32 certificate owner restore rules, including unique-support and two true actual minima, exact count97,268 owner exposures, all maxima/mins match, minimum1. Diamond all19 exact owner counts131,069, minima match, minimum5. No collision or LP. Root mathematical structured arithmetic PASS. Independently reviewed successor-cover inequality (1): fixed real comparable u<w and identical strict predecessors of u,v, U(u)⊆U(v)∪↑w, freeze original other coordinates, conditional independent intervals same lower L, upper X≥min(Y,t_w), X≤t_w. If X<Y then X=t_w and pair+2/3 price exact bound; if X≥Y first comparison≤1/2 and second≤1. Integration valid conditional, no width bound. Curator must check exact original source OR for all 5 B shapes, unique physical second prior width-independent 1437qf, first-C support masks and selected-marker truncation/unique-support guards, actual original prices; no size credit before this. Prospective mechanism usage L0/L5 fixed original order, L1 actual capacity, L2 real insertion, source W4 A2B4 direct transfer star expanded and E/D successor-cover, same source structured grade. Old W4 star 671 pre-existing reverify not new count; added625 genuine new cap domain overcover not actual poset count. No strict grade increment.
