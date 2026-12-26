@@ -18106,3 +18106,662 @@ Joint h2 genuine K intervals: no O predecessor of K; L≥1, L≠first ordinary c
 P: D(u)=D(v)={a,b,p}; if at most one exclusive successor R of u, retained common lower L and v upper T give u retained upper≥T. R∥v, every strict successor of R is above v, so U_R≥T. Truncation to T lowers u, ratio (U_R−max(L_R,z))_+/(T−z) nondecreasing, so u stochastically dominates min of two uniforms and Pr(v<u)≥1/3. NB u→v forces at least two exclusive successors; degree v misses x,u,five nonroot B, so exactly two O_v and both wait u. Actual cut before first O above v (or terminal) keeps a,x,b,p,v active; u optional, exception active implies u active. Frozen actual follower and exceptional orders, true head caps and follower floors, optional q support correct; any absent q or u represented by inactive sentinel, so x before inactive exact and pair bounds safely upper on positive coefficient. P's true full physical prefix and original price preserved.
 Z: fetched exact author-pinned Ch14 blob 114b8ff233a295a4d339ca4cf6b77fc99b7fdda8. Section 'A2/B7 K2 actual late-head and zero-support incomparable OR (08:28 JST)' explicitly closes every actual incomparable K2 with ≥1 zero FULL nonroot B support via ol/on/op/oq/or signed OR. Here S_u=0 forces no follower predecessor (all followers have genuine secondary ancestor), hence full nonroot B support empty; v nonempty; actual guard exactly inside inherited result. Do not use or credit author's preliminary flawed stronger R-first-follower condition.
 Whole A2/B7 mathematical structured source closure; not pure paper grade, no arbitrary Δ transfer. No extra mechanism event for independent replay of L0/L2/L5, actual rotation and earlier signed mechanisms.
+
+## A1/B9 complete actual size all private H8 topologies mathematical STRUCTURED
+Formal root exact supplied-code full execution PASS, fresh native independent opposite shape generator exact set equality and 2745 direct raw row diagnostics, curator actual source and algorithm audit PASS. Actual whole math44/45=97.78%, strict28/45=62.22%, sole open A1/B8. All actual nonempty H8 private topology, arbitrary C, true A singleton a and B unique root b, all cross incomparable. D_x=1+actual comparable H neighbor count from D9; true nested caps. Original rank T=2+|I|≤10, true actual lower ideal, original all weighted; at most two original early private names, though finite proof does not require it. Z0 no true zero minimum: actual first C-min has H supporter, min cap0; empty C all0. Z2 at most two actual zeros by degree, each misses other and all H8, all other C above both, actual equal complete lower {a,b} and identical upper; automorphism strict. Z1 select unique actual zero c globally, real retained c cutoff k≤1, each H cap decreases budget one on deletion, first restore u=v+1; if k1 then first retained name is true other C-min (else only missing predecessor c would force successor), nonzero H support so min v0. Actual second cap changes each u=1 to0 only. Both restore rows combined exact raw before fixed price test. Literal H subset recurrence, tie permutations, root a insert 2+#zero gap, marker raw query actual physical rank, reverse topological prefix induction exact. Complete H8 canonical generation (max extension over all ideals) strict key9 pred+succ, independent opposite minimal/filter generator exact set equality 16999, width-unrestricted overcover. Positive rational pair interval common valid, exact DFS orientation cover includes nontransitive sign patterns, never per-word price. All 16868 all-C and131 Z split actual mathematical; 71 extra certificate orientations. Arithmetic grade STRUCTURED, not strict whole. No claim arbitrary D9 other sizes, no old-key coverage.
+
+# A1/B9 COMPLETE — STRUCTURED
+
+**The entire genuine A1/B9 double-root size closes under \(\Delta\le9\).** The proof covers every private topology and every actual common remainder \(C\), including the empty remainder. It also works without a width restriction.
+
+The final integer-only verifier completed successfully. Its complete source is included below, with no external data files, optimizer, historical keys, or inaccessible workspace dependencies.
+
+The result awaits independent mathematical and source review before official size-family promotion.
+
+## 1. Genuine source and analytic reductions
+
+After stripping any forced prefix, let the actual two roots be \(a,b\), with
+\[
+A=P\setminus\uparrow b=\{a\},\qquad
+B=P\setminus\uparrow a=\{b\}\cup H,\qquad |H|=8.
+\]
+Every member of \(H\) is above \(b\) and incomparable with \(a\). Every member of \(C=P\setminus(A\cup B)\) is above both roots. No member of \(C\) lies below a member of \(H\).
+
+Let \(h=|\min H|\). The actual antichain \(\{a\}\cup\min H\) gives \(1\le h\le4\) in width five. More generally the entire induced order of \(H\) has width at most four in the requested source.
+
+Under NB, orient every true incomparable pair according to its original probability greater than \(2/3\). Adding actual comparabilities gives a strict total order, because a directed triangle would have expected satisfaction count greater than two.
+
+### True prefix ranks
+
+Delete \(a\). In any resulting literal word, let \(I\) be the set of private nonroots before the first common letter, with the terminal sentinel for empty \(C\). This is a genuine lower ideal of \(H\). Write \(T=2+|I|\).
+
+There are exactly \(T\) possible restorations of \(a\). Conditional on that deleted word,
+\[
+P(a<b)=1/T,\qquad
+P(a<x)=\frac{\min(\operatorname{rank}_B(x),T)}{T}.
+\]
+Here the rank of \(b\) in the private word is one. Averaging uses the actual \(T\)-weighted law.
+
+In particular \(b\to a\) under NB. Moreover, **at most two private nonroots can precede \(a\) in the original strong order**. Otherwise choose three of them \(x\to y\to z\). In every deleted word the conditional probability \(P(a<z)\) is at least
+\[
+\frac{2+\mathbf1_{x<z}+\mathbf1_{y<z}}{10}.
+\]
+This follows from the true rank when \(z\in I\), and from certainty when \(z\notin I\). Original weighted averaging gives
+\[
+P(a<z)>\frac{2+2/3+2/3}{10}=\frac13,
+\]
+contradicting \(z\to a\).
+
+The early set is therefore an actual lower ideal of size \(0,1,2\).
+
+For \(h=1\) the unique private minimum \(x\) is below all other private nonroots. The exact identity \(P(a<x)=2P(a<b)\) excludes the zero-early case under NB.
+
+For \(h=4\) the signed common-predecessor theorem, Chapter 11 P4, applies directly to four genuine heads with complete lower set \(\{b\}\). This branch has an existing strict analytic exit.
+
+The finite argument below independently covers all these possibilities without requiring the early-set restriction.
+
+## 2. The structural mechanism
+
+The important simplification at size nine is the genuine zero-support geometry.
+
+Call \(c\) an actual zero minimum when \(c\in\min C\) and no member of \(H\) is below it.
+
+Such a \(c\) is incomparable with all eight private nonroots. Therefore
+\[
+|\operatorname{Inc}(c)\cap C|\le1.
+\]
+
+Consequently there are precisely three structural possibilities.
+
+### Z2 — at least two zero minima
+
+There can be exactly two, say \(c,d\). Each has already exhausted its degree on \(H\) and the other minimum. Thus every other common element is above both.
+
+Their complete strict predecessor sets are both \(\{a,b\}\), and their complete strict successor sets coincide. Exchanging them is an automorphism of the original poset.
+
+Hence
+\[
+P(c<d)=1/2.
+\]
+
+This is a strict analytic exit.
+
+### Z0 — no zero minimum
+
+Freeze a literal extension \(W\) of \(C\). For each \(x\in H\), set \(u_x\) equal to the number of initial letters before its first true successor in \(W\), or the full length if it has none.
+
+The actual first common letter is supported by at least one member of \(H\), so
+\[
+\min_x u_x=0.
+\]
+This also holds for empty \(C\).
+
+### Z1 — exactly one zero minimum
+
+Select that genuine \(c\) before conditioning. Freeze a literal extension \(\sigma\) of \(C\setminus\{c\}\).
+
+Let \(v_x\) be the true private cutoffs in \(\sigma\), and let \(k\) be the cutoff for \(c\). Its saturated degree budget gives
+\[
+k\in\{0,1\}.
+\]
+
+Write
+\[
+D_x=1+|\{y\in H\setminus\{x\}:y\text{ comparable with }x\}|.
+\]
+Then \(u_x\le D_x\) for a full \(C\)-word, whereas \(v_x\le D_x-1\) after selecting \(c\).
+
+Restoring \(c\) at position zero gives \(u=v+\mathbf1\). If \(k=1\), its second possible physical position gives
+\[
+u'_x=v_x+\mathbf1_{v_x\ge1}.
+\]
+
+The first retained letter in the latter case is incomparable with \(c\) and is an actual \(C\)-minimum. By uniqueness of the zero minimum, it has nonempty private support. Therefore \(\min v=0\) in this case.
+
+Equivalently, put \(u=v+\mathbf1\). The complete necessary Z1 envelope consists of
+
+- the position-zero row for every nested \(u\) with \(\min u\ge1\);
+- the sum of the position-zero and position-one rows whenever \(\min u=1\), with the latter obtained by replacing every coordinate equal to one by zero.
+
+Each such sum is taken **before testing the fixed-price sign**.
+
+No assumption about the cutoff of an arbitrarily selected minimum is made.
+
+## 3. Exact literal counts
+
+Fix an induced private order on \(H=\{0,\ldots,7\}\) in topological order. Write \(d_i\) for the bitmask of every strict private predecessor of \(i\).
+
+For each subset \(S\subseteq H\), calculate
+
+\[
+z(S)=\#LE(H[S]),\qquad
+p_{ij}(S)=\#\{\pi\in LE(H[S]):i<_{\pi}j\}.
+\]
+
+The verifier uses the elementary recurrence over the genuine minimal elements of \(S\).
+
+For a weak private gap assignment \(g\), require
+\[
+0\le g_i\le D_i,\qquad
+g_i\le g_j\quad\text{whenever }i<_{H}j.
+\]
+Let \(S_j=\{i:g_i=j\}\).
+
+All literal tie orders and root insertions have exact mass
+\[
+Z(g)=(2+|S_0|)\prod_{j=0}^{8}z(S_j).
+\]
+
+Set \(T=2+|S_0|\). The raw counts used in the code are
+
+\[
+N(b<a)=Z-Z/T,
+\]
+and, for \(i\in S_0\),
+\[
+N(a<i)=
+\left(2z(S_0)+\sum_{x\in H}p_{xi}(S_0)\right)
+\frac{Z}{Tz(S_0)}.
+\]
+
+For \(i\notin S_0\), \(N(a<i)=Z\).
+
+For incomparable private labels \(i,j\), their order is determined by unequal gaps. In a common gap \(S\), their numerator is \(p_{ij}(S)Z/z(S)\).
+
+The auxiliary count for \(i<c\) when the selected zero is inserted at physical common position \(k\in\{0,1\}\) is exactly \(\mathbf1_{g_i\le k}Z\).
+
+Every score uses \(E_{xy}=3N(x<y)-2Z\). Reverse orientation is obtained by \(E_{yx}=-Z-E_{xy}\).
+
+### Nested prefix summation
+
+The code sums the gap rows over the true nested cutoff domain in reverse topological coordinate order \(7,6,\ldots,0\).
+
+For a coordinate \(i\), decrease its entry by one when this preserves the lower constraints from its predecessors. If the decrease would violate them, the preceding partial sum is empty. Successor coordinates have already been summed, while predecessor coordinates still describe literal gaps.
+
+This obtains precisely the sum over all nested \(g\le u\), with every legal assignment counted once.
+
+## 4. Fixed-price certificate logic
+
+Each column is a genuine incomparable comparison. For each private topology, first attempt a common proof over all nested full-word cutoffs.
+
+Under any hypothetical original NB orientation, the chosen direction of each column must have strictly positive total score.
+
+The certificate uses three exact rejection rules.
+
+1. **Single comparison.** If the maximum score in one direction is nonpositive, that direction is impossible.
+2. **Two comparisons.** For two chosen original directions with row values \(X,Y\), determine whether a common positive rational \(\lambda\) exists with \(\lambda X+Y\le0\) on every row. This is an interval intersection using exact integer cross-products.
+3. **Short fixed prices.** Test the listed integer templates on the entire common row domain. A successful template excludes simultaneous positivity of all its named directions.
+
+The DFS checks all remaining orientation choices, even permitting orientations inconsistent with transitivity. This increases the set being excluded and therefore is conservative.
+
+The prices never depend on the realized \(C\)-word or cutoff. A maximum row used by the algorithm only accelerates the search for a valid common price.
+
+## 5. Exact result
+
+The verifier generated all private partial orders recursively by adjoining a maximal element over an actual lower ideal, eliminating isomorphic repeats. No historical source keys were used.
+
+| Genuine heads \(h\) | All-C common single/two-price exit | Both Z0 and Z1 by single/two prices | Z0 needs extra price | Z1 needs extra price | Both need extra prices | Total |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 1,984 | 6 | 55 | 0 | 0 | 2,045 |
+| 2 | 6,216 | 30 | 4 | 8 | 0 | 6,258 |
+| 3 | 5,800 | 24 | 0 | 4 | 0 | 5,828 |
+| 4 | 2,319 | 0 | 0 | 0 | 0 | 2,319 |
+| 5 | 477 | 0 | 0 | 0 | 0 | 477 |
+| 6 | 64 | 0 | 0 | 0 | 0 | 64 |
+| 7 | 7 | 0 | 0 | 0 | 0 | 7 |
+| 8 | 1 | 0 | 0 | 0 | 0 | 1 |
+
+All 16,999 private orders passed. Of these, 16,868 close without even examining zero-support geometry. The remaining 131 close through the genuine Z0/Z1/Z2 disjunction. Only 71 split domains require the supplementary price templates.
+
+These are counts of induced eight-element private orders in an unrestricted-width overcover. They are not counts of actual full posets.
+
+## 6. Complete self-contained verifier
+
+Compile with `g++ -std=c++17 -O3 -fopenmp verify.cpp -o verify` and run `./verify`. OpenMP is optional. The executed source took approximately 109 seconds with four CPU threads.
+
+The column convention is
+
+- column 0 stores mass;
+- column 1 stores \(E_{ba}\);
+- columns \(2,\ldots,9\) store \(E_{a,i}\);
+- subsequent columns store incomparable private \(E_{ij}\) in lexicographic order \(i<j\);
+- the Z1 suffix columns store \(E_{i,c}\) in private label order.
+
+Negative column IDs reverse the corresponding directed comparison. Each `{id,weight}` is a fixed original price term. A template is used only after its entire row sum has been independently checked.
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+using L=long long;
+using W=__int128;
+using A=array<int,8>;
+using R=array<L,56>;
+using V=vector<int>;
+int pc(int s){return __builtin_popcount(s);}
+int bit(int s,int i){return s>>i&1;}
+
+A canon(A d,int n){
+ A key={},p={},best;best.fill(999);
+ for(int i=0;i<n;i++){
+  key[i]=9*pc(d[i]);
+  for(int j=0;j<n;j++)key[i]+=bit(d[j],i);
+ }
+ auto lesskey=[&](int i,int j){return key[i]<key[j];};
+ iota(p.begin(),p.end(),0);
+ stable_sort(p.begin(),p.begin()+n,lesskey);
+ function<void(int)> rec=[&](int l){
+  if(l==n){
+   A b={};
+   for(int i=0;i<n;i++)
+    for(int j=0;j<i;j++)
+     b[i]|=bit(d[p[i]],p[j])<<j;
+   best=min(best,b);return;
+  }
+  int r=l+1;
+  while(r<n&&key[p[l]]==key[p[r]])r++;
+  do{rec(r);}
+  while(next_permutation(p.begin()+l,p.begin()+r));
+ };
+ rec(0);return best;
+}
+
+vector<A> shapes(){
+ set<A> s{A{}};
+ for(int n=0;n<8;n++){
+  set<A> t;
+  for(A d:s)for(int b=0;b<(1<<n);b++){
+   bool ok=true;
+   for(int i=0;i<n;i++)
+    if(bit(b,i)&&(d[i]&~b))ok=false;
+   if(ok){d[n]=b;t.insert(canon(d,n+1));}
+  }
+  s.swap(t);cerr<<s.size()<<" ";
+ }
+ cerr<<"\n";return {s.begin(),s.end()};
+}
+
+struct Table{
+ A d,m,g;int n;
+ int z[256]={},p[256][8][8]={};
+ vector<pair<int,int>> edges;
+ vector<A> caps;
+ vector<R> rows;
+ unordered_map<int,int> ids;
+
+ int code(A h){
+  int v=0;
+  for(int x:h)v=v*9+x;
+  return v;
+ }
+
+ void gen(int i){
+  if(i<8){
+   int lo=0;
+   for(int j=0;j<i;j++)
+    if(bit(d[i],j))lo=max(lo,g[j]);
+   for(g[i]=lo;g[i]<=m[i];++g[i])gen(i+1);
+   return;
+  }
+  ids[code(g)]=rows.size();
+  caps.push_back(g);
+
+  int S[9]={};
+  for(int j=0;j<8;j++)S[g[j]]|=1<<j;
+
+  int t=2+pc(S[0]);
+  L b=t;
+  for(int s:S)b*=z[s];
+
+  R r={};
+  r[0]=b;
+  r[1]=b-3*b/t;
+
+  for(int j=0;j<8;j++){
+   r[2+j]=b;
+   if(!g[j]){
+    int a=2*z[S[0]];
+    for(int h=0;h<8;h++)a+=p[S[0]][h][j];
+    r[2+j]=3*a*(b/t/z[S[0]])-2*b;
+   }
+  }
+
+  int q=10;
+  for(auto [x,y]:edges){
+   int s=S[g[x]];
+   r[q++]=g[x]==g[y]
+    ?3*p[s][x][y]*(b/z[s])-2*b
+    :(g[x]<g[y]?b:-2*b);
+  }
+
+  for(int k=0;k<=1;k++)
+   for(int j=0;j<8;j++)
+    r[q++]=g[j]<=k?b:-2*b;
+
+  rows.push_back(r);
+ }
+
+ Table(A D):d(D){
+  for(int i=0;i<8;i++){
+   m[i]=1+pc(d[i]);
+   for(int j=i+1;j<8;j++)
+    if(bit(d[j],i))m[i]++;
+    else edges.emplace_back(i,j);
+  }
+
+  z[0]=1;
+  for(int s=1;s<256;s++)
+   for(int i=0;i<8;i++)
+    if(bit(s,i)&&!(s&d[i])){
+     int t=s^(1<<i);
+     z[s]+=z[t];
+     for(int x=0;x<8;x++)
+      for(int y=0;y<8;y++)
+       p[s][x][y]+=p[t][x][y];
+     for(int y=0;y<8;y++)
+      if(bit(t,y))p[s][i][y]+=z[t];
+    }
+
+  n=10+edges.size();
+  ids.reserve(20000);
+  caps.reserve(20000);
+  rows.reserve(20000);
+  gen(0);
+
+  for(int i=7;i>=0;i--)
+   for(int j=0;j<(int)rows.size();j++){
+    A h=caps[j];
+    if(!h[i])continue;
+    h[i]--;
+    bool ok=true;
+    for(int k=0;k<i;k++)
+     if(bit(d[i],k)&&h[k]>h[i])ok=false;
+    if(!ok)continue;
+    R& v=rows[ids.at(code(h))];
+    for(int k=0;k<n+16;k++)rows[j][k]+=v[k];
+   }
+ }
+
+ vector<R> part(bool zero){
+  vector<R> b;
+  for(int i=0;i<(int)rows.size();i++){
+   A h=caps[i];
+   int a=*min_element(h.begin(),h.end());
+   if((a>0)!=zero)continue;
+
+   R r=rows[i];
+   b.push_back(r);
+
+   if(a==1){
+    for(int &x:h)if(x==1)x=0;
+    R& v=rows[ids.at(code(h))];
+    for(int j=0;j<n;j++)r[j]+=v[j];
+    for(int j=n;j<n+8;j++)r[j]+=v[j+8];
+    b.push_back(r);
+   }
+  }
+  return b;
+ }
+};
+
+L e(const R& r,int j){
+ return j>0?r[j]:-r[0]-r[-j];
+}
+
+using Term=pair<int,int>;
+vector<vector<Term>> prices={
+{{-11,1},{12,1},{15,1}},
+{{-10,1},{13,1},{-15,1}},
+{{-10,2},{12,1},{-15,2}},
+{{-10,2},{12,2},{-14,1},{16,2}},
+{{-3,4},{6,1},{7,1}},
+{{-2,1},{5,1},{-15,1}},
+{{-2,2},{4,1},{-10,1}},
+{{-2,2},{4,2},{-10,1}},
+{{-2,2},{5,1},{-16,1}},
+{{-2,2},{5,1},{-15,1}},
+{{-2,2},{5,1},{-14,1}},
+{{-2,2},{5,2},{-16,1}},
+{{-2,2},{5,2},{-15,1}},
+{{-2,3},{3,1},{4,1}},
+{{-2,3},{5,2},{-15,1}},
+{{-2,3},{5,3},{-11,1}},
+{{-2,4},{4,3},{15,1}},
+{{-2,4},{5,2},{-11,1}},
+{{-2,4},{5,3},{-15,1}},
+{{-2,4},{5,3},{-14,1}},
+{{-2,4},{5,3},{-11,1}},
+{{-2,5},{5,3},{-14,1}},
+{{-2,5},{5,3},{-11,1},{-16,1}},
+{{-2,5},{5,3},{-11,1},{-15,1}},
+{{-2,5},{5,3},{-11,1},{-14,1}},
+{{-2,7},{4,3},{5,2},{-10,1}},
+{{-2,11},{4,3},{5,4},{-11,1}},
+{{-2,13},{4,6},{5,2},{-10,2},{13,1}},
+{{-2,17},{4,8},{5,3},{-10,3},{13,1}},
+{{-2,18},{4,3},{5,8},{-11,3},{12,1}},
+{{-2,18},{4,8},{5,3},{-10,3},{13,1}},
+{{2,1},{-3,1},{11,1}},
+{{2,1},{-3,1},{13,1}},
+{{2,1},{-3,1},{13,1},{-19,1}},
+{{3,1},{-10,2},{13,1}},
+{{3,1},{-10,2},{14,1}},
+{{3,2},{-10,2},{15,1}},
+{{3,2},{-10,2},{16,1}},
+{{3,2},{-10,2},{17,1}},
+{{3,3},{-10,3},{14,2}},
+{{3,3},{-10,3},{15,2}},
+{{4,1},{-10,1},{-15,1},{18,1}},
+{{4,1},{-10,1},{-15,1},{19,1}},
+{{4,1},{-10,1},{-14,1},{18,1}},
+{{5,1},{-12,1},{-16,1},{19,2}},
+{{5,1},{-10,1},{-16,1}},
+{{6,1},{-11,1},{-15,1},{-19,2}},
+{{10,1},{-11,1},{17,1}},
+};
+
+struct Test{
+ const vector<R>& b;
+ int n;
+ int w[112]={};
+ vector<V> clauses;
+
+ bool pairOK(int i,int j){
+  L a=0,c=1,d=1,f=0;
+  auto row=[&](const R& r){
+   L x=e(r,i),y=e(r,j);
+   if(x>0){
+    if(y>=0)return false;
+    if(W(-y)*f<W(d)*x)d=-y,f=x;
+   }
+   if(y>0){
+    if(x>=0)return false;
+    if(W(y)*c>W(a)*(-x))a=y,c=-x;
+   }
+   return W(a)*f<=W(c)*d;
+  };
+
+  if(!row(b[w[i+55]])||!row(b[w[j+55]]))
+   return false;
+  for(auto &r:b)if(!row(r))return false;
+  return true;
+ }
+
+ bool dfs(V &F,V &U,int l){
+  for(auto &q:clauses){
+   bool all=true;
+   for(int i:q)
+    if(find(F.begin(),F.end(),i)==F.end()){
+     all=false;break;
+    }
+   if(all)return true;
+  }
+
+  if(l==(int)U.size())return false;
+
+  for(int i:{U[l],-U[l]}){
+   bool cut=false;
+   for(int j:F)
+    if(pairOK(i,j)){cut=true;break;}
+   if(cut)continue;
+
+   F.push_back(i);
+   if(!dfs(F,U,l+1))return false;
+   F.pop_back();
+  }
+  return true;
+ }
+
+ bool run(bool extra){
+  V F,U;
+
+  for(int i=1;i<n;i++)
+   for(int j:{i,-i}){
+    int &k=w[j+55];
+    for(int l=1;l<(int)b.size();l++)
+     if(e(b[l],j)>e(b[k],j))k=l;
+   }
+
+  auto mx=[&](int i){
+   return e(b[w[i+55]],i);
+  };
+
+  for(int i=1;i<n;i++){
+   if(mx(i)<=0&&mx(-i)<=0)return true;
+   if(mx(i)<=0)F.push_back(-i);
+   else if(mx(-i)<=0)F.push_back(i);
+   else U.push_back(i);
+  }
+
+  sort(F.begin(),F.end(),[&](int i,int j){
+   return mx(i)<mx(j);
+  });
+
+  for(int i=0;i<(int)F.size();i++)
+   for(int j=0;j<i;j++)
+    if(pairOK(F[i],F[j]))return true;
+
+  if(extra)for(auto &q:prices){
+   V C;
+   bool ok=true;
+   for(auto [i,a]:q){
+    if(abs(i)>=n||a<=0)ok=false;
+    C.push_back(i);
+   }
+   if(!ok)continue;
+
+   for(auto &r:b){
+    L t=0;
+    for(auto [i,a]:q)t+=a*e(r,i);
+    if(t>0){ok=false;break;}
+   }
+   if(ok)clauses.push_back(C);
+  }
+
+  sort(U.begin(),U.end(),[&](int i,int j){
+   return max(mx(i),mx(-i))<max(mx(j),mx(-j));
+  });
+  return dfs(F,U,0);
+ }
+};
+
+bool close(const vector<R>& b,int n,bool extra=false){
+ Test t{b,n};
+ return t.run(extra);
+}
+
+int main(){
+ auto S=shapes();
+ L stats[9][5]={};
+
+#pragma omp parallel for num_threads(4) schedule(dynamic,4)
+ for(int i=0;i<(int)S.size();i++){
+  A d=S[i];
+  int h=count(d.begin(),d.end(),0);
+  Table t(d);
+  int r=0;
+
+  if(!close(t.rows,t.n)){
+   auto a=t.part(false),b=t.part(true);
+   bool x=close(a,t.n),y=close(b,t.n+8);
+   r=1+(!x)+2*(!y);
+
+   if((!x&&!close(a,t.n,true))||
+      (!y&&!close(b,t.n+8,true))){
+#pragma omp critical
+    {
+     cerr<<"FAIL ";
+     for(int j:d)cerr<<j<<" ";
+     cerr<<endl;
+    }
+    abort();
+   }
+  }
+
+#pragma omp atomic
+  stats[h][r]++;
+ }
+
+ for(int h=1;h<=8;h++){
+  cout<<h;
+  for(L v:stats[h])cout<<" "<<v;
+  cout<<endl;
+ }
+}
+```
+
+Expected full output:
+
+```text
+1 2 5 16 63 318 2045 16999
+1 1984 6 55 0 0
+2 6216 30 4 8 0
+3 5800 24 0 4 0
+4 2319 0 0 0 0
+5 477 0 0 0 0
+6 64 0 0 0 0
+7 7 0 0 0 0
+8 1 0 0 0 0
+```
+
+### Verification details
+
+The canonical generator adjoins each next maximal element over every true lower ideal. Every finite poset can be obtained recursively this way. Its ordered invariant is nine times the number of strict predecessors plus the number of strict successors. A strict comparison increases this invariant, so canonical sorting preserves topological order. Every tie permutation is checked.
+
+The two-price calculation maintains lower endpoint \(a/c\) and upper endpoint \(d/f\) for \(\lambda\), initially zero and infinity. For \(X>0\), a row requires \(Y<0\) and \(\lambda\le-Y/X\). For \(Y>0\), it requires \(X<0\) and \(\lambda\ge Y/(-X)\). The remaining rows impose no constraint. All products are compared using signed 128-bit integers.
+
+The maximum possible raw mass in a full private-word row is bounded by
+\[
+10\cdot8!\binom{16}{8}=5,189,184,000.
+\]
+At most two such rows are combined, and all template coefficients have sum at most 33. Signed 64-bit score arithmetic and signed 128-bit ratio products therefore suffice.
+
+The proof uses complete actual multiplicities. The common price inequalities are summed over actual words, and all their charged directions would be strictly positive under NB. This is the required contradiction.
+
+## 7. Prospective mechanism use report
+
+I consulted the [unified mechanism map](https://app.notion.com/p/44105a5b7caa8162b07cf4806ae4fd62), the [current Chapter 14](https://github.com/YinzhuCheng/one-third-two-thirds/blob/87679e399caa31e2ba893b747ea1db356363b90c/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md), the [signed width-four Chapter 4](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4fec925c80073c18bf3d4790b19e89844a1bfd4d/research/analytic-mechanisms/04-d9-non-w5-coverage-dependency-matrix.md), and Chapters 7 and 11.
+
+The accessible older A1/B7 X1 and A1/B8 XII records establish the prior width-four exits. The present proof does not depend on importing those source receipts or their old numerical signs.
+
+| Stable mechanism | Genuine new application and result |
+|---|---|
+| L0 原反设与固定方向 | Original directions throughout the whole A1/B9 source. Successful. The finite orientation cover conservatively includes nontransitive assignments. |
+| §07 真根、私名与公共零, R1 and true prefix ideal rank | Successful analytic transfer. Eight private nonroots give \(T\le10\), excluding an early ideal of size at least three. |
+| L1 阻挡容量与真实支持 | Successful new saturated-zero application. A genuine zero has at most one incomparable common label. Two zeros are exchangeable, and one has cutoff at most one. |
+| §11 P4 四个真同前驱者 | Successful direct strict application to \(h=4\). No new proof of the quartet theorem is claimed. |
+| L2 同一原概率律、真实插位 | Successful transfer of selected-minimum restoration and literal weak-gap counting to eight actual private nonroots, with exact rank numerators and reverse-topological prefix summation. |
+| L5 统一付款与覆盖 | Successful new fixed-price application. Exact two-price interval intersections and 48 supplementary integer templates close the entire genuine source. |
+| A1B8-H3-Q-R-FIRST-C-1931 | The actual first-support principle transfers. Its earlier three-head coefficient signs were not used. The Z0 restriction and exceptional Z1 coupling remove the need for a universal q/r-support assumption here. |
+
+**Grade and scope.** This is a complete finite mathematical STRUCTURED proof of A1/B9, conditional only on independent audit of the supplied verifier and source reconstruction. The finite eight-label structural enumeration bears the proof, so I do not claim strict analytic grade. The same argument covers all widths under the stated degree bound. No extension to D10, other size family, or updated global W5 count is claimed.
+
+No repository or Notion changes were made.
+
+Root independently executed full supplied C++ verifier from visible Astra A final note /agent_notes/ASTRA_A1B9_whole_author_1953.md in separate attached environment, exit0, exact shape counts 1,2,5,16,63,318,2045,16999. Output h1 1984,6,55,0,0; h2 6216,30,4,8,0; h3 5800,24,0,4,0; h4 2319,0,0,0,0; h5 477;h6 64;h7 7;h8 1. Full exact 16999 private shapes; all-C 16868, remaining131 Z0/Z1 with 71 extra-price splits. Verified root code reading and actual caps/source, canonical invariant strict, nested prefix induction, pair feasibility positive λ and DFS all orientation guard. This is independent execution of supplied integer code, not an independently implemented full replay; fresh native reviewer independently checking topology generator and raw moments separately. Curator also independently signed true full source. Structured only.
+
+# A1/B9 whole independent source/verifier audit
+PASS structured, under Δ≤9, arbitrary width. Root full supplied verifier replay is bearing numerical run; my separate exhaustive topology test and direct count diagnostics are independent supplements. Alternate generator adjoins each new MINIMAL point below a true upper filter, using canonical successor masks with (#pred,#succ) invariant and literal tie permutations. Generated exact counts 1,2,5,16,63,318,2045,16999 and translated back with exact shape set equality to author's generator. Independent genuine-head counts h1..8 = 2045,6258,5828,2319,477,64,7,1. Direct literal count diagnostic sampled 549 deterministic spread topologies × 5 cutoff rows (first/last + 3 seeded random each), 2,745 rows. Independently enumerated each induced tie subset's admissible permutations and each nested literal gap assignment in selected full rectangles, no prefix recurrence; every raw mass and signed comparison including both marked-position columns matched. No mathematical/code error detected.
+Canonical source: every H8 poset is obtained by adjoining a maximal point over a true lower ideal, preserved by isomorphic canonical relabeling; invariant 9*#pred+#succ strictly increases along comparisons since pred gain≥1, succ drop≤7. Stable sorting and full tie permutations exhaustive and topological. Opposite generator exact set equality rules out collision or omitted shape independently. Actual full cutoff D_i=1+#comparable H peers from incomparable-degree budget a+incomparable H; successor cap monotonic along real relations. Root a restore T=2+#active H, actual counts N(b<a)=Z−Z/T, N(a<i)=literal weighted (2+number earlier H) if i in first gap, otherwise Z. Literal ties and private pair numerator exactly as stated. Reverse-topological prefix summation induction: processed successors summed against fixed predecessor gaps; decrement current cap leaves upper constraints intact; if lower predecessor floor violated preceding partial sum is empty. Thus exactly all nested g≤u, no duplicate weight. 
+Z0 actual no zero C-min forces first common supported by H, min cutoff0, empty C also all0. Z2 at most two genuine zero minima (each already misses 8 H); if two, each misses other and all other C must lie above both, same complete lower {a,b}, same upper → actual automorphism. Z1 exactly one actual c chosen globally, c has ≤1 incomparable C name and hence σ cutoff k≤1. Removing c reduces H cutoff budget by one. Inserting c first gives u=v+1; if second eligible, first σ element incomparable c hence genuine nonzero C-min, min v=0; second cutoff vector is u with all1 coordinates reset0. Prefix/code uses position0 mark i<c iff g_i≤0, position1 iff g_i≤1. Every two-position owner summed completely before sign tests; allowing additional singleton owners conservative. No arbitrary minimum selection or per-word pricing.
+Two-price test feasible λ>0: x>0 requires y<0 and finite strictly positive upper bound −y/x; y>0 requires x<0 and positive lower y/−x; other rows impose none. Initial lower0 upper∞, intersection checked via signed 128-bit exact cross products; if nonempty, positive finite choice always exists (finite upper strictly positive; equality positive). Single-direction nonpositive maxima exclude that original direction. DFS initializes forced directions, branches both on every remaining pair, examines each new pair with all already fixed, and prunes only by common validated price clauses. Terminal failure when an assignment not excluded; true independent coverage includes even nontransitive assignments. No accidental selection by realized row. Auxiliary template columns out-of-range rejected; all coeffs positive; raw bound <5.19e9 or twice that combined and weights ≤33 guarantees signed64 safety, ratio uses int128. R size56 covers n+16≤54, code base9 valid cap0..8, p/z tie counts ≤40320. 
+Original early-set lemma follows actual fixed total strong orientation and ≤10 root slots; h1/h4 analytic exits optional since finite H8 cover exhaustive. Whole A1/B9 mathematical structured, not pure paper; no Δ10 or historical-key conclusion. No new prospective mechanism use count for independent replay.
