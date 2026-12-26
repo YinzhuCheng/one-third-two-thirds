@@ -8438,3 +8438,51 @@ All exact integer operations, no per-Y loops or native profiles required for pro
 Inactive H before R: true retained B count M2..5, H second retained. Same ell=M+[j≤M],free k=g'=ell+1, h/I/y0 as above, fixed L after cut so V_L=Z. First-two+positive-later row bound gives for M2/3/4/5 −24800/−27305/−29912/−24510. Example M5 literal rows[−89022,54096,10416,−30534,−63294,−46420,−46420]. Finite common arithmetic bearing. Inactive H after R: retained prefix b only, f=v1, true p≥[j≤2]. j1 ell2,Z10,R6,U7,P10 score−18086; j2 ell1,Z4,R3,U4,P4 score−10892; j≥3 same ell1 with P lower0 score16, at most5 such, true j1 pays≤80. No donor reuse. All genuine reduced exterior classes included.
 
 This proves low-u singleton no-b-only with unique actual depth1 minimum, not general multiple depth1 minima. 2117 independent proof /agent_notes/general_true_A3_root_middle_common_mark_lower_clearance_2117_independent_audit_1205sj.md, and existing2113 high-u guard complement, actual source scope requires curator. No whole B6. Exploratory broader variable-first-K price explicitly withdrawn unless genuine named equality as above.
+
+## 2120 singleton q1 actual support OR (mathematical complete conditional, mixed grades)
+
+Root accepted structured 2120 minimal depth1 b-only case; curator replayed all six pooled envelope maxima exactly. Actual cut m≤7, true incomparable y,L weak insertion and literal tie orders, caps Y≤6 and P≤7, early H gives both ≥2, actual H-late lower rank safe because negative p coefficient. Original fixed g_L comparison is named before exterior conditioning. Together strict 2118/2119 for minimal depth2 q1 and structured 2113 high-u, entire singleton with actual q1 is mathematically covered. Low-u no-q1 remains (1205sk partial); no whole B6 or strict increment.
+
+# 2120 — singleton A3/B6 low-u with minimal depth1 b-only K, complete structured
+
+Actual A3 chain a<A2<T, B6 two true heads H→y, singleton pure losing arm y; all other B nonroot descend H. Kset actual common marks omitting T, |Kset|≤3, any supports/depths/relations. Suppose there exists a q1 mark (only B ancestor b). Select one minimal among actual q1 marks, named L once; no K predecessor since B-ancestor inclusion would make it q1 also. If depth2,2118+2119 give true fixed T,L balance strictly. Here L depth1,D(L)={a,b}, y∥L. Original NB low-u means y→A2, u=P(A2<y)<1/3. By2118 same actual L has g_L=P(T<L)≤2r<2/3, hence NB L→T,g_L<1/3. No upper equality/absence of successors assumed.
+
+Prove one fixed global price for entire actual guard:
+ 30 P(a<H) ≤14 P(a<b)+38 P(y<H)+45 P(A2<y)+2 P(T<L)−13.
+Original NB r,p,u,g_L all<1/3 ⇒ RHS<20, and true named f≥5/11 gives balanced a,H. Price selected once by actual L and original branch. Shared finite common role-envelope arithmetic bearing, grade STRUCTURED.
+
+## True joint deletion and rank count
+Delete y,L ONLY from V=B∪C, freeze entire literal retained order. First full C above T or terminal gives m retained B/K labels before cut,1≤m≤7 by T degree (also misses deleted y,L); b first. k0 first retained active K rank or m+1 sentinel; g0 first retained active depth2 rank or m+1, 2≤k0≤g0≤m+1. Every retained B nonroot descends H. If k0≥3, H retained rank2. If k0=2,H before cut, h0=3 or4 (max two other K before H); if H after cut, m≤3 (only b and other K before R), actual H rank≥m+2. In latter case use lower rank h0=m+2 only for p-indicator upper-bound purpose; f1 exact because a before fullC. Disjoint true rank roles:
+ k0≥3: h0=2;
+ k0=2: h0=3 if m≥3, h0=4 if m≥4, h0=m+2 if m≤3 and H after cut.
+Includes m1 sentinel. Some overcover roles allowed.
+
+Restore y,L independently in true weak slots j1..Y,l1..P after b; two actual orders at each tie (y∥L). True first successors individually determine caps. L no K predecessor, a predecessor integrated via A restoration, all real K successors constrain P. True Y≤6 (y misses deleted A3+L, ≤5 other retained incomparable names), P≤7 (L misses deleted A2,T,y, ≤6 other retained incomparable names), if H retained rank2 then Y,P≥2 (H incomparable both), otherwise ≥1.
+Physical variables:
+ ell=m+[j≤m]+[l≤m].
+ yp=j+1+[l<j or tie L-first] if j≤m, else ell+1;
+ lp=l+1+[j<l or tie y-first] if l≤m, else ell+1;
+ kk=k0+[j<k0]+[l<k0] if k0≤m, else ell+1; k=min(kk,lp).
+ g=g0+[j<g0]+[l<g0] if g0≤m, else ell+1 (L depth1).
+ H=h0+[j<h0]+[l<h0] if h0≤m, else ell+1; I=[j<h0] (actual p if H before cut, lower p if H after cut).
+Use binomial rank count Z(k,g,ell)=B(ell+3,3)−B(ell−k+3,3)−k B(ell−g+2,2) (2108 true ordered A gap count). Raw N=Z(min(k,H),g,ell), R=Z(1,g,ell), P_h=I Z, U=Z(min(k,yp),min(g,yp),ell), G=Z(min(k,lp),min(g,lp),lp−1). Signed row S=30N−14R−38P_h−45U−2G+13Z. True I lower when H after R raises score by negative coefficient. All actual A slots counted once, including y/L ties after R (same score but genuine two words).
+
+## Shared row reserve arithmetic (structured, not strict)
+For each real L-cap P, shared row A_j=Σ_{l=1..P} S over both tie orders. True sum j1..Y. If h0=2, combined first two reserve A1+A2 plus Σ_{j3..6} positive-part upper; if H later, initial A1 plus Σ_{j2..6} positive part. Pool combined initial reserve and later row maxima independently over physical g0 in SAME group: first g0=k0 (including sentinel collision), none g0=m+1 distinct from k0, inner k0<g0<m+1. For each m,k0,h0,P,g group, total shared envelope is combined initial max plus sum positive later maxima. Exact common upper maxima over these genuine physical role ranges (first/inner/none):
+ H early −913,−1825,−763;
+ H late −1213,−2003,−1608.
+Worst early-none m7,k0=3,h0=2,P6: pooled initial−3283, later bounds2520,−3195,−7740,−11115, total−763. Includes all inactive and H-late cap1 cases.
+
+Independent exact replay algorithm, integer binomial sums, no native profile keys:
+for m1..7,k0=2..m+1:
+  Hroles=[2] if k0>=3 else [3 if m>=3]+[4 if m>=4]+[m+2 if m<=3]
+  for h0 in Hroles and P=(2 if h0==2 else 1)..7:
+    for each nonempty g0 group:
+      for g0 in group:
+        for j1..6: A[j]=sum l1..P of S (both literal tie orders).
+        parts=[A1+A2,A3,A4,A5,A6] if h0==2 else [A1,A2,A3,A4,A5,A6]
+        take coordinatewise maxima over g0 in same group
+      bound = first pooled reserve + sum positive parts of later pooled row coefficients.
+Aggregate maxima by early/late and g group as above. No per-Y or actual native score test; finite common rank-envelope maxima still proof-bearing (explicit structured grade). Actual L and y deadlines retained, no changed weighting or per-word price.
+
+Thus entire actual q1 minimal-depth1 singleton low-u guard signed by this fixed original price if independent replay and source audit accepted. Together2118+2119 for minimal depth2 balance and2113 high-u, covers SINGLETON any actual q1 mark, arbitrary other K. Does NOT cover q2-no-q1 (separate1205 lane); no whole A3/B6 increment or pure-paper promotion.
