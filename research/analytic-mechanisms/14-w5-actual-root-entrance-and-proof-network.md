@@ -4631,3 +4631,61 @@ Second regime immediate since positive cubic≤1. First regime all positive term
 Pay by 137+390z+435y+116x:
  If yz=0, P=0. If x=0, y≥1,z≥1,y+z≤4. For y1 linear z pays 285z. For y≥2, B2(y)≤y (y≤3) and yz≤y+z, but more sharply if y2 then P=(570+243)z=813z≤1626 at z≤2; reserve difference (870+390z)−813z=870−423z≥24. Constant137 pays fourth99. If y3 then z1, P=1584<1305+390. If x≥1 and y≥2, only x1,y2,z1 (true degree budget), P=570+243+450=1263<435·2+390+116. If x≥1 and y1, z≤2; x+z≤3 so 285z+225xz≤1020 when z2 (x≤1),≤735 when z1 (x≤2); respective linear reserve≥435+780+116 or ≥435+390+116, both enough. No sign table over actual cap profiles; uniform sparse cubic payment by total-degree budget.
 Thus every complete actual retained word has V total<0, preserving all fixed original comparisons. Root and curator PASS precise conditional.
+
+
+## Edge C3 R17 (p,p,empty) +1 strict — 1597/1764, and A3/B7 comparable b-only d1 later Hdesc complete conditional 2078
+Root and curb independent exact support and true fixed score PASS. R17 net +1, now45/49, edge1597/1764 strict (math1764 unchanged). Separate 2078 final fixed score closes actual paired earlier b-only d1 comparable later Hdesc all true depths/weak supports when joined prior 2073/2077; earlier winner-only remains, no B7/whole-size increment.
+
+# R17 (p,p,empty) strict E_cd+2E_de with genuine critical mass
+Actual R17 p→q→c→d→e→s, c,d p-only, e empty, q,s unsupported all. Fixed original C path E_cd+2E_de. Physical score +3Z only chronology c<d<e; zero if d<c<e or d<e<c; negative whenever e<d (−3Z if c<d else−6Z). Thus c positive weak gap and min0 implies no positive score. Suffices strict actual c0 slice.
+
+Fix true σ, d cap m≤5,e cap n≤4. When c physically first pcap0, all other gaps p-capping irrelevant; d/e swaps in positive common gap square preserve q/s caps and p0, same true mass. One chronology +3Z and other −3Z cancel exactly. If m≥n excess d later negative; if n>m excess e later +3Z each. Let L(q,s)=Z(p0,q,s)=15+4q+(8+3q)s+3min(q,s); A1=Z(p1,q,s)−L=(5+2q)s+2min(q,s), true literal p-rank addition. From prior R17 p-empty-empty theorem A1/L≥3/8 for q,s≥2, ≥4/9 for ≥3. L_* actual p0 corner (q,s raw+3), dominates c-first mass by genuine head slot inclusion.
+d0/e positive b: initial c,d tie, both support p, pcap0 either order, scores+3L and0. e0/d positive a: c/e tie pcap0/1, both e<d,c<d, scores−3L_a−3(L_a+A1_a). For same a=b p0 head caps same, each matched donor pays d0 positive border and leaves≥(33/8)L_a reserve. Excess e later with a given d gap a has each mass≤L_a by moving e initial (p remains0 due c first). Thus if n>m, after matched border reserves, debt≤[3h+m(3h−33/8)_+]L_*, h=n−m. For h1 ≤3; h2 ≤6+2(6−33/8)=39/4; h4 m0 ≤12; h3,m0 ≤9. Only critical h3,m1,n4 may exceed corner lower. If m≥n no debt after borders. 
+True all initial corner c,d first orders: +3Z0 and−3Z0 cancel; d,c,e and d,e,c zero; e-first two −3Z1 and−6Z1, common actual p1,q/s caps same, total−9 Z1_*≤−13L_* (r=1+A1/L≥13/9). All noncritical excess paid above.
+
+Critical m1,n4: use exact actual mass instead of generic ratio. Let raw q,s caps Q≤3,S≤4; q*=Q+3,s*=S+3. Matched a1 border leaves3Z1_a. Excess cells d1,e=b2/3/4 plus unmatched d0/e=b borders have respective p0 masses L_grid,b and L_border,b; all c-first, total debt≤3Σ_b(L_grid,b+L_border,b)−3Z1_a. Corner−9Z1_* pays if sum<Z1_a+3Z1_* (same actual σ). 
+If Q≥1,S≥2, border e0,d1 has both q/s caps same corner, so Z1_a=Z1_*. Also A1/L>1/2 for q*≥4,s*≥5, since 2A1−L=s(2+q)+min(q,s)−15−4q>0 there. Thus RHS>6L_*≥sum. 
+If Q≥1,S1, each b≥2 loses one s slot in both grid and border, giving sum≤6L(q*,3)<5L(q*,4)=5L_* (q*≥4 by direct affine L formula). Border a1 still same caps corner, RHS≥52/9 L_*>5L_*. 
+If Q≥1,S0, grid s1,border s2, corner s3; sum≤3[L(q*,1)+L(q*,2)]<4L(q*,3) since q*≥4 and expressions 189+51q<192+52q. RHS≥3Z1_*≥13/3 L_*.
+If Q0, q*=3, grid q1,border q2; sum≤3[L(1,s*)+L(2,s*)]=153+75s* <(9/2)(36+17s*)=(9/2)L_*. Actual border a1 q≥2,s≥2, so Z1_a≥L(2,2)=57≥L_*/3 (L_*=36+17s*≤155). RHS≥(1/3+13/3)L_*=14/3 L_*. All true critical cases strict, no cap-sign table or virtual weights. 
+Thus every true σ c0 slice strictly negative, other c positive nonpositive. Exact one R17 p,p,empty support group. Fixed original C path and actual ties preserved, no count by author.
+
+# 2078 — final Ts-high contradiction, paired earlier b-only d1 later actual Hdesc
+
+Same genuine source guard as2073/74/76/77: actual A3/B7 h2 paired weak arm y<s, earlier K L b-only depth1, L<M, later M waits at least one true strict H descendant, either depth and any compatible y/s support. Fix original r=P(a<b),e=P(A2<L),w=P(T<s). Prove
+ 11+4e+2w≤45r.
+Under NB r<1/3, e>2/3 by2040, w>2/3 by2073+2077. Then left>11+8/3+4/3=15 while right<15, contradiction. This final score together only2073 and2077 (2074/76 useful independent but not needed) closes the entire genuine later Hdesc support family, root and curator PASS. Neither changed prices inside fibers nor combined local contradictions; each fixed price is global in actual original law.
+
+## Exact model
+Use2072/2075 original true rank formulas, Z=N2(ell+1), E=N2 at physical rank k of L if active, else Z, T_s=N3 at actual physical rank of s (if s afterR then T_s=Z), R0=B(ell+2,2)−B(ell−q+1,2), q=ell or later depth2 constraint l+1. Here N2 at physical rank as defined2075 (not retained B rank). Raw V=11Z+4E+2T_s−45R0. Exact complete both-active A0=sum_{l=a..m}sum_{j=1..l}V, a≥3 actual last ancestor cutoff; inactive U0=sum_{j=1..m}V with M inactive; D=V both inactive. True n_L≤8−m and N≤n_L n_M. 
+
+## All m≤6: true worst s afterR, no arm pooling
+Since coefficient of T_s positive, set T_s=Z for upper in each. Complete both-active A0, x=a−3,z=m−a,x+z≤3, binomial coefficient layers (order B_d(z),xB_(d−1)(z),...,B_d(x)) across depths d1/2:
+ (−739); (−1043,−140); (46,244,312); (726,744,652,224).
+For x+z≤2, higher positive≤312, constant enough. If x+z=3,z≥1, higher positive≤3·312+744=1680 while reserve≥739+1043+2·140=2062. If x3,z0, retain actual depth in the common pure-x polynomial: coefficients d1 (−757,−140,312,224), d2 (−739,−160,299,224), both at x≤3 strict (for x3 respective −17,−98; smaller x already covered). True only two depths, no native cap table.
+For m1..6 put v=m−1≤5. Exact worst U0 and U0+(8−m)D:
+ U0=−125−216v−38B2(v)+100B3(v)+47B4(v),
+ W=−594−347v+143B2(v)+99B3(v)−21B4(v).
+U0 convex on integer v≥1 (second difference −38+100v+47B2>0), negative endpoints v1−341,v5−350, v0 immediate. W convex on integer v0..5 (second diff 143+99v−21B2(v)>0 through v3), endpoints v0−594,v5−14. Thus max(U0,W)<0; actual pooled inactive contribution negative whether D positive or negative. These exact same-score upper bounds cover all genuine m≤6 even if s or any ancestor after R.
+
+## m7 complete true weak-arm orbit: inactive pool paid exactly
+All B before R, true retained b,H,three H descendants, deleting y,s as2073. Actual Y≤S≤5, j≤l ordered weak gaps. s rank h=l+2. For every true complete arm group n_M and N identical, n_L≤1. Exact bracket U0+D as function v=l−1 is
+ F(v)=−806+190v+88B2(v)+12B3(v)−2B4(v).
+Increasing on 0≤v≤4. D≥0 throughout (D=15Z_f+2T_s−45R_f, Z_f=120,R_f=36, so D≥180). Complete group bracket sum_{l=1..S}min(Y,l)F(l−1). Since min(Y,l)/l is nonincreasing in l, its weighted mean against weights l shifts earlier relative to base l on 1..S (opposite monotone covariance). Increasing F then mean ≤ base mean through S, further ≤ base mean through5. Hockey-stick summation of displayed common polynomial gives full sum_{l=1..5}lF(l−1)=−252. Thus all actual inactive pools nonpositive separately; no reserve from them used below.
+
+## m7 both-active common arm polynomial
+Exact latest retained M strict Hdesc ancestor c∈{3,4,5}; weak support type h'=0,1,2 (neither, y, y+s). For weak-arm gap j,l physical latest strict Hdesc cv=c+[j<c]+[l<c], y rank j+1, s rank l+2. Actual a=cv/max(cv,j+1)/max(cv,l+2) according to h'. Complete actual active sum
+ A=sum_{l=1..S}sum_{j=1..min(Y,l)} A0(m=7,a,h_s=l+2,d).
+Put x=Y−1,z=S−Y, x+z≤4. Common polynomial coefficient formula by successive exact differences of these displayed actual rank sums, as2073. Upper layers across the three h' and two depths, degree order B_d(z),xB_(d−1)(z),...,B_d(x):
+ c3: (−4167); (−3717,−7434); (654,−2409,−1755); (2513,3910,6192,9325); (−1939,−1693,−1267,1130,−3132).
+ c4: (−2197); (−1877,−3754); (466,−945,−479); (164,794,1424,1588); (2978,4970,6962,8954,14023).
+ c5: (−754); (−584,−1168); (248,−88,160); (88,424,760,848); (8,104,200,296,304).
+For c4 pure x-axis retain correlated h' coefficients instead of combining incompatible degree maxima. Upper coefficients across depths at h'=0: (−2197,−3754,−479,−4543,14023); h'=1: (−2197,−3754,−479,−3012,12792); h'=2: (−2197,−3754,−479,1588,2992).
+
+Symbolic sign via degree budgets only:
+ c3 x+z≤3: if ≤2, positive≤654; if =3, positive≤1962+9325<4167+3·3717. For total4, x≤1 use third≤2513+3·3910=14243 (x0 even smaller), second≤3924, fourth nonpositive, reserve≥4167+4·3717=19035. x2,z2: third≤2·3910+2·6192=20204, second≤654, fourth negative, reserve4167+2·3717+2·7434=26469. x3,z1: third≤3·6192+9325=27901, fourth1130, second negative, reserve4167+3717+3·7434=30186. x4: third≤4·9325=37300 paid by constant, linear and negative degree2 (4167+4·7434+6·1755=44433). 
+ c4 total≤3: positive≤1398+1588 at total3 paid by linear and constant; total≤2 immediate. At total4 with x≤1: for x0 bound positive 6·466+4·164+2978=6430<2197+4·1877, for x1 bound 3·466+164+3·794+4970=8914<2197+3·1877+3754. x2: upper 466+2·794+2·1424+6962=11864<2197+2·1877+2·3754. x3: upper 3·1424+1588+8954=14814<2197+1877+3·3754. For pure x axis x4, use correlated support envelopes: h'0/1 cubic nonpositive and fourth≤14023<2197+4·3754. h'2 cubic≤4·1588 and fourth≤2992 together<2197+4·3754. 
+ c5 total≤3: positive≤744+848 for total3, paid by 754+3·584; smaller totals immediate. For total4, x≤1 second≤1488, third≤max(4·88,88+3·424)=1360, fourth≤104, total2952<754+4·584. x2 upper 248+160+2·424+2·760+200=2976<754+2·584+2·1168. x≥3 upper 6·160+4·848+304=4656<754+584+3·1168. 
+These are signs of shared symbolic coefficient envelopes; no per-cap signs or old geometry certificates. Every active true arm group has strict negative score, with all original fixed probabilities and actual suffix/restoration multiplicities preserved.
+
+Thus fixed global inequality holds across all m. Combined2073 and2077, all genuine paired earlier b-only depth1 comparable later strict Hdesc supports, both depths and arbitrary weak support, are now root and curator accepted complete conditional. Together2067/2070/2071 and prior both-b-only/winner-only later branches, this completes entire earlier b-only comparable d1 low-support subfamily (not earlier winner-only d1; not whole B7).
