@@ -19967,3 +19967,47 @@ t^3·(281)
 
 
 Independent source and exact symbolic audit: only immutable pq123s (0,1,1), p=1, q=2, s=4. True minima c,t,u distinct, c empty, t/u p-only, actual min-zero follows from first retained C ancestor. Degree bounds and P monotonicity preserve the original price and literal weights. All H01–H43 explicit homogeneous positive monomial identities independently reconstructed exactly; branch substitutions map every ordered gap/diagonal case, three special L5 integer shifts proved separately by discriminants. The explicit identities (not coefficient minima or literal cap table signs) bear the sign proof. This strict analytic result closes R12 3/3 and adds precisely one to prior fork625+2=627, now **628/630 strict (99.68%)** and 630/630 mathematical. V2 pq12s3 (1,0,3),(1,0,7) alone remain at structured grade. No whole A1/B4 strict upgrade.
+
+
+### 2151/52 — actual h0 Y2 pX sole predecessor, further strict original order guards
+
+# 2151 — true pX selected e U1, original y1→p: strict common prefix/tail
+Original 1910 actual p X-min and sole V predecessor of e U1. Original y1→p→y2 (middle pos1), either e/y2 orientation; same actual k,l restores. Use one fixed price **2S+H_y1p**, strictly negative under original NB. For each actual literal i≤j, H uses y1<p iff i≤k. Hence 2S+H=9(u−v) if i≤k, and 24+18u if i>k. Since 0≤v=min(x,i)≤i, bound first by 9(u−i) and leave second exact. This signed bound is independent of x and uses no assumed support nesting.
+Fix actual l, K=min(C,l−1)≤6,N=K+1≤7. Actual a=min(m+[k≤m],l), b=n+[k≤n]+[l≤n+[k≤n]], m≤n. Let A=min(m+1,l), B=n+1+[l≤n+1]≥A. For first k≤m actual a=A,b=B. If N≤m+1, all k in that first block and A≥N. If N>m+1, early prefix exactly A=m+1<N, later k≥A have actual a=m=A−1,b≤B. These are true partition guards, not equalized cap law.
+For a prefix of length t≤A and constant triangle a=A,b=B, sum signed bound over k=0..t−1. i0 contributes 9t(B+2), and i≥1 contributes per j, −9ti+(24+9i)min(i,t). Terms i>t are positive 24t, discard them to lower. The remaining sum is
+ F(t,B)=9t(B+2)+Σ_{i=1}^t(B−i+1)i(24+9i−9t).
+It is affine in B with positive slope 9t+(3/2)t(t+1)(9−t) for 1≤t≤7; hence F(t,B)≥F(t,t)=t(t+2)(55+16t−3t²)/4>0 (concave quadratic positive at t1 and7). This proves N≤m+1 entire l column, and provides actual early reserve F(A,B) in other case.
+If N>A=m+1, later rows have all i≤m<k, so their signed lower exactly R(m,b)=9[(b+2)−Σ_{i=1}^m i(b−i+1)]. For m0/1 this is positive. For m≥2 it decreases in b; thus all late rows bounded below by R(m,B) (actual b≤B). If that is nonnegative done; otherwise there are at most 7−A such late rows, so total column ≥G(A,B)=F(A,B)+(7−A)R(A−1,B), with 1≤A≤6. Direct power sums R(A−1,B)=9(B+2)−(3/2)A(A−1)(3B+4−2A). Consequently G affine B slope 63+3A(A−3)(A−5)≥63−3A>0, so minimum at B=A. There
+ 4G(A,A)=3A⁴−14A³−99A²+458A+504.
+Writing z=A−5∈[−4,1], this becomes 444−82z+141z²+46z³+3z⁴>0: for z≥0 use −82z≥−82; for z≤0 put y=−z∈[0,4], it is 444+82y+y²(141−46y+3y²), bracket decreasing on [0,4], min5. Thus every true l column strictly positive. 
+All original M6/7 pos1 pX/U1 with either e/y2 direction covered (e→y2 overlaps prior2149, not new count). Specifically fills pos1,y2→e, two exact 1910 rows. No per-cap sign table, only common prefix and exact late row affine polynomial. This general signed bound is independent of actual x and applies any true k cap≤6 with nested m≤n and C≤E. Prospective mechanism use: Ch13 actual prefix/tail rank grouping, L2 true restoration, new strict fixed-price theorem. Independent analytic review passed.
+
+## Actual U2 transfer
+For e∈U2, same true pX sole V predecessor and original middle position y1→p→y2. Source1910 changes only b=min(n+[k≤n],l), n≤7, C≤6. Set high B=min(n+1,l) instead of n+1+[l≤n+1]. Still B≥A, actual b=B for all k≤m≤n, later b≤B, and all genuine k prefix length≤7. Every signed early/late row and F/R/G inequality above uses only these facts. Thus same fixed 2S+H_y1p proves U2 M6/7 pos1 strictly, with no original e/y2 comparison (now comparable) and no changed law. Genuine support transfer, no cap tests.
+
+
+# 2152 — last actual pX U1 strong-order branch: p→y1→y2→e, strict fixed 20Q+H_py1
+Source1910 actual e U1, sole V ancestor p∈X. Original p→y1→y2→e. Use **20Q+H_py1**, Q=S+3A source and H_py1=2Z−3N(p<y1), both strictly negative under original NB. Freeze actual p weak gap k=0..C≤6, restore e weak l=k+1..E+1≤9 with true C≤E. Actual a=min(m+[k≤m],l), b=n+[k≤n]+[l≤n+[k≤n]], x=min(c+[k≤c],l), m≤n≤6. Per literal i≤j source Q=7−3u−3v, Z=8+3(u+v), H=2Z when i≤k else−Z. Combined price per literal equals 156−54u−54v for i≤k, and 132−63u−63v for i>k. Lower by replacing v≤i by i, leaving u actual. Summing over true i,j gives common scalar
+ F_k(a,b)=48+102b+Σ_{i=1}^a(b−i+1) f_k(i), f_k(i)=156−54i if i≤k, else132−63i.
+The base i0 j0 is48, its j>0 terms102 each. Added i1,2 terms positive, i≥3 terms negative regardless k. Thus for fixed b, F increases through a2 then decreases, with starting positive. 
+If k>m then a=m≤5≤k (since k≤6); put a instead of k in the formula, all i early. Define E_k(b)=F_k(k,b)=A_k b+C_k, A_k=102+129k−27k², C_k=48+18k³−78k²+60k. For a≤5 A_a>0 by concavity endpoints; E_a(a)=a²(51−9a)+162a+48>0. So all these k groups strict. If k≤m put L0=m+1 and B=n+1, so k+1≤L0≤B≤7, actual a=min(L0,l),b=B+[l≤B]. If L0≤2 all positive. Otherwise for l≤B, b=B+1 constant, F_k sign along l changes at most once positive→negative (provided first term positive, shown next). For l>B it is constant F_k(L0,B). Thus it suffices first l=k+1, full through B, and full through9 (any actual prefix has lower bound from these endpoints). 
+First-row positivity: F_k(k+1,b) affine b, actual b∈[k+1,8]. Elementary sums give two endpoint polynomials
+ F_k(k+1,k+1)=219+243k−6 binom(k,2)−54 binom(k,3),
+ F_k(k+1,8)=1416+306k−354 binom(k,2)+108 binom(k,3).
+For integer 0≤k≤6 the first is concave in k and min at endpoints 219,507. First difference of second is 54k²−408k+306, negative on integers1..5 by convexity and both endpoints negative, so minimal at k0/6 (=1416/102). All first rows strictly positive. 
+For the sums through B and9 we may enlarge L0 to B, since L0≥3 and all additional i≥L0+1 have negative f; this algebraic lower changes no real weight. Now let d=B−k≥1, E=E_k(B). Sums reduce to
+ G(k,B)=Σ_{l=k+1}^B F_k(l,B+1), 
+ H(k,B)=G(k,B)+(9−B)F_k(B,B).
+Exact summation by i or r=B−i+1 gives
+ G/d=E_k(B+1)+(d+1)(d+2)(113−84k−21d)/4,
+ F_k(B,B)=E_k(B)+d(d+1)(90−63k−21d)/2.
+In particular G/d is concave in d∈[1,7−k] since its second derivative (100−168k−126d)/4<0. At d1 it is the positive first row. At d=7−k, direct algebra from the displayed formula gives
+ G(k,7)/(7−k)=252+70k−56 binom(k,2)+(27/2)binom(k,3).
+This is discrete concave for 0≤k≤6 (second differences −56+(27/2)k<0 for k≤4), endpoints 252,102 positive. Therefore G>0.
+For H, multiply by4 and expand only nonlinear d term as
+ 4H=4(9−k)E+4A_k d+d(d+1)[21d²+(−487+84k)d+1846−1482k+126k²].
+Hence 4∂²H/∂B²=252B²−2796B+2718<0 on [2,7] (convex quadratic negative at both endpoints). For k≥1, full B interval is [k+1,7] within this, so min endpoints. At B=k+1 H is positive by both positive first-row terms. For k0, B1 is as above positive; B2 has F_0(2,2)>0 (only positive f i1/2) so H(0,2)>0, and interval [2,7] concave. At B7, algebra from G/H yields
+ H(k,7)=96+630k−378 binom(k,2)+186 binom(k,3)−54 binom(k,4).
+Its first difference factors −3(k−3)(3k−10)(k−7), nonnegative on integer k0..5 (first two factors same sign or zero), so H≥96. All actual prefix sums positive. 
+Thus each genuine fixed k restore sum strictly positive for one same price 20Q+H_py1, summing k and true exterior words gives contradiction. No cap sign table, all numerical evaluations only endpoints of common scalar polynomial inequalities. Fills last two U1 pX M6/7 pos0,y2→e guards, joining the prior strict 2149/2151 scopes; 2150 remains a separately audited dependency. 
+Independent source/analytic review: original 1910 true p X-min, sole V ancestor of actual e, p<e, true C≤E. Exact new strict original source guards 2151: M6/7 U1 pos1 (y1⇒p⇒y2) dir1 (y2⇒e) and M6/7 U2 pos1; U1 pos1 dir0 is already signed 2149, no duplicate. 2152: M6/7 U1 pos0 (p⇒y1⇒y2) dir1 (y2⇒e). Six distinct prior widened source guards get strict replacement, not six newly mathematically covered posets or net size credit. True k/l prefix, U2 clipped b transfer and all fixed-price power sums verified analytically; no profile sign table. Original 1910 pos2 (other theorem) not credited here. Whole h0 and A1/B3 remain mixed grade.
