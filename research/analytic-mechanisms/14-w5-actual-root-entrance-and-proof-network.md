@@ -5422,3 +5422,124 @@ True d0,e positive b initial c,d,e and d,c,e: both actual p≥2 same p,q,s caps,
 Column sum: m0 only negative borders. m1 if n≥1 b1 square+border≤−32−53=−85. b2,b3 excess≤12,35 paid by own borders. b≥4 excess≤61, net≤32 each, at most four columns, so total≤43; n0 trivially nonpositive. For m≥2, if n≤1 no positive debt. Else b1 square+border≤−85 and b2 a1 square+border≤−13−46=−59 (other pairs there nonpositive). b3 may cost ≤42−38=4 if excess, otherwise square≤10 and covered. Each b≥4 either square≤36, or excess≤61+33=94, after actual border≤65. At most4 such columns; also distinct e0 borders give≤−16m≤−32. Thus overall positive residual≤−85−59+4+4·65−32=88. No native profile sign test.
 
 All-initial six literal true C orders cde,ced,dce,dec,ecd,edc, now p=s=e rank, q=q*=Q+3 if Se=ps else q=e rank. Se=ps contributions in order 7−9q*,−7−9q*,−8−20q*,3−13q*,4−4q*,−7−8q*, sum −8−63q*≤−197. Se=pqs literal values −11,−16,−48,−19,0,−15 sum−109. Both strictly pay≤88. All source actual sigma and fixed original comparisons covered. Exactly two new R20 logical support groups; no author net count.
+
+
+## h1 exact2 incomparable winning R bare minima E6/Gempty complete actual conditional k4/5 OR (um/us/ut)
+Root and independent curator source/analytic PASS. Prior signed tz (at most one E_F E-min), ua/ub (Gempty, every common C has actual E ancestor), ud/ue/uf (k≥4), uh/up (k5 complete). k4 two E_F: if either is E-min and comparable, uk excludes; if one E-min and incomparable, um excludes both actual strong orientations, no assumed upper inclusion. tz forbids both minima. Thus each E_F has actual E_R ancestor, hence all E/C U, only r,s pure X, Y empty. ur shared predecessor (including comparable F) excludes; ut distinct fixed real predecessor labels exclude disjoint sets. Exact original fixed strong directions r→z→s→all E, no word-adaptive selection. Complete exact2 incomparable topology only, not comparable/≥3 winning R or all h1. No W5 size increment.
+
+# 1437um — incomparable E_F with one actual E-minimum excluded for BOTH fixed directions
+Root and independent curator PASS precise conditional. Actual remaining k4/e6 topology NB, Y empty, r,s sole bare minima, original r→z→s, G empty, E size6 and all E globally after s. E_F={f,g} incomparable; f true induced E-minimum (no E_R predecessor), g has actual E_R lower predecessor(s) (thus g U). No assumption on actual upper-set inclusion/equality. True r/s root price P2=H'_r(z)+H'_z(s), H_E=sum_E H'_s(u), both negative original. Let fixed H_fg or H_gf whichever actual strong direction NB chooses.
+
+Delete r,s,z,f,g and freeze true retained bare W'', first E_R run p≤4 before C. True f min weak cap A≥p, g true lower rank L≥1 (at least one actual retained R predecessor) and upper cap D≥p. Both A,D≤7 since each misses s and other removed F, all other actual lower constraints kept (g lower L); both incomparable to each other, so f slots i0..A and g j=L..D with both physical tie orders. If p0 and retained first C, actual C must have E ancestor but no E_R before it; g has retained R predecessor so cannot be it, hence f actual predecessor of first C, A0. Then f first F, g late; E-run1,T0, all prices below positive (for g→f f before g positive, for f→g 4J14−Z≥0), no other case. Focus p≥1.
+
+For B actual E-run,T initial R, standard P2/H_E formulas tx/uh. For retained first U or pure F q0 baseline and T≤B, total raw Z per complete r/s restore is
+ Z_B(T)=124+37B+(39+11B)T.
+This follows matched r/s both0 gives2(62+14T), each unmatched early j_s≤T gives48+11T, late37+11T. For B≤T, all unmatched early, Z=124+28T+B(48+11T).
+T0 pure F initial q>0 can occur here only if f first (f pure X; g U). All later formulas use q0 lower. Exact correction for J=14P2+H_E at T0 is≥123q−52 (ul), and increase of Z≤(22+8B+8)q≤78q, so 4J−Z correction positive. For price P2+2Z correction positive per matched/unmatched term (P2=-4−m and Z=29+8m at unmatched K1). Thus q0 safe for all orientations below (if g first q0; if f first then physical f before g).
+
+## I. Original f→g strong
+Use fixed P=4J+H'_f(g), J=14P2+H_E, all original directions negative. J common polynomial from ul:
+ J_B(t)=992−(473/2)B+(111/2)B²+[(195/2)−(715/2)B+(33/2)B²]t+(495/2)t²,
+ for t≤B; for t≥B monotone early-slot formula.
+Physical f before g contributes −Z; g before f +2Z. For fixed actual early g slot j∈[L,p], f early slots i0..p give B=p+2, T=min(i,j), true ties. Let
+ F_j=Σ_{i0..j−1}J_B(i)+(p−j+2)J_B(j),
+ G_j=−Σ_{i0..j−1}Z_B(i)+(2(p−j)+1)Z_B(j).
+Combined early f-slot sum=4F_j+G_j. For B=p+2,
+ G_j=(124+37B)(2p+1−3j)+(39+11B)[(2p+3/2)j−(5/2)j²].
+For p≤3, F_j decreasing to F_p by ul difference; G difference=−3(124+37B)+(39+11B)(2p−1−5j)<0, so sum min at j=p. Endpoint 4F_p+G_p=33p⁴+(125/2)p³−1032p²−(731/2)p+6126. On p∈[0,3] derivative decreases then increases (second derivative increasing); endpoint derivatives both negative, so min p3=102>0. For p4, common F_j decreases through j3 then increases, G still decreasing; at j2,3,4 exact combined ranks4191,246,600 and earlier≥j2 by derivative. Thus all early fixed g-slot early-f sums positive.
+
+Additional f late slots i>p (actual count d=A−p≤7−p), while g early j, have B=p+1,T=j, physical g before f, price 4J_B(j)+2Z_B(j).
+Polynomial =4216−872B+222B²+(468−1408B+66B²)j+990j². For p≤3,B≤4 positive on all real j by discriminant (B2,3,4 respective square minima >2000,1000,18). For p4,B5, j1=1474,j2=−478,j3=−450,j4=1558. Rank j2 early reserve4191 pays ≤3·478; rank j3 possibly debt450d, paid by actual next legal g rank4 (D≥p, if j3 legal then j4 legal); rank4 reserve600+1558d, rank3 early reserve246. No rank4 reuse elsewhere; only rank3 debt may require this donor.
+
+If g late j>p, all f early i0..p physically before g, aggregate 4Σ J_{p+1}(i)−Σ Z_{p+1}(i), divided by p+1 equals3083−886p−(205/2)p²+33p³. Decreasing p∈[0,4] (derivative convex negative endpoints), endpoint11>0. All f late both after C have B=p,T≥p, price≥4J_p(p)−Z_p(p)=3844−632p−229p²+66p³>0 (p≤2 discard cubic, p≥3 use cubic≥198p²). Combination increasing in T≥p by direct all-early slot formulas. Thus all late g orbits positive. Exact f legal cap A and g lower L respected, no upper equality needed.
+
+## II. Original g→f strong
+Use fixed P=P2+H'_g(f), negative original. For f before g donor U_B(t)=P2+2Z=372+69B+(201/2)t+(33/2)t². For g before f debt D_B(t)=P2−Z=−42B−(33/2)t(2B+1−t), t≤B. If t≥B debt same D_B(B) (each all-early s slot difference −42−33j), while donor increases with t. T0 q correction nonnegative in donor (first pure f, physical before g), g-before-f means g U first or t≥1, so no q debt.
+For each actual early g slot j∈[L,p], early f orbit sum
+ S_j=Σ_{i0..j}U_{p+2}(i)+(p−j+1)D_{p+2}(j)
+(the tie contributes both orders). Extra f late i>p count≤7−p each D_{p+1}(j). Let T_j=S_j+(7−p)D_{p+1}(j) common lower. T_j strictly increasing j∈1..p: difference
+ U_{p+2}(j+1)−D_{p+2}(j)−33(p−j)(p+2−j)−33(7−p)(p+1−j)
+ ≥828−120p>0 (use j≥1, U≥372+69B+201 and −D≥42B, adverse product maximum at j1).
+Full sum Σ_{j1..p}T_j divided by p equals
+ 286.5−153.75p+9p²+8.25p³
+ (sum triangular U+D coefficients). Positive at p1; p≥2 lower286.5−153.75p+25.5p²>0 by discriminant. Since increasing sequence with positive complete sum, every actual suffix j=L..p positive. This covers all actual early g-slot orbits with no lower-cut repair.
+
+For each late g slot j>p, full f early donor Σ_{i0..p} U_{p+1}(i), f late worst each D_p(p) negative (orientation could be donor instead, so safe). Lower bound using U≥372+69(p+1):
+ (p+1)(441+69p)−(7−p)(16.5p²+58.5p)=16.5p³+12p²+100.5p+441>0.
+No g cap equality assumption and all literal ties retained.
+
+Both original strong directions contradiction, so any k4 incomparable E_F with one actual F E-min is excluded. Together with uk (comparable with earlier E-min), k4 residual requires BOTH E_F have some actual E_R predecessor; they are both U. Since every C also has E ancestor, ALL E/C bare U and X exactly r,s, as k5 residual. No whole h1. All scalar bounds common polynomial/rank sums, no native profile checks.
+
+# 1437us — true exterior-rank Gamma improvement of 1437ur
+
+Root and independent curator PASS reusable actual rank identity; no whole h1. Actual all-U exact-two-minima setting and root integration of 1437ur. Fix an actual U extension word (no root variables yet). Let w be its first coordinate; F and H physical cumulative spacings from first U to first F (z successor) and first common C, with actual endpoint sentinel if C empty. Work first on f=1+F/w≤h=1+H/w. Let k be the number of spacings in F and j the number in J=H−F, so w,F,J are sums of disjoint actual Dirichlet spacings with shapes 1,k,j (zero J allowed). Since first U is E and first F has an E_R predecessor, k≥1. In k4 E_R count four, and before first F and first common C all U must be E_R, hence k≤4; k+j≤6. These are real rank capacities, not selected cap profiles.
+
+After restoring seven actual roots, common scale is w⁷. Multiply raw quantities of 1437ur by 5040 and restore w⁷; integrate over the actual unweighted U-word simplex. Dividing by common positive 5!/(N+1)_7, where N=#U actual labels, the exact raw formulas are
+Z = 5208+2730k+1554j+462k(k+1)+462kj,
+N_A=3066+966(k+j),
+N_β=j(1554+462k),
+ZG=924+378k+1554j+462kj.
+For proof, the homogeneous polynomials before integration are
+5040 Z w⁷=w⁵[124w²+455wF+259wJ+462F²+462FJ];
+5040 N_A w⁷=w⁵[73w²+161w(F+J)];
+5040 N_β w⁷=w⁵[259wJ+462FJ];
+5040 ZG w⁷=w⁵[22w²+63wF+259wJ+462FJ].
+The last follows by subtracting w⁵[102w²+392wF+462F²] from Z. Gamma factors (shapes 1,k,j) immediately give displayed formulas. We use only actual full original restoration weights, not equal probabilities of U words.
+
+Consequently exact per-U-word price
+P=Z+11N_A+39N_β−40ZG
+=462k²−1302k+1974+10626j.
+Leading quadratic discriminant is negative; also 10626−3(1554+462k)>0 for k≤4. Thus the actual rank-averaged stronger inequality
+40G < 1+11A+36β
+holds on these whole U words. For f>h β=0, ur directly gives the same strict price independently of rank. Averaging original U-word restoration weights proves this global improvement. It raises allowable strict β from 2/9 to 13/54≈0.24074 when original A<1/3. No claim disjoint supports satisfy that threshold.
+
+Extra exact aggregate donor. For any actual E label e before first common C, let p be its positional gap from first U, n=k+j. Then N(s>e) equals
+(1554+462k)(n−p)+462(k−p)_+
+in same normalization. Derive by replacing the s length by H−gap(e) and using Γ product moment of F and H−gap(e), whose actual overlap has shape (k−p)_+. For e after first C the contribution is zero. This gives fixed global sums over all four E_R (original <4/3) and all six E (<2) with actual weights. E_R before first F occupy exactly p=0,…,k−1; remaining R before C, if any, can be bounded from below by assigning them to last max(0,n−2−k) positions (a conservative lower cap, not a realizability assumption). No unconditional closure from these sums yet.
+
+# 1437ut — k4 all-U, distinct actual E_R predecessors: one fixed four-tail rank price
+
+Root and independent curator PASS precise conditional. Complements 1437ur (common actual R predecessor) and 1437up (k5). No whole h1 claim: only this exact-two-incomparable-minima E6 all-U guard.
+
+Use actual setup of 1437ur and 1437us. Two actual E_F labels e1,e2, each with actual E_R predecessor, and their E_R ancestor sets disjoint (therefore e1,e2 incomparable). Pick once and for all distinct real predecessors u1<e1,u2<e2; call the remaining two E_R labels v1,v2. All four actual R labels incomparable s; all their fixed ORIGINAL strong directions s→u_i,s→v_i known by 1437tv. Likewise r→z→s. Let A=P(z<r), S_u=P(u1<s)+P(u2<s), S_v=P(v1<s)+P(v2<s), G=2P(z<s)−1. Under NB, A<1/3, S_u,S_v<2/3, G>1/3.
+
+We prove on the original full-law restoration, via actual U-word weighted Gamma integrals,
+36G+32 < 90 A+12 S_u+9 S_v.               (1)
+This contradicts the original strong bounds: LHS>44, RHS<30+8+6=44. All prices and selected predecessor labels fixed before any U word; no comparison choice per word. No finite extrema bearing.
+
+A. Raw quantities and true rank limits.
+Apply the exact seven-coordinate integral 1437ur and homogeneous Γ averaging 1437us. Condition on any actual U extension word, retain physical first U coordinate w, first F coordinate f·w and first common C coordinate h·w (sentinel at 1 if C empty). For f<h, first F is one of the two E_F, first C follows exactly n E labels, 1≤k<n≤6, where k is first F gap rank from first U; all first k positions p=0,…,k−1 are E_R, so 1≤k≤4. Put j=n−k≥1, D=1554+462k. Using common normalization 5!/(5040(N+1)_7), the raw true total and comparisons are
+Z=5208+2730k+462k(k+1)+Dj,
+N_A=3066+966(k+j),
+N_G=924+378k+Dj.
+Here N_G=Z G, with G conditional on that full U ordinal word and actual restoration; it is a signed numerator. For any E at index p=0,…,n−1, actual raw N(s>E)=E(p)=D(n−p)+462(k−p)_+; later E give zero. This follows from 1437us (actual Gamma overlapping shapes); E(p) strictly decreases over the positive positions. In particular every coefficient in weighted tail sum below is positive.
+
+B. Common rank envelope.
+Write Rsum=sum E(p) over the four E_R labels, Usum=sum over the two selected u's. Weighted 12Usum+9Vsum=9Rsum+3Usum. All first k positions actual R, and at least one selected u precedes first F, so Usum≥E(k−1). At least n−2 of the n early E names are R, thus beyond first k there are at least q=(j−2)_+ further R. Their sum is bounded below by the last q position values. Therefore
+Rsum≥ D[k n−k(k−1)/2]+231k(k+1)+D q(q+1)/2.
+If n=5 the second selected u is before C (otherwise its own F must also be after C; only one E after C); thus add at least D=E(n−1) to Usum. If n=6 all E before C, second selected u position ≤n−2 because its distinct F must follow; thus add at least 2D. These are conservative bounds on sums at actual positions, not assumed realizability. Even if selected u lies among the first k, treating it at these later bounds only lowers its contribution.
+
+The target raw reserve P=90N_A+9Rsum+3Usum−36N_G−32Z is thus at least
+B(k)+L(k)j + 9D q(q+1)/2 + 3D·1{n=5} + 6D·1{n=6},
+where direct common polynomial expansion gives
+B(k)=82068−19908k+2604k(k−1)+2079k(k−1)(k−2),
+L(k)=−14070−11886k+4158k(k−1).
+These are single common rank polynomial coefficients, not a sign table. The following four actual first-F rank intervals treat them analytically.
+
+C. Scalar positivity and structural rank correction.
+k=1: base 62160−25956j. On j≤2 it is ≥10248. For j≥3 add 9072(j−2)(j−1) (and discard nonnegative n=5/6 extras). At j=3 this is 2436; discrete increment −25956+18144(j−1)>0 for j≥3.
+k=2: base 47460−29526j. j≤1 gives≥17934. At j=4 (largest genuine j) the extra q=2 and n=6 yield reserve 11130. For j=2,3 envelope alone has debts 11592,11382 respectively; genuine extra position constraints pay these:
+* j=2, n=4: first F at p=2. If p=3 is second F, both selected u before p=2, so extra compared to common Usum is ≥E(0), giving 3E(0)=32508. Otherwise p=3 is R, giving extra 9E(3)=22302. Both exceed debt 11592.
+* j=3, n=5: first F at p=2. If second F at p=3, both u before p=2, so extra 3(E(0)−E(4))=32508 (common extra Usum was E(4)). If second F at p=4, p=3 is R, and second u at ≤3, so extra 9(E(3)−E(4))+3(E(3)−E(4))=29736. If second F after C, both p=3,4 R, so extra ≥9E(3)=44604. In each case reserve exceeds debt 11382. All actual early ranks included once; no double donor use.
+k=3: base 50442−24780j. For j≤1 reserve≥25662. For j=2,3 the cap n≤6 and true n extras give respectively 9702 and 20202 (direct substitution of q=0/1 and n=5/6 into the common polynomial, no profile checks).
+k=4: genuine j≤2; base 83580−11718j≥60144, discard added nonnegative reserves.
+Thus strict over entire f<h actual word domain.
+
+D. f≥h, true common C earlier or tied with first F.
+When f=h, first F may be common C, so do NOT require any selected u before it. Here all E before first common C are R and their count n≤4 (because no E_F before h). In f>h same holds. Use actual per-coordinate homogeneous integral, compare f down to h while keeping all other U coordinates fixed. For fixed h, Z increases with f, N_G decreases with f by the same coefficient (1437ur), N_A independent of f. Each N(s>E) for early E increases with f because s>actual E numerator is proportional to the z-interval length f−L; all such prices nonnegative. Thus P=90N_A+12Nu+9Nv−36N_G−32Z is nondecreasing in f≥h, and may lower bound by f=h. This is an integrand inequality integrated at the original U-word simplex, not assuming existence of a different word or reweighting. At f=h the 1437us formulas apply with k=n,j=0, no selected-u credit, and all first n positions R. Same Γ factor at original full dimension, since unused extra F gap integrated out. The resulting reserve is
+B(n)−3(D+462)
+=76020−21294n+2604n(n−1)+2079n(n−1)(n−2).
+For 1≤n≤3 lower bound 76020−3·21294>0. For n=4 already the quadratic term 2604·12 more than compensates the possible −9156, with cubic nonnegative. Here n≥1 because every C has actual E ancestor; if C absent sentinel yields h last and first F earlier, already C case.
+Therefore strict for every actual U word, including both cutoff orders. Positive original-weight averaging proves (1), contradiction.
+
+This proof applies also when any distinct predecessor choices exist, even if the two labels additionally share a predecessor; 1437ur already covers shared guard. Its only structural need is actual two distinct R predecessor labels assigned to the two F labels, and fixed s→all R. With nonempty predecessor sets, either shared or distinct selection always holds. No blanket h1 family claim; the preceding exact-two-bare-minima reduction must be separately verified. No source counts.
