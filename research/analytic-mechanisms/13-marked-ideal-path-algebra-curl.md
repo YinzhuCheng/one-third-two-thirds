@@ -9792,3 +9792,60 @@ For k=2 empty sum, suffices g+2≥2D. This uses external d relative FULL Q and p
 D9 W5 true strict support source: k=3 actual core marks pairwise support guard, g=2 other actual Q marks simultaneously D/U stronger than all core (may cross each other), e=0,d≤9−4=5. D=5,M_{5,2}=1. RHS=5/9+1/10=59/90<2/3=(k−1)/3. Thus balanced in actual D9 W5 regardless M, full Q may NOT laminar. Nonvacuous concrete poset of10 points Q={c1,c2,c3,s,t}, outside {a,l_s,l_t,u_s,u}. Relations a<l_s<s<u_s; a<l_t<t<u; s<u; a<c1<u; a<c2; only transitive closure additional, c3 isolated. Chain cover (a,l_s,s,u_s),(l_t,t,u),{c1},{c2},{c3} shows width≤5; Q antichain width5, c3 isolated => Δ9. Core c1 D={a},U={u},c2 D={a},U=∅,c3 empty, simultaneously nested. Both s,t contain every core constraint (actual D/U), so narrower windows. Exterior literal word a,l_s,l_t,u_s,u legal, spectator windows[l_s,u_s],[l_t,u] genuinely crossing, while all core windows nested. Thus full-Q laminar guard fails, three-core/two-contained-spectator theorem applies. No theorem beyond true support guard.
 
 Independent actual source/analytic review: expand each physical spectator width into genuine primitive gap choices before normalization, retain all positive raw monomial moments and same original homogeneous degree |Q|. The g guaranteed contained actual marks add shape mass inside every core width and zero on exclusive strips; other e add≤e, and d counts actual exterior incomparables relative to FULL Q, not to the core alone. Descendant independence and forest harmonic bound apply to the genuine laminar core on each monomial, using same fixed original core path and auxiliary pivot only. Exact scalar k3,g2,D5 gives 59/90<2/3; k2 threshold g+2≥2D follows directly. Concrete example has five-antichain Q, width five by explicit chain cover, ten points with isolated c3 degree9, both spectators have full D/U containing every core profile and their actual windows cross. This is new genuine D9 W5 guard not requiring all Q laminar, cross-degree conditional and not a full size claim.
+
+
+### 2040/47 — common incomparable ideal, monotone true-rank and fixed original random-cut path (strict)
+
+## Theorem
+
+Let H={h1,h2,h3} be three actual incomparable names of a finite poset P, with identical **complete** strict lower set D. Let U be a set disjoint from D and H, incomparable to every h∈H, such that D∪U is a true ideal in P (equivalently U is a true ideal after deleting D). Assume that for each h∈H, at most three names outside D∪H∪U are incomparable with h. Then H contains a genuine original balanced pair. No width or degree hypothesis is needed beyond this actual private-omission bound.
+
+More generally for m=3,4,5 marked names with common actual strict lower D and such an ideal U, after the true stopping event and fixing the true remainder word after deleting H∪U, use its actual sorted cutoff ranks A1≤...≤Am (sentinel allowed). For ANY fixed original named path through H, its sum of adjacent inverse probabilities in the original actual weighted law, conditional on this stopping prefix and remainder word, is at least
+(1/2) Σ_{i=1}^{m−1}(A_i+i)/(A_{i+1}+i).
+This is the same bound as if U were absent, but the proof integrates U with the exact original law. The m3 theorem follows below; existing m4/m5 true rank thresholds transfer whenever their real remaining cutoff bounds hold.
+
+## 1. Stop at the actual common lower ideal
+
+Under the uniform original linear extension, stop immediately when all D names have appeared (if D empty, empty prefix). Every h∈H is still unplaced since all D precede it. Conditional on the exact observed prefix, the remaining word is uniform over extensions of the actual remaining induced poset: the stop event is determined by the prefix and no extra conditioning exists. All H are now actual incomparable minimal elements. Remaining U'=U minus prefix remains incomparable to H and an ideal in the remaining poset after deleting H. Remaining R is every other label. No predecessor of a U' name lies in R, by the true original ideal condition; no U'–H comparison exists. Every h misses at most three names in R by the original assumption.
+
+Freeze an actual literal R relative linear extension, of M names. Represent its ordered continuous coordinates as 0<x1<...<xM<1 in the residual order polytope. Use x_{M+1}=1 for the actual terminal sentinel. Uniform order-polytope volume gives exactly uniform linear expansion counts, because every full literal extension has the same simplex volume. R order is fixed, not equalized; at the end one averages with precisely its actual completion masses.
+
+For each genuine minimal h, given R coordinates its legal interval is [0,L_h], L_h=x_{A_h} at the first actual R successor, or actual terminal1 if none. There are no H comparisons with U', so the H intervals are independent from U' variables and from one another. Every R name before first actual successor of h is incomparable (h is now true minimal), hence at most3 such names: A_h≤4. If no successor, M≤3 and sentinel also≤4.
+
+Let V_U(x) be the exact order-polytope volume of U' with its actual internal order and its actual comparisons to R, at the fixed x. It is a nonnegative coordinatewise nondecreasing function of the vector x: every U'–R comparison is U'<R, so increasing any R coordinate weakens actual upper restrictions on U'; there is no opposite lower restriction by true idealness. Empty U' gives V_U=1. This is a real volume (not independently normalized per marker or fiber). The full weighted density on the ordered R simplex is exactly proportional to
+V_U(x) ∏_{h∈H} L_h.
+All original multiplicities are preserved.
+
+## 2. Nested independent ratios under base marked weight, then product FKG
+
+Set R_j=x_j/x_{j+1}, 1≤j≤M, x_{M+1}=1. Uniform ordered simplex gives independent Beta(j,1) variables (direct Jacobian, or true Gamma-spacing neutral splitting). Indeed x_k=∏_{j=k}^M R_j and Jacobian is ∏_j R_j^{j−1}. Base marked density factor ∏ L_h equals ∏_j R_j^{n_j}, where n_j counts actual selected cutoff ranks at most j. Thus under the base law with H weight but without V_U, the ratios remain independent Beta(j+n_j,1).
+
+Each x_k is coordinatewise nondecreasing in all R_j. Hence V_U(x(R)) is increasing on this product domain. For any two sorted cutoff ranks A≤B, their true ratio L_A/L_B=∏_{j=A}^{B−1}R_j (empty product1) is also increasing. Positive association of independent coordinates follows by the elementary covariance inequality for increasing functions in one variable (independent copy) and induction on coordinates. Applied to the exact positive weighting V_U, it gives
+E_full[L_A/L_B] = E_base[V_U (L_A/L_B)]/E_base[V_U] ≥ E_base[L_A/L_B].
+The denominator is positive on every actual R order with completions; no artificial common scale is imposed.
+
+For adjacent sorted actual cutoff ranks A_i≤A_{i+1}, n_j=i on the intervening indices whenever strict (ties give equal bounds and ratio1). Thus the base moment telescopes:
+E_base[L_i/L_{i+1}] = ∏_{j=A_i}^{A_{i+1}−1} (j+i)/(j+i+1)
+= (A_i+i)/(A_{i+1}+i).
+Sentinel and equal ranks are included. If R empty, all cutoffs are 1, ratios identically1, and the same conclusion holds directly.
+
+## 3. Fixed original path, conditional inverse sum, and scalar closure
+
+At any fixed R coordinates, the selected H have independent uniform intervals [0,L_h]. For sorted lengths L_1≤...≤L_m, define independent auxiliary cuts across adjacent sorted labels with probabilities 1−L_i/L_{i+1}. The resulting contiguous classes are only a device for computing each real directed margin: a sorted pair i<j belongs to different classes with probability 1−L_i/L_j, the signed margin of these two independent windows. Any original fixed path has expected signed number of class ascents minus descents equal to its real forward margin sum. For m=3,4,5 the signed number on any path is at most (#classes−1), as in prior signed random-cut theorem. For m3: with one class zero; two classes signed steps telescope; three classes at most two positive steps. Sorted path attains the bound for every cut outcome. Hence for ANY fixed original named H path its conditional sum of adjacent inverse probabilities is at least the sorted path's half sum of adjacent ratios. This is only a pointwise upper envelope on margins, not a choice of a new original pair or path.
+
+Average that inequality under the exact full R/U/H weight, applying Section 2 to each sorted adjacent ratio. This proves the general displayed estimate. For m3 with sorted ranks A≤B≤C≤4, the sum inside the half bound is
+(A+1)/(B+1)+(B+2)/(C+2) ≥ 2/u+(u+1)/6, u=B+1 a positive integer.
+Now 2/u+(u+1)/6−4/3=(u−3)(u−4)/(6u)≥0 for integer u. Thus every fixed original named three-path has expected adjacent inverse sum≥2/3 in every true conditional R order and stop prefix. The final original expectation preserves this inequality with actual completion weights.
+
+Under no balanced pair among H, their original strong >2/3 orientation is a transitive total order (a directed triangle impossible by counting at most two arrows per extension). Choose that original path once; its two inverse probabilities are each <1/3, contradiction. This proves the claimed true balanced pair.
+
+No native or cap profile sign check bears the theorem. The product-association step is an analytic monotonicity argument conditional on actual R, not a claim of conditional balanced pair transferring automatically.
+
+## 4. Actual A1/B4 application to any B shape, C4 or C5
+
+Choose any three actual zero-support C minima (strict lower exactly {a,b}; no private nonroot B ancestors). Stop after the actual roots a,b. No selected or other common name can have appeared before this stopping event since all C above both. Set U to all remaining private nonroot B names plus every other actual C minimum. U is a true ideal in exterior: B private ideal, and every other C minimum has strict lower only roots and its genuine B predecessors. Every U label incomparable to each selected zero minimum: private nonroot B by its zero support (no C→B), other C minima by true antichain. Thus each selected H misses all other m−1 C minima and all 3 private nonroot B labels, spending m+2 of the original D9 budget. It misses at most 7−m names in remaining nonminimum C (R), i.e. at most3 if m=4 and at most2 if m=5, even if some U heads were already placed before a. This is exactly the theorem's actual guard.
+
+This is width-independent and applies to all five genuine B shapes; only source families needing strict upgrades count separately. More generally for actual two rooted private ideals A,B and m actual C minima, if three have exactly the two roots as complete strict lower, the other private nonroot names and other C minima form the same U ideal. Outside U each selected zero misses at most Δ−(m−1)−(|A|+|B|−2)=Δ−m−|A|−|B|+3 names. Thus condition m+|A|+|B|≥Δ gives at most3 **provided the stated true zero/common-lower guard holds**. This is a conditional cross-Δ theorem, not whole size coverage.
+
+
+Independent actual-source review: true stopping prefix all complete common lower set placed, remaining U ideal with no R predecessors or H comparison; original exact volume V_U is increasing in x, independent base Beta ratios after full marked width tilt, so FKG product association increases every true adjacent ratio. Fixed original named 3/4/5 path uses previously signed random-cut bound, not a word-dependent original price. Three cutoff ranks≤4 integer polynomial gives ≥2/3 inverse sum on same original law. In actual A1/B4 C4/C5 three genuine zero minima, U true ideal comprises other private and C-min names, real spent misses m+2, leaving ≤7−m; general m+|A|+|B|≥Δ under exact true same-lower zero guard. Arbitrary B true shape, no ambient width restriction; not entire family. 
