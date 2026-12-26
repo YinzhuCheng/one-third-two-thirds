@@ -21629,3 +21629,284 @@ Then deficit from2 of a-before-p plus path sum in role i0 and i1, after substitu
 [x³+3x²y+9x²+3xy²+15xy+26x+3y²+6y+24] / [3BC(C+3)].
 Every coefficient nonnegative, B≤4,C≤5 gives each≥1/20. For i2 path≤1, a-before≤1−1/C(k+1,2)≤1−1/28 because actual t≤k−1, k=P+4≤7. Hence every real frozen owner has true fixed path probability sum≤2−1/28. Original weighted average same bound; Astra stronger directions would sum>3*1021/1533=2−1/511, contradiction. Strict paperization of genuine all-C full-head support domain; no coefficient sign table or whole-family claim. Mechanism genuine nested rank moments (Ch14), fixed path upper-envelope L0/L2/L5.
 Independent source and analytic review: exact signed [Chapter 11 P4](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/analytic-mechanisms/11-repeated-predecessor-poisson-stickbreaking.md#L40-L55) applies to four actual same-complete-D heads, true original fixed path, explicit tangent excess 4623/571220 exceeds 2/511 under previously accepted quantitative triangle transitivity. Real a⇒p root lower 19/55 under Astra threshold, actual min cap1 in the all-C-supported guards follows from first retained B follower's real head predecessor or P1. h2 exact shared constant root weights and two literal ties, unique zero debt uses true retained second follower whose true predecessors are already before it and inverse rank at most10, hence ≤7 preimages, −1365 pays630. h3 actual three nested sequential legal insertion cap roles, exact rank moments and two displayed positive numerator polynomials independently checked. All three real guards strict, preserving stronger δ≥512/1533 conditional conclusion. No other all-head-before-α support scope or whole A2/B5/B6 strict upgrade.
+
+
+### 2051/52 — A1/B8 h2 actual two-zero strict and unique-zero direction constraints
+
+### 1. Two genuine zeros are impossible
+
+Let the two zeros be \(z,w\). Each misses all seven private names above \(b\) and the other zero. Hence each can miss at most one further common name.
+
+Delete \(a,z,w\), and condition on the literal internal orders of the seven private names and the remaining common names. Both zeros have only \(a,b\) below them.
+
+If their genuine insertion caps coincide, interchanging their labels preserves all weights. Their comparison is balanced.
+
+For unequal caps, the only potentially favorable configuration for \(z\Rightarrow w\) has the first retained common name \(c\) above \(z\) and incomparable with \(w\). Every subsequent common name is above both zeros.
+
+Fix the number \(n\) of private names before the second retained common name, using the terminal gap when there is none. Let \(x\) of the \(n\) private names precede \(c\), and write \(y=n-x\).
+
+The actual placement range of \(c\), with the other orders fixed, is an upper integer interval
+
+\[
+x_0\le x\le n.
+\]
+
+Indeed, its genuine private predecessors impose only a lower bound, since no common name precedes a private name.
+
+The naked gap caps of \(z,w\) are respectively \(x,x+1+y\). For an insertion pair \(i,j\), the count of original \(a\)-restorations is
+
+\[
+T=2+\min(i,j,x).
+\]
+
+Use the raw charge \(U_{zw}=T(3{\bf1}_{w<z}-1)\). The common square of the two windows contributes
+
+\[
+\sum_{i=0}^{x}(x-i+1)(i+2),
+\]
+
+including both literal diagonal orders. The extra \(w\)-slots contribute
+
+\[
+-(y+1)\sum_{i=0}^{x}(i+2).
+\]
+
+The resulting expression is
+
+\[
+G_n(x)=
+\frac{x+1}{6}
+\left[x(x+5)-3(x+4)(n-x)\right].
+\]
+
+It satisfies the exact cancellation
+
+\[
+\boxed{\sum_{x=0}^{n}G_n(x)=0.}
+\]
+
+The bracket is \(4x^2+(17-3n)x-12n\), which has a single nonnegative crossing. All omitted initial terms therefore have a nonpositive sum, and
+
+\[
+\sum_{x=x_0}^{n}G_n(x)\ge0.
+\]
+
+The opposite unequal-cap configuration only favors the tested reverse direction. Applying the argument symmetrically rules out either strong direction.
+
+This closes \(Z_0=2\) without a cap table. The same argument applies whenever two genuine zeros each have at most one additional common incomparability.
+
+### 2. One zero with \(q\Rightarrow z\)
+
+Let \(z\) be the unique zero. Delete \(a,q\) and freeze the full remaining word \(W\) after \(b\). Use the genuine \(q\)-slot index \(j=0,\ldots,K-1\), where \(K\le9\). Write
+
+\[
+t=2+\#\{\text{retained private names before first common name}\},
+\qquad
+T=t+[j<t-1].
+\]
+
+Use the fixed original price
+
+\[
+\boxed{23B_p+18U_{pq}+13U_{qz}},
+\]
+
+where \(B_p=2T-3N(a<p)\) and \(U_{xy}=T(3{\bf1}_{y<x}-1)\).
+
+If \(W\) begins with a \(q\)-successor, \(K=1\) and the price is nonnegative immediately.
+
+Otherwise consider the words beginning with \(p\), and set \(D=\min(K,t-1)\). The earlier two-comparison sum is
+
+\[
+S=\sum_j(2B_p+U_{pq})
+=(3t-12)K+3D+3t-3.
+\]
+
+If the first common name is \(z\), the new price sum is
+
+\[
+13\cdot3\left[(t-2)K+t-tD\right]+5S.
+\]
+
+When \(K\le t-2\), use the direct expression
+
+\[
+39(t-2K)+5[(3t-9)K+3t-3].
+\]
+
+The latter is nonnegative on \(2\le K\le t-2\), \(4\le t\le8\), by checking the upper endpoint of this affine function of \(K\). At \(K\ge t\), the first term becomes \(39(t-2)(K-t)\), and the total is nonnegative as well. The missing boundary \(K=t-1\) is impossible here, because \(z\parallel q\).
+
+It remains to account for a first naked common zero, including words where \(p\) is inserted after \(z\).
+
+#### The zero-first donor
+
+Delete \(p\) as well. Suppose the resulting word begins with \(z\). Write \(c,d\) for the naked \(p,q\) caps. Both are at least one.
+
+For \(p\) in naked gap zero, the charge is \(24d-9\). For \(p\) in naked gap \(1\le k\le d\), the charge is
+
+\[
+108k-30(d+1).
+\]
+
+All later placements are nonnegative.
+
+Only \(k=1,2\) can have negative charge, because \(d\le7\). The complete donor is bounded below by
+
+\[
+24d-9+\min(0,78-30d)+\min(0,186-30d).
+\]
+
+On the three affine pieces separated by the two roots, its minimum is positive. In particular at \(d=7\) it is \(3\). At \(d=1\), the actual \(k=0,1\) placements supply exactly \(15+48=63\).
+
+#### Other first common minima requiring \(q\)
+
+If a distinct first common minimum \(v\) requires \(q\), then \(K\le t-1\). For \(K\le t-2\), the preceding positive bound applies. For \(K=t-1\), the charge is
+
+\[
+3(t-2)[5(t-1)-13].
+\]
+
+This is nonnegative for \(t\ge4\). The only deficit occurs at \(t=3,K=2\), with magnitude \(9\).
+
+Such a word starts \(b,p,v\), with \(z\) later. Delete \(p\) and move \(z\) immediately before \(v\). This gives an actual zero-first donor with \(d=1\).
+
+There are at most seven preimages per donor. The zero can cross the five followers and at most one further common name besides \(v\), since it misses at most two common names altogether. The seven possible positions cost at most \(7\cdot9=63\), exactly the guaranteed donor mass.
+
+#### Additional high-support exit
+
+If a different first common minimum omits \(q\), we may still use the lower bound \(U_{qz}\ge-T\). For \(K\ge t-1\), the resulting price is bounded below by
+
+\[
+3[(5t-46)K+23t-10].
+\]
+
+For \(t\ge7\) this is nonnegative using \(K\le9\). Consequently the only possible residual first common minimum omits \(q\) and has at most four private predecessors above \(b\).
+
+Thus
+
+\[
+\boxed{
+q\Rightarrow z\implies
+\exists v\in\min C\setminus\{z\}:
+\quad v\parallel q,\quad
+1\le |D_H(v)|\le4.
+}
+\]
+
+The lower bound follows from uniqueness of the zero. In particular \(v\) requires \(p\).
+
+**Algebra clarification.** For the \(K\le t-2\) calculation the direct expression is
+\[
+39(t-2K)+5[(3t-9)K+3t-3].
+\]
+The expression \(3[(5t-46)K+23t-10]\) belongs to the \(K\ge t-1\) lower-bound calculation with \(U_{qz}\ge-T\).
+
+### 3. One zero with \(z\Rightarrow q\)
+
+Here the fixed original charge is \(U_{zq}\) alone.
+
+If \(z\) is not first in the common order, the previously established six-private-name FKG bound gives a nonnegative total, since some common name precedes \(z\).
+
+Suppose therefore that \(z\) is the first common name. Freeze the six-name private order after deleting \(q\). Let
+
+\[
+0\le X_1\le\cdots\le X_6\le8
+\]
+
+be its genuine weak gaps in the common order. Define \(e=\#\{i:X_i=0\}\), \(t=e+2\).
+
+The raw sum testing \(z\Rightarrow q\) is
+
+\[
+D=
+\begin{cases}
+2K(t+1),&K\le t-1,\\
+3t^2-2-(K+1)t,&K\ge t-1.
+\end{cases}
+\]
+
+Let \(r\) be the position of the first private \(q\)-successor in the six-name order, using infinity if none exists. The genuine deadline gives \(K\le r+X_r\) when \(r\) is finite.
+
+#### At most one \(q\)-incomparable follower is impossible
+
+If at most one follower misses \(q\), every literal six-name order has \(r\le3\).
+
+For \(r\le2\), one has
+
+\[
+D\ge8-2K+2[e\ge1].
+\]
+
+Using \(K\le2+X_2\), FKG gives
+
+\[
+\mathbb E D\ge
+4-\frac{32}{7}+\frac67=\frac27.
+\]
+
+For \(r=3\), the lower envelope is
+
+\[
+\begin{array}{c|c}
+e&\text{lower bound for }D\\ \hline
+0&2-2X_3\\
+1&13-3X_3\\
+2&30-4X_3\\
+\ge3&36.
+\end{array}
+\]
+
+It is coordinatewise nonincreasing in the weak gaps. The actual deadline down-set therefore improves its expectation relative to the uniform six-name simplex.
+
+The four occupancy counts in that simplex are \(1716,792,330,165\), with conditional means of \(X_3\) in the first three groups equal to \(4,10/3,12/5\). These follow directly from weak-composition symmetry. The total lower bound is
+
+\[
+-6(1716)+3(792)+\frac{102}{5}(330)+36(165)
+=4752>0.
+\]
+
+This excludes every source with at most one \(q\)-incomparable follower.
+
+#### Degree at most seven is impossible
+
+The preceding argument covers private orders with \(r\le3\). For \(r\ge4\) and \(\deg(q)\le7\), we have \(K\le7\). The first possible \(q\)-successor position also gives \(K\ge4\) when \(e\ge3\).
+
+The resulting monotone occupancy lower bounds are
+
+\[
+\begin{array}{c|rrrrr}
+e&0&1&2&3&\ge4\\ \hline
+D\text{ lower bound}&-6&1&14&33&56.
+\end{array}
+\]
+
+These follow immediately from the two branches of \(D\), using the first-successor rank. The uniform simplex total is
+
+\[
+-6(1716)+792+14(330)+33(120)+56(45)
+=1596>0.
+\]
+
+Hence the opposite zero orientation requires
+
+\[
+\boxed{
+z\Rightarrow q\implies
+\deg(q)\ge8,\qquad
+|\{f\in F:f\parallel q\}|\ge2.
+}
+\]
+
+### 4. Exact remaining strict-paper complement
+
+Combining these results with the prior no-zero closure, the only surviving source has **exactly one genuine zero** \(z\), with the existing directions and \(|R|\ge2\) retained.
+
+| Original zero direction | Additional necessary guard |
+|---|---|
+| \(q\Rightarrow z\) | Another actual common minimum \(v\parallel q\) has \(1\)–\(4\) private predecessors above \(b\), necessarily including \(p\). |
+| \(z\Rightarrow q\) | \(\deg(q)\ge8\), and at least two followers omit \(q\). |
+
+The earlier genuine naked-gap residual \(e=0,d\ge2,c<2d\) remains available. These are necessary guards, with no sufficiency claim.
+
+
+Independent source and analytic review: surviving actual order and no-zero theorem already signed 2039/40. Two genuine common zeros both miss the seven true private nonroots and each other, leaving at most one additional true common incomparable each; prior equal-complete-D one-exclusive-upper comparison already gives balance, and the explicit new G_n cancellation is an independent strict proof using actual literal placement upper interval and actual root weights. No new count for the earlier theorem. For one zero with q⇒z, same original 23/18/13 price, first naked zero donor and actual relocation inverse≤7; explicit direct K≤t−2 expression correct, do not use superseded expression from other case. For z⇒q, actual q deadline r+X_r and full six-name weak simplex, positive exact occupancy sums 4752 and1596 borne by analytic composition. Both give the stated necessary strict residual restrictions, not sufficiency and not whole h2/size paperization.
