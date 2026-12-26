@@ -7705,3 +7705,58 @@ If c≤3, all R2,...,R5 equal c, giving 24c+7S>0. If c≥4, R2=3,R3=4,S=3 and R4
 
 Together the three disjoint regions g≥b, g=b−1, g≤b−2 close the entire actual two-parameter m2 family with 1≤b<n≤5 and arbitrary c,g, using the already-signed qi saturated subguard in the second region. This is not arbitrary width2: an actual cross B_j<A1 or A2<B_j beyond the stipulated two cross tails is not part of the theorem, nor are additional noncommon exterior supports. All selected comparisons are fixed on the actual whole poset (P vs Q only in first region), and the sector inequalities apply under genuine original outer weights.
 
+
+
+## Six actual common-lower marks, individual incomparability degree≤20 (1205qm)
+
+Root and curator independently confirmed fixed named path, all actual posterior Gamma ratios and exact scalar bounds. No finite profile sign scan and no ambient-width/degree assumption.
+
+# Six prescribed minima, local degree ≤20: independent audit and complete proof (1205qm)
+
+Independent mathematical audit: full conditional theorem, no W5 credit or novelty claim.
+
+**Theorem.** In a finite poset, if six prescribed genuine minimal elements individually have incomparability degree at most20, some pair among the six is 1/3–2/3 balanced under uniform linear extensions. The same holds for six prescribed pairwise incomparable elements with identical actual strict lower sets and individual incomparability degree≤20. No ambient width or degree bound.
+
+## Exact original weights and fixed path
+Fix one order of the six actual named marks. Freeze any actual full exterior extension word W after deleting marks. Conditional order-polytope realization: assign ordered uniform coordinates to the exterior, then six independently uniform coordinates in their intervals [0,L_j], where L_j is actual first successor coordinate or terminal1. The exterior density is tilted by the product of the six L_j; indeed integrating the six independent marks over each box gives precisely this product times the exterior simplex volume. No exterior word weights are equalized. Because every mark misses five other marks, all exterior names before its first successor are also incomparable, so its cutoff rank A_j≤16 (1-based, terminal rank if no successor). All cutoffs≥1. Sort these **numerical window lengths only**, tracking original label assignment, with A1≤...≤A6. Ties can be broken once per exterior word; tied ratios equal1. Fixed original path never changes.
+
+Given lengths, put R_i=L_i/L_{i+1} for sorted adjacent i=1..5. For two independent marks with lengths L≤M, Pr(short coordinate precedes long)=1−L/(2M). Thus the signed comparison 2Pr−1 is plus or minus 1−L/M according to their length direction. Introduce auxiliary independent Bernoulli cuts at sorted gaps i with probabilities 1−R_i. The signed gain for a path edge in these random ordered classes is +1 for increasing class, −1 for decreasing, 0 same; its conditional expectation equals that actual 2Pr−1, since separation probability between two sorted ranks is 1−product R_i=1−L/M. No independence claimed about actual comparisons; auxiliary construction only.
+
+For h ordered classes visited by the fixed six-mark path, there are five transitions. Signed gain = ascents−descents. For h=1 trivial. h=2 telescopes to at most1. If h≥4, at least one descent gives net≤3≤h−1, and no descent gives ≤h−1 strict ascents. For h=3, net>2 can only mean four ascents and one descent (without descent cannot exceed2); their unique class sequence is 1,2,3,1,2,3. Indeed two increasing runs, each length at most3, must both have full length3. Consequently each class contains two labels and the cuts must occur at exactly sorted gaps 2 and4, no others. The gain is then3, excess1 over h−1. This proves universal pointwise bound gain ≤(number of cuts)+indicator(cuts exactly {2,4}), without requiring the original path have that sequence in every or any word. Taking auxiliary expectation:
+sum of the five signed gains ≤ Σ_{i=1}^5(1−R_i) + R1(1−R2)R3(1−R4)R5.
+Equivalently twice sum of five actual reverse probabilities ≥ΣR_i − R1(1−R2)R3(1−R4)R5.
+
+## Genuine Gamma ratio tilt
+For a fixed exterior word, base uniform simplex gaps are normalized independent unit Gammas, including boundary sentinel gaps. Group gaps at distinct sorted cutoff ranks. Dirichlet neutrality gives independent successive ratios R_i of nested cumulative masses, with Beta shapes (A_i,A_{i+1}−A_i) for strict ranks; ties deterministic1. This follows by standard independent-Gamma sum/split iterated from the innermost cumulative block outward; the ratio variables are also independent of outermost normalized mass L6 (if terminal then L6=1). Original six window product equals L6^6 ∏_{i=1}^5 R_i^i, so posterior ratios remain independent, with means
+r_i=(A_i+i)/(A_{i+1}+i).
+This expression also gives1 at ties; no shape-zero Gamma invoked. Outer mass remains the actual tilted one. Consequently the true fixed-word lower bound on twice reverse-sum is S−E with S=Σr_i and E=r1(1−r2)r3(1−r4)r5. S−E is nondecreasing separately in r1,r5 (their E coefficients are products in [0,1]); replace A1 by1 and A6 by16 only for numerical lower bound.
+
+## Exact scalar bound
+Set u=A2+1,v=A3+2,w=A4+3,z=A5+4,K=21. Then S=2/u+(u+1)/v+(v+1)/w+(w+1)/z+(z+1)/K. Split into positive groups:
+G1=(2/u,u/v,(4/5)v/w,(7/10)w/z,(13/20)z/K);
+G2=(1/v,(1/5)v/w,(1/5)w/z,(3/20)z/K);
+G3=(1/w,(1/10)w/z,(1/10)z/K);
+G4=(1/z,(1/10)z/K); plus 1/K.
+AM-GM yields G1>2.552, G2>.520,G3>.234,G4>.138, 1/K>.047. If u=2 or3 leave first 2/u alone; AM-GM on last four terms improves G1>2.725 or2.576. Every decimal is exact rational. Independent powered-inequality checks, with product p/q, k terms, threshold l/1000, constant A/B removed, compare positive integer (1000Bk)^k p − (lB−1000A)^k q:
+G1 p/q=728/21000,k5,l2552,A0/B1: 1878524716515328000;
+G1 u2 p/q=728/21000,k4,l2725,A1/B1:426773046875000;
+G1 u3 p/q=1092/21000,k4,l2576,A2/B3:37315948314624000;
+G2 p/q=6/21000,k4,l520,A0/B1:560640000000;
+G3 p/q=1/2100,k3,l234,A0/B1:92901600;
+G4 p/q=1/210,k2,l138,A0/B1:760.
+These are exact scalar arithmetic, not a rank profile sign scan.
+
+For a=1,2,3 and actual A2≥a, put x=A3. Then
+E≤ [2/(a+1)]*(x−a)*(16−x)/(20(x+2)),
+since r1≤2/(a+1), r3r5≤1, 1−r2≤(x−a)/(x+2), 1−r4=(A5−A4)/(A5+4)≤(16−x)/20 by actual A4≥x,A5≤16. For targets l/1000 (l=316,168,101), clear denominator to obtain quadratic
+−2000x²+[2000(16+a)−20(a+1)l]x−32000a−40(a+1)l.
+Independent coefficients and discriminants:
+a1: B21360,C−57280,disc−1990400;
+a2: B25920,C−84160,disc−1433600;
+a3: B29920,C−112160,disc−2073600.
+All leading coefficient−2000, discriminant strictly negative, hence E<target. Thus S−E>3.348 for A2=1, >3.347 for A2=2, >3.390 for A2≥3. All strictly exceed10/3.
+
+Under original true exterior weighting, twice fixed path reverse probability sum >10/3. If none of six pairs balanced, original strong tournament (each arrow probability>2/3) is transitive: a directed triangle would have expected total forward indicators>2, whereas every total order has at most2 of its three cyclic forward comparisons. Its unique named order has all five adjacent reverse probabilities<1/3, contradiction. Therefore some fixed genuine pair among six balanced.
+
+## Common actual strict lower set extension
+If all six pairwise incomparable marks have same actual strict lower set D, stop at the last D element in original extension (empty D means start). No mark has appeared by that stopping prefix, since each requires all D. Conditional on each exact realized prefix, the remaining extension is uniform on the actual induced remaining poset (every continuation has equal raw count). All six are now genuine minima and individual incomparability degrees have not increased. Apply the same fixed-path inequality valid for **every named order** to the global strong order selected only once, then average actual prefix probabilities. No prefix-adaptive balancing pair selection. Contradiction as above. Scope strictly local six marks and not all width-six or all Δ20 posets; no W5 denominator movement.
