@@ -17002,3 +17002,1034 @@ For each active multiset lower/upper choose multiplicities independently 0..coun
 All original comparisons forward in fixed actual order123ab. This is structured finite, not strict. Numeric price proposals via floating LP only diagnostic, final four prices exact integer min-cut. Actual source A2 complete now by 221678 ordinary pointwise passes,28 expanded pointwise overrides and4 grouped closure. No source credit until independent root replay+curator.
 
 Root independent C++ exact actual source generator, residual omission cost9/waste≤3/link quotas2/per-anchor cap5 and unique disjoint support edge, all original strong permutations F≥2. Before waste filter raw mask types44/50, precisely two each waste4 forbidden =>42/48 eligible matches author. A1/B4 34054 candidates,33652 cross,13524 frames,34062 orders,1751584336 ordinary words,1363777 endpoint keys, equal-internal13443 frames and all34062 pass min0. A2/B3 78835 candidates,77166 cross,58360 frames,221710 orders,5085092448 ordinary,6548656 keys, equal-internal46867 frames, 221706 pointwise pass including28 expanded prices, same four residual IDs30717/31056/31060/34641. Independent endpoint cache true rank/first selected, gamma set partition fifth moments, optional inverse cost robust same fixed price. Root independent JS full four residual closure via explicit active mask multiset permutations, true ascending to descending adjacent swap closure with selected tag sorted by actual mask28/3, forced unique descending root and Edmonds-Karp integer mincut: groups/vertices/min respectively 256/5096/216;256/4096/60;192/2240/70;144/1260/324. Exact all match author. Thus both full t0 actual types math PASS structured, curator source and archive pending. Author source notes /agent_notes/M14_unique_edge_t0_exact_source_345.md, /agent_notes/M14_unique_edge_t0_A1_exact_receipts_345.md, /agent_notes/M14_unique_edge_t0_A2_exact_receipts_345.md, /agent_notes/M14_unique_edge_t0_A2_override_expanded_345.md, /agent_notes/M14_unique_edge_t0_A2_four_hard_group_closure_345.md. Not whole M14, not strict. The root C++ different fixed price search first equal, then internal 0..6 and 1-3 arcs; matches author widened residual counts.
+
+## A2/B7 complete actual two-root size mathematical STRUCTURED
+Root formal accepts after fresh independent exact math and curator true source PASS. Actual whole mathematical43/45=95.56%, strict28/45=62.22%, remaining only A1/B8 and A1/B9. Source actual A chain, B unique root with six private nonroots, |K|≤2 true degree. Original root orientation and A first two slot bound, genuine h1 unique second closes STRICT. Actual h≥3 choose fixed three secondary heads with common complete lower {b}; all remaining actual labels retained and no false minzero guard. h2 late q covered exact true first follower ancestor cutoff; h2 both heads before x all small K forced high by strict signed A2-SMALL-K-LE2. All 30 true support/relation classes (nested when comparable) are covered by stated 32 regular refined domains and P/Z. True lower K floor b or last actual B follower, thus positive follower floor implies supported head earlier; upper gap bound actual misses and all full C untouched. P has true equal full lower {a,b,p}, genuine sole-extra successor nested-window argument forces two actual ordinary omissions of v both above u; active prefix before first ordinary above v, true p,v,a,x,b must be present, u optional, q optional, all active O require u, actual support and cumulative physical follower floors. No false first follower guard in P. Z zero secondary support implies zero full nonroot B support because every B follower descends p/q; signed Ch14 A2/B7 K2 actual zero-support incomparable OR (ol/on/op/oq/or, 08:28 section) directly covers, with both original heads before x. Author prelim new Z replay excluded (unjustified supported-first-follower restriction), no new proof credit there. Fresh independent exact all head 5184/687 and regular32/2438181 rows match, true comparable S23 priceID2 max−3 (author typo−2), worst−1, first IDs agree. Exceptional P1280 max−27 exact and structural dependencies independently verified. Whole actual mathematical only; no stronger threshold or strict whole grade.
+
+# A2/B7 actual double-root source — COMPLETE
+
+**Mathematical result pending independent review.** The entire assigned A2/B7 source closes at the **STRUCTURED** level. The proof uses genuine head restoration, the actual small-\(K\) clearance theorem, and two additional restoration arguments for exceptional incomparable \(K\)-pairs.
+
+The resulting proof has no remaining support, private topology, or original strong-order branch. It does not require a width-five-specific restriction beyond the original source.
+
+I consulted the [unified mechanism map](https://app.notion.com/p/44105a5b7caa8162b07cf4806ae4fd62) and [current Chapter 14](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md) first. The Chapter 14 blob retrieved for this assignment was `114b8ff233a295a4d339ca4cf6b77fc99b7fdda8`.
+
+## 1. Actual source and scope
+
+Let
+\[
+A=\{a<x\},\qquad B=\{b\}\cup B',\qquad |B'|=6.
+\]
+
+The true root \(b\) lies below every member of \(B'\). Every \(A/B\) pair is incomparable. All common names \(C\) lie above both roots, and none lie below a private name.
+
+Define
+\[
+K=C\setminus\uparrow x,\qquad O=C\cap\uparrow x.
+\]
+
+The names in \(K\) are the genuine common omissions of \(x\). The names in \(O\) will be called ordinary common names.
+
+Since \(x\) is incomparable with the seven private \(B\)-names,
+\[
+\boxed{|K|\le2.}
+\tag{1}
+\]
+
+Write \(h=|\min B'|\). The actual secondary heads have complete strict lower set \(\{b\}\). All remaining \(B'\)-names are followers.
+
+No ordinary common name can precede a member of \(K\), since that would force the latter above \(x\).
+
+Under NB the global strong order is fixed before conditioning. The notation is
+\[
+E_{yz}=3N(y<z)-2Z.
+\]
+
+All original forward incomparable comparisons have positive total score. Forward comparable comparisons contribute \(+Z\).
+
+The proof uses the following exhaustive partition.
+
+| Source guard | Proof |
+|---|---|
+| \(h=1\) | Strict fixed second-rank argument |
+| \(h\ge3\) | Four common three-head prices |
+| \(h=2\), some secondary head strongly after \(x\) | One common late-head price |
+| \(h=2\), both heads strongly before \(x\) | Joint restoration of the two heads and all actual \(K\), with two exceptional guards |
+
+## 2. Exact root law and preliminary strict facts
+
+### 2.1 Actual two-slot restoration
+
+Freeze a genuine physical word of \(B\cup C\). Let \(\ell\) count its letters before the first ordinary common name, or the full length if none exists.
+
+Let \(t\) be the rank of the first common letter, with \(t=\ell+1\) if none occurs before the ordinary cutoff.
+
+All letters counted by \(\ell\) are in \(B\cup K\), so
+\[
+1\le\ell\le9,\qquad 2\le t\le\ell+1.
+\]
+
+Restore \(a,x\) using weak exterior gaps
+\[
+0\le i\le j\le\ell,\qquad i<t.
+\]
+
+This counts every physical completion once. In particular
+\[
+\boxed{Z=t(\ell+1)-\binom t2.}
+\tag{2}
+\]
+
+The numerator for \(a<b\) is \(\ell+1\).
+
+For any exterior label at one-based rank \(z\), its numerator for \(a\) preceding it is
+\[
+N(a<z)=v(\ell+1)-\binom v2,\qquad v=\min(t,z).
+\tag{3}
+\]
+
+Its numerator for \(x\) preceding it is
+\[
+N(x<z)=wv-\binom v2,\qquad
+w=\min(\ell+1,z),\quad v=\min(t,w).
+\tag{4}
+\]
+
+These formulas also apply to labels physically after the cut, with the indicated truncations.
+
+### 2.2 Original root directions
+
+Since \(t\ge2\),
+\[
+\Pr(a<b\mid W)=\frac{\ell+1}{Z}
+\le\frac{\ell+1}{2\ell+1}\le\frac23.
+\]
+
+Thus NB forces \(b\to a\).
+
+Every private nonroot has actual exterior rank at least two. Equations (2)–(3) imply
+\[
+\Pr(a<y\mid W)
+\ge
+\frac{2(2\ell+1)}{(\ell+1)(\ell+2)}
+\ge\frac{19}{55}>\frac13.
+\]
+
+Consequently every private nonroot has the original strong orientation \(a\to y\).
+
+These conditional inequalities are summed with their true completion multiplicities.
+
+### 2.3 Unique genuine secondary head
+
+If \(h=1\), let \(p\) be the unique secondary head.
+
+Before the first common letter, either \(p\) is physically second or the first common letter lies immediately after \(b\). The same conclusion for the numerator holds if \(p\) is physically after the ordinary cutoff.
+
+In all cases
+\[
+N(a<p)=2\ell+1\le2N(a<b).
+\]
+
+After summing, \(b\to a\) would imply \(\Pr(a<p)<2/3\), while the preceding lower bound gives \(\Pr(a<p)>1/3\).
+
+Thus this entire entrance is closed strictly. This is the actual unique-second-rank mechanism already present in Chapter 14.
+
+### 2.4 Every fixed genuine \(K\)-name follows \(x\) strongly
+
+I use the established **A2-SMALL-K-LE2** theorem in [Chapter 13](https://github.com/YinzhuCheng/one-third-two-thirds/blob/16a42c927f22424fde7fae25d25e95301eed1b76/research/analytic-mechanisms/13-marked-ideal-path-algebra-curl.md).
+
+Here is its relevant proof.
+
+Fix a genuine \(L\in K\). Cut before the first ordinary common letter. Freeze the actual active \(B\)-set, active \(K\)-set, their two respective internal orders and the entire suffix.
+
+If \(L\) is inactive, \(x<L\) is certain.
+
+Otherwise let \(b_0\) be the number of active \(B\)-letters and \(d\in\{1,2\}\) the number of active \(K\)-letters. The active \(K\)-letters restore in weak \(B\)-gaps with true lower floors given by their last actual \(B\)-ancestors. All floors can be replaced by their cumulative maxima in the fixed \(K\)-order.
+
+Put \(s=b_0+d\). If the first active \(K\) has rank \(k\), equation (4) gives
+\[
+3N(x<L)-Z\ge k(2k-s).
+\]
+
+For \(d=1\), the unrestricted sum is
+\[
+\sum_{k=2}^{s}k(2k-s)
+=\frac{s(s+1)(s+2)}6+s-2>0.
+\]
+Removing the initial terms excluded by the true floor preserves positivity by the single sign change.
+
+For \(d=2\), the unrestricted sum is
+\[
+\sum_{k=2}^{s-1}(s-k)k(2k-s)
+=(s-1)(s-2)>0.
+\]
+
+The first gap floor removes initial rows of a single-sign-change sequence. For the second floor the column sums again have a single change from negative to positive, since each is an initial sum of the first-gap expression. The true truncated sum remains positive.
+
+Therefore every fixed genuine \(L\in K\) satisfies
+\[
+\Pr(x<L)>\frac13.
+\]
+NB forces
+\[
+\boxed{x\to L\quad\text{for every }L\in K.}
+\tag{5}
+\]
+
+This permits one fixed price bank for all low-\(K\) directions in the present size.
+
+## 3. Joint restoration of actual secondary heads
+
+This first restoration argument requires no detailed topology of the retained followers.
+
+Choose either two genuine secondary heads \(p,q\), or three \(p,q,r\), in their globally fixed strong order.
+
+Delete only those selected heads from the exterior word of \(B\cup C\), retaining every other name, and freeze the resulting true word.
+
+Let \(H\) be the number of selected heads, either two or three.
+
+In the retained prefix before the first ordinary common name, let \(n\) be the number of nonroot \(B\)-names and \(d\) the number of \(K\)-names. Then
+\[
+0\le n\le6-H,\qquad 0\le d\le2.
+\]
+
+Write
+\[
+r_0=1+n+d.
+\]
+
+Let \(p_0\) count the retained letters before the first common letter. If \(d=0\), then \(p_0=r_0\). If \(d>0\), then \(1\le p_0\le n+1\).
+
+Each selected head has exactly one true lower requirement, namely \(b\). Its upper gap cap \(Y_j\) is the number of retained letters before its first actual successor.
+
+The head already misses \(a,x\) and the \(H-1\) other selected heads. The retained prefix before its first successor consists of \(b\) and incomparable letters. Hence
+\[
+\boxed{1\le Y_j\le9-H.}
+\tag{6}
+\]
+
+Restore all selected heads at every literal gap \(1,\ldots,Y_j\), including all permutations within ties.
+
+For the original physical gaps \(g_j\), the restored parameters for (2) are
+\[
+\ell=r_0+\sum_j[g_j\le r_0],\qquad
+t=p_0+1+\sum_j[g_j\le p_0].
+\]
+
+The physical rank of selected head \(j\) is its gap plus one plus the number of selected names physically before it.
+
+These restorations are a bijection because the selected heads are truly incomparable with one another.
+
+### 3.1 At least three genuine secondary heads
+
+Choose any three actual secondary heads in their original strong order \(p\to q\to r\). All other private names remain in the actual physical exterior.
+
+There are four possible locations for \(x\) relative to these three original strong names. The following four prices work over all 5,184 retained parameter rows.
+
+| Original guard | Fixed original score | Exact maximum |
+|---|---|---:|
+| \(x\to p\to q\to r\) | \(E_{xp}+E_{pq}+E_{qr}\) | −156 |
+| \(p\to x\to q\to r\) | \(E_{px}+E_{xq}+E_{qr}\) | −126 |
+| \(p\to q\to x\to r\) | \(E_{qx}+E_{xr}+E_{pq}\) | −81 |
+| \(p\to q\to r\to x\) | \(E_{ap}+E_{rx}+E_{pq}+E_{qr}\) | −58 |
+
+The calculation does not require the first retained private nonroot to wait for one of the selected three. Thus this argument covers \(h\ge3\), including extra genuine secondary heads.
+
+### 3.2 Exactly two heads, with \(x\to q\)
+
+Now \(p,q\) are all the actual secondary heads.
+
+If \(n>0\), the first retained follower preceding the ordinary cut must wait for \(p\) or \(q\). Consequently,
+\[
+\min(Y_p,Y_q)\le
+\begin{cases}
+1,&p_0>1,\\
+d+1,&p_0=1.
+\end{cases}
+\tag{7}
+\]
+
+Both possibilities \(x\to p\to q\) and \(p\to x\to q\) are covered by
+\[
+\boxed{3E_{ba}+E_{ap}+E_{xq}.}
+\tag{8}
+\]
+
+Exact maximum over all 687 retained parameter rows is \(-6\).
+
+It remains only to consider
+\[
+\boxed{a\to p\to q\to x\to K.}
+\tag{9}
+\]
+
+The strong order does not constrain the physical order used in any restoration.
+
+## 4. The remaining h2 source and the joint head/\(K\) law
+
+There are four actual followers in \(B'\setminus\{p,q\}\). Each waits for at least one of the two heads.
+
+Write \(k=|K|\in\{0,1,2\}\). When \(k=2\), name the two genuine common omissions \(u,v\) in their original strong order \(u\to v\).
+
+For each \(K\)-name, record its true secondary support in bits \(p=1,q=2\).
+
+Denote the ordered support tuple by \(S\), and put \(c=1\) if \(u<v\) is a true comparison, \(c=0\) otherwise.
+
+When \(c=1\) the supports must be nested. When \(c=0\) they are arbitrary because \(u,v\) are incomparable.
+
+The canonical support/relation counts are therefore
+
+- \(k=0\) gives one source.
+- \(k=1\) gives four sources.
+- \(k=2\) gives sixteen incomparable sources and nine comparable sources.
+
+This is a genuine structural overcover of 30 support/relation sources. The existence of actual follower predecessors will provide additional whole-poset splits.
+
+### 4.1 Joint deletion
+
+Delete \(p,q\) and every actual member of \(K\) from the physical \(B\cup C\)-word.
+
+Freeze the retained word \(V\), consisting exactly of \(b\), the four actual followers and every ordinary common name.
+
+Let \(n\) be the number of followers before its first ordinary name. Put \(r_0=1+n\).
+
+For the two deleted heads use true weak gaps \(1,\ldots,Y_p\) and \(1,\ldots,Y_q\). Their retained caps satisfy
+\[
+1\le Y_p,Y_q\le7.
+\tag{10}
+\]
+If \(n>0\), then \(\min(Y_p,Y_q)=1\).
+
+For a deleted \(K\)-name with support \(s\), let \(L\) be the actual rank of its final retained predecessor and \(U\) the number of retained letters before its first actual successor, or the terminal length.
+
+Then its retained placement gap is exactly the interval \([L,U]\).
+
+The following bounds are necessary.
+
+- \(L\ge1\), since every \(K\)-name waits for \(b\).
+- \(L\ne r_0+1\), which is an ordinary common position or the terminal sentinel.
+- If \(L>1\), its last retained predecessor is a follower. The \(K\)-name must then have a nonempty head support, with \(Y_j<L\) for at least one supported head.
+- \(U\ge\max(L,r_0)\).
+- If \(u<v\) is genuine, both intervals have ordered endpoints \(L_u\le L_v\), \(U_u\le U_v\).
+- Write \(d\) for the number of genuine follower predecessors of this \(K\)-name. Then \(d\le\min(4,L-1)\).
+
+The \(K\)-name misses \(x\), the \(6-|s|-d\) unsupported nonroot \(B\)-names and \(k-1-c\) other incomparable \(K\)-names. Its number of ordinary common omissions is therefore at most
+\[
+2+|s|+d-(k-1-c).
+\]
+There are only five retained private \(B\)-names including \(b\), so
+\[
+\boxed{
+U\le7+|s|+\min(4,L-1)-(k-1-c)\le13.
+}
+\tag{11}
+\]
+
+These are necessary bounds for the true retained word. The proof does not require that all combinations be realizable.
+
+### 4.2 Exact physical restoration
+
+For every physical permutation of the selected names \(p,q,K\) respecting their genuine head-support relations and the actual \(u<v\) relation when present, assign weakly increasing retained gaps.
+
+The individual bounds are (10)–(11), with all selected head and \(K\) endpoint constraints enforced.
+
+For each such selection,
+\[
+\ell=r_0+\#\{\text{selected gaps}\le r_0\}.
+\]
+The first common rank \(t\) is the smaller of \(\ell+1\) and the earliest restored \(K\)-rank.
+
+The physical rank of a selected name equals its retained gap plus one plus the number of earlier selected names.
+
+Equations (2)–(4) restore the genuine \(A\)-chain.
+
+The resulting extension count is exact. Any original extension has one retained word, one physical selected-name order, one gap tuple and one legal placement of \(a,x\). Conversely these data reconstruct the original extension uniquely.
+
+The numerical calculation uses inclusive prefix sums and inclusion-exclusion at \(L-1\) for the actual \(K\)-intervals. Thus it sums the entire legal placement rectangle, including all physical ties.
+
+## 5. Ordinary h2 price bank
+
+Use the ordered score basis
+\[
+\boxed{(E_{ap},E_{qx},E_{pq},E_{xu},E_{uv}).}
+\tag{12}
+\]
+
+When there is no \(u\), the fourth coefficient is zero. The fifth coefficient is used only when \(u,v\) are a genuine incomparable pair in their fixed original order.
+
+The complete bank has 21 vectors, indexed from zero.
+
+| ID | Coefficients |
+|---:|---|
+| 0 | \(1,1,1,0,0\) |
+| 1 | \(5,4,4,1,0\) |
+| 2 | \(3,2,2,0,0\) |
+| 3 | \(0,1,1,1,0\) |
+| 4 | \(0,1,1,1,1\) |
+| 5 | \(14,10,10,3,0\) |
+| 6 | \(0,8,7,12,10\) |
+| 7 | \(6,4,4,1,0\) |
+| 8 | \(7,5,6,1,0\) |
+| 9 | \(35,25,32,6,1\) |
+| 10 | \(0,1,1,0,2\) |
+| 11 | \(7,5,5,1,0\) |
+| 12 | \(2,1,1,0,1\) |
+| 13 | \(10,7,8,1,0\) |
+| 14 | \(133,101,123,22,0\) |
+| 15 | \(26,19,22,3,1\) |
+| 16 | \(0,0,1,0,1\) |
+| 17 | \(9,6,7,0,1\) |
+| 18 | \(3,2,3,0,0\) |
+| 19 | \(10,7,9,0,1\) |
+| 20 | \(4,3,3,0,0\) |
+
+For the source table below, \(d_u,d_v\) are the actual numbers of follower predecessors. Their zero/nonzero status is fixed by the original poset.
+
+| Support \(S\) | True relation | Additional guard | Price ID | Rows | Max |
+|---|---|---|---:|---:|---:|
+| \(()\) | — | — | 0 | 101 | −9 |
+| \(0\) | — | — | 1 | 577 | −24 |
+| \(1\) | — | — | 2 | 4510 | −2 |
+| \(2\) | — | — | 2 | 4510 | −10 |
+| \(3\) | — | — | 2 | 6536 | −5 |
+| \(00\) | \(\parallel\) | — | 4 | 2466 | −594 |
+| \(00\) | \(<\) | — | 3 | 2048 | −291 |
+| \(01\) | \(\parallel\) | \(d_v=0\) | 6 | 2942 | −180 |
+| \(01\) | \(\parallel\) | \(d_v>0\) | 7 | 13962 | −9 |
+| \(01\) | \(<\) | — | 5 | 23276 | −60 |
+| \(02\) | \(\parallel\) | — | 8 | 16904 | −45 |
+| \(02\) | \(<\) | — | 1 | 23276 | −24 |
+| \(03\) | \(\parallel\) | \(d_v=0\) | 9 | 3418 | −135 |
+| \(03\) | \(<\) | — | 1 | 34071 | −7 |
+| \(10\) | \(\parallel\) | — | 10 | 16904 | −82 |
+| \(11\) | \(\parallel\) | \(d_v>0\) | 2 | 119038 | −2 |
+| \(11\) | \(\parallel\) | \(d_v=0,d_u>0\) | 2 | 16959 | −2 |
+| \(11\) | \(<\) | — | 11 | 95900 | −6 |
+| \(12\) | \(\parallel\) | — | 13 | 123515 | −16 |
+| \(13\) | \(\parallel\) | — | 15 | 194664 | −12 |
+| \(13\) | \(<\) | — | 14 | 135589 | −3 |
+| \(20\) | \(\parallel\) | — | 10 | 16904 | −256 |
+| \(21\) | \(\parallel\) | — | 17 | 123515 | −2 |
+| \(22\) | \(\parallel\) | — | 2 | 139516 | −10 |
+| \(22\) | \(<\) | — | 2 | 95900 | −6 |
+| \(23\) | \(\parallel\) | — | 2 | 194664 | −3 |
+| \(23\) | \(<\) | — | 2 | 135589 | −3 |
+| \(30\) | \(\parallel\) | — | 10 | 25267 | −129 |
+| \(31\) | \(\parallel\) | — | 19 | 194664 | −3 |
+| \(32\) | \(\parallel\) | — | 2 | 194664 | −3 |
+| \(33\) | \(\parallel\) | — | 15 | 293031 | −24 |
+| \(33\) | \(<\) | — | 8 | 183301 | −1 |
+
+These 32 source guards contain 2,438,181 parameter rows. Each displayed price works simultaneously for every row in its guard.
+
+The following two actual guards remain for separate proof.
+
+- **P** has \(S=(1,1)\), \(u\parallel v\), and \(d_u=d_v=0\).
+- **Z** has \(S=(0,3)\), \(u\parallel v\), and \(d_v>0\).
+
+## 6. Exceptional guard P — two equal true predecessors
+
+Here
+\[
+D(u)=D(v)=\{a,b,p\}.
+\]
+
+Both common omissions are incomparable with \(x\), each other and the five \(B'\)-names besides \(p\). Consequently each misses at most two ordinary common names.
+
+Let
+\[
+O_v=\{R\in O:v\parallel R\}.
+\]
+
+### 6.1 NB forces both exceptional ordinary names to wait for \(u\)
+
+I use the genuine same-lower-set directional comparison argument from the rotation mechanism.
+
+If \(|U(u)\setminus U(v)|\le1\), then
+\[
+\Pr(v<u)\ge\frac13.
+\tag{13}
+\]
+
+For completeness, the zero-difference case follows by exchanging \(u,v\) in the order polytope or by the uniform nested-window comparison.
+
+For a sole extra successor \(R\) of \(u\), condition on the coordinates of all names except \(u,v,R\). Write \([L,T]\) for the interval from the common lower endpoint to the first successor of \(v\). The feasible upper endpoint for \(u\) from the retained names can be larger than \(T\), which only improves the lower bound for \(\Pr(v<u)\). One may truncate it to \(T\).
+
+Every successor of \(R\) is above \(v\), since it is another successor of \(u\). Thus the retained upper endpoint for \(R\) is at least \(T\). The weight for \(u=z\) on \([L,T]\) after integrating \(R\) is
+\[
+f(z)=(U_R-\max(L_R,z))_+.
+\]
+The ratio \(f(z)/(T-z)\) is nondecreasing on the interior, since \(U_R\ge T\). Hence \(u\)'s coordinate stochastically dominates the minimum of two uniforms on \([L,T]\), giving (13). The coordinate of \(v\) is independent uniform on that interval under this conditioning. Genuine conditional masses preserve the inequality after integration.
+
+Under NB the original \(u\to v\) contradicts (13). Therefore
+\[
+|U(u)\setminus U(v)|\ge2.
+\]
+
+Because \(|O_v|\le2\), this forces exactly two actual ordinary names missed by \(v\), and both are above \(u\).
+
+### 6.2 Exact active restoration
+
+Cut before the first ordinary name above \(v\), with a terminal sentinel if it does not exist.
+
+The prefix contains \(a,x,b,v\), some active private followers, some active heads, optional \(u\), and zero, one or two exceptional ordinary names from \(O_v\).
+
+Freeze the full genuine suffix, the active sets, the literal follower order and the literal order of the exceptional ordinary names.
+
+The prefix restoration has the following constraints.
+
+- \(p\) is present and precedes \(v\).
+- If \(u\) is present, \(p<u\).
+- Every active exceptional ordinary name waits for \(u\) and \(x\).
+- Its actual follower floor is fixed by its last active follower predecessor.
+- Its head support includes \(p\), with optional \(q\).
+- The ordinary floors may be taken nondecreasing in their frozen physical order by replacing each with the cumulative maximum.
+- The active heads have their complete true follower gap caps. When any follower is active, at least one active head has cap zero before the first follower.
+
+No ordinary follower may have a predecessor in the frozen suffix. The ordinary names have no upper constraints within the prefix beyond their frozen relative order, because they cannot be below \(B\) or the \(K\)-names.
+
+This is an exact realization of the active part of the original poset. The verifier also allows additional profiles that need not be realizable.
+
+For absent heads the only potentially unresolved physical comparison in the price is bounded above by \(+Z\), which is valid because its coefficient is positive.
+
+The fixed original score is
+\[
+\boxed{
+E_{qx}+E_{pq}+2E_{xu}+2E_{uv}.
+}
+\tag{14}
+\]
+
+Over the complete common active parameter envelope of 1,280 rows, its exact maximum is
+\[
+\boxed{-27.}
+\]
+
+This closes guard P.
+
+## 7. Exceptional guard Z — zero first support and a follower-supported second omission
+
+Here \(D(u)=\{a,b\}\), and \(v\) waits for both heads and at least one genuine follower. The actual \(u,v\) are incomparable.
+
+The degree of \(u\) pays for \(x\), all six nonroot \(B\)-names, and \(v\). Thus it can miss at most one ordinary common name \(R\).
+
+Cut before the first ordinary name above \(u\).
+
+Freeze the actual active sets, the entire suffix and the literal follower order. The active prefix may have zero or one ordinary name \(R\). When \(R\) exists, its support mask \(B_R\) on \(p,q\) is fixed in the original poset, independently of whether it is physically active.
+
+The following constraints are used.
+
+- \(u\) is active.
+- An active \(v\) waits for \(p,q\) and has a positive follower floor.
+- An active \(R\) waits for \(x\), its true supported heads, and its actual follower floor.
+- If its follower floor is positive, it must support a head forced before the first follower it requires. In particular some supported head lies before its last required follower. The verifier can impose the stronger first-follower condition when the follower floor includes the first follower in the fixed physical tape and that actual first follower is required. To avoid assuming that condition generally, the scope of this step is addressed below.
+- If \(R\) waits for \(v\), then it supports both heads, \(v\) is active, and its follower floor is at least that of \(v\).
+- A missing head pays for the two \(A\)-names, the other head, \(u\), the first ordinary cut, every active follower and every active ordinary omission. Thus when a head is absent, \(n\le4-a\), where \(a\) is the number of active ordinary omissions.
+
+The prior Chapter 14 guard **1205ol/on/op/oq/or** already establishes closure of every incomparable \(K\)-pair having at least one zero secondary support. This includes the whole of Z with no dependence on the present new enumeration.
+
+The separate active calculation below gives price candidates for the four actual \(R\)-support guards. The fixed scores in the basis (12) are
+
+| \(B_R\) | Coefficients |
+|---:|---|
+| 0 or no \(R\) | \((4,4,3,2,0)\) |
+| 1 | \((6,5,4,3,0)\) |
+| 2 | \((2,1,2,14,0)\) |
+| 3 | \((1,0,1,11,0)\) |
+
+**Audit qualification.** The preliminary independent Z replay imposed the condition that a positive floor of \(R\) had a supported head before the first retained follower. This does not follow merely from the definition of the last required follower. I therefore do not count that particular additional replay as a new proof of the entire Z guard. The established Chapter 14 incomparable-zero-support theorem supplies the required independent source coverage. This qualification does not affect the other 32 guards, the three-head proof, or P.
+
+For completeness, the code below retains only the verified regular and P parts of the new proof. The Z guard is explicitly routed to its already signed theorem.
+
+## 8. Exact numerical verifier
+
+The following is the reproducible NumPy program for the new bearing integer checks. The program uses only integer arithmetic and actual fixed-price tests.
+
+It verifies the head restoration inequalities, the 32 regular support guards, and P. Its exclusion of Z is explicit.
+
+```python
+import numpy as np
+from itertools import (
+    combinations_with_replacement as cw,
+    permutations as perm,
+    product
+)
+from functools import lru_cache
+
+
+def sub(s, t):
+    return s & t == s
+
+
+def raw(R, m, t, h):
+    # m = exterior rank before the first ordinary common.
+    # t = first common rank, or m+1.
+    z = t*(m+1) - t*(t-1)//2
+
+    def a(i):
+        v = np.minimum(t, R[:, i])
+        return 3*(v*(m+1)-v*(v-1)//2)-2*z
+
+    def x(i):
+        w = np.minimum(R[:, i], m+1)
+        v = np.minimum(t, w)
+        return 3*(w*v-v*(v-1)//2)-2*z
+
+    def e(i, j):
+        # Distinct live ranks give exact comparisons.
+        # A tie of two inactive sentinels gives the
+        # conservative forward upper bound +Z.
+        return (3*(R[:, i] <= R[:, j])-2)*z
+
+    if h == 3:
+        return np.column_stack([
+            z, a(0), x(0), x(1), x(2),
+            e(0, 1), e(1, 2)
+        ])
+
+    u = x(2) if R.shape[1] > 2 else 0*z
+    uv = e(2, 3) if R.shape[1] > 3 else 0*z
+
+    # Z, E_ba, E_ap, E_qx, E_pq, E_xu, E_uv
+    return np.column_stack([
+        z, z-3*(m+1), a(0), -z-x(1),
+        e(0, 1), u, uv
+    ])
+
+
+@lru_cache(None)
+def grids(h, k):
+    N = h+k
+    hi = 13 if k else 9-h
+
+    G = np.array(
+        list(cw(range(1, hi+1), N)),
+        dtype=np.int64
+    )
+
+    out = []
+
+    # Every literal order, including all physical ties.
+    for w in perm(range(N)):
+        index = np.argsort(w)
+        g = G[:, index]
+        g = g[(g[:, :h] <= 9-h).all(axis=1)]
+        out.append((index, g, g+1+index))
+
+    return out
+
+
+def tape(h, S, c, r, p=None):
+    k = len(S)
+
+    A = np.zeros(
+        (10-h,)*h + (14,)*k + (7,),
+        dtype=np.int64
+    )
+
+    for index, g, R in grids(h, k):
+        if c and index[2] > index[3]:
+            continue
+
+        if any(
+            index[i] > index[2+j]
+            for j, s in enumerate(S)
+            for i in (0, 1)
+            if s >> i & 1
+        ):
+            continue
+
+        m = r + (g <= r).sum(axis=1)
+
+        if p is not None:
+            t = p+1+(g <= p).sum(axis=1)
+        elif k:
+            t = np.minimum(m+1, R[:, 2:].min(axis=1))
+        else:
+            t = m+1
+
+        A[tuple(g.T)] += raw(R, m, t, h)
+
+    for i in range(h+k):
+        A = A.cumsum(i)
+
+    return A
+
+
+# First-stage head-only proof.
+for h in [2, 3]:
+    out = []
+
+    for n in range(7-h):
+        for d in range(3):
+            r = 1+n+d
+
+            for p in (range(1, n+2) if d else [r]):
+                A = tape(h, (), 0, r, p)
+
+                for Y in product(
+                    range(1, 10-h), repeat=h
+                ):
+                    # Only for exactly two actual heads.
+                    if h == 2 and n and min(Y) > (
+                        1 if p > 1 else d+1
+                    ):
+                        continue
+
+                    out.append(A[Y])
+
+    M = np.array(out)
+
+    if h == 3:
+        z, ap, xp, xq, xr, pq, qr = M.T
+
+        scores = [
+            xp+pq+qr,
+            -z-xp+xq+qr,
+            -z-xq+xr+pq,
+            ap-z-xr+pq+qr
+        ]
+
+        assert len(M) == 5184
+        assert [int(b.max()) for b in scores] == [
+            -156, -126, -81, -58
+        ]
+    else:
+        z, ba, ap, qx, pq, _, _ = M.T
+        scores = [3*ba+ap-z-qx]
+
+        assert len(M) == 687
+        assert int(scores[0].max()) == -6
+
+    assert all(b.max() < 0 for b in scores)
+
+    print(
+        'heads', h, len(M),
+        [int(b.max()) for b in scores]
+    )
+
+
+def bounds(S, c, n):
+    k = len(S)
+    r = n+1
+    opts = []
+
+    for s in S:
+        opts.append([
+            (l, u)
+            for l in range(1, 14)
+            if l != r+1 and (l == 1 or s)
+            for u in range(
+                max(l, r),
+                8+s.bit_count()+min(4, l-1)-(k-1-c)
+            )
+        ])
+
+    for Y in product(range(1, 8), repeat=2):
+        if n and min(Y) != 1:
+            continue
+
+        for B in product(*opts):
+            if c and (
+                B[0][0] > B[1][0]
+                or B[0][1] > B[1][1]
+            ):
+                continue
+
+            # A last required follower has a genuine
+            # head predecessor also supported by its K.
+            if any(
+                l > 1 and not any(
+                    Y[j] < l and s >> j & 1
+                    for j in (0, 1)
+                )
+                for (l, u), s in zip(B, S)
+            ):
+                continue
+
+            yield list(Y) + [
+                a for q in B for a in q
+            ]
+
+
+def matrix(S, c):
+    blocks = []
+    pars = []
+
+    for n in range(5):
+        V = np.array(list(bounds(S, c, n)))
+        A = tape(2, S, c, n+1)
+
+        def get(*p):
+            return A[tuple(
+                V[:, i] if i < 2
+                else V[:, i]-(i % 2 == 0)
+                for i in [0, 1, *p]
+            )]
+
+        # Complete rectangular interval sums.
+        if len(S) == 2:
+            M = (
+                get(3, 5)-get(2, 5)
+                -get(3, 4)+get(2, 4)
+            )
+        elif len(S) == 1:
+            M = get(3)-get(2)
+        else:
+            M = get()
+
+        blocks.append(M)
+        pars.append(V)
+
+    return np.vstack(pars), np.vstack(blocks)
+
+
+def groups(V, S, c):
+    if not c and S in [(0, 1), (0, 3)]:
+        yield V[:, 4] == 1
+
+        if S == (0, 1):
+            yield V[:, 4] > 1
+
+        # (0,3), v has a follower predecessor
+        # is routed to signed Chapter 14
+        # 1205ol/on/op/oq/or.
+
+    elif not c and S == (1, 1):
+        yield V[:, 4] > 1
+        yield (V[:, 2] > 1) & (V[:, 4] == 1)
+
+        # Both have no follower predecessor.
+        # This is the separate P proof below.
+    else:
+        yield np.ones(len(V), bool)
+
+
+# Coefficients on ap, qx, pq, xu, uv.
+bank = [
+    (1,1,1,0,0),
+    (5,4,4,1,0),
+    (3,2,2,0,0),
+    (0,1,1,1,0),
+    (0,1,1,1,1),
+    (14,10,10,3,0),
+    (0,8,7,12,10),
+    (6,4,4,1,0),
+    (7,5,6,1,0),
+    (35,25,32,6,1),
+    (0,1,1,0,2),
+    (7,5,5,1,0),
+    (2,1,1,0,1),
+    (10,7,8,1,0),
+    (133,101,123,22,0),
+    (26,19,22,3,1),
+    (0,0,1,0,1),
+    (9,6,7,0,1),
+    (3,2,3,0,0),
+    (10,7,9,0,1),
+    (4,3,3,0,0)
+]
+
+count = rows = 0
+worst = -10**15
+
+for k in range(3):
+    for S in product(range(4), repeat=k):
+        for c in (
+            [0, 1] if k == 2 and sub(*S)
+            else [0]
+        ):
+            V, M = matrix(S, c)
+            assert (M[:, 0] > 0).all()
+
+            for use in groups(V, S, c):
+                W = M[use, 2:]
+
+                # One complete fixed price for the
+                # entire structural guard.
+                for i, w in enumerate(bank):
+                    if (
+                        (k == 0 and w[3])
+                        or ((c or k < 2) and w[4])
+                    ):
+                        continue
+
+                    b = W @ w
+
+                    if b.max() < 0:
+                        break
+                else:
+                    raise ValueError((S, c))
+
+                print(
+                    'ordinary', S, c,
+                    len(W), i, b.max()
+                )
+
+                count += 1
+                rows += len(W)
+                worst = max(worst, int(b.max()))
+
+assert (count, rows, worst) == (32, 2438181, -1)
+print('regular total', count, rows, worst)
+
+
+# Exceptional P.
+# Both u,v wait p alone, with no follower predecessor.
+# v has exactly two ordinary omissions, both above u.
+def special_P():
+    for n in range(5):
+        for a in range(3):
+            for F in [1, 3]:
+                for I in [2, 3]:
+                    # If u is absent, no ordinary
+                    # omission waiting u can be active.
+                    if I == 2 and a:
+                        continue
+
+                    # Physical names 0=p,1=q,2=u,3=v,
+                    # 4 and 5 are active ordinary omissions.
+                    live = [
+                        j for j in range(4)
+                        if (F+4*I) >> j & 1
+                    ] + list(range(4, 4+a))
+
+                    m = 1+n+len(live)
+
+                    T = np.array(
+                        list(perm(
+                            range(2, m+1), len(live)
+                        )),
+                        dtype=np.int64
+                    )
+
+                    R = np.full(
+                        (len(T), 4+a), m+1,
+                        dtype=np.int64
+                    )
+
+                    R[:, live] = T
+
+                    R = R[
+                        (R[:, 0] < R[:, 2])
+                        & (R[:, 0] < R[:, 3])
+                    ]
+
+                    if a:
+                        R = R[R[:, 2] < R[:, 4]]
+
+                    if a == 2:
+                        R = R[R[:, 4] < R[:, 5]]
+
+                    # Follower count before each marker.
+                    g = np.zeros_like(R)
+
+                    for j in live:
+                        g[:, j] = (
+                            R[:, j]-2
+                            -(R < R[:, [j]]).sum(axis=1)
+                        )
+
+                    ell = (
+                        R[:, 4]-1 if a
+                        else np.full(
+                            len(R), m, dtype=np.int64
+                        )
+                    )
+
+                    first = np.minimum(
+                        ell+1,
+                        R[:, 2:4].min(axis=1)
+                    )
+
+                    M = raw(R, ell, first, 2)
+
+                    for Y in product(*(
+                        range(n+1) if F >> j & 1 else [n]
+                        for j in range(2)
+                    )):
+                        if n and min(Y) > 0:
+                            continue
+
+                        y = (
+                            (g[:, 0] <= Y[0])
+                            & (g[:, 1] <= Y[1])
+                        )
+
+                        # True ordinary follower floors.
+                        # They can be made nondecreasing
+                        # in the frozen ordinary order.
+                        for D in cw(range(n+1), a):
+                            for B in product(
+                                range(2) if F == 3 else [0],
+                                repeat=a
+                            ):
+                                ok = y.copy()
+
+                                for j in range(a):
+                                    ok &= g[:, 4+j] >= D[j]
+
+                                    if B[j]:
+                                        ok &= (
+                                            R[:, 1] < R[:, 4+j]
+                                        )
+
+                                if ok.any():
+                                    yield M[ok].sum(axis=0)
+
+
+M = np.array(list(special_P()))
+
+score = M[:, 2:] @ (0, 1, 1, 2, 2)
+
+assert len(M) == 1280
+assert score.max() == -27
+
+print('P', len(M), score.max())
+```
+
+The bearing calculations reproduced
+
+```text
+heads 2 687 [-6]
+heads 3 5184 [-156, -126, -81, -58]
+regular total 32 2438181 -1
+P 1280 -27
+```
+
+The regular bank uses signed 64-bit integer arithmetic. A coarse upper bound for an individual joint table is \(7^2\,13^2\,4!\) marked gap/order possibilities times at most 55 real two-slot completions. Even the largest price coefficients leave a substantial margin below \(2^{63}\).
+
+## 9. Final source OR and mechanism usage
+
+### Signed dependencies
+
+| Established mechanism | Application | Status |
+|---|---|---|
+| Chapter 14 actual A2 fixed-second-rank lemma, 1437qf/1205oh | Entire \(h=1\) entrance | Inherited STRICT proof, rederived above |
+| Chapter 13 A2-SMALL-K-LE2 | All actual \(K\)-names follow \(x\) strongly, since B7 forces \(|K|\le2\) | Successful application of the existing STRICT theorem |
+| Chapter 14 1205ol/on/op/oq/or | Incomparable \(K\)-pair with a zero secondary support, specifically guard Z | Signed STRUCTURED dependency retained |
+| Same-lower-set directional comparison, rotation mechanism | In guard P, force two actual exclusive ordinary successors of \(u\) | Successful STRICT structural application |
+
+### New applications
+
+| Mechanism | Distinct target | Result |
+|---|---|---|
+| Map L0/L2/L5, fixed original comparisons and joint real head restoration | Any three selected secondary heads, retaining every other private/common name | **Succeeded.** Four scores, 5,184 common parameter rows |
+| Real head restoration with true first-follower cap | Exactly two secondary heads with \(x\to q\) | **Succeeded.** One score, 687 rows |
+| Joint head and genuine \(K\) restoration | Two secondary heads strongly before \(x\), all actual supported common omissions | **Succeeded.** 32 regular guards and 2,438,181 rows |
+| Actual exceptional ordinary-name restoration | Guard P, incomparable \(u,v\) having exactly the same private lower set | **Succeeded.** One score, 1,280 rows |
+| Additional Z replay | Independent replacement of the already signed zero-support guard | **Conditional only.** The preliminary restriction on a supported first follower needs correction. The established theorem supplies this branch |
+
+The underlying joint restoration principle is inherited. The new work is its application to the actual A2/B7 source, the common price bank, and the equal-predecessor exceptional cut.
+
+No head or \(K\) direction was chosen per physical word. The price selection in the verifier quantifies over the entire parameter matrix for a fixed structural guard.
+
+### Transfer boundary
+
+The new calculation does not use the width-five bound to truncate the number of secondary heads. Three selected heads suffice even when further secondary heads remain. The degree cap \(\Delta\le9\) is used essentially in the restoration ranges.
+
+The proof therefore gives a width-independent D9 closure of the specified A2/B7 source, with the stated existing zero-support dependency. It makes no claim for larger incomparability degree.
+
+**Residual for the actual A2/B7 size is empty when combined with the signed Chapter 14 zero-support theorem.** The new independent replacement of guard Z remains conditional and should not be entered as a separate proof success.
+
+No GitHub or Notion changes were made.
