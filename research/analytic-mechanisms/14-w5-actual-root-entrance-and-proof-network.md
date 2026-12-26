@@ -12199,3 +12199,153 @@ Receipts each [relation mask,head labels,unique raw tuple count,failed xcuts,suc
 ```json
 [[2,[0,1,3],3026,[],[[0,[[[5,26],[12,7],[13,1],[14,66]],-11261]],[1,[[[6,23],[12,18],[13,7],[14,52]],-6324]],[2,[[[6,9],[7,24],[14,67]],-5351]],[3,[[[7,35],[8,58],[12,7]],-8550]],[4,[[[1,26],[8,33],[12,3],[13,1],[14,37]],-6447]]]],[3,[0,3],2576,[],[[0,[[[5,24],[13,38],[14,38]],-3100]],[1,[[[6,18],[12,5],[13,38],[14,39]],-1108]],[2,[[[1,21],[6,17],[7,15],[14,47]],-1552]],[3,[[[1,21],[6,12],[7,23],[8,42],[12,2]],-1738]],[4,[[[1,21],[8,33],[12,5],[13,3],[14,38]],-1603]]]],[4,[0,1,2],3026,[],[[0,[[[0,50],[5,25],[9,17],[12,9]],-2820]],[1,[[[0,3],[5,21],[6,38],[12,38]],-3469]],[2,[[[6,29],[7,48],[9,23],[14,1]],-2074]],[3,[[[1,12],[7,27],[9,29],[12,33]],-2108]],[4,[[[1,20],[8,23],[9,19],[12,23],[14,15]],-2820]]]],[5,[0,2],2576,[],[[0,[[[0,53],[5,31],[12,16]],-1255]],[1,[[[0,43],[6,22],[12,35]],-484]],[2,[[[1,29],[6,33],[7,38]],-1582]],[3,[[[1,26],[7,34],[12,40]],-1630]],[4,[[[1,24],[8,31],[12,26],[14,20]],-1688]]]],[6,[0,1],2576,[2,3],[[0,[[[0,57],[5,30],[9,14]],-758]],[1,[[[0,59],[1,28],[6,12]],-168]],[4,[[[1,36],[7,4],[8,52],[13,3],[14,5]],-472]]]],[8,[0,1,3],3026,[],[[0,[[[5,2],[6,22],[9,16],[14,60]],-13064]],[1,[[[6,24],[9,15],[14,61]],-13109]],[2,[[[7,6],[9,40],[14,54]],-9804]],[3,[[[7,17],[8,31],[9,37],[14,14]],-9291]],[4,[[[9,49],[14,51]],-11091]]]],[10,[0,1,3],1976,[],[[0,[[[6,29],[14,71]],-13739]],[1,[[[6,29],[14,71]],-13739]],[2,[[[7,6],[9,40],[14,54]],-9804]],[3,[[[7,17],[8,31],[9,37],[14,14]],-9291]],[4,[[[9,49],[14,51]],-11091]]]],[11,[0,3],1288,[],[[0,[[[5,23],[14,77]],-3379]],[1,[[[6,17],[14,83]],-2368]],[2,[[[1,26],[14,74]],-2284]],[3,[[[1,21],[7,33],[8,41],[14,5]],-1885]],[4,[[[1,22],[8,37],[14,42]],-1763]]]],[12,[0,1],1876,[2],[[0,[[[0,56],[5,26],[6,1],[9,17]],-745]],[1,[[[0,75],[6,21],[14,4]],-493]],[3,[[[1,23],[7,43],[9,34]],-1006]],[4,[[[1,30],[7,19],[8,23],[9,23],[14,4]],-1365]]]],[14,[0,1],1470,[2],[[0,[[[0,60],[5,26],[6,2],[9,12]],-724]],[1,[[[0,75],[6,21],[14,4]],-493]],[3,[[[1,23],[7,43],[9,34]],-1006]],[4,[[[1,30],[7,19],[8,23],[9,23],[14,4]],-1365]]]],[16,[0,1,2],3026,[],[[0,[[[0,50],[5,22],[9,20],[12,8]],-2712]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,24]],-2359]],[3,[[[7,30],[9,33],[12,37]],-2485]],[4,[[[8,42],[9,54],[14,3]],-6480]]]],[18,[0,1],1876,[2,3],[[0,[[[0,56],[5,26],[6,1],[9,17]],-745]],[1,[[[0,69],[6,26],[12,5]],-461]],[4,[[[1,30],[8,39],[9,28],[14,2]],-1320]]]],[20,[0,1,2],1976,[],[[0,[[[0,51],[5,23],[9,17],[12,9]],-2688]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,24]],-2359]],[3,[[[7,30],[9,33],[12,37]],-2485]],[4,[[[8,42],[9,54],[14,3]],-6480]]]],[21,[0,2],1288,[],[[0,[[[0,53],[5,31],[12,16]],-1255]],[1,[[[0,57],[6,20],[12,23]],-640]],[2,[[[1,29],[6,33],[7,38]],-1582]],[3,[[[1,26],[7,34],[12,40]],-1630]],[4,[[[1,24],[8,31],[12,26],[14,20]],-1688]]]],[22,[0,1],1470,[2,3],[[0,[[[0,60],[5,26],[6,2],[9,12]],-724]],[1,[[[0,69],[6,26],[12,5]],-461]],[4,[[[1,31],[8,41],[9,25],[14,2]],-1182]]]],[24,[0,1],2576,[2],[[0,[[[0,57],[5,24],[9,20]],-740]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,39],[9,56],[14,5]],-2020]]]],[26,[0,1],1470,[2],[[0,[[[0,58],[5,24],[9,18]],-724]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,39],[9,56],[14,5]],-2020]]]],[28,[0,1],1470,[2],[[0,[[[0,58],[5,24],[9,18]],-724]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,39],[9,56],[14,5]],-2020]]]],[30,[0,1],1064,[2],[[0,[[[0,60],[5,25],[9,14]],-705]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,39],[9,56],[14,5]],-2020]]]],[32,[0,1,2],3026,[],[[0,[[[0,48],[5,23],[9,18],[12,12]],-2868]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,23]],-2264]],[3,[[[7,30],[9,33],[12,37]],-2653]],[4,[[[8,27],[9,31],[12,42]],-8145]]]],[33,[0,2],1876,[],[[0,[[[0,52],[5,29],[12,19]],-1345]],[1,[[[0,59],[6,20],[12,21]],-596]],[2,[[[1,29],[6,33],[7,38]],-1582]],[3,[[[1,27],[7,33],[12,39]],-1575]],[4,[[[8,43],[12,57]],-4000]]]],[36,[0,1,2],1976,[],[[0,[[[0,51],[5,23],[9,17],[12,9]],-2688]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,23]],-2264]],[3,[[[7,30],[9,33],[12,37]],-2653]],[4,[[[8,27],[9,31],[12,42]],-8145]]]],[37,[0,2],1470,[],[[0,[[[0,55],[5,29],[12,16]],-1237]],[1,[[[0,59],[6,20],[12,21]],-596]],[2,[[[1,29],[6,33],[7,38]],-1582]],[3,[[[1,27],[7,33],[12,39]],-1575]],[4,[[[8,43],[12,57]],-4000]]]],[38,[0,1],1288,[2,3],[[0,[[[0,57],[5,30],[9,14]],-758]],[1,[[[0,63],[1,25],[6,11],[12,1]],-175]],[4,[[[1,38],[8,60],[12,2]],-1416]]]],[48,[0,1,2],1976,[],[[0,[[[0,51],[5,23],[9,17],[12,9]],-2688]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,23]],-2264]],[3,[[[7,30],[9,33],[12,37]],-2653]],[4,[[[8,27],[9,31],[12,42]],-8145]]]],[52,[0,1,2],1451,[],[[0,[[[0,51],[5,23],[9,17],[12,9]],-2688]],[1,[[[0,53],[6,24],[12,23]],-2619]],[2,[[[6,29],[7,48],[9,23]],-2264]],[3,[[[7,30],[9,33],[12,37]],-2653]],[4,[[[8,27],[9,31],[12,42]],-8145]]]],[53,[0,2],938,[],[[0,[[[0,55],[5,29],[12,16]],-1237]],[1,[[[0,66],[6,17],[12,16]],-516]],[2,[[[1,29],[6,33],[7,38]],-1582]],[3,[[[1,27],[7,33],[12,39]],-1575]],[4,[[[8,43],[12,57]],-4000]]]],[54,[0,1],938,[2,3],[[0,[[[0,60],[5,26],[6,2],[9,12]],-724]],[1,[[[0,69],[6,26],[12,5]],-461]],[4,[[[1,38],[8,56],[9,7]],-1911]]]],[56,[0,1],1288,[2],[[0,[[[0,57],[5,24],[9,20]],-740]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,41],[9,59]],-2230]]]],[60,[0,1],938,[2],[[0,[[[0,58],[5,24],[9,18]],-724]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,41],[9,59]],-2230]]]],[62,[0,1],532,[2],[[0,[[[0,60],[5,25],[9,14]],-705]],[1,[[[0,78],[6,22]],-598]],[3,[[[7,42],[9,58]],-1350]],[4,[[[8,41],[9,59]],-2230]]]]]
 ```
+
+
+## A2/B5 residual19 K-count high low partial112 structured
+
+Root exact independent math + curator actual source PASS. Terminal true maximal K_i in induced K has U(K_i) subset U(x) (all C successors outside K wait x) and D(x)={a} subset D(K_i). True conditional independent window endpoints ordered, P(x<K_i)>=1/2, NB high; full actual K word ends high. Original fixed total order x determines low/high and B-before-x→high, low→B-after-x, no fiber sign reorientation. Grouped high signed raw upper bounds inactive events only conservatively; inactive x<K exact, active literal comparisons preserved. Exact19 old residual shape/order ×11 true N,t profiles =209 relaxed logical profiles. 112 fixed prices pass independent exact structured,97 remain. No whole A2/B5 or size increment.
+
+
+### W5_A2_B5_K_count_high_low_112_root_independent_exact_1902.md
+# Root independent exact A2/B5 19 residual K-count and high/low 112 bank
+Author W5_A2_B5_K_count_high_low_partial112_1834.md. Independently generated same actual A weak pair/head slots, literal ties/follower ranks and true retained K active positions, all low/high tag patterns under fixed global class count and terminal high necessary. Exact A/x/K and grouped actual B→high, low→B, low→high raw vectors, inactive events conservative as specified. Exact integer prefix boxes, all 112 fixed price vectors reproduce distinct raw counts, total109,538 unique raw vectors across profiles, max−56, zero discrepancy. Structured arithmetic PASS; curator verify genuine terminal K stochastic containment and fixed class comparison signs/actual inactive bounds. 97/209 source profiles remain open; no whole A2/B5.
+
+### W5_A2_B5_K_count_high_low_partial112_1834.md
+# A2/B5 residual 19 profiles: actual K count and strong α-cut class refinement 112/209 (author structured partial)
+
+Preceding true head joint restore source /agent_notes/W5_A2_B5_joint_true_head_restore_partial136_1834.md, actual residual19 B masks/xcut, all h2 with original heads0,1 and α cut x2 or3. Let N=|K|=0..4, t number actual K strongly before x under NB, thus fixed global low subset L (t names), high subset H (N−t names). Every maximal true K_i has U(K_i)⊆U(x), D(x)={a}⊆actual D(K_i), so conditional independent intervals for x,K_i with genuine lower+upper endpoints imply P(x<K_i)≥1/2, hence high under NB. Proof: K_i incomparable x, freeze all other actual coordinates; its lower cutoff ≥x lower, upper cutoff ≥x upper (true containment); product independent uniforms ordered in usual stochastic order. Thus if N>0 at least one high, t=0..N−1; if N0 t0. Actual global K strong order implies each L→H strongly; each B_i before x in original B strong path strongly before all H, all L strongly before each B_i after x. These fixed class sums can be used with nonnegative coefficients, no per-word chosen labels. Each actual low K has a genuine chain to some maximal K high, so any literal full retained K order ends high (last actual K terminal high).
+
+Same full retained prefix p,r,follower ranks, head caps and joint y/head restore as first bank; number d active K exactly r−1−#active B followers. Enumerate actual active low/high tag patterns at those retained ranks, counts lo≤t,hi≤N−t; inactive li=t−lo,hi0=N−t−hi. If no high inactive, all low active and last active K high required; otherwise no extra restriction. This overcovers all true active K sequences. All actual K distinct retained names, no artificial weight averaging. Add 7 raw class moments to previous 15 signed coordinate slots: Wlow=Σ_{low}N(x<K_i), Whigh same high, Bhigh_i=Σ_{high}N(B_i<K_i) for i<xcut, lowB_i=Σ_{low}N(K_i<B_i) for i≥xcut, cross=Σ_{low,high}N(K_l<K_h). If K inactive, x<K certain, hence its raw W=z. Bhigh with inactive high K use upper N=z (safe for high sign), active K comparison exact. lowB active low K exact, inactive low upper z only if B inactive else0 exact. Cross when both inactive upper z; if low active/high inactive exact z; if reverse exact0; both active exact fixed retained order. Every upper replacement raises signed high price, low W exact. Signs for Wlow= t Z−3Wlow and Whigh=3Whigh−2(N−t)Z, grouped other high signed 3N−2cZ for true number c fixed comparisons. All terms original strictly positive under NB if nonzero group. Complete actual head restore orbit counts as before. Exact nonnegative integer coefficients and raw integer maxima. Distinct raw vector dedup only equality. No false inference that actual K tags can be reoriented per word; globally fixed partition of names, sum invariant under rank assignments within classes.
+
+19 actual residual shape/xcut profiles ×11 N,t alternatives =209 logical profiles. Exact fixed integer proof for112, max−56, residual97 explicitly listed. No new whole size claim. All N0 (K empty) resolved, many near-all-low α-cut profiles, some N1 and x3. Remaining97 include all-high and mixed K, actual support/joint K restorations being pursued. Numerical search not proof; frozen sparse integer certificates below and exact polynomial/weak-pair enumeration sufficient.
+
+```python
+import itertools as it,numpy as np,collections,math
+from functools import lru_cache
+from scipy.optimize import linprog
+B=range(4);bp=list(it.combinations(B,2));P=[('a','b')]+[(a,b) for a in 'ax' for b in B]+bp
+def posets():
+ for ns in range(64):
+  rel={p for j,p in enumerate(bp) if ns>>j&1}
+  if any((a,b) in rel and (b,c) in rel and (a,c) not in rel for a,b,c in it.combinations(B,3)):continue
+  h=[i for i in B if not any(b==i for a,b in rel)]
+  if len(h) in (2,3):yield ns,rel,h
+@lru_cache(None)
+def moments(k,e):
+ A=[(i,j) for i in range(k) for j in range(i,e+1)]
+ return len(A),e+1,[[sum(t[a]<r for t in A) for r in range(e+2)] for a in range(2)]
+def bank(rel,heads):
+ h=len(heads);followers=[i for i in B if i not in heads];rows=set()
+ for p in range(1,6-h):
+  for r in range(p,10-h):
+   for fr in it.permutations(range(2,11),len(followers)):
+    if any(x in [p+1,r+1] for x in fr):continue
+    if sum(x<=p for x in fr)!=p-1:continue
+    if r-1-sum(x<=r for x in fr)>4:continue
+    f0=dict(zip(followers,fr))
+    if any(a in followers and b in followers and f0[a]>=f0[b] for a,b in rel):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q and b in f0]+[9-h]) for q in heads]
+    # For each cap vector accumulate via prefix grid; use all head slot placements once
+    shape=tuple(c+1 for c in caps)+(len(P)+1,)
+    bank=np.zeros(shape,dtype=np.int64)
+    for js in it.product(*(range(1,c+1) for c in caps)):
+     # all literal permutations refining weak gap order
+     e=r+sum(j<=r for j in js);k=p+1+sum(j<=p for j in js)
+     z,A,M=moments(k,e); raw=bank[js]
+     for perm in it.permutations(range(h)):
+      if any(js[perm[i]]>js[perm[i+1]] for i in range(h-1)):continue
+      hr={heads[u]:js[u]+1+perm.index(u) for u in range(h)}
+      rr={q:f0[q]+sum(j<f0[q] for j in js) for q in followers}
+      pp={**hr,**rr}
+      # for inactive heads and followers, rank clip for A comparison, actual B pair order physical rank exact
+      ns=[A]+[M[a][min(pp[b],e+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+      raw[0]+=z;raw[1:]+=ns
+    for axis in range(h):bank=bank.cumsum(axis=axis)
+    for Y in it.product(*(range(1,c+1) for c in caps)):
+     rows.add(tuple(bank[Y]))
+ return np.array(list(rows),dtype=np.int64)
+def price(arr,rel,x):
+ z=arr[:,0];perm=['b','a']+list(B);perm.insert(x+2,'x')
+ cols=[j for j,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel)]
+ signs=[1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1 for i in cols]
+ A=np.array([3*arr[:,i+1]-2*z if s==1 else z-3*arr[:,i+1] for i,s in zip(cols,signs)]).T
+ norm=A/z[:,None]
+ sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(A@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+
+def bankextra(rel,heads,N,t,x):
+ h=len(heads);followers=[i for i in B if i not in heads];rows=set(); extra=[('Wlow',t,-1),('Whigh',N-t,1)]+[('Bhigh'+str(i),N-t,1) for i in range(x)]+[('lowB'+str(i),t,1) for i in range(x,4)]+[('cross',t*(N-t),1)]
+ # base columns as earlier, plus moments raw sums
+ for p in range(1,6-h):
+  for r in range(p,10-h):
+   for fr in it.permutations(range(2,11),len(followers)):
+    if any(q in [p+1,r+1] for q in fr):continue
+    if sum(q<=p for q in fr)!=p-1:continue
+    ks=[q for q in range(2,r+1) if q not in fr];d=len(ks)
+    if d>N:continue
+    f0=dict(zip(followers,fr))
+    if any(a in followers and b in followers and f0[a]>=f0[b] for a,b in rel):continue
+    caps=[min([f0[b]-1 for a,b in rel if a==q and b in f0]+[9-h]) for q in heads]
+    for tags in it.product([0,1],repeat=d):
+     lo=tags.count(0);hi=tags.count(1)
+     if lo>t or hi>N-t:continue
+     li=t-lo;hi0=N-t-hi
+     if N and hi0==0 and (li>0 or not tags or tags[-1]==0):continue # actual terminal K high
+     bank=np.zeros(tuple(c+1 for c in caps)+(len(P)+1+len(extra),),dtype=np.int64)
+     for js in it.product(*(range(1,c+1) for c in caps)):
+      e=r+sum(j<=r for j in js);k=p+1+sum(j<=p for j in js)
+      z,A,M=moments(k,e);raw=bank[js]
+      kr=[q+sum(j<q for j in js) for q in ks]
+      wl=sum(M[1][q] for q,g in zip(kr,tags) if g==0)+li*z
+      wh=sum(M[1][q] for q,g in zip(kr,tags) if g==1)+hi0*z
+      # K pair order known if both active; inactive high/low: safe upper for forward L->H
+      cross=(sum(g==0 and h2==1 for i,g in enumerate(tags) for h2 in tags[i+1:])+lo*hi0+li*hi0)*z
+      for perm in it.permutations(range(h)):
+       if any(js[perm[i]]>js[perm[i+1]] for i in range(h-1)):continue
+       hr={heads[u]:js[u]+1+perm.index(u) for u in range(h)}
+       rr={q:f0[q]+sum(j<f0[q] for j in js) for q in followers}
+       pp={**hr,**rr}
+       ns=[A]+[M[a][min(pp[b],e+1)] for a in range(2) for b in B]+[z*(pp[a]<pp[b]) for a,b in bp]
+       bh=[(sum(pp[i]<q for q,g in zip(kr,tags) if g==1)+hi0)*z for i in range(x)]
+       lb=[(sum(q<pp[i] for q,g in zip(kr,tags) if g==0)+li*(pp[i]>e))*z for i in range(x,4)]
+       raw[0]+=z;raw[1:]+=ns+[wl,wh]+bh+lb+[cross]
+     for axis in range(h):bank=bank.cumsum(axis=axis)
+     for Y in it.product(*(range(1,c+1) for c in caps)):
+      rows.add(tuple(bank[Y]))
+ return np.array(list(rows),dtype=np.int64),extra
+def priceextra(arr,rel,x,extra):
+ if not len(arr):return 'empty'
+ z=arr[:,0];perm=['b','a']+list(B);perm.insert(x+2,'x')
+ cols=[j for j,(a,b) in enumerate(P) if not(a in B and b in B and (a,b) in rel)]
+ signs=[(1,1 if perm.index(P[i][0])<perm.index(P[i][1]) else -1) for i in cols]
+ for j,(name,count,s) in enumerate(extra):
+  if count:cols.append(len(P)+j);signs.append((count,s))
+ A=np.array([3*arr[:,i+1]-2*c*z if s==1 else c*z-3*arr[:,i+1] for i,(c,s) in zip(cols,signs)]).T
+ norm=A/z[:,None]
+ sol=linprog([0]*len(cols)+[-1],A_ub=np.column_stack([norm,np.ones(len(z))]),b_ub=np.zeros(len(z)),A_eq=[np.r_[np.ones(len(cols)),0]],b_eq=[1],bounds=(0,None),method='highs')
+ if sol.success:
+  for D in (100,1000,10000,100000):
+   co=np.rint(sol.x[:-1]*D).astype(np.int64);m=(A@co).max()
+   if co.sum() and m<=0:return [(i,int(c)) for i,c in zip(cols,co) if c],int(m)
+ return None
+res={6:[2,3],12:[2],14:[2],18:[2,3],22:[2,3],24:[2],26:[2],28:[2],30:[2],38:[2,3],54:[2,3],56:[2],60:[2],62:[2]}
+for ns,rel,hs in posets():
+ if ns not in res:continue
+ for x in res[ns]:
+  fs=[];ps=[]
+  for N in range(5):
+   for t in range(max(1,N)):
+    a,extra=bankextra(rel,hs,N,t,x);v=priceextra(a,rel,x,extra)
+    if v:ps.append((N,t,len(a),v))
+    else:fs.append((N,t,len(a)))
+  print(ns,x,fs,ps,flush=True)
+
+```
+Receipt [B relation mask,xcut,failed [N,t,unique raw vectors],success [N,t,unique raw vectors,[sparse [index,weight] list,exact max]]].
+```json
+[[6,2,[[1,0,738],[2,0,1186],[3,0,1766],[3,1,3176],[4,0,2576],[4,1,6634],[4,2,6634]],[[0,0,356,[[[1,42],[6,29],[9,29]],-157]],[2,1,1186,[[[0,57],[15,43]],-116]],[3,2,1766,[[[0,40],[6,8],[9,3],[15,50]],-786]],[4,3,2576,[[[0,37],[6,12],[9,4],[15,47]],-1604]]]],[6,3,[[4,0,2576],[4,1,6634]],[[0,0,356,[[[1,59],[7,39],[12,2]],-933]],[1,0,738,[[[1,51],[7,40],[12,2],[16,7]],-648]],[2,0,1186,[[[1,46],[7,46],[12,2],[16,6]],-426]],[2,1,1186,[[[7,40],[12,8],[15,52]],-1080]],[3,0,1766,[[[1,41],[7,48],[8,4],[12,3],[16,4]],-72]],[3,1,3176,[[[7,40],[12,8],[15,52]],-80]],[3,2,1766,[[[7,44],[12,10],[15,47]],-2150]],[4,2,6634,[[[7,43],[12,9],[15,48]],-820]],[4,3,2576,[[[7,45],[12,11],[15,44]],-3500]]]],[12,2,[[2,0,766],[3,0,1206],[3,1,2196],[4,0,1876],[4,1,4954],[4,2,4954]],[[0,0,216,[[[6,33],[9,60],[14,7]],-471]],[1,0,458,[[[6,296],[9,543],[14,65],[16,97]],-159]],[2,1,766,[[[0,57],[15,43]],-116]],[3,2,1206,[[[0,49],[9,1],[14,1],[15,49]],-852]],[4,3,1876,[[[0,52],[9,1],[14,1],[15,47]],-1806]]]],[14,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,33],[9,60],[14,7]],-471]],[1,0,340,[[[6,296],[9,543],[14,65],[16,97]],-159]],[2,1,577,[[[0,45],[15,53],[16,1]],-144]],[3,2,926,[[[0,50],[14,1],[15,50]],-840]],[4,3,1470,[[[0,52],[14,1],[15,47]],-1772]]]],[18,2,[[1,0,458],[2,0,766],[3,0,1206],[3,1,2196],[4,0,1876],[4,1,4954],[4,2,4954]],[[0,0,216,[[[6,33],[7,15],[9,52]],-231]],[2,1,766,[[[0,57],[15,43]],-116]],[3,2,1206,[[[0,49],[15,51]],-930]],[4,3,1876,[[[0,51],[15,49]],-1944]]]],[18,3,[[4,0,1876],[4,1,4954]],[[0,0,216,[[[1,62],[7,38]],-954]],[1,0,458,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,766,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,766,[[[7,41],[12,8],[15,51]],-1050]],[3,0,1206,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,2196,[[[7,40],[12,7],[15,52]],-150]],[3,2,1206,[[[7,44],[12,9],[15,46]],-2150]],[4,2,4954,[[[7,43],[12,9],[15,48]],-820]],[4,3,1876,[[[7,45],[15,55]],-5520]]]],[22,2,[[1,0,340],[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,33],[7,15],[9,52]],-231]],[2,1,577,[[[0,57],[15,43]],-116]],[3,2,926,[[[0,48],[6,2],[15,50]],-846]],[4,3,1470,[[[0,50],[6,2],[15,48]],-1822]]]],[22,3,[[4,0,1470],[4,1,3911]],[[0,0,159,[[[1,62],[7,38]],-954]],[1,0,340,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,577,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,577,[[[7,41],[12,8],[15,51]],-1050]],[3,0,926,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,1693,[[[7,40],[12,7],[15,52]],-150]],[3,2,926,[[[7,44],[12,9],[15,46]],-2150]],[4,2,3911,[[[7,43],[12,9],[15,48]],-820]],[4,3,1470,[[[7,45],[15,55]],-5520]]]],[24,2,[[2,0,1186],[3,0,1766],[3,1,3176],[4,0,2576],[4,1,6634],[4,2,6634]],[[0,0,356,[[[6,35],[9,65]],-840]],[1,0,738,[[[6,32],[9,58],[16,10]],-318]],[2,1,1186,[[[0,43],[9,2],[15,54],[16,1]],-197]],[3,2,1766,[[[0,44],[9,3],[15,50],[16,3]],-918]],[4,3,2576,[[[0,31],[9,12],[15,58]],-2944]]]],[26,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,35],[9,65]],-840]],[1,0,340,[[[6,32],[9,58],[16,10]],-318]],[2,1,577,[[[0,44],[9,1],[15,54],[16,1]],-191]],[3,2,926,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,1470,[[[0,51],[14,1],[15,48]],-1828]]]],[28,2,[[2,0,577],[3,0,926],[3,1,1693],[4,0,1470],[4,1,3911],[4,2,3911]],[[0,0,159,[[[6,35],[9,65]],-840]],[1,0,340,[[[6,32],[9,58],[16,10]],-318]],[2,1,577,[[[0,44],[9,1],[15,54],[16,1]],-191]],[3,2,926,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,1470,[[[0,52],[9,1],[15,47]],-1874]]]],[30,2,[[2,0,388],[3,0,646],[3,1,1190],[4,0,1064],[4,1,2868],[4,2,2868]],[[0,0,102,[[[6,35],[9,65]],-840]],[1,0,222,[[[6,32],[9,58],[16,10]],-318]],[2,1,388,[[[0,46],[15,53],[16,1]],-179]],[3,2,646,[[[0,48],[15,49],[16,3]],-780]],[4,3,1064,[[[0,52],[15,48]],-1888]]]],[38,2,[[2,0,593],[3,0,883],[3,1,1588],[4,0,1288],[4,1,3317],[4,2,3317]],[[0,0,178,[[[6,38],[7,21],[9,41]],-256]],[1,0,369,[[[1,5],[6,37],[7,12],[9,40],[16,5]],-78]],[2,1,593,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,883,[[[0,40],[6,8],[9,3],[15,50]],-786]],[4,3,1288,[[[0,37],[6,12],[9,4],[15,47]],-1604]]]],[38,3,[[4,0,1288],[4,1,3317]],[[0,0,178,[[[1,59],[7,39],[12,2]],-933]],[1,0,369,[[[1,51],[7,40],[12,2],[16,7]],-648]],[2,0,593,[[[1,46],[7,46],[12,2],[16,6]],-426]],[2,1,593,[[[7,40],[12,8],[15,52]],-1080]],[3,0,883,[[[1,41],[7,48],[8,4],[12,3],[16,4]],-72]],[3,1,1588,[[[7,40],[12,8],[15,52]],-80]],[3,2,883,[[[7,44],[12,10],[15,47]],-2150]],[4,2,3317,[[[7,43],[12,9],[15,48]],-820]],[4,3,1288,[[[7,45],[12,11],[15,44]],-3500]]]],[54,2,[[2,0,383],[3,0,603],[3,1,1098],[4,0,938],[4,1,2477],[4,2,2477]],[[0,0,108,[[[6,38],[7,21],[9,41]],-256]],[1,0,229,[[[1,5],[6,35],[7,12],[9,43],[16,5]],-56]],[2,1,383,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,603,[[[0,48],[6,2],[15,50]],-846]],[4,3,938,[[[0,50],[6,2],[15,48]],-1822]]]],[54,3,[[4,0,938],[4,1,2477]],[[0,0,108,[[[7,100]],-1500]],[1,0,229,[[[1,52],[7,39],[12,2],[16,7]],-636]],[2,0,383,[[[1,47],[7,45],[12,2],[16,6]],-435]],[2,1,383,[[[7,41],[12,8],[15,51]],-1050]],[3,0,603,[[[1,43],[7,50],[8,1],[12,2],[16,4]],-111]],[3,1,1098,[[[7,40],[12,7],[15,52]],-150]],[3,2,603,[[[7,44],[12,9],[15,46]],-2150]],[4,2,2477,[[[7,43],[12,9],[15,48]],-820]],[4,3,938,[[[7,45],[15,55]],-5520]]]],[56,2,[[2,0,593],[3,0,883],[3,1,1588],[4,0,1288],[4,1,3317],[4,2,3317]],[[0,0,178,[[[6,35],[9,65]],-840]],[1,0,369,[[[6,32],[9,58],[16,10]],-318]],[2,1,593,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,883,[[[0,44],[9,3],[15,50],[16,3]],-918]],[4,3,1288,[[[0,31],[9,12],[15,58]],-2944]]]],[60,2,[[2,0,383],[3,0,603],[3,1,1098],[4,0,938],[4,1,2477],[4,2,2477]],[[0,0,108,[[[6,35],[9,65]],-840]],[1,0,229,[[[6,32],[9,58],[16,10]],-318]],[2,1,383,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,603,[[[0,46],[9,2],[15,49],[16,3]],-852]],[4,3,938,[[[0,52],[9,1],[15,47]],-1874]]]],[62,2,[[2,0,194],[3,0,323],[3,1,595],[4,0,532],[4,1,1434],[4,2,1434]],[[0,0,51,[[[6,35],[9,65]],-840]],[1,0,111,[[[6,32],[9,58],[16,10]],-318]],[2,1,194,[[[0,39],[7,14],[15,40],[16,7]],-245]],[3,2,323,[[[0,48],[15,49],[16,3]],-780]],[4,3,532,[[[0,52],[15,48]],-1888]]]]]
+```
