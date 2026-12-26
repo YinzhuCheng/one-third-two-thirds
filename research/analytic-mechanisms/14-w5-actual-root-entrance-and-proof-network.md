@@ -5281,3 +5281,31 @@ d0,e positive true initial pair c,d,e and d,c,e. Both share actual p≥2,q≥2,s
 c/e positive, d first, always one C descent. Raw J≤Z−3F_s(e). True e cutoff h≥2,p≤h; if s≤h negative. Else 3Fs−Z=2A+B(3h−s)+C(3min(q,h)−min(q,s)), with A,B,C as earlier exact Z affine formula. For h≥3 last bracket≥0 since q≤6; p≤3 first part≥2(A+B)>0 as proved earlier. For p≥4, h≥p, first part≥2A+(3p−7)B=30+8q+(3p−7)(8+3q)+(3+2q)p(2p−6)+2min(p,q)(p−5)>0 (the p4 last negative term is dominated). For h2 last bracket≥0 too because q≤6. First part≥2A−B≥−20: p2,q≥2 yields −2−3q≥−20, p2 q1 yields1, p0/1 positive directly. Thus only e first positive raw gap1 with h2 may have debt≤20, at most four actual c positive positions, total≤80. c0 or e0 borders already negative under the same unit price. Corner reserve≥1097 pays. 
 
 Hence actual c0,d0,e0 forced caps OR covers every true sigma, same globally fixed four-price (not selected by physical order). Exact last R17 support group (empty,empty,p). No native enumeration or author ledger adjustment; root and curator independently accepted.
+
+
+## A1/B3 h1 exact-two incomparable winning R minima E6 k5 complete conditional — actual two-sided half-tail contraction (1437up)
+Root and independent curator actual source/conditional law PASS. Prior signed tw etc give r,s only actual bare minima, exactly two pure winning R labels, Y empty, original r→z→s and s→all E, E size6, Gempty. ua/ub give every common C an actual E ancestor. k5 means five E_R, all U since only pure R are r,s. uh excludes sole E_F e being E-min, so e has actual E_R predecessor u and thus is U. Consequently all E and common C are U. z misses x,y,r,s and the five E_R, exactly9, forcing every common bare label above z. These exact actual incidences imply all endpoint inequalities below, no assumption of a synthetic cap mixture. This closes the entire k5 exact2 E6/Gempty topology, not whole h1; k4 and other true h1 topology remain. No size increment.
+
+# 1437up — k5 all-U residual, actual two-sided half-tail contraction
+
+Root and independent curator PASS exact conditional theorem. This excludes the entire actual k=5 all-U exact-two-incomparable-minima residual, without finite sign tables or unrestricted cap mixture.
+
+True setup: as in 1437un/um, two minima a,b, waists x,y above b and incomparable a, singleton actual zero z above a,b and incomparable x,y, all other bare names have exactly two actual incomparable minima r,s, both pure X (above x, not y), each above a,b. No other pure labels. Actual exclusive upper arm E=U(r)\U(s) contains six names; U(s)\U(r)=empty; common upper C=U(r)∩U(s) contains all other bare names. All E,C lie above x,y. Exactly five E_R incomparable z and one E_F=e above z. The actual e has an E_R predecessor u, as in signed1437uh after excluding sole F minimum. z misses x,y,r,s and the five E_R names, exhausting D9; hence all C are above z. Fixed original strong directions from preceding modules: r→z→s, s→every E, in particular s→u. Here → means P(earlier before later)>2/3, not an actual relation. Our proof uses only those directions and real support relations.
+
+Uniform order-polytope coordinates give the original full LE law. Condition on genuine exterior coordinates after deleting any two incomparable names: their feasible coordinates are independent uniform intervals. All expectations below retain the original complete posterior weights; conditioning never changes the fixed labels.
+
+A. Lower half-tail contraction. Delete x,z only and condition on all other actual coordinates. x has lower endpoint b, upper T≤r (indeed x<r,s). z has lower L=max(a,b), upper f=min(e,first C) with sentinel 1 for absent C; r lies between L and f because a,b<r<e,C. Thus
+P(z<x|ext)= (T−L)_+²/[2(T−b)(f−L)] ≤ (r−L)/[2(f−L)] = 1/2 P(z<r|ext).
+No virtual coordinates or factors: both x,z remain actual independent restorations. Averaging, α=P(z<x)≤P(z<r)/2<1/6.
+
+B. Upper half-tail contraction. Choose once and for all any actual u∈E_R below e; such a name exists by the guard. Delete s,e only. s interval lower L_s=max(a,b,x), upper h=min C or sentinel 1. e interval lower L_e≥u≥L_s (u above r,x,y,a,b), upper H_e≥h. The latter holds because all actual e successors belong to C: no E_R is above z, and e is unique E_F; no other bare or waist successor can occur. s∥e. For fixed s=t, conditional P(e<t)≤(t−u)_+/(h−u) if u<h, otherwise 0. Integrating true uniform s on [L_s,h] gives
+P(e<s|ext) ≤ (h−u)_+/[2(h−L_s)] = 1/2 P(u<s|ext).
+Averaging, β=P(e<s)≤P(u<s)/2<1/6.
+
+C. Crossed exact z,s comparison. Delete z,s only, retaining x,e and C. z interval [L,f], L=max(a,b), f=min(e,h); s interval [L_s,h], L_s=max(L,x). True x<e,C ensures L_s<f in every positive-volume exterior. Thus left exclusive length U=L_s−L≥0, common length K=f−L_s>0, right exclusive V=h−f≥0. Given this exterior, P(s<z)=K²/[2(K+U)(K+V)], P(z<x)=U/(K+U), P(e<s)=V/(K+V) (when e≥h, V=0). Therefore exactly, after ORIGINAL full-weight averaging,
+P(z<s)=[1+α+β−E{UV/[(K+U)(K+V)]}]/2 ≤ (1+α+β)/2 < 2/3,
+contradicting fixed original z→s.
+
+This is a two-sided true-tail contraction, not an unrestricted scalar cone. No degree bound beyond the actual structural guard was needed in the pair law; D9 supplies the genuine all-C-F conclusion. No count or whole h1 claim.
+
+General independent module: for incomparable i,j with independent conditional intervals, if fixed witness v lies between i's lower and upper and j's lower is no earlier than i's lower, and j's upper is at least v but its lower is no earlier than witness u between i's endpoints, the preceding elementary affine integration gives one-half contraction in the appropriate tail direction. In application above exact real endpoint guards, not this shorthand, are authoritative.
