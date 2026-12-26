@@ -4550,3 +4550,84 @@ Derivative (99/4)B²−(339/2)B−74 convex negative both endpoints2,6, hence de
 If g after first C (j>p), f full early ranks k0..p legal, B=p+1, T=k. Same bracket at j=B−1 evaluates 1562−(351/4)B−(153/2)B²+(33/4)B³, decreasing on1..5/6 (derivative convex negative endpoints), at B6=63.5>0. For f also after first C, B=T0base prefix p (actual T≥p if C_R occurs first); price monotone increasing T for B≤T, at T=B gives1612−51.5B−82B²+16.5B³>0 on B≤5 (B≤3 drop positive cubic, B≥3 combine cubic/quadratic≥−32.5B²). B0 matched positive. No assumption on g slot legal before its R lower cutoff.
 
 Every complete original f/g rank orbit positive, contradiction. Thus k4 E_F comparable f<g with earlier f an actual E-minimum impossible, even if later g has arbitrary R lower cut. Remaining k4: comparable chain whose earlier F has R predecessor, OR incomparable F labels with one/no E-minimum. No full k4/h1, no finite sign table.
+
+
+## A3/B7 actual Hdesc later — Ay low/Ts high necessary gates 2076/77, named-probe identity 2072
+Root and independent curator actual source/analytic audit PASS. Both fixed original score inequalities are proved; not a full Hdesc contradiction yet. Prior signed 2040,2073/74 real direction gates retained. Named probe formula independently derived by summing j,b,c; no provisional orientation search credited.
+
+# 2072 — exact A3 ordered-gap formulas for fixed B probes, later-s Hdesc diagnostic orientation map
+
+No new coverage/score theorem. This records the reusable, independently recomputed exact named-probe formulas only.
+
+Actual A3 a<A2<T, retained B/full-C exterior with ℓ physical exterior labels before first full C R, first K actual rank k and depth1, later K actual physical rank q if active, depth d. If only first active, ignore later depth constraint. The true weak gap coordinates of a,A2,T are integers 0≤j≤b≤c≤ℓ, j<k, and if later actual depth2 then b<q. (If first actual depth2, also b<k.) All exact original extension counts, equal gap order forced by A chain. Total Z=Σ actual allowed triples. For a fixed actual B label z, let p be its physical exterior rank (1-based; if after R take p=ℓ+1). Event a<z uses first j<p, previous w_j sum. To count A2<z or T<z, let bcap=ℓ unless later depth2 then min(ℓ,q−1), and additionally ≤k−1 if first depth2. Put u=min(p−1,bcap), r0=min(k−1,u). Then exact numerator
+ N(A2<z)=B(ℓ+3,3)−B(ℓ−r0+2,3)−(r0+1) B(ℓ−u+1,2),
+ N(T<z)=B(p+2,3)−B(p−r0+1,3)−(r0+1) B(p−u,2).
+Here B(s,i)=binom(s,i). Proof: for each first gap j0..r0, conditional number of b≥j up to u and c≥b up to ℓ is B(ℓ−j+2,2)−B(ℓ−u+1,2); for T<z replace ℓ by p−1, giving B(p−j+1,2)−B(p−u,2). Hockey-stick in j gives displayed formulas. For z after R p=ℓ+1 gives numerator Z for either event, exactly. Actual rank p determined from retained B rank h and actual active gap positions j_L,j_M by p=h+[j_L<h]+[j_M<h] (with inactive absent). Also fixed L<z indicator is j_L<h if L active, actual inactive relative order if late. These formulas keep same named comparisons, no synthetic rank choices.
+
+
+
+# 2076 — later strict Hdesc paired comparable: entire Ay-high exclusion (supersedes narrow2075)
+
+Same actual support as2073/74. Fixed probabilities r=P(a<b), g=P(T<L), v=P(L<y), A=P(A2<y). Prove
+ 1+3A−3r−3g−3v≤0.
+Under NB r,g<1/3 and by2074 v<1/3, so A>2/3 contradicts. This excludes BOTH high-Ay branches independent of T<s, stronger than2075. The remaining actual orientations A<1/3 and T<s high/low are separate.
+
+Use exact 2072/2075 named-probe formula N2(h) for A2<y, Z=N2(m+4), physical ell=m+active count, q=ell except later M active depth2 q=l+1, k=j+1 for first active L, otherwise k=ell+1. Exact R0=B(ell+2,2)−B(ell−q+1,2) (a initial), G=B(k+2,3) if L active and G=Z otherwise. For active L numerator of v=[j<h_y]Z. For both inactive discard actual nonpositive −3v. Thus V=Z+3N2(h_y)−3R0−3G−3[j<h_y]Z for L active, or V=Z+3N2(h_y)−3R0−3Z for both inactive. Actual h_y≥2, afterR use h_y=m+1. Complete A0=sum_{l=a..m}sum_{j=1..l}V, a≥3 true strict Hdesc support; U0=sum_{j=1..m}V for L only; D=V both inactive. All negative independently (D nonpositive), no cross-weighting or arm pooling.
+
+## Inactive sums
+If y beforeR use x=h_y−2,z=m−h_y,x+z≤5. Exact common binomial polynomial coefficient layers of U0 and D, degree order B_d(z),x B_(d−1)(z),...,B_d(x), directly from displayed V:
+ U0: (−43); (−44,−53); (−31,−7,−28); (−9,0,9,−6); (0,0,3,3,0); remainder zero.
+ D: (−17); (−23,−5); (−13,−4,2); (−2,−2,1,1); remainder zero.
+With u=x+z≤5, B2(u)≤2u,B3≤2u,B4≤u. U0 positive higher≤21u<44u. D upper ≤−17−5u+6u<0. y afterR implies m≤6 (since s also after y), U0 exact in t=m−1≤5 is −21−46t−34B2(t)−9B3(t), all negative; D=Z−3R0≤0 by Z/R0=(m+3)/3. All actual inactive pools negative.
+
+## Both active actual common rank cones
+Enumerate actual h_y and a rank relation only; no cap profiles. Common binomial coefficient formula is as2075: successive differences of A0 sum. Upper coefficient layers across actual M depths d1/d2 follow. In two variables, order B_d(z),xB_(d−1)(z),...,B_d(x); in three variables increasing x degree then increasing y degree, z degree determined by total. Total degree through indicated simplex size only.
+- h_y=2, x=a−3,z=m−a,x+z≤4. Layers: (−91); (−165,−68); (−103,−92,−33); (−27,−21,−32,−7); (6,6,4,−5,0). (The unused y degree is zero.) Positive fourth ≤6, constant enough.
+- 3≤h_y≤a, x=h_y−3,y=a−h_y,z=m−a,x+y+z≤4. Layers:
+ (−103);
+ (−156,−44,−79);
+ (−73,−59,−24,−69,9,−28);
+ (−21,−12,−23,−7,21,22,5,−8,14,−4);
+ (6,6,4,−5,0,13,16,7,0,25,19,3,1,3,0).
+ Higher positive bound ≤9B2(u)+22B3(u)+25B4(u) ≤9·1.5u+22u+25 (since u≤4). Strict with constant−103 and linear≤−44u.
+- a<h_y≤m, x=a−3,y=h_y−a−1,z=m−h_y, sum≤3. Layers:
+ (−349);
+ (−235,−403,−226);
+ (−52,−85,−199,−75,−189,−72);
+ (−8,46,1,−30,46,1,−30,−1,−40,−9).
+ Higher positive ≤46B3(u)≤46<349.
+- y afterR, m≤6, x=a−3,z=m−a,x+z≤3. Layers: (−157); (−286,−119); (−168,−158,−45); (−36,−36,−44,−7), all negative.
+These strict polynomial signs follow from common symbolic coefficients and elementary Vandermonde degree budget. No per-profile sign testing; exact coefficient formula is explicitly supplied. No score depending on retained word: same four global comparisons throughout.
+
+Hence complete true law fixed score signed. Under NB, Ay low forced, together2073 L→s and2074 y→L. This is genuine partial structural tightening, not whole family yet. Root and curator PASS precise conditional.
+
+# 2077 — true later-Hdesc paired earlier b-only d1: force T→? actual s direction
+
+Same actual guard and labels as2073/74. Let e=P(A2<L),u=P(L<s),w=P(T<s). Prove the fixed three-arc inequality
+ 12e+15u−15w≤13.
+Under NB e>2/3 from2040 and u>2/3 from2073; if w<1/3 then left>8+10−5=13. Thus NB forces w>2/3, i.e. T→s. Independent of Ay orientation, stronger than the remaining narrow low-Ay/low-Ts branch. With2076, only actual fixed Ay low/Ts high remains. Not whole family.
+
+## Exact rank formula and true inactive pools
+Use 2072 and2075 literal probe N2,N3. If L active at actual gap j, k=j+1, E=N2 at physical rank k counts A2<L; otherwise E=Z. For actual s B rank h, physical rank p_h, T_s=N3(h). Set U=[j<h]Z if L active; when both inactive and s beforeR, U=0. Exact fixed score V=12E+15U−15T_s−13Z. If s afterR, T_s=Z and E,U≤Z, V≤−Z, regardless actual caps and L inactivity. If s beforeR, both inactive score≤−Z (E=Z,U=0). 
+For L active/M inactive, complete U0=sum_{j=1..m}V. As h≥3, x=h−3,z=m−h,x+z≤4. Exact common binomial coefficient layers (degree order B_d(z),xB_(d−1)(z),...,B_d(x)) are:
+ (−225); (−219,−264); (−227,−47,−212); (−105,−45,0,−90); (−15,−15,0,0,−15).
+All nonpositive. Thus every actual inactive pool signed independently, no donor reuse.
+
+## Both active actual fixed word
+When s beforeR, active sum A0=sum_{l=a..m}sum_{j=1..l}V, a≥3 is actual latest strict Hdesc ancestor cutoff. h≥3; split true order of a and h. As2075 put x=a−3,y=h−a,z=m−h if a≤h (sum≤4), or x=h−3,y=a−h−1,z=m−a if a>h (sum≤3). Exact common coefficient formula successive differences of the displayed literal sum, layer order B(x,i)B(y,j)B(z,k) increasing i then j. Coefficientwise upper layers across later M depths:
+ a≤h:
+ (−137);
+ (−390,−435,−116);
+ (−686,285,−776,−39,−549,−129);
+ (−636,−6,243,−561,−6,225,−561,−43,−364,−74);
+ (−232,−112,99,54,−202,−112,99,54,−202,89,44,−202,−58,−118,−15).
+ a>h:
+ (−478);
+ (−1164,−652,−187);
+ (−1322,−1288,−430,−193,−130,−128);
+ (−868,−868,−662,−134,−118,−242,−74,−41,1,−74).
+Second regime immediate since positive cubic≤1. First regime all positive terms bounded by P+99, where
+ P=285 yz+243 B2(y)z+225 xyz.
+Pay by 137+390z+435y+116x:
+ If yz=0, P=0. If x=0, y≥1,z≥1,y+z≤4. For y1 linear z pays 285z. For y≥2, B2(y)≤y (y≤3) and yz≤y+z, but more sharply if y2 then P=(570+243)z=813z≤1626 at z≤2; reserve difference (870+390z)−813z=870−423z≥24. Constant137 pays fourth99. If y3 then z1, P=1584<1305+390. If x≥1 and y≥2, only x1,y2,z1 (true degree budget), P=570+243+450=1263<435·2+390+116. If x≥1 and y1, z≤2; x+z≤3 so 285z+225xz≤1020 when z2 (x≤1),≤735 when z1 (x≤2); respective linear reserve≥435+780+116 or ≥435+390+116, both enough. No sign table over actual cap profiles; uniform sparse cubic payment by total-degree budget.
+Thus every complete actual retained word has V total<0, preserving all fixed original comparisons. Root and curator PASS precise conditional.
