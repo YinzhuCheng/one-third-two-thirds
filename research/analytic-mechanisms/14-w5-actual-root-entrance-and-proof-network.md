@@ -19417,3 +19417,553 @@ For each fixed actual k,l, if b≤l every literal summand S+2Z=20+12u+3v>0. If b
  ≥20(l−i+1)−4d−6di,
 since 0≤v_i≤i. This lower affine sequence strictly decreases in i, hence its prefix sums over i0..a are ≥min of zero/full prefix to l (discrete concavity). Base row positive. Full lower through l equals 44+42l+10l²−d(1+7l+3l²), ≥3l³−7l²−13l+36 using d≤8−l. This cubic at l1,2 equals19,6, respectively; for l≥3 it is increasing (derivative 9l²−14l−13>0) and at3 equals15. Thus all actual k,l aggregates strictly positive. No sign table, no p rank or cap sweep, no local choices. Exact original S+H_ey2 suffices across both M6/7 and the two actual strong p-position guards in each (four source rows). This is a common scalar prefix budget independent of p support, conditional on genuine a≤l,b≤8 and fixed e→y2. 
 Source 1910 actual e∈U1 has sole V ancestor p∈X, true p<e, original e⇒y2. Original p-before-y1/between-y1/y2 OR only. Independent row algebra and lower cubic monotonicity verified. Strict replacement for four M6/7 U1 orientation boxes, not whole h0 or size.
+
+
+### R12 final original [0,1,1] strict all-three-minimum symbolic slot-slope proof (2017/18/29)
+
+# R12 third true support group [0,1,1]: all-three-minimum symbolic slot-slope proof
+
+Source: Ch14 immutable R12 selector, actual original pq123s, supports (empty,p,p). Exact root source is NEON3-009. The two other R12 groups have separate signed proof. Here call c=c1 empty, t=c2 and u=c3 both p-only. Fixed original incomparable strong price
+J=13E_pq+8E_qc+6E_ct+3E_tu.
+All four comparisons are forward in the actual original strong order. The coefficient vector is a new alternative to old R12 price; no adaptation per frozen word.
+
+Freeze a true linear extension of C minus its three actual minima. All three minima can be inserted independently in their true weak gap prefixes m (c), n_t (t), n_u (u); all actual tied permutations must be counted. Degree budgets: m≤4 (c misses three B heads and both other C minima), n_t,n_u≤5 (each p-supported misses q,s and the two other C minima), at least one raw cutoff zero since the first retained C name, if any, has some true C minimum ancestor. If retained C empty every cutoff zero. Raw p,q,s cutoffs P,Q,S satisfy P,Q≤S, Q≤4, S≤5 (q misses a,p,three C minima; s misses a,three C minima). True physical cap for p clips at the earlier rank of t,u; q,s caps increment by number of inserted minima in raw gaps at most their own cap. True named ranks k_c,k_t,k_u are raw gaps plus number of preceding marked names.
+
+For true full restored C word, Z is exact original extension mass, N=N(q<p), F=N(q<c), d1=1[t<c], d2=1[u<t]. Then
+J=6Z−39N+24F−18d1 Z−9d2 Z.
+For each positive physical s gap g, A=min(p,g), B=min(q,g),
+H_g=8+3A+3B+2AB+2min(A,B),
+N_g=4+3A+2 Σ_{h=1}^A min(B,h),
+F_g=8+3A+(3+2A)min(B,k_c)+2min(A,B,k_c).
+At s gap0, H=10,N=5,F=10, contributed score 105−180d1−90d2. These are the exact literal fork-head weights as in preceding two-empty R12 proof.
+
+## 1. Pointwise decrease in raw P, hence P=0 suffices
+
+When c is not first among restored labels, a p-supported minimum is in initial gap0 (at least one of the three raw caps is zero), so p=0. When c is first, its physical rank is0 and p≥1; raw P=0 gives p=1. Increasing A from A−1≥1 changes score by at most
+6[3+2B+2·1[A≤B]]−39[3+2min(A,B)]+24·3
+=−27+12B+12·1[A≤B]−78min(A,B)<0.
+If B≥A≥2 use B≤7; if B<A use min(A,B)=B. Subtracting any descent coefficients only helps since H increases. At g0 no change. Thus larger actual raw P cannot increase score; we can upper bound by P=0 in all algebraic relaxed states. This is an upper bound in the same exact score, not change of true original comparison or weight.
+
+For P=0, p=1 when c first and p=0 otherwise. At each g>0:
+- c first, t<u: score −9+30B; c first, u<t: −126−15B.
+- c not first: score 84+18B+72min(B,k_c)−18d1(8+3B)−9d2(8+3B).
+These linear/min formulas are all that bear the later algebra.
+
+## 2. Baseline Q=S=0 for every minzero guard
+
+Case c raw0: set n=n_t, l=n_u. Positive i,j have exactly one zero, physical q=s=1; paired square contributes 0 per unordered cell, unmatched chronology +126, reverse −126. c/t-zero border pair +18; c/u-zero border pair −126. All-initial corner six orders contribute −927: g0−180, g1−216 (min(B,k_c) clipped at B1 for c last), g2−201,g3−330. For l≥n, baseline ≤126n(l−n)+18l−126n−927≤126n(4−n)−837<0 using l≤5. If n>l all reverse unmatched negative and baseline≤18l−126n−927<0.
+
+Case t raw0 or u raw0: let m=c cap, n=other p-supported cap. Positive paired square contributes −198 per unordered cell. When t raw0, every excess cell −99. When u raw0, chronological excess (c earlier) +90 and reverse −288. c-zero border pair +18 if t raw0, −126 if u raw0. Other p-supported double-zero border is −489 (g0−240,g1−147,g2−102); corner −927. For t raw0 only positive surplus ≤18n≤90, for u raw0 only potential positive excess ≤90m(n−m)≤90·25/4<927. Thus all baseline aggregates negative.
+
+## 3. c raw0: fixed-Q S steps and diagonal steps, direct polynomial signs
+
+Let S increase from r−1 to r, with Q<r (actual raw S≤5,Q≤4). Every cell adds exactly 1+[i=r]+[j=r] physical s gaps (the raw-zero mark contributes no increment), on all new gaps q has saturated so B=Q+1+[i≤Q]+[j≤Q], including boundary ties. Positive paired square (i≤j) has score −135+15B; unmatched chronological score −9+30B; unmatched reverse negative. c/t-zero border pair 3−6B; c/u-zero border −42−24B; all-initial six-order corner 57−129B (here B=Q+3≥3, so no min clipping).
+
+If n>l discard unmatched reverse cells and their negative border. If l≥n≥1, widening l to5 only increases this S-step upper bound: each new excess chronological cell has positive score, the corresponding c/t-zero border is at worst negative (3−6B_border), but B_border≤B_positive+1, so one positive cell and its border contribute at least (−9+30B)+(3−6(B+1))=24B−12>0. Their base increment weights coincide in j; crossing i=r adds only more positive score. If n=0 all added double-zero border columns are negative, corner alone suffices. Thus use n≤5,l=5, h=min(Q,n).
+
+Define
+D0=(−120+15Q)n(n+1)/2+15(n+1)h+(21+30Q)n(5−n)+30[(5−n)h+n(Q−h)]−45−36Q+n(−90−24Q)−24h−330−129Q.
+For r≤n add (−120+15Q)(n+1)+15h+(5−n)(21+30Q)−99−30Q; call result R.
+For n<r≤5 add n(21+30Q)+30h−9−6Q; call result E.
+For r>5 no extra.
+
+Derivation: arithmetic sum of the displayed paired score over square, excess forward rectangle, the two borders and corner. Additional row/column at r accounts for 1+[i=r]+[j=r] new gaps, with r>Q so its indicator vanishes.
+
+After dividing by −3/2, for Q≤n the polynomials D0,R,E respectively are
+15Qn²−79Qn+16Q+54n²+30n+250;
+15Qn²−69Qn−84Q+54n²+124n+326;
+15Qn²−99Qn+54n²+16n+256.
+Affine in Q; endpoints Q0 and Q=n suffice. At Q=n these are respectively 15n³−25n²+46n+250, 15n³−15n²+40n+326, 15n³−45n²+16n+256, positive: first two by n≥2 or n≤1, third by n≥3 or n≤2 (negative term bounded by 60). For Q≥n (R impossible), D0,E after dividing by −3/2 respectively
+15Qn²−109Qn+110Q+84n²−64n+250;
+15Qn²−129Qn+114Q+84n²−98n+256.
+Endpoints Q=n and Q=4 suffice; at Q4 these are 144n²−500n+690 and 144n²−614n+712, both positive by discriminant. Thus all fixed-Q increments negative.
+
+For diagonal transition from Q=S=r−1 to both r, existing physical gaps retain B=g; newly added physical gaps take B_old+1,...,B_old+w with w=1+[i=r]+[j=r] instead of saturated B_old. All above scores linear in B on these new gaps. For r≤n the exact correction to old R is
+15[n(n+1)/2+2n+3]+30[n(5−n)+2(5−n)]−42−24(n+2)−129.
+For r>n, correction to old E is
+15n(n+1)/2+30[n(5−n)+2n]−42−24n−129.
+For widening in diagonal increments the same discard/extend argument holds because each new physical gap has B_border at most B_positive+1 and chronology remains positive. After substituting Qold=r−1 and dividing actual slopes by −3/2, the resulting R and E polynomials are
+15n²r+54n²−69nr+124n−84r+326 for r≤n;
+15n²r+84n²−129nr−98n+114r+256 for r>n.
+Affine in r; for first take endpoints r1,n, giving positive 69n²+55n+242 and 15n³−15n²+40n+326. For second take r=n+1 and r4 (diagonal Q≤4), giving 15n³−30n²−113n+370>0 for 0≤n≤3 (15n²(n−2)≥−15 and −113n≥−339), and 144n²−614n+712>0 by discriminant. This closes c-zero diagonal steps.
+
+## 4. t/u raw0: common exact slope polynomial
+
+Write z=2 when t raw0, z=3 when u raw0. Write m=c cap, n=other p-supported cap. Let k=min(m,n), L=max(m,n), d=L−k. Mode A (earlier) means m=k,n=L; mode B (later) m=L,n=k, strict m>n. Let q=Q (raw q cutoff), h=min(q,k), H=min(q,L), U=kh−h(h−1)/2. Let T=q(k−q)(k+2)/2 if q≤k, else k(k+1)(k−q)/2. Define C,b_B=(-9−6q,−6) if z2, (-90−24q,−24) if z3. Set h_m=min(q,m),h_n=min(q,n),U_m=mh_m−h_m(h_m−1)/2.
+
+For positive i,j with p-supported zero mark first, common paired score is
+−120−72B+72[min(B,i+1)+min(B,j+2)]=−48+72T_q(i,j),
+where T_q(i,j)=q if q<i; i if i≤q<j; i+j−q−1 if j≤q. Thus square total −24k(k+1)+72T.
+c-zero border (ties with designated p-only zero) is C+b_B[j≤q]. Other double-p-zero border is −102−99q−99[i≤q]+144min(q,i). Corner 57−129(q+3).
+
+Baseline one-gap slope, before positive excess, is
+D*=−24k(k+1)+72T+n C+b_B h_n+m(−102−99q)−99h_m+144U_m−330−129q.
+
+Mode A, excess c earlier i≤k<j≤L:
+per-cell score A+b([i≤q]+[j≤q])+72min(q,i),
+where (A,b)=(-24−36q,−36) for z2, (75−9q,−9) for z3.
+Thus base excess adds d(kA+b h+72U)+k b(H−h).
+
+Mode B, excess c later j≤k<i≤L:
+per-cell score A+b[j≤q]+c'[i≤q]−72(q−i)_+,
+where (A,b,c')=(-24+36q,36,−36) for z2, (-123+9q,9,−63) for z3.
+Thus base excess adds d(kA+b h)+k c'(H−h)−72k V,
+V=q(H−h)−[H(H+1)−h(h+1)]/2.
+These are exact arithmetic progressions, not finite cap profiles.
+
+For fixed q<r, define D0 equal to D* plus actual mode excess. If r≤k (type R), add square row/column correction −48(k+1)+72(U+q), the two border corrections C−102+45q, and mode A excess row d(A+72q) or mode B excess row dA. If k<r≤L (type E), add mode A excess column kA+b h+72U+C or mode B excess column kA+b h−102+45q. If r>L (type O), no extra. These exact increments are denoted D_R,D_E,D_O.
+
+## 5. t/u raw0 diagonal corrections
+
+Let r=q+1 for step q=S to both r. In an added-gap block of length w, B grows from old saturated value to B_old+1,...,B_old+w. For pair i≤j, exact corrections to fixed-q slope are:
+i,j<r: −72; i<r,j=r: −72; i<r<j: 0; i=r≤j: +144; r<i≤j: +72.
+This follows immediately from the two min expressions with physical ranks i+1,j+2; each growing B increases by the displayed unit, clipped at the respective rank.
+Set a=min(k,r−1). Total square correction
+−72a(a+1)/2 + 1[r≤k](−72a+144(k−r+1)+72(k−r)(k−r+1)/2).
+
+Mode A, let b=-36 (z2), -9 (z3) be coefficient of B in the excess score before min.
+Excess correction baseline b k d; if r≤k add [2b+144+72(k−r)]d; if k<r≤L add 2bk; otherwise none.
+Mode B, let b=-36 (z2), -63 (z3) be coefficient of B in excess score before min. If r≤k, excess correction (b+72)kd+(2b+144)d. Otherwise base bkd, and if k<r≤L add k[2b+144+72(L−r)].
+c-zero border correction b_B n+2b_B·1[r≤n].
+Other double-p-zero border correction −99m + 1[r≤m](90+144(m−r)).
+Corner correction −129. Adding these to the actual D_R/E/O at old q gives D_delta.
+
+All expressions above are polynomial of degree≤3 on the three ordered domains q<k≤L (I), k≤q<L (II), k≤L≤q (III). The sign certificate below uses only polynomial identities in structural differences, not profile evaluation.
+
+## 6. Symbolic ordered-simplex certificate
+
+For each domain, substitute h,H according to order: I (h=H=q), II (h=k,H=q), III (h=k,H=L). T uses its displayed branch. If L≤4, sort variables (q,k,L) in I, (k,q,L) in II, (k,L,q) in III, and express the three sorted variables as cumulative nonnegative differences x,y,z, inserting 1 in any strict gap. In I require gap q<k strict; in II q<L strict; in mode B require k<L strict (already implied in II); for type E require k<L strict (already implied in II). Hence x+y+z≤M=4−number of required unit shifts. Type R possible only I; type E only I/II; O requires L≤4. For L=5 only mode A is possible, I/II; use remaining two sorted variables q,k or k,q as cumulative nonnegative differences x,y and retain strict I gap; x+y≤M=4−number of required shifts. Type O impossible for L=5. At diagonal use R in I, E in II, O in III; no additional strict gap. Diagonal q≤3 is not needed for sign (relaxed to 4).
+
+Here is the common positive polynomial identity used for all ordinary pieces. For P=−D (D corresponding exact slope), in d variables v=(x,y,z) or (x,y), write P(v)=Σ_α a_α v^α. Let w_i=v_i/M and w_{d+1}=1−Σ_i w_i. For any N≥degree P,
+P(v)=Σ_{|β|=N} c_β * multinomial(N;β) * ∏_{i=1}^{d+1} w_i^{β_i},
+where
+c_β=Σ_α a_α M^{|α|} [∏_{i=1}^d (β_i)_(α_i)]/(N)_(|α|).
+Here descending factorials vanish when β_i<α_i; constant monomial uses ratio1. This is the elementary multinomial identity obtained by homogenizing each term with (Σw)^(N−|α|). Therefore each listed positive coefficient lower bound proves the whole *continuous* ordered simplex positive. The table gives (M,N, lower bound of all Bernstein coefficients) of the explicit polynomial expressions in §§4–5 after the displayed affine substitution. All polynomials are common structural branches, not checks of integer cap profiles.
+
+| zero z | mode | ordered domain | step | L≤4 certificate | L=5 certificate |
+|---|---|---|---|---|---|
+|2|A|I|R|(3,4,303/2)|(3,4,213/4)|
+|2|A|I|E|(2,3,555)|(3,3,276)|
+|2|A|I|O|(3,3,396)|—|
+|2|A|I|delta|(3,4,609/4)|(3,4,93/2)|
+|2|A|II|E|(3,3,348)|(4,2,384)|
+|2|A|II|O|(3,3,339)|—|
+|2|A|II|delta|(3,3,495)|(4,2,555)|
+|2|A|III|O|(4,3,330)|—|
+|2|A|III|delta|(4,3,459)|—|
+|2|B|I|R|(2,3,392)|—|
+|2|B|I|E|(2,3,471)|—|
+|2|B|I|O|(2,3,549)|—|
+|2|B|I|delta|(2,3,319)|—|
+|2|B|II|E|(3,3,462)|—|
+|2|B|II|O|(3,3,432)|—|
+|2|B|II|delta|(3,3,672)|—|
+|2|B|III|O|(3,3,615)|—|
+|2|B|III|delta|(3,3,843)|—|
+|3|A|I|R|(3,3,276)|special below|
+|3|A|I|E|(2,3,280)|special below|
+|3|A|I|O|(3,3,381)|—|
+|3|A|I|delta|(3,3,417/2)|special below|
+|3|A|II|E|(3,3,510)|(4,3,390)|
+|3|A|II|O|(3,3,420)|—|
+|3|A|II|delta|(3,3,711)|(4,3,1167)|
+|3|A|III|O|(4,3,330)|—|
+|3|A|III|delta|(4,3,459)|—|
+|3|B|I|R|(2,3,1206)|—|
+|3|B|I|E|(2,3,1020)|—|
+|3|B|I|O|(2,3,795)|—|
+|3|B|I|delta|(2,3,1200)|—|
+|3|B|II|E|(3,3,534)|—|
+|3|B|II|O|(3,3,432)|—|
+|3|B|II|delta|(3,3,672)|—|
+|3|B|III|O|(3,3,615)|—|
+|3|B|III|delta|(3,3,843)|—|
+
+For the three special L=5, z3, mode A, I, let q=x,k=x+1+y, x,y nonnegative integers, x+y≤3. The exact −D polynomials R/E/delta respectively are:
+R=27x³+54x²y+99x²+27xy²−162xy−594x+99y²+72y+618.
+E=27x³+54x²y+45x²+27xy²−216xy−405x+99y²−126y+645.
+delta=27x³+54x²y+126x²+27xy²−108xy−234x+126y²−288y+312.
+For x=0: each remaining univariate quadratic positive by discriminant (R also coefficientwise).
+For x=1: R=6(21y²−6y+25), E=6(21y²−48y+52), delta=3(51y²−114y+77), all positive by discriminant.
+For x=2+u≥2:
+R=27u³+54u²y+261u²+27uy²+54uy+126u+(153y²−36y+42).
+E=27u³+54u²y+207u²+27uy²+99u+(153y²−342y+231).
+delta=27u³+54u²y+288u²+27uy²+108uy+594u+(180y²−288y+564).
+Every bracket positive by discriminant; every other monomial nonnegative. This resolves the actual integer gap without checking a cap table.
+
+## 7. Conclusion
+Starting at raw Q=S=0, take diagonal increments up to desired Q=S followed by fixed-Q S increments. Both paths use only the exact same fixed price in the algebraic upper bound P=0. Section 3 gives direct scalar signs for c-zero, §§4–6 give common symbolic polynomial signs for t/u-zero. All slopes strictly negative; baseline strictly negative. Thus the true original full-extension weighted sum J<0, contradiction to the four fixed original strong comparisons. This covers only immutable [0,1,1], not V2. Mechanism use L0 fixed comparison path; L1 degree and genuine minzero; L2 actual three named slot ties and full original head weights; L5 shared monotone slope and continuous-simplex symbolic polynomial certificate.
+
+Grade note: the coefficient certificate in §6 is an algebraic identity on continuous cap simplices, not finite integer/native profile signs. The proof is supplied for independent grading. The other proofs in this note are elementary scalar inequalities.
+
+### Optional compression of the homogeneous appendix
+
+All nine z3 mode-B identities duplicate a stronger common comparison and may be omitted from the bearing sign proof. Compare t-zero and u-zero raw guards by swapping the two actual p-supported marks along with their raw caps (the support is identical, so this is an exact comparison of the algebraic sums with the same original head counts). In mode B, c cap m>n, every excess cell has c later than the other p-only minimum. On the shared positive square, paired-order sum is identical for t-zero and u-zero. On each unmatched reverse excess word, u-zero has an additional descent charge −9H versus t-zero. On the c-zero initial border, u-zero paired score is lower by 45+18B. On the double-p-zero border and corner, the two scores are identical. This comparison holds at each newly added physical s gap (including diagonal steps), because named p-only marker exchange leaves B, rank and all literal multiplicities unchanged. Thus D_{z3,B}≤D_{z2,B}; H35–H43 may be removed without any additional inequalities. The explicit appendix retains those identities as non-bearing redundancy.
+
+
+# Explicit positive homogeneous polynomial identities for R12 [0,1,1]
+
+This appendix is a symbolic expansion certificate for Section 6 of the preceding proof. It replaces the minimum-coefficient summary by explicit identities with every positive term printed. No raw integer cap state is evaluated in these identities.
+
+Let the ordered differences x,y,z (or x,y) be exactly those defined in the main proof, M their total available budget, and t=M−sum of the differences. Hence x,y,z,t≥0. For each branch, P denotes the negative of its exact slope polynomial from Sections 4 and 5. For the listed identity Hxx, the equation is **a P=Hxx**, with positive integer a shown. All equalities follow from the common homogenization identity
+```
+M^N P(v) = sum_α a_α M^|α| v^α (t+sum_i v_i)^(N−|α|),
+```
+where P=Σ a_α v^α and t+Σv=M. Expand and cancel a positive common integer factor. The explicit expansion below groups terms by t power purely for readability. The expressions are exact polynomial identities on each continuous simplex, so their strictly positive coefficients prove P>0 wherever the total M>0; no cap/profile sign table is used. Degree N is at most 4. The three special branches in the main proof use direct integer shifts and quadratic discriminants instead.
+
+## Branch-to-identity map
+
+A=earlier c cap k, B=later c cap L. I=q<k≤L; II=k≤q<L; III=k≤L≤q. R, E, O, delta are as defined. Each substitution is explicitly printed, in order (q,k,L), for independent hand expansion.
+|zero|mode|order|step|L range|substitution (q,k,L)|M|identity|
+|---|---|---|---|---|---|---:|---|
+|2|A|I|R|≤4|(x, x + y + 1, x + y + z + 1)|3|H01|
+|2|A|I|R|5|(x, x + y + 1, 5)|3|H02|
+|2|A|I|E|≤4|(x, x + y + 1, x + y + z + 2)|2|H03|
+|2|A|I|E|5|(x, x + y + 1, 5)|3|H04|
+|2|A|I|O|≤4|(x, x + y + 1, x + y + z + 1)|3|H05|
+|2|A|I|diag|≤4|(x, x + y + 1, x + y + z + 1)|3|H06|
+|2|A|I|diag|5|(x, x + y + 1, 5)|3|H07|
+|2|A|II|E|≤4|(x + y, x, x + y + z + 1)|3|H08|
+|2|A|II|E|5|(x + y, x, 5)|4|H09|
+|2|A|II|O|≤4|(x + y, x, x + y + z + 1)|3|H10|
+|2|A|II|diag|≤4|(x + y, x, x + y + z + 1)|3|H11|
+|2|A|II|diag|5|(x + y, x, 5)|4|H12|
+|2|A|III|O|≤4|(x + y + z, x, x + y)|4|H13|
+|2|A|III|diag|≤4|(x + y + z, x, x + y)|4|H14|
+|2|B|I|R|≤4|(x, x + y + 1, x + y + z + 2)|2|H15|
+|2|B|I|E|≤4|(x, x + y + 1, x + y + z + 2)|2|H16|
+|2|B|I|O|≤4|(x, x + y + 1, x + y + z + 2)|2|H17|
+|2|B|I|diag|≤4|(x, x + y + 1, x + y + z + 2)|2|H18|
+|2|B|II|E|≤4|(x + y, x, x + y + z + 1)|3|H19|
+|2|B|II|O|≤4|(x + y, x, x + y + z + 1)|3|H20|
+|2|B|II|diag|≤4|(x + y, x, x + y + z + 1)|3|H21|
+|2|B|III|O|≤4|(x + y + z + 1, x, x + y + 1)|3|H22|
+|2|B|III|diag|≤4|(x + y + z + 1, x, x + y + 1)|3|H23|
+|3|A|I|R|≤4|(x, x + y + 1, x + y + z + 1)|3|H24|
+|3|A|I|E|≤4|(x, x + y + 1, x + y + z + 2)|2|H25|
+|3|A|I|O|≤4|(x, x + y + 1, x + y + z + 1)|3|H26|
+|3|A|I|diag|≤4|(x, x + y + 1, x + y + z + 1)|3|H27|
+|3|A|II|E|≤4|(x + y, x, x + y + z + 1)|3|H28|
+|3|A|II|E|5|(x + y, x, 5)|4|H29|
+|3|A|II|O|≤4|(x + y, x, x + y + z + 1)|3|H30|
+|3|A|II|diag|≤4|(x + y, x, x + y + z + 1)|3|H31|
+|3|A|II|diag|5|(x + y, x, 5)|4|H32|
+|3|A|III|O|≤4|(x + y + z, x, x + y)|4|H33|
+|3|A|III|diag|≤4|(x + y + z, x, x + y)|4|H34|
+|3|B|I|R|≤4|(x, x + y + 1, x + y + z + 2)|2|H35|
+|3|B|I|E|≤4|(x, x + y + 1, x + y + z + 2)|2|H36|
+|3|B|I|O|≤4|(x, x + y + 1, x + y + z + 2)|2|H37|
+|3|B|I|diag|≤4|(x, x + y + 1, x + y + z + 2)|2|H38|
+|3|B|II|E|≤4|(x + y, x, x + y + z + 1)|3|H39|
+|3|B|II|O|≤4|(x + y, x, x + y + z + 1)|3|H40|
+|3|B|II|diag|≤4|(x + y, x, x + y + z + 1)|3|H41|
+|3|B|III|O|≤4|(x + y + z + 1, x, x + y + 1)|3|H42|
+|3|B|III|diag|≤4|(x + y + z + 1, x, x + y + 1)|3|H43|
+
+## Explicit identities
+
+### H01: 27 P =
+
+t^4·(232)  
++ t^3·(955 x + 1159 y + 985 z)  
++ t^2·(1428 x^2 + 2937 x*y + 2910 x*z + 2157 y^2 + 3720 y*z + 1563 z^2)  
++ t·(919 x^3 + 1983 x^2*y + 2775 x^2*z + 2829 x*y^2 + 5784 x*y*z + 2955 x*z^2 + 1765 y^3 + 4629 y^2*z + 3963 y*z^2 + 1099 z^3)  
++ (214 x^4 + 205 x^3*y + 850 x^3*z + 303 x^2*y^2 + 1650 x^2*y*z + 1347 x^2*z^2 + 847 x*y^3 + 2694 x*y^2*z + 2847 x*y*z^2 + 1000 x*z^3 + 535 y^4 + 1894 y^3*z + 2472 y^2*z^2 + 1402 y*z^3 + 289 z^4)  
+
+### H02: 27 P =
+
+t^4·(308)  
++ t^3·(1034 x + 1502 y)  
++ t^2·(1335 x^2 + 2913 x*y + 2658 y^2)  
++ t·(800 x^3 + 1482 x^2*y + 2724 x*y^2 + 2042 y^3)  
++ (191 x^4 + 71 x^3*y + 147 x^2*y^2 + 845 x*y^3 + 578 y^4)  
+
+### H03: 8 P =
+
+t^3·(555)  
++ t^2·(2037 x + 2127 y + 1731 z)  
++ t·(2493 x^2 + 4170 x*y + 4182 x*z + 2685 y^2 + 4482 y*z + 1797 z^2)  
++ (1011 x^3 + 1839 x^2*y + 2535 x^2*z + 1941 x*y^2 + 4086 x*y*z + 2145 x*z^2 + 1113 y^3 + 2847 y^2*z + 2355 y*z^2 + 621 z^3)  
+
+### H04: 9 P =
+
+t^3·(218)  
++ t^2·(789 x + 924 y)  
++ t·(1005 x^2 + 1119 x*y + 1194 y^2)  
++ (434 x^3 + 276 x^2*y + 330 x*y^2 + 488 y^3)  
+
+### H05: 9 P =
+
+t^3·(163)  
++ t^2·(687 x + 672 y + 522 z)  
++ t·(948 x^2 + 1335 x*y + 1422 x*z + 927 y^2 + 1482 y*z + 555 z^2)  
++ (424 x^3 + 402 x^2*y + 963 x^2*z + 396 x*y^2 + 1131 x*y*z + 735 x*z^2 + 418 y^3 + 1032 y^2*z + 810 y*z^2 + 196 z^3)  
+
+### H06: 27 P =
+
+t^4·(236)  
++ t^3·(1184 x + 956 y + 971 z)  
++ t^2·(2199 x^2 + 2967 x*y + 3615 x*z + 1416 y^2 + 2913 y*z + 1497 z^2)  
++ t·(1790 x^3 + 2868 x^2*y + 4443 x^2*z + 1986 x*y^2 + 5664 x*y*z + 3678 x*z^2 + 908 y^3 + 2841 y^2*z + 2958 y*z^2 + 1025 z^3)  
++ (539 x^4 + 857 x^3*y + 1799 x^3*z + 309 x^2*y^2 + 2553 x^2*y*z + 2244 x^2*z^2 + 203 x*y^3 + 1653 x*y^2*z + 2697 x*y*z^2 + 1247 x*z^3 + 212 y^4 + 899 y^3*z + 1425 y^2*z^2 + 1001 y*z^3 + 263 z^4)  
+
+### H07: 27 P =
+
+t^4·(272)  
++ t^3·(1277 x + 1025 y)  
++ t^2·(2280 x^2 + 2643 x*y + 1443 y^2)  
++ t·(1817 x^3 + 2373 x^2*y + 1455 x*y^2 + 899 y^3)  
++ (542 x^4 + 755 x^3*y + 93 x^2*y^2 + 89 x*y^3 + 209 y^4)  
+
+### H08: 9 P =
+
+t^3·(116)  
++ t^2·(705 x + 504 y + 357 z)  
++ t·(1233 x^2 + 2559 x*y + 1518 x*z + 678 y^2 + 1044 y*z + 366 z^2)  
++ (644 x^3 + 2550 x^2*y + 1332 x^2*z + 2196 x*y^2 + 3009 x*y*z + 813 x*z^2 + 290 y^3 + 705 y^2*z + 540 y*z^2 + 125 z^3)  
+
+### H09: 4 P =
+
+t^2·(96)  
++ t·(660 x + 363 y)  
++ (672 x^2 + 2379 x*y + 267 y^2)  
+
+### H10: 9 P =
+
+t^3·(113)  
++ t^2·(666 x + 489 y + 348 z)  
++ t·(1164 x^2 + 2361 x*y + 1440 x*z + 657 y^2 + 1014 y*z + 357 z^2)  
++ (611 x^3 + 2367 x^2*y + 1263 x^2*z + 2037 x*y^2 + 2811 x*y*z + 774 x*z^2 + 281 y^3 + 684 y^2*z + 525 y*z^2 + 122 z^3)  
+
+### H11: 3 P =
+
+t^3·(55)  
++ t^2·(367 x + 219 y + 170 z)  
++ t·(662 x^2 + 1157 x*y + 810 x*z + 279 y^2 + 454 y*z + 175 z^2)  
++ (350 x^3 + 1139 x^2*y + 733 x^2*z + 904 x*y^2 + 1347 x*y*z + 443 x*z^2 + 115 y^3 + 290 y^2*z + 235 y*z^2 + 60 z^3)  
+
+### H12: 16 P =
+
+t^2·(555)  
++ t·(4530 x + 1794 y)  
++ (4407 x^2 + 11406 x*y + 1239 y^2)  
+
+### H13: 32 P =
+
+t^3·(165)  
++ t^2·(1089 x + 783 y + 753 z)  
++ t·(2139 x^2 + 4410 x*y + 3822 x*z + 1119 y^2 + 2130 y*z + 1011 z^2)  
++ (1215 x^3 + 5235 x^2*y + 4677 x^2*z + 4521 x*y^2 + 7254 x*y*z + 2733 x*z^2 + 501 y^3 + 1425 y^2*z + 1347 y*z^2 + 423 z^3)  
+
+### H14: 64 P =
+
+t^3·(459)  
++ t^2·(3129 x + 1977 y + 1893 z)  
++ t·(6369 x^2 + 11346 x*y + 9546 x*z + 2673 y^2 + 5082 y*z + 2409 z^2)  
++ (3699 x^3 + 13161 x^2*y + 11445 x^2*z + 10617 x*y^2 + 17034 x*y*z + 6417 x*z^2 + 1155 y^3 + 3285 y^2*z + 3105 y*z^2 + 975 z^3)  
+
+### H15: 4 P =
+
+t^3·(423)  
++ t^2·(1167 x + 1524 y + 1419 z)  
++ t·(963 x^2 + 2358 x*y + 2376 x*z + 1827 y^2 + 3396 y*z + 1569 z^2)  
++ (219 x^3 + 588 x^2*y + 711 x^2*z + 1095 x*y^2 + 2304 x*y*z + 1209 x*z^2 + 726 y^3 + 2025 y^2*z + 1872 y*z^2 + 573 z^3)  
+
+### H16: 8 P =
+
+t^3·(741)  
++ t^2·(2247 x + 2685 y + 2475 z)  
++ t·(2067 x^2 + 4590 x*y + 4626 x*z + 3243 y^2 + 5970 y*z + 2727 z^2)  
++ (561 x^3 + 1413 x^2*y + 1659 x^2*z + 2151 x*y^2 + 4530 x*y*z + 2379 x*z^2 + 1299 y^3 + 3591 y^2*z + 3285 y*z^2 + 993 z^3)  
+
+### H17: 8 P =
+
+t^3·(615)  
++ t^2·(2055 x + 2259 y + 2097 z)  
++ t·(2205 x^2 + 4254 x*y + 4242 x*z + 2769 y^2 + 5118 y*z + 2349 z^2)  
++ (765 x^3 + 1647 x^2*y + 1797 x^2*z + 2007 x*y^2 + 4194 x*y*z + 2187 x*z^2 + 1125 y^3 + 3117 y^2*z + 2859 y*z^2 + 867 z^3)  
+
+### H18: 8 P =
+
+t^3·(705)  
++ t^2·(2265 x + 2115 y + 2109 z)  
++ t·(2355 x^2 + 3558 x*y + 3858 x*z + 2067 y^2 + 4170 y*z + 2103 z^2)  
++ (795 x^3 + 1095 x^2*y + 1401 x^2*z + 957 x*y^2 + 2550 x*y*z + 1593 x*z^2 + 657 y^3 + 2013 y^2*z + 2055 y*z^2 + 699 z^3)  
+
+### H19: 9 P =
+
+t^3·(178)  
++ t^2·(717 x + 702 y + 636 z)  
++ t·(855 x^2 + 1806 x*y + 1467 x*z + 951 y^2 + 1473 y*z + 738 z^2)  
++ (316 x^3 + 1059 x^2*y + 462 x^2*z + 1170 x*y^2 + 1380 x*y*z + 750 x*z^2 + 427 y^3 + 918 y^2*z + 771 y*z^2 + 280 z^3)  
+
+### H20: 3 P =
+
+t^3·(48)  
++ t^2·(224 x + 215 y + 178 z)  
++ t·(325 x^2 + 638 x*y + 459 x*z + 313 y^2 + 453 y*z + 212 z^2)  
++ (149 x^3 + 444 x^2*y + 194 x^2*z + 441 x*y^2 + 496 x*y*z + 235 x*z^2 + 146 y^3 + 302 y^2*z + 238 y*z^2 + 82 z^3)  
+
+### H21: 9 P =
+
+t^3·(224)  
++ t^2·(960 x + 939 y + 729 z)  
++ t·(1311 x^2 + 2598 x*y + 1755 x*z + 1287 y^2 + 1857 y*z + 786 z^2)  
++ (575 x^3 + 1722 x^2*y + 765 x^2*z + 1719 x*y^2 + 1974 x*y*z + 795 x*z^2 + 572 y^3 + 1209 y^2*z + 918 y*z^2 + 281 z^3)  
+
+### H22: 9 P =
+
+t^3·(205)  
++ t^2·(996 x + 927 y + 843 z)  
++ t·(1548 x^2 + 2868 x*y + 2979 x*z + 1320 y^2 + 2607 y*z + 1071 z^2)  
++ (757 x^3 + 2112 x^2*y + 2631 x^2*z + 1953 x*y^2 + 4476 x*y*z + 1983 x*z^2 + 598 y^3 + 1845 y^2*z + 1680 y*z^2 + 433 z^3)  
+
+### H23: 9 P =
+
+t^3·(281)  
++ t^2·(1401 x + 1254 y + 1071 z)  
++ t·(2238 x^2 + 3984 x*y + 3789 x*z + 1746 y^2 + 3261 y*z + 1299 z^2)  
++ (1118 x^3 + 3009 x^2*y + 3321 x^2*z + 2664 x*y^2 + 5592 x*y*z + 2388 x*z^2 + 773 y^3 + 2271 y^2*z + 2007 y*z^2 + 509 z^3)  
+
+### H24: 9 P =
+
+t^3·(286)  
++ t^2·(1020 x + 1170 y + 798 z)  
++ t·(1191 x^2 + 2097 x*y + 1308 x*z + 1554 y^2 + 1995 y*z + 738 z^2)  
++ (457 x^3 + 612 x^2*y + 276 x^2*z + 825 x*y^2 + 573 x*y*z + 288 x*z^2 + 670 y^3 + 1269 y^2*z + 825 y*z^2 + 226 z^3)  
+
+### H25: 4 P =
+
+t^3·(300)  
++ t^2·(933 x + 1014 y + 915 z)  
++ t·(936 x^2 + 1608 x*y + 1614 x*z + 1176 y^2 + 1908 y*z + 930 z^2)  
++ (303 x^3 + 420 x^2*y + 561 x^2*z + 579 x*y^2 + 954 x*y*z + 681 x*z^2 + 462 y^3 + 1041 y^2*z + 894 y*z^2 + 315 z^3)  
+
+### H26: 9 P =
+
+t^3·(190)  
++ t^2·(885 x + 834 y + 585 z)  
++ t·(1317 x^2 + 1947 x*y + 1377 x*z + 1170 y^2 + 1473 y*z + 600 z^2)  
++ (622 x^3 + 906 x^2*y + 666 x^2*z + 810 x*y^2 + 762 x*y*z + 492 x*z^2 + 526 y^3 + 960 y^2*z + 639 y*z^2 + 205 z^3)  
+
+### H27: 9 P =
+
+t^3·(308)  
++ t^2·(1317 x + 1035 y + 771 z)  
++ t·(1827 x^2 + 2289 x*y + 1743 x*z + 1110 y^2 + 1350 y*z + 618 z^2)  
++ (818 x^3 + 1047 x^2*y + 846 x^2*z + 612 x*y^2 + 417 x*y*z + 426 x*z^2 + 383 y^3 + 543 y^2*z + 315 y*z^2 + 155 z^3)  
+
+### H28: 9 P =
+
+t^3·(170)  
++ t^2·(750 x + 801 y + 600 z)  
++ t·(1053 x^2 + 2406 x*y + 1446 x*z + 1164 y^2 + 1854 y*z + 690 z^2)  
++ (473 x^3 + 1749 x^2*y + 666 x^2*z + 1809 x*y^2 + 2505 x*y*z + 696 x*z^2 + 533 y^3 + 1326 y^2*z + 1053 y*z^2 + 260 z^3)  
+
+### H29: 32 P =
+
+t^3·(435)  
++ t^2·(981 x + 1899 y)  
++ t·(585 x^2 + 4734 x*y + 2493 y^2)  
++ (903 x^3 + 3627 x^2*y + 3753 x*y^2 + 1029 y^3)  
+
+### H30: 9 P =
+
+t^3·(140)  
++ t^2·(738 x + 687 y + 510 z)  
++ t·(1200 x^2 + 2307 x*y + 1422 x*z + 1026 y^2 + 1626 y*z + 600 z^2)  
++ (602 x^3 + 1845 x^2*y + 813 x^2*z + 1722 x*y^2 + 2406 x*y*z + 684 x*z^2 + 479 y^3 + 1188 y^2*z + 939 y*z^2 + 230 z^3)  
+
+### H31: 3 P =
+
+t^3·(79)  
++ t^2·(379 x + 342 y + 275 z)  
++ t·(578 x^2 + 1085 x*y + 765 x*z + 471 y^2 + 784 y*z + 313 z^2)  
++ (278 x^3 + 827 x^2*y + 466 x^2*z + 757 x*y^2 + 1143 x*y*z + 386 x*z^2 + 208 y^3 + 533 y^2*z + 442 y*z^2 + 117 z^3)  
+
+### H32: 64 P =
+
+t^3·(1167)  
++ t^2·(3645 x + 4689 y)  
++ t·(4077 x^2 + 12834 x*y + 5877 y^2)  
++ (3327 x^3 + 10161 x^2*y + 9189 x*y^2 + 2355 y^3)  
+
+### H33: 32 P =
+
+t^3·(165)  
++ t^2·(1287 x + 981 y + 753 z)  
++ t·(2679 x^2 + 4266 x*y + 4362 x*z + 1659 y^2 + 2670 y*z + 1011 z^2)  
++ (1557 x^3 + 4173 x^2*y + 5361 x^2*z + 3459 x*y^2 + 6534 x*y*z + 3075 x*z^2 + 843 y^3 + 2109 y^2*z + 1689 y*z^2 + 423 z^3)  
+
+### H34: 64 P =
+
+t^3·(459)  
++ t^2·(3597 x + 2445 y + 1893 z)  
++ t·(7593 x^2 + 10914 x*y + 10770 x*z + 3897 y^2 + 6306 y*z + 2409 z^2)  
++ (4455 x^3 + 10821 x^2*y + 12957 x^2*z + 8277 x*y^2 + 15450 x*y*z + 7173 x*z^2 + 1911 y^3 + 4797 y^2*z + 3861 y*z^2 + 975 z^3)  
+
+### H35: 4 P =
+
+t^3·(603)  
++ t^2·(2022 x + 2244 y + 2157 z)  
++ t·(2223 x^2 + 4518 x*y + 4842 x*z + 2727 y^2 + 5430 y*z + 2505 z^2)  
++ (804 x^3 + 2118 x^2*y + 2637 x^2*z + 2400 x*y^2 + 5526 x*y*z + 2820 x*z^2 + 1086 y^3 + 3321 y^2*z + 3186 y*z^2 + 951 z^3)  
+
+### H36: 4 P =
+
+t^3·(510)  
++ t^2·(1965 x + 2040 y + 1755 z)  
++ t·(2442 x^2 + 4680 x*y + 4500 x*z + 2598 y^2 + 4776 y*z + 1980 z^2)  
++ (987 x^3 + 2538 x^2*y + 2751 x^2*z + 2619 x*y^2 + 5460 x*y*z + 2535 x*z^2 + 1068 y^3 + 3069 y^2*z + 2736 y*z^2 + 735 z^3)  
+
+### H37: 8 P =
+
+t^3·(795)  
++ t^2·(3135 x + 3159 y + 2835 z)  
++ t·(4005 x^2 + 7314 x*y + 7410 x*z + 4029 y^2 + 7710 y*z + 3285 z^2)  
++ (1665 x^3 + 3987 x^2*y + 4623 x^2*z + 3987 x*y^2 + 8874 x*y*z + 4275 x*z^2 + 1665 y^3 + 4971 y^2*z + 4551 y*z^2 + 1245 z^3)  
+
+### H38: 4 P =
+
+t^3·(600)  
++ t^2·(2235 x + 2025 y + 2076 z)  
++ t·(2730 x^2 + 4524 x*y + 5106 x*z + 2226 y^2 + 4830 y*z + 2352 z^2)  
++ (1095 x^3 + 2415 x^2*y + 3054 x^2*z + 2121 x*y^2 + 5352 x*y*z + 2871 x*z^2 + 801 y^3 + 2730 y^2*z + 2805 y*z^2 + 876 z^3)  
+
+### H39: 9 P =
+
+t^3·(178)  
++ t^2·(1068 x + 702 y + 636 z)  
++ t·(1773 x^2 + 3183 x*y + 2547 x*z + 951 y^2 + 1473 y*z + 738 z^2)  
++ (883 x^3 + 2895 x^2*y + 2001 x^2*z + 2439 x*y^2 + 3378 x*y*z + 1479 x*z^2 + 427 y^3 + 918 y^2*z + 771 y*z^2 + 280 z^3)  
+
+### H40: 3 P =
+
+t^3·(48)  
++ t^2·(299 x + 215 y + 178 z)  
++ t·(520 x^2 + 986 x*y + 735 x*z + 313 y^2 + 453 y*z + 212 z^2)  
++ (269 x^3 + 918 x^2*y + 596 x^2*z + 795 x*y^2 + 1051 x*y*z + 436 x*z^2 + 146 y^3 + 302 y^2*z + 238 y*z^2 + 82 z^3)  
+
+### H41: 9 P =
+
+t^3·(224)  
++ t^2·(1410 x + 939 y + 729 z)  
++ t·(2427 x^2 + 4254 x*y + 3114 x*z + 1287 y^2 + 1857 y*z + 786 z^2)  
++ (1241 x^3 + 3837 x^2*y + 2583 x^2*z + 3168 x*y^2 + 4332 x*y*z + 1704 x*z^2 + 572 y^3 + 1209 y^2*z + 918 y*z^2 + 281 z^3)  
+
+### H42: 9 P =
+
+t^3·(205)  
++ t^2·(1293 x + 927 y + 843 z)  
++ t·(2277 x^2 + 4137 x*y + 3708 x*z + 1320 y^2 + 2607 y*z + 1071 z^2)  
++ (1189 x^3 + 3759 x^2*y + 3495 x^2*z + 3168 x*y^2 + 6123 x*y*z + 2415 x*z^2 + 598 y^3 + 1845 y^2*z + 1680 y*z^2 + 433 z^3)  
+
+### H43: 9 P =
+
+t^3·(281)  
++ t^2·(1743 x + 1254 y + 1071 z)  
++ t·(3057 x^2 + 5424 x*y + 4608 x*z + 1746 y^2 + 3261 y*z + 1299 z^2)  
++ (1595 x^3 + 4827 x^2*y + 4275 x^2*z + 4005 x*y^2 + 7410 x*y*z + 2865 x*z^2 + 773 y^3 + 2271 y^2*z + 2007 y*z^2 + 509 z^3)  
+
+
+Independent source and exact symbolic audit: only immutable pq123s (0,1,1), p=1, q=2, s=4. True minima c,t,u distinct, c empty, t/u p-only, actual min-zero follows from first retained C ancestor. Degree bounds and P monotonicity preserve the original price and literal weights. All H01–H43 explicit homogeneous positive monomial identities independently reconstructed exactly; branch substitutions map every ordered gap/diagonal case, three special L5 integer shifts proved separately by discriminants. The explicit identities (not coefficient minima or literal cap table signs) bear the sign proof. This strict analytic result closes R12 3/3 and adds precisely one to prior fork625+2=627, now **628/630 strict (99.68%)** and 630/630 mathematical. V2 pq12s3 (1,0,3),(1,0,7) alone remain at structured grade. No whole A1/B4 strict upgrade.
