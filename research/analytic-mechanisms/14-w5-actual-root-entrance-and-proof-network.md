@@ -4764,3 +4764,36 @@ U owner:
 1002 (892,−164,−48,−72)≥608;
 1011 (1602,−10,12,−60)≥1544.
 These coefficients are the common factorial moment expansion of displayed kernel with e/f ownership ranks and l/d/r affine, not individual source profile/word signs. Lower bounds simply evaluate affine endpoint extrema h∈[0,2−a] or[0,1],r∈[0,3−e−f] on this common polynomial; all positive. Thus S singly pass, including actual donors as separately grouped. Add each actual bad X only with its own S donor, and other S/Y singly, exact full original price. All three original merges and actual dual. Combined prior q-distinct, U/X and p extra-upper and dual+pair exchange source transfer, completes U-first one-one mixed residual allocation proofs accepted by root and curator of adjacent Y duplicate. No whole 00/M13 claim before audits.
+
+
+## Actual h1 E6 k4 incomparable F nested upper guard ul
+Root and independent curator PASS on exact genuine conditional guard only, no W5 size increment.
+# 1437ul — incomparable E_F, one actual minimum, equal true upper sets
+Root and independent curator PASS conditional. Actual k4/e6 remaining topology, E_F={f,g} incomparable, f actual E-minimum (no E_R lower), g actual E_R predecessor set nonempty. EXTRA true guard U(f)=U(g), not inferred from degree or same support type. Both f/g above r, not s; f incomparable every E_R. Use fixed original negative P=14(H'_r(z)+H'_z(s))+sum_E H'_s(u).
+
+Delete r,s,z,f,g; freeze actual retained bare W''. First E_R run p≤4 before first C. True common successor cap D for f and g because actual upper sets equal; D≥p (no R can be a F successor). True g lower rank L≥1 determined by its actual retained R predecessors. f full ranks0..D, g exactly L..D, both literal orders at ties. If p0, first retained label common C would have some E ancestor; no retained E_R before it, so ancestor f or g. Equal upper makes it successor of g as well, but g true R lower retained, impossible. Hence p≥1. No fake g positions added.
+
+Shared price polynomial for retained first R U (or T0,q0 U), exact from paired/unmatched tx arithmetic with coefficient14:
+ P(B,T)=C0+C1 T+(495/2)T²,
+ C0=992−(473/2)B+(111/2)B²,
+ C1=(195/2)−(715/2)B+(33/2)B².
+T0 initial pure X run q≥1 improves baseline: matched increase176q; unmatched m=q+1+1[j≤q] relative m1 gives change (24j−62) per m unit, so total ≥176q−53q−52>0. If B≤T, actual price increasing T (all unmatched use early formula with positive T slope and matched positive), use t=B baseline.
+
+If g early slot j∈[L,p], f slots i≤p yield B=p+2 and T=min(i,j); true tie i=j has two orders, so sum
+ F_j=Σ_{i0..j−1} P_B(i)+(p−j+2)P_B(j).
+If f late slots i>p (d=D−p such), B=p+1,T=j. If g late j>p, f early0..p gives full sum S_p=Σ_{i0..p}P_{p+1}(i); f late gives B=p,T≥p and price≥P_p(p). Thus when L≤p exact lower aggregate
+ Σ_{j=L}^p F_j + d[Σ_{j=L}^p P_{p+1}(j)+S_p]+d² P_p(p).
+When L>p only late g slots, each positive by S_p and P_p(p)>0 below. This grouping obeys actual g lower cut L.
+
+Prove early suffix positive by common polynomial difference
+ F_{j+1}−F_j=(p−j+1)(P_{p+2}(j+1)−P_{p+2}(j)).
+For p≤3, quadratic increment maximum at j=p−1 is(33/2)p²+(407/2)p−799≤−40; hence F_j nonincreasing to p. Endpoint
+ F_p=(33/4)p⁴+17p³−(981/4)p²−74p+1482
+decreases on [0,3] (derivative33p³+51p²−(981/2)p−74; its derivative decreases then increases because second derivative increasing, and original derivative negative at endpoints), min F3=180. For p4, single scalar rank polynomial with B6 has C0=1571,C1=−1453.5: F2=552,F3=−96,F4=462, earlier F0/F1≥F2 by same increment. Thus any legal suffix ending p4 includes positive reserve F4, and if includes sole adverse F3 still ≥366.
+
+Middle/late terms: P_p(p)=992−139p−54.5p²+16.5p³ positive for p1..4 (on p≤3 discard cubic yields ≥84.5 at3; p4=620). For p1/2, P_{p+1}(j)>0 over0..p (convex quadratic vertex after interval; endpoint minima437,119), so middle positive. For p3, common B4 polynomial over j0..3 gives full S_p=790, negative portion sum at worst−257 (only j2,3); middle≥533. For p4, common B5 polynomial over j0..4 gives full S_p=635, negative portion at worst−776 (only j2,3); middle≥−141, but d² P_p(p)=620d²≥620d pays any adverse middle for integer d≥1. These are the explicit small scalar rank polynomial endpoints/negative ranges, not native cap/profile checks.
+
+Hence every true full g legal-cut orbit positive, contradiction under equal true upper support. This excludes the indicated incomparable F topology when U(f)=U(g), whether f pure or U; does NOT infer equality from actual degree. Unequal upper sets remain. No whole k4/h1.
+
+## Strictly weaker actual upper guard (nested extension)
+It suffices U(g)⊆U(f), where g has true R lower predecessor(s), f actual E-minimum. Then true retained upper caps satisfy D_g≥A_f≥p (all R_E before first C). On common square of rank ranges0..A_f, g lower L≤A_f if nonempty, the entire preceding equal-cap argument applies with D=A_f (it only used equal actual caps on that square). Each additional actual g slot j>A_f is after first C, and its full f orbit is the positive late-g expression S_p+(A_f−p)P_p(p). If L>A_f, only those positive late slots occur. No actual g lower bound removed. p0 still impossible: first retained C above at least one E, with no R retained first and g having R lower, the E ancestor must f. Since f has that C successor, A_f=0; g cap may ≥0, and any g legal slot after its R lower≥1 is late, so only f rank0 first F before C and positive P_{B1,T0}. Thus actual upper inclusion U(g)⊆U(f) excludes the whole nested subcase via same fixed price. No forced inclusion claim.
