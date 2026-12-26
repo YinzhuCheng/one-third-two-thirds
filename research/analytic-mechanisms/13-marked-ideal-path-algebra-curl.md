@@ -7760,3 +7760,176 @@ Under original true exterior weighting, twice fixed path reverse probability sum
 
 ## Common actual strict lower set extension
 If all six pairwise incomparable marks have same actual strict lower set D, stop at the last D element in original extension (empty D means start). No mark has appeared by that stopping prefix, since each requires all D. Conditional on each exact realized prefix, the remaining extension is uniform on the actual induced remaining poset (every continuation has equal raw count). All six are now genuine minima and individual incomparability degrees have not increased. Apply the same fixed-path inequality valid for **every named order** to the global strong order selected only once, then average actual prefix probabilities. No prefix-adaptive balancing pair selection. Contradiction as above. Scope strictly local six marks and not all width-six or all Δ20 posets; no W5 denominator movement.
+
+## Actual m3,n3/4 two variable-prefix chains arbitrary prescribed extreme-direction cross tails (1205ql–qr)
+
+Root and independent curator source/analytic audit PASS. Full actual rectangular cross-tail family, not arbitrary width2 nor whole A2/B7. Source ql–qp high c/low g, qq high g, qr remaining low c/g. Genuine common exterior, fixed actual x<y, both waiting prefixes, A2 truly incomparable all B. Sector selection only using original full probabilities.
+
+# One extreme cross between actual variable chain prefixes (m3,n3/4), 1205ql
+
+True whole module as 1205py, except one actual cross edge: A1<B_n OR B1<A3 (exactly one, no additional cross relations). A chain length3, B chain length n=3 or4, x incomparable both, x<y, y waits exactly A first a=1/2 and B first b with 1≤b<n. Genuine common exterior upper, A/B/y common lower C, x floor L≤C. As in py, freeze actual exterior and true sector x<C or x≥C. Restore ordinary internal words u=number of A before y, v=number of B before y. Before cross enforcement, raw weight
+W(u,v)=binom(u+v,u)binom(3+n−u−v,3−u), u≥a,v≥b.
+Sector e=0 unweighted; e=1 multiplies by u+v+1 actual slots for x before y. The original whole outer and sector masses remain as they are. Compare fixed y<A3, numerator u<3, denominator all. The genuine cross constraint simply deletes uniquely specified orders:
+* A1<B_n: forbidden all B before A1, only v=n; for each u≥a exactly one order removed.
+* B1<A3: forbidden all A before B1, only u=3; for each v≥b exactly one order removed.
+These removals are not independent cap normalizations and do not assume all cross restrictions preserve balance.
+
+## (I) A1<B_n
+
+Lower bound 3N−D≥0: adding u1 if a=1 contributes only positive terms, so a2 suffices. For a2 the exact signed sum is over v≥b of twice u2 weight minus u3 weight. In sector0 the v summand before deletion is binom(v+2,2)(6n−7v+3)/3; in sector1 it is (v+3)binom(v+2,2)(6n−7v+2)/3. Both positive for v≤n−1 and n≤4. Deleting terminal v=n removes debt 1 in sector0, n+2 in sector1. Thus sufficient sum last two v (always present) is:
+sector0: (n+1)(11n−2n²+6)/6−1>0;
+sector1: (n+1)(n+2)(8n−2n²+6)/6−(n+2)>0.
+Both for 3≤n≤4 directly, since 11n−2n²≥3n and 8n−2n²≥0; second expression ≥n(n+2)>0. No role table.
+
+Upper bound 2D−3N≥0: before cross, py gives N/D≤40/63 both sectors by same actual binomial-tail monotonicity. Thus margin ≥(2/21)D. In sector0 D≥binom(n+3,3)≥20; terminal removed score 2D−3N is 0 if a1,1 if a2, so margin positive. In sector1 D≥(n+4)binom(n+3,3)≥140; removed score if a1 is 2(n+4)−(n+3)−(n+2)=3, if a2 n+5≤9. Again margin positive. Hence fixed y,A3 balanced in both sectors, all genuine outer words.
+
+## (II) B1<A3 (including n=4)
+
+Here remove only u3 weights, hence lower bound improves from py lower bound at least15/43. For upper bound first take sector0:
+- a1: prior N/D≤40/63. At each v≥b, raw D_v≥21: v≥3 gives u3≥20 and u2≥10; v=1 gives u3=4, u2≥9, u1≥12; v=2 gives u3=10,u2≥12,u1≥9 (n≥3). Thus margin (2/21)ΣD_v≥2 per v, exactly pays one removed u3 score2 per v.
+- a2: prior N/D≤1/2, since at fixed y ordinary A-chain uniform with a2 already before y and the other true B waiting factor increases with y. Equivalently same binomial-tail LR comparison, dropping B waiting gives uniform two possible A-ranks. D_v≥u3≥4, hence old margin≥D_v/2≥2, pays deletion.
+
+Sector1: sharper uniform prior upper follows from same monotonic CDF/likelihood proof in py. For fixed A3, it is attained/bounded at a1,n4,b1. Exact integral ratio or binomial sum gives D=1085,N=585, i.e. 117/217; the original sector raw weights have factor u+v+1. Explicit integral computation: F_{3,1}=3t−3t²+t³, F_{4,1}=4t−6t²+4t³−t⁴, density tF_{3,1}F_{4,1}; numerator replaces F_{3,1} by F_{3,1}−t³. Therefore old margin ≥(83/217)D≥D/3. At every v≥1, D_v≥6(v+4): for v≥2 u3 alone ≥10(v+4); v1 u3=4(v+4), plus u2≥3(v+3)≥2(v+4), indeed n≥3. Deletion score exactly2(v+4) each v, hence margin nonnegative. Original fixed y,A3 pair balanced under real mixture.
+
+No finite sign enumeration; the short v=1/2 versus v≥3 scalar lower is direct binomial threshold, and the only polynomial integral upper comes from actual reference monotonicity. Both cross orientations proven for n3/4 and both variable prefixes. No additional cross edge allowed, no arbitrary width2 claim. In actual A2/B7 low-R application this is the same true full K2 support, extras above R, unique upper y and omission only y, with total extras≤7. Does not assume all actual extra structures meet this guard.
+
+## (III) Both extreme crosses simultaneously
+Actual A1<B_n and B1<A3, no additional cross relations. The two forbidden extreme order sets above are disjoint. Lower bound follows (I), because removing extra u3 weights can only increase 3N−D. For upper, e0 a1 deletion(I) costs zero so (II) pays; e0 a2 old margin ≥D/2, each row pays2 by (II) and terminal v=n has D_n≥20, extra ≥8>1. For e1 a1 old margin≥D/3; stronger per-row D_v≥7(v+4) follows from same proof (v≥2 u3≥10(v+4); v1 u3=4(v+4) plus u2≥9(v+3)≥3(v+4)). After paying2(v+4) each row, remaining at least Σ(v+4)/3≥10/3 since at least two rows; this pays additional (I) cost3. For e1 a2 old margin≥D/2 (same stochastic upper ≤1/2), each row covers2(v+4) and terminal v=n has D_n≥20(n+4), leaving ≥8(n+4)>n+5. Hence fixed y,A3 balanced under both extreme crosses too. This is an exact disjoint-deletion argument, not a conditional monotonicity assertion. 
+
+
+# Actual m3 variable two-chain module, A1<B_{n−1} true penultimate cross (1205qn)
+Same full actual block as ql (m3,n3/4,a=1/2,1≤b<n; x<y waits two prefixes, common true exterior and original two sectors), except cross relations A1<B_{n−1},B_n only. No other cross. Fixed y<A3.
+
+Permanently delete literal forbidden orders in raw W(u,v)=binom(u+v,u)binom(3+n−u−v,3−u) exactly as follows. A1 after B_{n−1} implies v≥n−1 because A1 before y (actual a≥1). For v=n−1, prefix first n−1 B then u A is unique; B_n may be interleaved anywhere among remaining 3−u A, giving deletion multiplicity 4−u. For v=n, prefix begins first n−1 B then the lone B_n can occupy any of u+1 gaps among u A, giving u+1 deletions. No other v forbidden. Sector1 multiplies each deleted weight by u+v+1, since x has actual slots not altered by cross. Both v are present since b<n.
+
+Lower 3N−D (N=u1/u2) worst a2, since u1 retained only contributes positive. Before deletion, exact positive summands at v≤n−1 and terminal margin as in ql. The last-two-v original signed lower margin is
+e0: (n+1)(11n−2n²+6)/6;
+e1: (n+1)(n+2)(8n−2n²+6)/6.
+Deletion costs e0 at v=n−1 twice2 minus1=3; at v=n twice3 minus4=2; total5. Original e0 margin≥(n+1)(3n+6)/6≥10>5, since n≤4.
+Deletion e1 costs at v=n−1 4(n+2)−(n+3)=3n+5; at v=n 6(n+3)−4(n+4)=2n+2; total5n+7. Original e1 margin≥(n+1)(n+2) since 8n−2n²≥0. Difference ≥(n+1)(n+2)−5n−7=n²−2n−5≥−2 at n3, but at n3 the positive extra 8n−2n²=6 contributes an additional (n+1)(n+2)=20, hence margin positive; n4 difference3>0. Thus actual lower strictly positive without sign table.
+
+Upper 2D−3N before deletion from ql. Sector0 a1 deletion debt = (2−3−2)+(8−2−3)=0. Sector0 a2 debt=(2−2)+(8−3)=5; old P≤1/2 gives old margin≥D/2≥10 (terminal u3 mass≥20). Sector1 a1 debt (2(n+3)−3(n+1)−2(n+2))+(8(n+4)−2(n+2)−3(n+3))=18. Old P≤117/217 by same true py monotonicity yields margin≥D/3≥140/3>18. Sector1 a2 debt 2+5n+23≤45; old P≤1/2 gives margin≥D/2≥70. All margins nonnegative and original sectors/exterior weights preserved. Fixed incomparable y,A3 balanced globally. No other cross assumed, no arbitrary width2 or source grade.
+
+## Add simultaneous actual reverse extreme B1<A3
+The two forbidden order sets are disjoint: A1 after B_{n−1} forces B1 before A1≤A3, contradicting the other forbidden A3<B1. Reverse forbidden counts exactly one per v at u3 from ql, so removing those improves the lower margin already proved above. Upper reverse deletion costs2 per v in e0, 2(v+4) per v in e1.
+e0 a1 forward cost0, so use ql's prior margin≥2D/21 with D_v≥21 to pay every reverse row. e0 a2 forward cost5, all reverse costs paid by D_v/2≥2; terminal D_n≥20 alone leaves≥8>5. e1 a1 old margin≥D/3, each row D_v≥6(v+4) as ql pays reverse; terminal D_n≥20(n+4) leaves≥(14/3)(n+4)>18, paying forward cost18. e1 a2 old margin≥D/2, all reverse rows paid similarly; terminal D_n≥20(n+4) leaves≥8(n+4)>45, paying forward cost≤45. Fixed y,A3 balanced. Thus true simultaneous A1<B_{n−1},B_n and B1<A3 also fully covered, exactly these cross relations, no extra.
+
+
+# Actual m3 variable fork, B2<A3 true reverse second cross, 1205qo
+
+Same actual module as ql/qn (A3,B_n n3/4, a=1/2,b actual 1≤b<n, x<y, y waits two prefixes, common actual exterior) except cross relations B1,B2<A3 only. No other cross edge. Real word weights W(u,v)=binom(u+v,u)binom(3+n−u−v,3−u), e0 factor1,e1 factor u+v+1. True original exterior and sector masses remain unequal as usual.
+
+Forbidden A3<B2 has the following exact counts. For v≥2, A3 must already be before y, i.e. u=3; before last A either zero B (one order) or only B1 (three orders: B1 before one of the three A). Thus exactly4 deleted words at u3. For v=1, there is an additional actual suffix branch: for every u, prefix contains B1 and u A in u+1 orders; suffix must put all remaining A before B2, uniquely. Deletion count u+1 at v1 (including u3, agreeing with4). Thus D(u,v)=4·1[u=3]+(u+1)·1[v=1,u<3]. Lower 3N−D improves globally from py: v1 e0 positive debt at most2(2+3)−4=6, but v2 and v3 are present if v1 present and each u3 deletion contributes4 reserve; e1 positive debt at most2(2·3+3·4)−4·5=16, paid by v2 u3 deletion alone, 4·6=24. Other u3 deletions improve lower. Upper deletion debt at most8 each v in e0,8(v+4) each in e1; the v1 u1/u2 deletions only reduce that debt.
+
+## a2, all b
+Before cross py gives P(y<A3)≤1/2 in both sectors (drop B-prefix and use its increasing density weight, and optional y factor; no B constraints means A2/A3 ranks equiprobable in e0). Old upper margin ≥D/2.
+e0 D_v≥16 for v≥2 (v2: W2≥12,W3=10; v≥3 u3≥20). If v1 present D1≥13, possible shortage3 against16; v2 D2≥22 supplies≥6 excess. Thus D≥16 per row in aggregate pays8 each.
+e1 D_v≥16(v+4) for v≥3. At v2 D≥10*6+12*5=120=20(v+4); at v1 D≥4*5+9*4=56, shortage24 relative to80, exactly covered by v2 excess24. If v1 present, v2 necessarily present. Thus D≥16Σ(v+4), old margin≥8Σ(v+4), pays all. Fixed y,A3 balanced.
+
+## a1,b≥2
+The exact e0 upper margin after deletion at v is
+M(v)=binom(v+2,2)(5v+3−3n)/3 − (v+1)binom(n−v+2,2) −8.
+For v≥3,n≤4 all M≥0: at n4,v3 it is0, and increasing v (within actual range) or decreasing n improves, since first term increases, while second term decreases for v≥3 with n≤4 (also direct bound first≥20, second≤12). If v2 present, pair it with terminal n. M2=18−6n−3n(n−1)/2, giving −9 at n3, −24 at n4. Terminal M_n=binom(n+2,2)(2n+3)/3−n−9 gives18 at n3,42 at n4, both pay. These are the two actual length thresholds, not support-profile sign scan. All remaining rows nonnegative.
+The e1 upper margin is exactly (v+4)M(v)+W2+2W1 (deletion at u3 has same factor v+4). Multiplying paired negative v2 and positive terminal by v+4 only improves net since terminal multiplier larger. Other rows nonnegative. Hence y,A3 remains fixed balanced.
+
+## a1,b1 actual small-rank OR
+Now the two actual length possibilities n3/4 remain. Use closed literal rank binomial sums (not cap/profile checks):
+D_e=Σ_{v=1}^n Σ_{u=1}^3 (W(u,v)−D(u,v))*(u+v+1)^e, N_e same u≤2, Q_e same v≤2 (fixed y<B3). For n3 these give D=(73,378), Q=(43,186). Therefore both sectors have Q in [1/3,2/3] and the single fixed pair y,B3 is balanced.
+For n4, D=(168,963), N=(115,567), Q=(69,288). To display the actual row restoration sums without opaque coefficient table, summing u=1,2,3 yields D0(v)=[(v+1)binom(6−v,2)−2·1[v=1]]+[binom(v+2,2)(5−v)−3·1[v=1]]+[binom(v+3,3)−4]; D1(v) multiplies these three respective brackets by v+2,v+3,v+4. Sum v=1..4 for D,N and v=1..2 for Q. In particular P0=N0/D0 between1/3 and7/10, P1 between1/3 and3/5. Q0>2/5, Q1>29/100, both Q<1/2. Let λ be true original mass of e0 after integrating all actual exterior and radial weights. If P=y<A3≤2/3 it is balanced because P≥1/3. Otherwise upper P≤(7/10)λ+(3/5)(1−λ) implies λ>2/3. Then Q≥(2/5)λ+(29/100)(1−λ)>109/300>1/3 and Q<1/2. The fixed y,B3 is balanced. Choice uses actual whole P, not local word or independent normalization.
+
+This closes entire actual B1,B2<A3 sole reverse cross family n3/4 genuinely variable prefixes. The final n4 case is a true global mixture complement; neither a general arbitrary cross conditioning assertion nor a claim arbitrary width2. No W5 source net.
+
+# Actual m3 variable fork with two crosses A1<B_n and B2<A3 (1205qp)
+Same true block as ql and qo, A3,B_n (n3/4), a=1/2,1≤b<n, x<y and actual variable prefixes, full genuine common exterior. Actual cross relations precisely A1<B_n and B1,B2<A3; no other. True e0/e1 weight as before, not equalized.
+
+The forbidden A1 after B_n and A3 before B2 cannot coexist, since B2≤B_n. Thus exact deleted order multiplicities add:
+D(u,v)=1[v=n]+4·1[u=3]+(u+1)·1[v=1,u<3].
+First is ql, latter two are corrected qo including v1 suffix branch. All deleted orders multiply by u+v+1 in actual e1, same reference W. Lower 3N−D for P=y<A3 follows ql because entire qo deletion contribution to this margin is nonnegative: at v1 debt≤6/e0 or16/e1, paid by u3 deletions at v2,v3/e0 or v2/e1 (necessarily present if v1 present). If v1 absent all qo deletions improve. No double counting.
+
+## a2 all b
+qo upper 2D−3N previously paid reverse-second deletion with old margin D_old/2, requiring D_old≥16 times each rank-unit (1 in e0, v+4 in e1), with v1+v2 reserves disjoint from terminal n≥3. Terminal v=n independently has D_old,n≥binom(n+3,3)≥20 in e0, and ≥20(n+4) in e1. Hence extra old terminal margin beyond qo payment ≥2 in e0, ≥2(n+4)≥14 in e1. Forward ql deletion cost1/e0 and n+5≤9/e1. These are covered. P fixed balanced.
+
+## a1,b≥2
+qo upper margins are nonnegative after reverse-second deletion using v2/n paired reserve and other nonnegative rows. Forward ql extra cost0/e0,3/e1. The qo e1 margin has positive additional W2+2W1 on every row beyond the paid (v+4)M(v) terms. Terminal W2=binom(n+2,2)≥10 alone pays additional3. P fixed balanced.
+
+## a1,b1
+Exact rank sums (same explicit binomial expression as qo, just subtract terminal forward 1 for all u=1,2,3; Q=y<B3 excludes terminal and unchanged). For n3, qo D=(73,378), N=(51,230), Q=(43,186). Forward terminal deletion removes total3 in e0 and (n+2)+(n+3)+(n+4)=3n+9 in e1, as well as numerator2 and 2n+5 respectively. Thus D=(70,360), N=(49,219), Q=(43,186). Q ratios both in [1/3,2/3]; fixed y,B3 balanced.
+For n4, derive similarly from qo D=(168,963), N=(115,567), Q=(69,288): D=(165,942), N=(113,554), Q=(69,288). Thus P0≤7/10,P1≤3/5, both ≥1/3; Q0>2/5,Q1>29/100,both <1/2. Under actual full e0 mass λ, P>2/3 forces λ>2/3; then Q>29/100+(11/100)(2/3)=109/300>1/3 and ≤1/2. If P≤2/3 it itself balanced; else Q fixed globally. No per-exterior score selection.
+
+This covers both-variable m3,n3/4 actual combined extreme forward and reverse-second. Exact forbidden sets disjoint; no general arbitrary cross conditioning claim. No W5 source net.
+
+## Further combined true penultimate forward A1<B_{n−1},B_n plus B1,B2<A3
+The forbidden A1 after B_{n−1} and A3 before B2 also disjoint since B2≤B_{n−1}. Replace ql's deleted term 1[v=n] by qn's (4−u)·1[v=n−1]+(u+1)·1[v=n]. Lower follows qn as before because qo deletion globally improves the lower margin.
+
+Upper a2: all qo reverse debt paid by old D/2. Terminal D_old,n≥20+10=30 in e0, leaving (30−16)/2=7>qn cost5. In e1 D_old,n≥20(n+4)+10(n+3), hence beyond qo payment leaves ≥2(n+4)+5(n+3)=7n+23≥44, specifically larger than qn forward debt5n+25 for n=3,4 (difference2n−2>0). v1/v2 aggregate qo reserve disjoint from terminal. Upper a1,b≥2: qn cost0/e0; e1 cost18, covered by qo's terminal extra W2+2W1=binom(n+2,2)+2(n+1)≥18.
+a1,b1: qn deletes v=n−1 multiplicities3,2,1 for u1/2/3 and v=n multiplicities2,3,4. Apply these to corrected qo sums. At n3, D=(58,294),N=(41,180),Q=(37,158); Q deletes only v2 (the n−1 row), not v3. Both Q ratios balanced. At n4, D=(153,864),N=(105,507),Q=(69,288), because both forward-deleted rows outside v≤2. Q0=69/153∈[1/3,2/3], Q1=288/864=1/3. Thus fixed y<B3 balanced in both sectors. All actual original weights retained.
+This closes the four combinations forward extreme/penultimate and reverse first/second, in conjunction with ql/qn. No claim beyond these precise actual cross sets.
+
+
+# Unified actual three-chain-gap formula and terminal reverse g=n theorem (1205qq)
+
+Actual true block as ql etc: A1<A2<A3, B1<...<Bn n3/4; x incomparable both, x<y; y waits actual A-prefix a=1/2 and B-prefix 1≤b<n. All common actual exterior/window guard as py. Cross relations precisely A1<B_c,...,Bn with c∈1..n+1 (sentinel n+1 none), B1,...,B_g<A3 with g∈0..n. No other cross or transitive additions beyond these. A2 remains truly incomparable every B_j. Freeze full actual exterior; e0 sector x before common chain floor, e1 x above floor; relative internal y insertion weights exact as usual, with actual original sector/exterior distribution.
+
+## Unified raw formula for every c,g
+Restore A1,A2,A3 into weak B gaps r≤s≤t within 0..n with r≤c−1,t≥g. Put R_v=min(v+1,c), S_v=Σ_{s=0}^v R_s. For y after v B, v≥b, and u≥a A before y, exact raw counts before x insertion:
+w1(v)=R_v Σ_{t=max(v,g)}^n(t−v+1),
+w2(v)=S_v (n−max(v,g)+1),
+w3(v)=Σ_{t=g}^v S_t (empty sum zero).
+These follow by splitting weak A gaps at v: prefix gap r≤v (u1), prefix r≤s≤v (u2), or all r≤s≤t≤v (u3), with suffix gaps ≥v and t≥g. A weak tie at v split by y is counted uniquely by u, not duplicate. Actual x insertion multiplier is (u+v+1)^e. This generalizes ql, qn, qo, qp without using any native pattern count.
+
+## The entire actual g=n terminal reverse guard, all c,a,b
+Then t=n.
+
+### a2
+Only u2/u3 possible. w2=S_v, w3=0 unless v=n, where w3=S_n. Let P=Pr(y<A3), Q=Pr(y<B_n). In each true sector, v<n has u=2 only, and v=n u2 fraction exactly1/2 in e0 or (n+3)/(2n+7) in e1, both in [1/3,1/2]. Thus globally 1/3≤P≤(1+Q)/2. Q0≤(n−b)/(n−b+2)≤3/5 since S_v≤S_n and v=n has two equal weights. Sector1 multiplier on low v<n at most n+2, on v=n at least n+3, so Q1≤Q0 under actual sector normalization. Hence Q≤2/3. If P≤2/3 it is a fixed balanced pair; else Q>1/3 gives the fixed y,B_n balanced, choice only after whole actual probability. This part also generalizes to g≥b by same u2/u3 sums as qj, with R replaced by S, but not needed for terminal proof.
+
+### a1: use genuine middle A2 versus B_j
+Fix full actual A/B order, weak gaps r≤s≤t=n, r≤c−1. Before y, all of actual A1 and B_b required. Let M=n+3 be the total A/B labels, and L earliest insertion index (number already before y) equal to
+L=b+2 if s<b (A1,A2 before B_b);
+L=max(b,r)+1 if s≥b (if r<b then rank B_b=b+1, else rank A1=r+1).
+No other true floor. Exact sum of y and x placements = f_e(L)=Σ_{k=L}^{M}(k+1)^e. (e0 uniform y slots, e1 actual x slots before y.) Thus the marginal weight W_s of A2 weak B gap s summed over r is R_s f_e(b+2) if s<b, and Σ_{r=0}^{min(s,c−1)} f_e(max(b,r)+1) if s≥b. W_s nondecreasing: below b follows R_s, at b each prior term gains since floor decreases by one and possibly extra r, above b cumulative nonnegative. B_j<A2 iff s≥j.
+
+For 1≤b<n≤4,
+f_e(b+2)/f_e(b+1)≥ f_0(b+2)/f_0(b+1)=(M−b−1)/(M−b)≥3/4
+since removing smallest summand from increasing sequence costs at most 1/count, and M−b≥4.
+
+**n=4:** choose j=3. W nondecreasing gives suffix mass H≥2/5. For s=0,1,2 every contributing r has L≤b+2 (when b=1,r≤2 still L≤3). Thus head sum ≥[1+min(2,c)+min(3,c)] f_e(b+2). For s=3,4 each L≥b+1, tail sum ≤[min(4,c)+min(5,c)] f_e(b+1). The count ratio head/tail ≥2/3: before truncation ratio6/9=2/3, truncating each term by same c can only increase smaller-head to larger-tail ratio (for c≤3 head≥tail, for c≥3 head fixed6 and tail≤9; c1/2 straightforward head≥tail). Hence head/tail actual weight ≥(2/3)(3/4)=1/2, and H≤2/3. Same fixed A2,B3 balanced.
+
+**n=3,c≤2:** choose j=2. H≥1/2 by monotone weights. Head s0,1 has L≤b+2, tail s2,3 has L≥b+1. Head/tail count ratio (1+min(2,c))/(2c)≥3/4, giving weighted ratio≥9/16>1/2 and H≤2/3.
+
+**n=3,c≥3:** choose j=3. W0+W1≤W2: if b1 this is equality f_e(3)+2f_e(2)=W2; if b2 it follows 3f_e(4)≤3f_e(3)=W2. Also W2≤W3≤2W2 since at most one r term f_e(4) can be added, and it is no larger than any summand already in W2. Thus W0+W1+W2≤2W3, and W3≤2(W0+W1+W2), giving H in [1/3,2/3].
+
+All fixed comparisons apply to both actual sectors separately, except a2 which uses the valid same-global P/Q OR. No native cap/profile sign check. This closes higher reverse g=n all c for actual n3/4 double-variable case. It is not arbitrary width2 or all c,g yet; g=n−1 for n4 and forward c=n−2 remain outside this theorem unless covered by ql/qn/qo/qp. No W5 source net.
+
+## Extra full n4,g3 penultimate reverse guard; a2 general g≥b
+The a2 P/Q argument above applies to arbitrary true g≥b: for high v≥g, Σw2=ΣS_v(n−v+1)=Σw3 by reversing summation, and e1 weighted u2/u3 ratio comparison uses per-s factors (s+3) and average (s+n+8)/2, so ratio of u3/u2 ∈[1,2] because n≤4,s≥1. Low v<g only u2, giving same global 1/3≤P≤(1+Q)/2, Q=y<B_g (Q=0 if g=b). Low mass e0 ≤(g−b) S_g (n−g+1), high≥S_g(n−g+1)(n−g+2); hence Q0≤(g−b)/(n−b+2)≤2/3. Low e1 factors ≤g+2, high ≥g+3, so Q1≤Q0. If P>2/3 then Q balanced. This includes all n4,g3,b≤3 and n3,g2 when b≤2.
+
+For a1, n4,g3, note t∈{3,4} with t≥s, and b≤3. In every actual r,s,t order A3 is after B_b; hence the earliest y slot index L is **the same** as terminal case just proved, independent of t. (A3 in gap t=b is after B_b, not before.) Therefore W_s now multiplied by 2 for s≤3 and by1 for s4. For fixed H=Pr(B3<A2), head mass=2(W0+W1+W2), tail=2W3+W4. By base monotonicity head≤6W2 and tail≥3W2, so H≥1/3. For upper compare with actual g4 expression: increasing head by2 and tail by at most2 only decreases tail odds, so H≤2/3 by preceding g4 analytic bound. Same fixed A2,B3 balanced under each original sector. Thus whole actual n4,g3 for all c,a,b is covered as well. No assumption arbitrary cross rectangles outside these guards.
+
+# Actual m3 variable fork low-c/low-g remaining guard (1205qr)
+True actual block and unified cross gaps as qq. m3,n3/4, double variable a=1/2,1≤b<n, full common exterior, x<y and no extra relations; cross A1<B_c,...,Bn and B1,...,B_g<A3 with **c≤n−2,g≤n−2**. These are exactly remaining c/g ranges after ql–qp (high c, low g) and qq (high g). For n3 c1,g0/1; n4 c1/2,g0/1/2. Proof below is actual aggregate rank and low-dimensional inequality, no native pattern sign scan.
+
+Recall R_v=min(v+1,c), S_v=Σ_{s=0}^v R_s and w1,w2,w3 of qq, original sector multipliers (u+v+1)^e. All exterior words/sector weights genuine.
+
+## a1,n3,c1
+Here g≤1≤b, R_v=1. Write T=n−v+1. Exact weights w1=T(T+1)/2,w2=(v+1)T,w3=(v+1)(v+2)/2−g(g+1)/2. Thus X_v=w1+w2+w3=binom(n+3,2)−g(g+1)/2 constant, and Y_v=(v+2)w1+(v+3)w2+(v+4)w3=(v+2)X_v+(v+1)(n+3)−g(g+1) increasing. Choose Q=Pr(y<B3), which counts v<n. If b1 there are three ranks, first two masses have total ≥2·3X and terminal Y≤7X, so prefix probability≥1/3; upper≤2/3 by monotone Y. If b2 there are two ranks, Y_2≥4X,Y_3≤7X hence ratio≤7/4<2, lower≥1/3 and upper≤1/2. Sector0 uniform v also balanced. Fixed y,B3.
+
+## a1,n4,c≤2,g≤2
+Use actual middle A2 versus B2. Fixed actual A/B weak gaps r≤s≤t, r≤c−1≤1≤b, t≥g. Earliest y insertion rank L=b+1+1[s<b]+1[t<b] (r=b case means A1 immediately after B_b, giving same b+1). Exact y/x weight f_e(L)=Σ_{k=L}^{M}(k+1)^e for M=n+3=7. Given s, all r choices have identical L, and t ranges uniformly from max(g,s) through n before y-weighting. As s increases, L stochastically decreases: when s<b it has only two adjacent values b+2,b+3, and the higher-t fraction increases; when s≥b it is constant b+1. Thus the marginal multiplicative y-weight E[f_e(L)|s] is nondecreasing, and H=Pr(B2<A2)=Pr(s≥2) is at least the raw unweighted A/B gap-count fraction. Also after f0 tilt the stochastic decrease of L persists (on its two-point distributions, increasing odds transform preserves order, or across s=b their supports ordered). Since f1/f0 is increasing in L (average k+1), the e1 likelihood tilt has conditional ratio E[f1/f0|s] decreasing in s, so H_e1≤H_e0. All these are comparisons of exact conditional scalar weights; no exterior normalizing trick.
+
+Base head count for s0,1 is Hc=(5−g)+min(2,c)(5−max(g,1)), tail s2,3,4 count Tc=6c because g≤2. Then Tc/Hc≥2/3 (Hc≤9c), so H≥2/5. For upper it suffices e0. Put K=M−b=7−b. f0(L)=K−1[s<b]−1[t<b].
+* b1: K6, all actual head f≥K−2 and tail≤K; Tc/Hc≤4/3 (c1 Hc≥6; c2 Hc≥9), so tail/head weighted≤(4/3)*(6/4)=2.
+* b2: K5. If g2 then t≥b and head f≥K−1, so ratio≤(4/3)*(5/4)<2. If g≤1 then Hc≥Tc (direct Hc≥4(1+c)≥6c for c≤2), head f≥K−2, so ratio≤5/3<2.
+* b3: K4. For tail s2,3,4 exactly weighted counts per r: s2,t2...4 gives2+3+3=8; s3,t3,4 gives4+4=8; s4,t4 gives4. Thus tail20c. For g2 head each r allows t2...4 giving2+3+3=8, hence head≥8(1+c) (actually equality). For g≤1 head allows t1...4 giving2+2+3+3=10, hence head≥10(1+c). Both imply tail/head≤5/3<2.
+Thus H∈[1/3,2/3] in both actual sectors, fixed genuine incomparable B2,A2.
+
+## a2 all n,c,g in this residual
+If g≥b, covered by qq's actual P/Q argument. Else g<b. If b≥2, N=n−b+1≤3. On v≥b, only w2=S_v T,w3=Σ_{s=g}^v S_s, T=n−v+1. Put X=w2+w3,Y=(v+3)X+w3. Exact increments ΔX=R_{v+1}T, ΔY=(v+4)R_{v+1}T+X+S_{v+1}. Both nondecreasing. For v≥b≥2,
+(v+4)R_{v+1}≤(v+2)S_v
+because c1 gives S_v=v+1,R=1, and c2 gives S_v=2v+1,R=2. Also S_{v+1}≤(v+3)S_v. Since X≥S_v(T+1),w3≥S_v, these imply ΔY≤Y, i.e. adjacent ratio≤2. Moreover Y/X∈[v+3,v+4] increasing, so earlier prefix mass under X at least Y. Choose Q=Pr(y<B_n): N2 first rank or N3 first two ranks, lower≥1/3 by adjacent Y ratio≤2 (terminal ≤2 times preceding mass), upper≤2/3 by monotone X,Y. Fixed actual pair.
+
+Finally b1 and g<b implies g0. Let P=Pr(y<A3). Write N=n, S0=1. Over v=1..n, w3=S0+Σ_{s=1}^vS_s. Sector0 sum u2 mass N1=Σ S_v(n−v+1), sum u3 N2=N1+N. Thus N1≤N2≤2N1. In sector1 similarly N2≥N1 by reverse summation (v+4 vs s+3), and
+2N1−N2 = Σ_{s=1}^n S_s(n−s+1)(3s+4−n)/2 − Σ_{v=1}^n(v+4).
+All first-sum coefficients nonnegative since n≤4. Using S_s≥2, and triangular weighted mean s=(n+2)/3 gives lower 3N(N+1)−N(n+9)/2>0. Thus P between1/3 and1/2 in either actual sector.
+
+This completes all remaining low c,g actual cross rectangles; together ql,q n,qo,qp (c≥n−1,g≤2), qq (g≥n−1) covers every c∈[1,n+1],g∈[0,n] in actual m3,n3/4 double-variable family. For c=n+1 no forward edge and g0 the py guard applies; g1/2 are ql/qo. Neither arbitrary width2 (crosses involving A2 are not included) nor actual source count asserted.
