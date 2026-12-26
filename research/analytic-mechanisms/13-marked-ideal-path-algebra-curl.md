@@ -9216,3 +9216,203 @@ Two distinct genuine zeros in this D9 setting are exchangeable. Each already mis
 
 
 Independent source/math review: genuine fixed heads, one-sided private successor inclusion, literal internal order and actual predecessor/deadline guards retained. All comparisons are on the same original law. Independent rederivation confirms conditional FKG on the weak tuple lattice, all rank-price boundary inequalities, and zero-minimum exact W and rank-sector donor. Numerical diagnostic rows are nonbearing. Separate strict analytic subdomains only; earlier full finite structured A1/B9 proof remains the whole-size grade. No claim of all 16,868 all-C exits paperized. Theorem 1's explicit r,M threshold is cross-width/degree; Theorem 2 has no degree cap; Theorem 3 is genuine D9 with eight private names. The earlier common-follower ideal mechanisms are antecedents, not new count for replay.
+
+
+### 2015 common-head rank-polynomial donor (STRUCTURED) and 2019 elementary late-head min-gap theorem (strict)
+
+## 1. Transferable rank-polynomial theorem
+
+Work with the actual double-root partition \(A=\{a<x\},B,C\), with root \(b\) of \(B\). Let \(K\) be the common elements incomparable with \(x\), and \(O=C\setminus K\).
+
+Under NB use the original global strong order. The orientations \(b\to a\) and \(a\to h\) for every secondary head \(h\) follow directly. Indeed, after deleting \(a,x\), the retained word begins with \(b\). Write \(m\) for its length before the first ordinary common letter, capped at the terminal boundary, and \(t\) for one plus the length preceding its first common letter. Then \(2\le t\le m+1\), and
+\[
+Z=t(m+1)-\binom t2.
+\]
+The count \(N(a<b)=m+1\) is at most \(2Z/3\). Every secondary has retained rank at least two, so
+\[
+\frac{N(a<h)}Z\ge\frac{2m+1}{\binom{m+2}2}
+  \ge \frac{19}{55}>\frac13
+\]
+when \(m\le9\). These statements sum with the real completion weights.
+
+Choose three actual secondary heads in global order \(p\to q\to r\), or choose both genuine secondary heads \(p\to q\) when there are exactly two. Write \(H\) for their number. Delete these heads and \(a,x\), retaining **all** remaining letters in their literal word \(W\).
+
+The upper gaps are
+\[
+a:p_0,\qquad x:r_0,\qquad h:Y_h.
+\]
+The two chain marks have lower gap zero, and the selected heads have lower gap one. Here \(p_0\) precedes the first common, \(r_0\) precedes the first ordinary common, and \(Y_h\) precedes the first true retained successor of \(h\). A missing successor means the terminal gap.
+
+The genuine A2/B7 guards are
+\[
+r_0=1+n+d,\quad 0\le n\le6-H,\quad 0\le d\le2,
+\]
+\[
+p_0=r_0\quad(d=0),\qquad 1\le p_0\le n+1\quad(d>0).
+\]
+The marked heads consume two A incomparabilities and \(H-1\) other head incomparabilities. The remaining retained prefix before a successor contains \(b\) and incomparabilities. Thus \(Y_h\le9-H\). The analogous degree accounting for \(x\) gives \(r_0\le9-H\).
+
+For exactly two genuine secondary heads,
+\[
+\min(p_0,Y_p,Y_q)=1.
+\]
+The first retained letter after \(b\) is common, or it is a genuine follower requiring at least one of the two heads. The terminal possibility also satisfies the claim.
+
+No bound on \(r_0-p_0\) by \(d\) is used.
+
+### The common inequalities
+
+Write \(E_{ij}=3N(i<j)-2Z\) for the raw scores in this exact restoration. The following stronger inequalities hold for each retained word.
+
+| Guard | Global score \(S\) | Bound |
+|---|---|---:|
+| \(H=3,\;1\le p_0\le r_0\le6,\;1\le Y_h\le6\) | \(E_{xp}+E_{pq}+E_{qr}\) | \(\le-Z/6\) |
+| same | \(E_{px}+E_{xq}+E_{qr}\) | \(\le-Z/15\) |
+| same | \(E_{pq}+E_{qx}+E_{xr}\) | \(\le-Z/128\) |
+| same | \(E_{ap}+E_{pq}+E_{qr}+E_{rx}\) | \(\le-Z/625\) |
+| \(H=2,\;1\le p_0\le r_0\le7,\;1\le Y_h\le7,\;\min(p_0,Y_p,Y_q)=1\) | \(3E_{ba}+E_{ap}+E_{xq}\) | \(\le-Z/500\) |
+
+The first four cases correspond to the four possible global positions of \(x\) among \(p,q,r\). The fifth excludes \(x\to q\). Each selected score is fixed for the entire poset.
+
+The theorem transfers to **any B size and any width** satisfying these genuine gap guards. In particular the three-head conclusion works at \(\Delta\le9\) with any number of additional genuine secondaries retained in \(W\). The late-head conclusion requires the stated minimum guard. No automatic increase of the degree ceiling is claimed.
+
+### Exact polynomial construction
+
+Let \(h=H+2\) be the number of marks. Order their upper endpoints by a permutation \(\sigma\), resolving ties between \(a,x\) with \(a\) first. Write \(D_1,\ldots,D_h\) for successive endpoint differences, starting from zero.
+
+Take a literal marked permutation \(w\) with \(a\) before \(x\). Assign its marks a weakly increasing sequence of block numbers \(b_i\) from \(0,\ldots,h\), bounded above by their endpoint indices. Block zero is allowed only for \(a,x\). If \(c_j\) marks occupy positive block \(j\), their exact multiplicity is
+\[
+M_c(D)=\prod_{j=1}^h\frac{D_j^{\overline{c_j}}}{c_j!}.
+\]
+Here \(D^{\overline c}=D(D+1)\cdots(D+c-1)\). This counts weak gaps inside each block. Every physical tie permutation already appears separately in \(w\).
+
+For a forward path \(s\) define
+\[
+f_s(w)=\sum_{ij\text{ consecutive in }s}
+       (2-3[\,i\text{ before }j\,]).
+\]
+The four negative scores \(F=-S\) use paths \(xpqr,pxqr,pqxr,apqrx\). For the late-head price the weight is
+\[
+f=10-9[b_a>0]-3[a<p]-3[x<q].
+\]
+The indicator \(b_a>0\) is exactly \(b<a\) in the restored physical word.
+
+Consequently
+\[
+F=\sum_{w,b}f(w,b)M_c(D),\qquad Z=\sum_{w,b}M_c(D).
+\]
+
+### Common analytic donor inequality
+
+For \(h=5\) put
+\[
+D_i=[i=1]+5y_i,\qquad W=y_1+\cdots+y_6=1,
+\]
+where \(y_6\) is the nonnegative slack. For \(h=4\) put \(y_1=0\), \(D_i=[i=1]+6y_i\), and \(W=y_2+\cdots+y_5=1\). These parameterize the entire respective real simplexes.
+
+For each price denominator \(L\) from the table homogenize \(120(LF-Z)\) to degree five. Each block factor in the sum becomes
+\[
+\frac{120}{\prod c_i!}\,
+W^{5-\sum c_i}
+\prod_i\prod_{j=0}^{c_i-1}
+\bigl(([i=1]+j)W+(10-h)y_i\bigr).
+\]
+Multiply by \(Lf-1\) before summing.
+
+Take the coefficientwise minimum over endpoint orderings, separately for each of the five polynomials. This lower polynomial is valid for all endpoint orderings on the nonnegative orthant. It never changes the selected comparison score.
+
+The first two lower polynomials have strictly positive coefficients. In the remaining three, every negative term lies in a single power \(T^k\), with no first-coordinate or slack factor.
+
+| Price | \(T\) | \(k\) | Negative coefficients |
+|---|---|---:|---:|
+| \(pqxr\) | \(y_2\) | 2 | 5 |
+| \(apqrx\) | \(y_2\) | 1 | 8 |
+| late | \(y_4\) | 3 | 2 |
+
+Let \(A,C\) collect the coefficients of \(T^{k-1},T^{k+1}\) on that same face, and \(B\) the absolute values of the negative coefficients of \(T^k\). All other terms are nonnegative. It suffices to prove
+\[
+T^{k-1}(A-BT+CT^2)\ge0.
+\]
+By the arithmetic-geometric mean inequality this follows from \(4AC-B^2\ge0\).
+
+For the third and fifth prices the discriminant polynomial is coefficientwise positive. For the fourth, call its remaining variables \(s_1,s_2,s_3\). On each of the three cones where \(s_i\) is least, substitute \(s_j=s_i+z_j\) for \(j\ne i\). Every resulting coefficient is positive.
+
+This is an algebraic sign proof on continuous simplexes. The only finite component in it is formal expansion of the endpoint-order polynomials and their coefficients. The exact minimum coefficients are
+```
+first price           66600
+second price          32700
+third discriminant    766821267360000
+fourth discriminant   7746547933440000
+                      7746547933440000
+                     21504043857600000
+late discriminant     1155198643200
+```
+
+I would archive this as a **common analytic donor theorem with an exact symbolic coefficient audit**. Under a convention requiring fully hand-derived coefficient signs for STRICT, retain STRUCTURED for the symbolic audit. There is no finite enumeration of the former cap rows in this proof.
+
+## 2. Elementary late-head alternative
+
+For the basic late-head closure the quantitative \(Z/500\) margin is unnecessary.
+
+Let the successive cap differences be \((1,u,v,w)\) with \(u,v,w\) nonnegative integers and \(u+v+w\le6\). Write \(F=-(3E_{ba}+E_{ap}+E_{xq})\).
+
+Expanding the four-mark rising-factorial formula gives the following two lower polynomials for \(2F\), with coefficientwise nonnegative remainders.
+
+When the two smallest endpoints are \(a,p\), in either order, use
+\[
+P=34+27u+25v+5u^2+9uv+3v^2-uv^2
+   -w(2u^2+4uv+8u+6v).
+\]
+For each of the other eight endpoint orders use
+\[
+D=34+27u+5u^2+9uv+18v
+-u^2(u+3v+2w)-4uv(v+w)-2uw.
+\]
+
+The second satisfies
+\[
+D\ge34+u(u^2-7u+15)+3v(u-2)(u-3)\ge34,
+\]
+using \(w\le6-u-v\) and integrality of \(u\).
+
+In the first, substitute \(w=6-u-v\) for its lower bound. The resulting expression is
+\[
+2u^3+6u^2v+u^2+3uv^2-uv-21u+9v^2-11v+34.
+\]
+At \(u=0,1\) this is respectively \(9v^2-11v+34\) and \(12v^2-6v+16\). For \(u=2+t\), \(t\ge0\), it is
+\[
+12+7t+13t^2+2t^3+11v+23tv+6t^2v+15v^2+3tv^2.
+\]
+Thus \(F\ge6\). This gives the old absolute margin using only a cubic calculation and the genuine minimum guard.
+
+
+The elementary exactly-two-head late q price −(3E_ba+E_ap+E_xq)=F can be paper-verified by displaying explicit positive polynomial remainder identities for 12 genuine endpoint orders (upper differences 1,u,v,w, total<=7; actual min(p0,Yp,Yq)=1). Below 2F−P for first two endpoints a,p in either order, else 2F−D, direct rising-factorial expansion; each polynomial manifestly nonnegative. x denotes actual α as author, symbols u,v,w nonnegative. 
+axpq: 5u³+5u²v+22u²+2uv²+2uvw+3uv+30u+6v²+6vw.
+axqp: previous +6u²w+18uw+12w.
+apxq: 4u³+8u²v+22u²+5uv²+2uvw+21uv+6uw+30u.
+apqx: previous +12u²w+12uvw+30uw+18vw+22w.
+aqxp: axqp+12u²v+12uv²+12uvw+42uv+22v.
+aqpx: aqxp+6u²w+12uw+10w.
+paxq: 0.
+paqx: 4u²w+6uvw+26uw+18vw+22w.
+pqax: u³+5u²v+4u²w+5uv²+6uvw+10uv+20uw+2v²+4vw+6v+22w.
+qaxp: 6uw+13u+6v²+6vw+22v+12w.
+qapx: qaxp+u²w+5uw+10w.
+qpax: 2u²v+u²w+5uv²+6uvw+uv+11uw+13u+2v²+4vw+6v+22w.
+The two basic P,D are explicitly in author §2. Root symbolically independently confirmed D(u,v,6−u−v) minus its displayed lower equals 2u²+2uv; u²−7u+15 positive discriminant negative; integer (u−2)(u−3)≥0. P substitution and u0/1/u=2+t expressions match, all positive by discriminants/positive monomials. Hence elementary fixed late-head min-gap guard analytically strict with these transparent constant-role polynomial identities, no native cap sign checks. 
+Independent source review: actual p0,r0,Y mark deadlines, b sole lower of genuine secondaries, actual exactly-two min(p0,Yp,Yq)=1. Price fixed per original head orientation. Four H3 simplex symbolic coefficient minima are still STRUCTURED; the exactly-two late-q elementary positive remainder identities above are strict for the basic original price, not the stronger quantitative Z/500 symbolic margin. No whole A2/B7 paperization or new mathematical credit.
+
+### 2021 true nested lower two-mark ≤5 conditional theorem (STRUCTURED, arbitrary width/degree)
+
+Let P finite poset with actual antichain Q size w≥3, distinct q1,q2,q3 in Q. Every outside name is a genuine lower or upper with nonempty support Q (max antichain suffices). Every lower supports all marks except possibly q1,q2; at most five distinct actual nonneutral lower names, each misses q1, either R-type misses q1 only or T-type misses q1,q2. All other lowers full neutral. Every upper supports q1,q2,q3 (may omit any other marks, arbitrarily many true upper/neutral labels). Then P has a balanced pair. Same genuine dual. No restriction on w or Δ or total omission count. All actual opposite supports meet q3, so every lower<every upper. Lower-side genuine common core C one primitive gap from last lower to first upper (actual 0/1 boundary if absent). Last full lower neutral l actual (or true lower boundary). In literal lower exterior word active suffix nonneutral count n≤5, t trailing T after last R (if no active R, all active T). W1=C+A1,W2=C+A2,W3=C, A1 Gamma rank n,A2 terminal subset rank t; every other Q mark W_j=C+B_j, B_j right private upper tail. All primitive unit-exponential gaps independent; original actual order-simplex common homogeneous denominator degree w. Upper factor E[∏_{j≥4}(C+B_j)|C] polynomial with nonnegative coefficients (positive primitive monomial expansion, independent lower). W3=C, so upper monomials yield positive Gamma shapes c=2,3,...,w-1 (when w=3 just2). Proving every fixed lower price nonnegative for ALL c≥2 suffices, even real c extension verified. No equality of normalized word weights.
+Under no-balance every incomparable pair has original strong direction probability>2/3; transitive by union bound, extends all actual relations. q1,q2,q3 automatically strong q1≺q2≺q3 because windows nested with same right endpoint imply forward probability≥1/2. No assumed global order of other Q marks needed. If R=0, q1,q2 equal windows; if T=0,q2,q3 equal windows, gives balance. For R greatest (always if |R|=1), fixed P(q1<R*)=m12 by literal last R endpoint (0 if inactive); any fixed R comparison≤m12. Bound m12≤5/(5+3)=5/8: Dtail=A1−A2 rank≤5 independent of C,A2; W2=C+A2 one monomial tilt adds1 to shape c+t≥2, raw A12/D=d/(d+c+t+1). Positive upper mixtures preserve bound. NB m12>1/3 so greatest balanced; otherwise all R≺q1. For T greatest (always if |T|=1), fixed P(q2<T*)=m23, any T≤m23. If R≥2 then |T|≤3. Expand W1=C+A1=C+A2+Dtail; its monomial tilt adds≤1 to A2 shape≤3, C shape≥2, ratio m23≤4/(4+2)=2/3, so greatest balanced; otherwise all T≺q2. If R=1 already handled; if T=1 bound≤2/(2+2)=1/2.
+Thus true remaining types (r,t)=(2,2),(3,2),(2,3), both R and T no greatest. Need at least first T≺q1 under NB. For T2 compare sum P(q1<T_i): under C shape c≥2, W2 one primitive tilt, E W1=n+c+1. If at most one active and n≤1, numerator≤n+1; otherwise if not both active T last two, prefix sum≤2n−2, tilt adds≤2 ⇒ ratio≤2n/(n+3)≤5/4. If both T last two, prefix sum2n−1, W2=C+A2 rank2 tail, tilt increment (2+1)/(c+2)≤3/4 ⇒ ratio≤39/32<5/4. So sum<4/3; at least one T≺q1. For T3, if all three active prefix sum≤3n−3, one W2 tilt adds≤3; ratio≤3n/(n+3)≤15/8<2; with at most two active ≤(2n+1)/(n+3)<2 (one active also). Thus at least one T≺q1. Label R1≺...≺R_r, T1≺...≺T_t by true original strong order, T1≺q1. 
+True finite local generator (fixed size≤5, independent w,Δ): labels 0..r−1 R and r..r+t−1 T, q1 tag r+t. Actual H possible forward edges within R/T (by strong labels) and all R→T (T→R impossible via support inclusion). Enumerate all binary edge subsets, require transitivity and neither class has actual greatest (last class label cannot above every earlier label). Enumerate all permutations preserving R and T internal strong order, insert q1 after all R and T1, retain H compatible. For each H enumerate all H-legal literal lower permutations of nonneutral names and cuts p=0..r+t, group by fixed actual inactive prefix tuple. True actual lower nonneutral cannot precede full-neutral comparable (support inclusion), so after actual last full lower neutral every H-legal suffix permutation is legal for fixed actual inactive word and neutral word. All actual neutral counts/weights remain common actual denominator, extra unrealized groups harmless. No per-group choice. Counts:
+R2T2 H16, strong templates9, compatible63, typed prefix groups1989.
+R3T2 H197, strong14, compatible961, groups75793.
+R2T3 H197, strong19, compatible1469, groups116437.
+Exact raw lower moment coefficients in C: D_l=C²+(n+t_tail)C+t_tail(n+1). Raw signed A12=(n−t_tail)(C+t_tail), A13=nC+t_tail(n+1), A23=t_tail(C+n+1). For q1 before ext i at rank p_i (0 inactive), N_i=p_i(C+t_tail)+max(0,p_i−(n−t_tail)); for q2 before T_j numerator N'_j=k_j(C+n+1), k=max(0,p_j−(n−t_tail)). These replace actual mark interval by clipped prefix and integrate true lower tails. Q-pair B=D_l−3A. Ext≺q price B=6N−2D_l, reverse q≺ext B=4D_l−6N. Lower ext pair B=−2D_l if literal order agrees with true strong direction else4D_l. Sum all same-prefix literal polynomial rows exactly (distinct physical identities). Vector order: B12,B13,B23; all r+t q1-vs-ext in label order oriented by actual strong template; all t T→q2; all lower ext pairs lex oriented by true strong template. 
+For each fixed actual H+strong template choose first bank vector passing ALL actual prefix groups, with raw score P(C)=a+bC+dC². Exact integer check f(2)=a+2b+6d≥0, d≥0, b+5d≥0. For all real c≥2 f(c)=a+bc+d c(c+1) nonnegative since derivative b+(2c+1)d≥0. Thus independent arbitrary upper polynomial degree. Real c verification stronger than needed; actual c integer. All typed profiles pass min coefficient check0: 63/961/1469, with 8/6/24 fixed nonnegative integer price vectors below. Candidate generation via LP diagnostic only; proof exact integer checks. Comparable actual ext pair may be in price (then margin1>1/3), no unsupported actual incomparability assumption. Price chosen once from H+actual strong order, independent actual upper word, neutral word, c and w. NB every positively weighted original B has strictly negative global mean, contradiction. 
+BANKS=[{"name":"R2T2","bank":[[0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[1,0,2,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,1,0,1],[2,0,5,0,0,0,0,0,0,0,0,0,1,0,0],[6,0,4,0,0,0,2,0,0,1,0,0,1,0,1],[3,0,4,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,1,0,0,0,0,1],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],"occ":{"0":28,"1":6,"2":3,"3":4,"4":5,"5":9,"6":6,"7":2}},{"name":"R3T2","bank":[[1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,0,5,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,5,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,1]],"occ":{"0":92,"1":357,"2":88,"3":254,"4":120,"5":50}},{"name":"R2T3","bank":[[0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[10,0,6,0,0,0,0,2,0,0,0,0,1,0,0,1,0,0,1,1,1],[14,0,15,0,0,0,0,3,0,0,0,0,0,0,0,1,1,0,0,0,2],[9,0,11,0,0,0,0,2,0,0,0,0,0,0,0,0,1,1,1,0,0],[4,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1],[6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0],[9,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,0,0],[5,0,7,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1],[6,0,2,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0],[2,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0],[7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1],[13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0],[11,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,1,0,0],[2,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1],[10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0,0],[13,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,1],[7,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,0,0],[5,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,1],[6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0],[4,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0]],"occ":{"0":388,"1":508,"2":8,"3":38,"4":18,"5":15,"6":184,"7":14,"8":13,"9":85,"10":48,"11":4,"12":24,"13":13,"14":3,"15":24,"16":1,"17":8,"18":5,"19":27,"20":21,"21":5,"22":3,"23":12}}]
+This proves whole true nested lower ≤5 theorem conditional independent review, not whole conjecture. Finite small local generator with degree/width-independent guarantee, strict analytic only zero/singleton/greatest guards. 
+Independent source and exact replay: genuinely actual antichain, every exterior lower/upper has nonempty support, common q3 implies every lower below every upper; ≤5 actual omitted lower labels with the stated nested two types, true inactive prefix and active suffix after last full neutral. Positive upper monomial mixture merely raises Gamma shape c≥2. Independent generator confirms 63/961/1469 compatible H/strong templates,1989/75793/116437 groups, all occupancy vectors, f(2),d,b+5d nonnegative, zero failures. Finite local generator bears proof for residual (2,2),(3,2),(2,3), hence STRUCTURED (zero/singleton/greatest guards analytic). Genuine global dual also valid. No entire conjecture or W5 size upgrade.
