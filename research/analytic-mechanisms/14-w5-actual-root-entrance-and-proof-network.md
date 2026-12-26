@@ -20081,3 +20081,105 @@ Prospective mechanism use: Ch13/L2 actual common triangle lower and prefix conca
 For e∈U2, same genuine pX sole ancestor and true y2→p original pos2. Source1910 gives b=min(n+[k≤n],l), n≤7, C≤6, e slot l up to10. Replace b0 by min(n,l)≤7. Any extra j>b0 can occur only if k≤n and j=n+1>k. All other common triangle transitions identical, same N≤7, fixed S+H_y2p uses only original source valid incomparable y2/p (not e/y2). Every step of proof above unchanged; thus 1910 U2 M6/7 pos2 strict as well. Genuine cross-support transfer, no cap tests.
 
 Exact 1910 source readback: p genuine X-min, sole strict ancestor of e in V, true p<e. Original y1⇒y2⇒p (pos2); U1 e therefore must be after y2 in strong order, U2 comparable. Four distinct widened M6/7 U1/U2 pos2 guard rows newly strict, disjoint from 2149/2151/2152. Signed original count with j≤k uses −Z; retained smaller common triangle algebra only decreases the price, since excluded slots and increased x have positive effect. Concavity in actual prefix length N and exact small b binomial polynomial prove strict without finite signs. Consequently all original U1 pX orientation guards and U2 pos1/2 are strict by previous 2149/2151/2152 and this theorem; U2 pos0 further source remains separately mixed grade, no whole h0 or size upgrade.
+
+
+### Fork-up C3 V2 final two actual immutable groups, strict complete (2021/35)
+
+# Fork-up C3 V2 two remaining groups: actual chain-slot donor, strict
+
+Source: Chapter 14 immutable NEON3-009 residual source V2, exact original strong merge pq12s3, support triples (p,empty,pq) and (p,empty,pqs). The latter means c3 also waits s. Let c=c1, d=c2, t=c3. Actual b<p,q<s, p parallel q, a incomparable all B, C all above a,b. The actual strong arrows p→q, q→c, c→d are genuine incomparable in both source groups.
+
+Define V2 as the actual nonminimum common names above d, incomparable c and q. Such names also incomparable t and s (t waits q, s above q, no C→B). If V2 nonempty, select once an actual minimal y in V2. Every actual C-nonminimum predecessor of y would also belong to V2: it cannot lie above c or t, hence lies above d; it cannot wait q. Minimality excludes it. Thus the exact actual C predecessors of y are just d. Its actual strict lower set is {a,b,d} plus p if y waits p; all other B heads incomparable y. In particular y is genuinely minimal among nonminimum C names. No change to the original selected y of NEON3-009.
+
+## 1. V2 empty — fixed 2E_pq+E_qc
+
+Delete c,d,t, freeze true C-nonminimum word σ. Let k1,k2,k3 be the true raw weak gap caps of c,d,t, and Q the true raw q cap. At least one k is zero, since the first retained C name is above some actual C minimum (or all k=0 if no retained name). If k2=0, k1>0 and Q>0, first retained nonminimum name is above d but incomparable c,q, hence belongs to V2. Thus V2 empty implies min(k1,Q)=0 whenever k2=0.
+
+Restore all three actual minima in their true gap prefixes with every actual tied named order. Restore private fork heads and two roots with the genuine literal weights. For each actual full C word, let k be the physical zero-based c rank, p,q,K physical head cutoff gaps (before first successor). Set Z its true extension count, N=N(q<p), F=N(q<c). The fixed score divided by 3 is F−2N. For s physical gap0 contribution is zero; for g>0 set A=min(p,g), B=min(q,g), use actual head formulas
+H_g=8+3A+3B+2AB+2min(A,B),
+N_g=4+3A+2Σ_{h=1}^A min(B,h),
+F_g=8+3A+(3+2A)min(B,k)+2min(A,B,k).
+Then F_g−2N_g=−3A+(3+2A)min(B,k)+2min(A,B,k)−4Σ_{h=1}^A min(B,h).
+
+If either k1 or k3 is raw zero, one of c,t is in initial restored block. If c first, p=0,k=0, score0. If t first, p=q=0, F=Z and N=Z/2. If d first, then either c or t second. If t second, p=q=1 and c rank≥2, again F=Z and N=Z/2 by symmetric actual p/q gaps. If c second, p=1,k=1, q≥2; the displayed positive-gap formula is zero. These cases also cover empty σ and all ties. If only k2 raw zero, V2 empty forces Q=0. Then d first, actual q=1, p≥1,k≥1; formula equals 5−5A≤0 on every positive gap. Thus fixed score nonpositive pointwise under exact original counts, contradicting its original two strong incomparable arrows.
+
+## 2. V2 nonempty — fixed E_cd, alternative exact grouping of the same selected y restoration
+
+Fix the one y above. Delete a,d,y,q,s, retaining b,p,c,t and every other actual name. Freeze an arbitrary literal true extension W0 of the retained poset. It starts b (unique root). Number retained positions after b from 1, with weak gap i after i retained names. Let h be p rank, l be c rank, so l≥h+1≥2.
+
+Let Q and S be raw q and s caps in W0, i.e. number of retained names after b before first actual successor (end sentinel if none). Q≤S since q<s. Since actual q misses a,d,y, its raw cap Q≤6 by degree9 (all retained names before its first actual successor are incomparable q). Actual s also misses a,d,y, with only retained lower p besides b, hence S≤7. Restore q in any i=0..Q and s in any j=max(h,i)..S. If tied, unique actual q<s order. Every such insertion is a true extension of P minus a,d,y, with all genuine successor and predecessor constraints; conversely every such extension is counted exactly once. We call it W. Denote L rank c in W after b, T number of B labels after b before first actual retained C name. Since c is retained common, T≤min(3,L−1).
+
+Now define raw d,y cutoff caps v0,w0 in W0 before first actual retained successor. d has no retained strict lower besides b (a deleted). Since q,s are excluded and incomparable d, v0≤7. y has only retained lower p if it waits p, besides b; q,s both excluded and incomparable y; thus w0≤7+ε where ε=1 if y>p else 0. Actual d<y gives v0≤w0. In W after q/s restore the caps are exactly
+V=v0+[i≤v0]+[j≤v0], Wcap=w0+[i≤w0]+[j≤w0].
+Thus V≤9,Wcap≤9+ε,V≤Wcap. Let F=rank p in W if ε=1, else F=0; hence F≤L−1.
+
+Restore actual d in gap g=0..V; restore actual y in gap r=max(g,F)..Wcap. At same gap unique order d<y. These are precisely all actual placements since the only deleted relation among d,y is d<y and any actual p<y is retained. Their first successors and retained predecessor floors are respected. Finally restore a before every C and incomparable to private B, in exactly 2+min(g,T) positions: either before b, or after b in a gap before both the first retained C and d. This is the same true root restoration count as the original fork proof, with no equalization of retained words.
+
+For fixed W the total weight of d at gap g is therefore
+w_g=(2+min(g,T))(Wcap+1−max(g,F)).
+The event d<c is exactly g<L. Write G=sum of w_g over g<L, H=sum over g≥L (both restricted g≤V). The exact original score E_cd = H−2G, because 3N(c<d)−2Z=H−2G. We will pool this same fixed score over each actual q/s orbit and one disjoint c3 relocation donor where needed. This retains the complete original selected y restoration; it merely changes the order of summing the same actual marked extensions.
+
+## 3. Every W with L≥3 contributes strictly negatively
+
+If V<L all mass good. Otherwise V≥L, Wcap≥V. The ratio H/G is nondecreasing in V (adds only bad terms); Wcap (each bad/good pair of factors (Wcap+1−max(g,F)) has nondecreasing ratio as Wcap increases, since larger g has larger subtracted constant); T (the ratio of new-to-old factors 2+min(g,T) is nondecreasing in g); and F up to L−1 (reduces only good low terms). This follows by cross multiplication on every bad/good pair, or monotone multiplicative reweighting. Thus for fixed L worst ratio occurs at V=9,Wcap=10,T=min(3,L−1),F=L−1, an algebraic upper bound containing both actual support possibilities. If L>9 all mass good. If L=3, worst G=9(2+3+4)=81, H=4(8+7+...+2)=140, hence H<2G. For 4≤L≤9, worst G=(12−L)(5L−6), H=5(10−L)(13−L)/2. Hence
+2G−H=−25L²/2+379L/2−469>0,
+a concave quadratic positive at L4 (89) and L9 (224). So the exact original score for every W with L≥3 is strictly negative.
+
+Consequently any W0 with l≥3 is entirely strict, because q/s insertion cannot lower rank c. The only possible debt is l=2,h=1; then the retained beginning is literally b,p,c, and the first retained C name is c.
+
+## 4. Pool actual q/s orbit when W0 begins b,p,c
+
+In this guard q placement i=0 or1 followed by s j=1 gives L=4,T=3; q i=0 or1, s j≥2 gives L=3,T=2; q i≥2 and s j≥i gives L=2,T=1. The p rank F (if ε=1) is2 for i0,1 for i1 or any bad i≥2. If Q=0 every W has L≥3, so suppose Q≥1. Both L4 donors are legal; both L3 donor columns j=2..S are legal, exactly 2(S−1) true words. There are
+N=(Q−1)(2S−Q)/2
+bad words (sum j=i..S for i=2..Q), with Q≤min(6,S). They are disjoint actual named placements. Let v=v0+2,w=w0+2, so v≤9,w≤10 (w≤9 if ε=0), v≤w.
+
+### 4a. Common debt estimate
+For L2, T1, F1 (ε=1), when V≥2 the exact E_cd is
+D(V,Wcap)=(3V−13)Wcap−3V(V−1)/2.
+This follows from G=5Wcap and H=3 Σ_{g=2}^V(Wcap+1−g). If F0 instead, subtract4 (G increases2).
+If V≤1 all good. For 2≤V≤5 the formula is nonpositive since Wcap≤10. Therefore any positive debt requires V≥6. In that range the score increases with Wcap (positive coefficient), and with V at fixed Wcap since each added bad term has nonnegative weight. Comparing to v,w (both at least V,Wcap) gives the upper debt
+D=(3v−13)w−3v(v−1)/2
+or D−4 when ε=0. If this value is nonpositive there is no debt and the L≥3 words give a strict negative sum. Henceforth D>0, v≥6 (or D−4>0 for ε=0).
+
+### 4b. Common L3 and L4 reserves
+
+Since v≥6, v0≥4, w0≥4. On every donor q i0 or1, q lies within both raw cap prefixes, so both V,Wcap are at least v−1,w−1 and at most v,w. On L4 donors both q and s are within both prefixes, hence V=v,Wcap=w exactly.
+
+For an L3 donor T2,F2, the exact E_cd polynomial is
+A0(V,Wcap)=(4V−26)Wcap−2V²+2V+22.
+Indeed G=9(Wcap−1), H=4 Σ_{g=3}^V(Wcap+1−g). If F1, G increases5, score subtracts10. If ε=0,F0, G increases7, score subtracts14. Because V≥v−1≥5, all lower good gaps are present; raising V to v adds only bad terms of nonnegative weight (if Wcap=v−1 the extra V=Wcap+1 term is zero, hence algebraically harmless). Then maximizing Wcap over [w−1,w] gives a common upper
+A=(4v−26)w−2v²+2v+22+(26−4v)_+.
+For an L4 donor T3,F2, G=14Wcap−19, H=5 Σ_{g=4}^V(Wcap+1−g), giving exact score at V=v,Wcap=w
+B=(5v−43)w−5v²/2+5v/2+53.
+F1 subtracts10 and F0 subtracts14, again by direct first two gap weights.
+
+Consequently the entire actual q/s orbit score is at most
+N D+(S−1)(2A−10)+2B−10                         (ε=1),
+or
+N(D−4)+(S−1)(2A−28)+2B−28                    (ε=0).
+Each donor has been counted exactly once. The second bound is no larger than the first.
+
+### 4c. Symbolic signs: only one extreme raw tuple family could owe debt
+
+For 6≤v≤8, D≤26: increasing w to10 gives the quadratic −3v²/2+63v/2−130 increasing on [6,8], value26 at8. Also A≤−30. For v6 directly use w≥v and coefficient4v−26=−2 to get A≤−48; for 7≤v≤8 increase w to10, giving −2v²+42v−238 increasing on [7,8], value−30 at8. B≤−100: 5v−43<0, use w≥v to get convex quadratic 5v²/2−81v/2+53, maximum at endpoints v6,v8 equals−100. Since N≤S(S−1)/2≤(7/2)(S−1), entire upper ≤26·(7/2)(S−1)−70(S−1)−210≤−84<0.
+
+For v9,w9, D=18,A=−32,B=−109, so upper≤18·(7/2)(S−1)−74(S−1)−228<0. This includes all possible ε=0 with v9. For v9,w10 only ε=1 is possible. Then D=32,A=−22,B=−107, and upper
+32N−54(S−1)−224.
+For S≤6 use N≤3(S−1), giving ≤42·5−224=−14. If S=7 and Q≤4, then N≤15 by its increasing arithmetic sum, giving ≤480−324−224=−68. Only S=7,Q=5 or6 may remain; their upper is respectively 28 or92. These imply exact raw v0=7,w0=8, ε=1. No integer cap scan bears these inequalities.
+
+## 5. Genuine disjoint c3 relocation donor for this extreme
+
+In an exceptional W0, since v0=7 saturates the actual d degree budget (after removing its two incomparable q,s), every retained name incomparable d must lie among first seven positions after b. In particular t=c3 lies among those seven, because t incomparable d and retained; q<t implies rank(t)≥Q+1≥6. Thus t is at rank6 or7. If t waited s, S≤rank(t)−1≤6, contradicting S7. The extreme is possible only for pq support (t incomparable s), never pqs.
+
+Move this actual t within W0 to immediately after p, before c. This is a true retained extension: t is an actual C minimum whose only retained strict predecessors are b,p (a,q deleted; s not its predecessor), and all crossed names were before t and cannot be successors of t. This changes no other retained relative order. It stays within the first seven positions, so raw v0,w0 remain7,8 because t incomparable d,y and moved before both first successor cutoffs. S remains7 because t incomparable s and moved inside its original prefix. The new Q equals1: t is first q successor at rank2, p incomparable q before it. In the resulting donor W0, c rank3, p rank1.
+
+Every q/s restored word in this donor has L≥3 and hence negative score by Section 3. Use just the actual subfiber q i0,s j1: this gives V9,Wcap10,L5,T3,F2. The exact good weight is 2·9+3·9+4·9+5·8+5·7=156, the bad weight 5(6+5+4+3+2)=100, so score 100−2·156=−212. This donor reserve pays all its potential exceptional preimages: from a given donor retained word, reversing the move of t leaves exactly at most two choices of its original physical rank (6 or7), with every other retained relative order fixed. Each bad fiber owes at most92, so total ≤184<212. Distinct donor W0 words have disjoint actual original full extension fibers; the chosen reserve is paid once only. Donors cannot themselves be exceptional since c rank3. All other actual W0 score pools strictly negative. Therefore the total original E_cd is negative, contrary to the original strong c→d comparison. No local comparison price is changed anywhere.
+
+This completes both exact immutable V2 groups, combining the V2-empty and nonempty structural guards. Mathematical ingredients: L0 fixed original two prices chosen by actual V2 emptiness only; L1 actual degree and minimal V2 support; L2 exact named chain y/c2 and root slots; L5 common conditional rank debt bound and disjoint real c3 relocation donor, with at most two preimages. The old per-cap sign kernels are wholly replaced by the above scalar monotonicity, arithmetic progression and quadratic inequalities.
+
+## Clarification of the exact V2-empty initial block partition
+
+The raw cap being positive does not require its actual restored gap to be positive. Apply the pointwise cases in Section 1 to the **actual restored gap-0 block**, not to the raw zero caps alone. If either c or t is actually in gap0, the first actual C name is c, t, or d; when it is d, the second actual C name in that same initial block is c or t. The four exact initial-rank cases already proved apply irrespective of the raw cap values of those marks. If neither c nor t is actually in gap0, d must be the sole actual gap-0 mark (the actual first retained nonminimum name is above some minimum); since a raw zero cap forces actual gap0, then k1,k3>0 and k2=0. The source V2-empty guard forces Q=0. In precisely this remaining case, the first retained actual name is a q-successor, so after restoring d alone before it q's physical cutoff is 1; any later c3 rank is at least 2 and cannot tighten this. Also p≥1, physical c rank k≥1. Hence the same formula gives 5−5A≤0. If the retained nonminimum word is empty, all raw cutoffs are zero and the first block contains all three, already handled. This is an exhaustive actual slot OR with no extra structural assumption.
+
+
+Independent source readback of original NEON3-009 first legal and successful selector V2 exact residual pq12s3 (1,0,3),(1,0,7), p=1,q=2,s=4. The actual empty initial block clarification is part of the proof and replaces the earlier overly terse raw-cap wording. Actual minimal y has only C predecessor d and optional p among nonroot B predecessors, same original structural guard; true q/s and d/y restore laws, monotone H/G bounds, extreme t rank6/7 move and at most two inverse s-orbits reviewed. The analytic donor −212 covers at most184, distinct literal exterior fibers; all other groups negative. Both rows disjoint from R1–16. **Fork-up C3 now 630/630 strict (100%)**, 630/630 math; R1–16 and V2 genuine source OR complete. C3 edge+isolated already1764/1764 strict, star205/205 strict; no whole A1/B4 size-grade upgrade because larger C shell and other structured guards remain. 
