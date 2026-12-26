@@ -9416,3 +9416,258 @@ For each fixed actual H+strong template choose first bank vector passing ALL act
 BANKS=[{"name":"R2T2","bank":[[0,0,0,0,0,0,1,0,0,0,0,0,0,0,0],[1,0,2,0,0,0,0,0,0,0,0,0,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,1,0,1],[2,0,5,0,0,0,0,0,0,0,0,0,1,0,0],[6,0,4,0,0,0,2,0,0,1,0,0,1,0,1],[3,0,4,0,0,0,1,0,0,0,0,0,0,0,0],[5,0,0,0,0,0,0,0,0,1,0,0,0,0,1],[1,0,0,0,0,0,0,0,0,0,0,0,0,0,0]],"occ":{"0":28,"1":6,"2":3,"3":4,"4":5,"5":9,"6":6,"7":2}},{"name":"R3T2","bank":[[1,0,2,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0],[6,0,5,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,1],[5,0,5,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,1]],"occ":{"0":92,"1":357,"2":88,"3":254,"4":120,"5":50}},{"name":"R2T3","bank":[[0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0],[10,0,6,0,0,0,0,2,0,0,0,0,1,0,0,1,0,0,1,1,1],[14,0,15,0,0,0,0,3,0,0,0,0,0,0,0,1,1,0,0,0,2],[9,0,11,0,0,0,0,2,0,0,0,0,0,0,0,0,1,1,1,0,0],[4,0,8,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,1],[6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,1],[3,0,5,0,0,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,0],[9,0,0,0,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,0,0],[5,0,7,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,1],[6,0,2,0,0,0,0,1,0,0,0,1,0,0,0,0,1,0,0,0,0],[2,0,5,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0,0],[7,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0,1],[13,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,1,0,0],[11,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,1,0,0],[2,0,4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0],[4,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,1],[10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,3,0,0,0],[13,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,1],[7,0,1,0,0,0,0,2,0,0,0,0,0,0,0,0,0,1,0,0,0],[5,0,10,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1,0,1],[6,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,0,0],[4,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0]],"occ":{"0":388,"1":508,"2":8,"3":38,"4":18,"5":15,"6":184,"7":14,"8":13,"9":85,"10":48,"11":4,"12":24,"13":13,"14":3,"15":24,"16":1,"17":8,"18":5,"19":27,"20":21,"21":5,"22":3,"23":12}}]
 This proves whole true nested lower ≤5 theorem conditional independent review, not whole conjecture. Finite small local generator with degree/width-independent guarantee, strict analytic only zero/singleton/greatest guards. 
 Independent source and exact replay: genuinely actual antichain, every exterior lower/upper has nonempty support, common q3 implies every lower below every upper; ≤5 actual omitted lower labels with the stated nested two types, true inactive prefix and active suffix after last full neutral. Positive upper monomial mixture merely raises Gamma shape c≥2. Independent generator confirms 63/961/1469 compatible H/strong templates,1989/75793/116437 groups, all occupancy vectors, f(2),d,b+5d nonnegative, zero failures. Finite local generator bears proof for residual (2,2),(3,2),(2,3), hence STRUCTURED (zero/singleton/greatest guards analytic). Genuine global dual also valid. No entire conjecture or W5 size upgrade.
+
+
+### 2025/26 — genuine paired monotone single-crossing donor, exceptional P (strict)
+
+### 1. Genuine source and reduction
+
+Use the actual A2/B7 exceptional P source from the signed whole A2/B7 assembly in Chapter 14.
+
+We have
+\[
+ A=\{a<x\},\qquad K=\{u,v\},\qquad
+ D(u)=D(v)=\{a,b,p\},
+\]
+where \(b<p\) is a genuine secondary relation. The two omissions \(u,v\) are incomparable. Use their original global orientation \(u\to v\).
+
+Write \(O=C\setminus K\). Each of \(u,v\) misses \(x\), the other omission, and the five private B names besides \(b,p\). Hence each misses at most two ordinary common names.
+
+The existing equal-lower-set rotation lemma gives
+\[
+ |U(u)\setminus U(v)|\le1
+ \quad\Longrightarrow\quad
+ \Pr(v<u)\ge\frac13.
+\]
+Thus NB forces exactly two ordinary names \(R,S\) incomparable with \(v\), and both are above \(u\). All remaining ordinary names are above \(v\).
+
+Moreover
+\[
+ D(x)\subset D(u),\qquad U(u)\subseteq U(x).
+\]
+Indeed \(x\) is below every ordinary name. Exchanging the coordinates of \(x,u\) maps extensions with \(u<x\) injectively into those with \(x<u\). Consequently NB forces \(x\to u\).
+
+It suffices to establish
+\[
+\boxed{2\Pr(u<x)\ge\Pr(u<v).}\tag{1}
+\]
+This is exactly \(2E_{xu}+E_{uv}\le0\), contradicting the two original strong orientations.
+
+### 2. True order-polytope conditioning
+
+Use the uniform order polytope, which assigns identical volume to each original linear extension.
+
+Retain all coordinates except
+\[
+ a,b,p,x,u,v,R,S.
+\]
+Condition also on the physical order of \(R,S\), naming the earlier one \(R\) within the calculation. The target comparisons do not involve the names \(R,S\), so this naming changes no price.
+
+Let \(T\) be the minimum retained ordinary coordinate, or the terminal endpoint when there is none. Rescale coordinates by \(T\), making this endpoint \(1\). All Jacobian factors are positive common weights.
+
+The contribution where \(u>1\) is zero in the difference in (1), because \(x,v\le1<u\). We may therefore restrict to \(u\le1\).
+
+Set
+\[
+t=\min(R,1).
+\]
+The remaining genuine constraints on the three comparison coordinates are precisely
+\[
+0<x,u<t,\qquad 0<v<1.
+\]
+Every other retained upper constraint on \(u\) occurs at or beyond \(1\).
+
+Integration of \(a\) gives \(\min(x,u,v)\), since its other successors are redundant after imposing these bounds.
+
+For \(b,p\), there are retained upper caps \(B,P\) from their true private successors, and \(b<p\). All ordinary constraints on those names follow through \(u\) or \(v\). Consequently their integrated volume is
+\[
+J(z)=\int_0^{\min(z,P)}\min(s,B)\,ds,
+\qquad z=\min(u,v).
+\]
+In particular
+\[
+\boxed{J(z)/z^2\text{ is nonincreasing on }z>0.}\tag{2}
+\]
+One direct proof is to dilate both private coordinates downward. Every point feasible at \(z_2\) remains feasible after multiplication by \(z_1/z_2\) when \(z_1<z_2\).
+
+The conditional density of \(x,u,v\) is therefore exactly
+\[
+\min(x,u,v)J(\min(u,v)).
+\]
+No independent normalization of conditional probabilities is involved.
+
+### 3. The ordinary-coordinate weight
+
+All retained successors of \(R,S\) occur at coordinates at least \(1\). Their retained predecessor floors and successor caps may otherwise be arbitrary.
+
+For \(0<t<1\), integration of the later ordinary coordinate gives a density of the form
+\[
+g(t)=\mathbf1_{t>L_R}
+      (U_S-\max(t,L_S))_+,
+\qquad U_S\ge1.
+\]
+The retained upper cap of \(R\) is at least \(1\) and therefore does not restrict this interval. The possible true relation between \(R,S\) is already respected by the conditioned physical order.
+
+It follows that
+\[
+\boxed{\frac{g(t)}{1-t}\text{ is nondecreasing.}}\tag{3}
+\]
+This is immediate on the constant and affine pieces of \(g\), including its initial upward jump.
+
+The region \(R\ge1\) contributes a nonnegative atom at \(t=1\). Its mass is unrestricted.
+
+Thus the exact ordinary-coordinate law is a nonnegative mixture of the elementary measures
+\[
+\mathbf1_{c\le t\le1}(1-t)\,dt,\qquad 0\le c<1,
+\]
+and the atom at \(1\). This is the ordinary layer-cake representation of the nondecreasing ratio in (3).
+
+### 4. The common donor kernel
+
+For fixed \(t\), integrate the signed indicator
+\[
+2[\,u<x\,]-[\,u<v\,]
+\]
+against the above true conditional volume.
+
+Split according to \(u<v\) and \(v<u\), using \(z=\min(u,v)\).
+
+In the portion \(u=z<v\), the contribution of \(2[\,u<x\,]\) is
+\[
+2(1-z)z(t-z),
+\]
+and the subtracted contribution of \([\,u<v\,]\) is
+\[
+(1-z)(zt-z^2/2).
+\]
+
+In the portion \(v=z<u\), the contribution is
+\[
+z(t-z)^2.
+\]
+
+Their sum gives the exact signed integral
+\[
+F_J(t)=\int_0^t zJ(z)K(t,z)\,dz,\tag{4}
+\]
+where
+\[
+\boxed{K(t,z)=(1-z)(t-\tfrac32z)+(t-z)^2.}
+\]
+
+We prove that every elementary ordinary-coordinate measure has nonnegative integral against \(F_J\).
+
+### 5. Tail donor inequality
+
+Fix \(0\le c<1\). Define
+\[
+H_c(z)=\int_{\max(c,z)}^1(1-t)K(t,z)\,dt.
+\]
+By Fubini,
+\[
+\int_c^1(1-t)F_J(t)\,dt
+=\int_0^1z^3\frac{J(z)}{z^2}H_c(z)\,dz.\tag{5}
+\]
+
+**First claim.** \(H_c\) has at most one sign change, from positive to negative.
+
+For \(z\ge c\), direct integration gives
+\[
+H_c(z)=\frac{(1-z)^3(1-2z)}4.\tag{6}
+\]
+
+For \(z<c\), it is a convex quadratic in \(z\), since
+\[
+\partial_z^2K(t,z)=5.
+\]
+
+If \(c\ge1/2\), its left endpoint is positive and its value at \(c\) is nonpositive by (6). Convexity gives the claimed sign order on \([0,c]\), and (6) completes it.
+
+If \(c<1/2\), then throughout \(z<c\le t\),
+\[
+\partial_zK(t,z)=-\tfrac32-3t+5z
+\le-\tfrac32+2z<0.
+\]
+Hence \(H_c(z)\ge H_c(c)>0\) on this interval. Again (6) completes the claim.
+
+**Second claim.** The canonical untruncated quadratic private volume has nonnegative tail surplus.
+
+Indeed,
+\[
+\int_0^t z^3K(t,z)\,dz
+=\frac{t^5(4t-3)}{60},
+\]
+so
+\[
+\begin{aligned}
+\int_0^1 z^3H_c(z)\,dz
+&=\frac1{60}\int_c^1(1-t)t^5(4t-3)\,dt\\
+&=\boxed{\frac{c^6(1-c)^2}{120}}\ge0.
+\end{aligned}\tag{7}
+\]
+
+Now let \(z_*\) be the crossing point of \(H_c\). By (2), the function \(J(z)/z^2\) is larger on the positive portion than on the negative portion. Therefore
+\[
+\begin{aligned}
+\int_0^1z^3\frac{J(z)}{z^2}H_c(z)\,dz
+&\ge
+\frac{J(z_*)}{z_*^2}\int_0^1z^3H_c(z)\,dz\\
+&\ge0.
+\end{aligned}
+\]
+The all-nonnegative case is immediate.
+
+This proves (5) for every tail.
+
+For the atom at \(t=1\), the kernel is
+\[
+K(1,z)=(1-z)(2-\tfrac52z),
+\]
+which has the same positive-to-negative single crossing. The canonical integral is \(1/60>0\). The identical donor argument proves \(F_J(1)\ge0\).
+
+All elementary measures have now been handled analytically.
+
+### 6. Return to the original comparison law
+
+By the nonnegative mixture from (3), each actual exterior conditioning has nonnegative signed integral. The discarded \(u>1\) part has identically zero signed contribution.
+
+Integrating all genuine exterior coordinates with their actual order-polytope masses proves
+\[
+2\Pr(u<x)-\Pr(u<v)\ge0.
+\]
+
+Equivalently,
+\[
+2E_{xu}+E_{uv}\le0.
+\]
+
+NB requires both terms on the left to be strictly positive. This is impossible.
+
+**The entire exceptional P guard is therefore STRICT.** The argument uses neither \(q\) nor any follower ranking or private-head cap enumeration.
+
+## 7. Transfer and sharpness
+
+The proof works more generally when \(A=\{a<x\}\), \(K=\{u,v\}\), and
+\[
+D(u)=D(v)=\{a\}\cup I,
+\]
+where \(I\) is a genuine private B predecessor ideal of size at most two, and \(v\) misses at most two ordinary names.
+
+The rotation reduction is unchanged. For the integrated volume \(J_I(z)\) of this private ideal, downward dilation gives
+\[
+\frac{J_I(z)}{z^{|I|}}\quad\text{nonincreasing}.
+\]
+Thus \(J_I(z)/z^2\) is nonincreasing as required.
+
+A sufficient degree guard, with \(|B|=B_0\) and \(|I|=m\), is
+\[
+\Delta\le B_0+4-m.
+\]
+Indeed \(v\) already misses \(x,u\) and the \(B_0-m\) unsupported private names.
+
+For \(m=2\) this gives \(\Delta\le B_0+2\), including the assigned \(B_0=7,\Delta=9\) case. This is a genuine transfer across private sizes, width and degree under the stated guards.
+
+The cancellation at \(c=0\) in (7) explains why a uniform strict quantitative margin should not be required. The weak inequality is already sufficient under NB.
+
+
+Independent source audit: canonical actual P has precisely K={u,v}, equal complete lower {a,b,p}, both ordinary omissions of v wait u, all remaining ordinary above v and x. In conditioning, R,S have no private upper successors; all their retained ordinary upper caps at or after T; retained private predecessor floors legitimate. A's other constraints follow through x or u/v, and b,p common ordinary constraints through u/v. Conditional naming of earlier R never changes fixed price. Downward dilation, monotone layer cake, single-crossing kernel and exact tail primitive bear the proof. Thus former 1280-row P bank has full strict replacement; generalized true predecessor ideal size≤2 and genuine two ordinary omissions guarded, not whole A2/B7 or arbitrary larger Δ. No new size coverage.
