@@ -8720,3 +8720,499 @@ Hence d_c(c)=(c+2)(−c²+6c+1)/2 and d_c(c+z)−d_c(c)=−z((3c−7)z+3c²−8c
 F(N,c) = −c(3c³−22c²−51c+46)/24 + (H+2)d_c(c) − (Σ_{z=0}^H z[Az+B]_+ + H[AH+B]_+)/2.
 This finite sum has a closed quadratic-power evaluation: set z0=max(0,floor(−B/A)+1); if z0>H the sum zero, otherwise use A(Σ_{z0}^H z²)+B(Σ_{z0}^H z). It is a simple piecewise cubic polynomial. No enumerating cap vectors, no local pair switching. Therefore **F(N,c)>0** suffices for strict positive exact total price in the genuine fixed e restore fiber, and if every actual exterior has c satisfying this criterion then full original Q>0. Any Nmax cutoff may be weakened further by using actual c rather than M. Examples evaluating the displayed closed function give N=16,c3 F=4 (Δ17); N=9,c4 F=32 (Δ10); N=8,c5 F=3 (Δ9); N=7,c6 F=57 and c7 F=51 (Δ8). For smaller N≥c, positivity follows since F is prefix of one-sign-change envelope with final repeated N term; once q_N negative, reducing N removes or improves negative terms, and before that all q positive. For c≤2 the pointwise theorem is arbitrary degree. Thus increased Δ may be absorbed by smaller actual X-prefix c, an explicit compensating parameter condition. This strengthens the selected-U2 M5 proof and isolates boundary residuals for M6/7, not whole A1/B3. 
 Independent analytic review: the exact Q progression and c-dependent diagonal difference expand identically. The cap envelope q_t is nonincreasing only in the terminal part t≥c (positive/negative sign has at most one transition); this suffices for every prefix to be ≥min(1,F). For smaller N, if final q_N≥0 all earlier q's are nonnegative; otherwise as N increases in the negative segment F(N+1)−F(N)=2q_{N+1}−q_N≤0. The displayed threshold values are exact, and the next values for c3/4/5 are −104/−62/−118; these failures merely mark this sufficient bound, not the conjecture. The same genuine actual hull and fixed original charge are essential. Cross-degree conditional only, no W5 whole upgrade.
+
+
+### 2014 — three strict analytic mechanisms from A1/B9
+
+### 1. Setup and original-law convention
+
+Write
+
+\[
+A=\{a\},\qquad B=\{b\}\cup H,\qquad |H|=8,
+\]
+
+where \(a,b\) are the two true roots, \(b<H\), \(a\parallel H\), and \(C\) is the actual common upper part. No element of \(C\) can be below a private name.
+
+Use the original unnormalised score
+
+\[
+E_{uv}=3N(u<v)-2Z.
+\]
+
+Under the no-balanced-pair assumption, denoted NB, the strong directions together with genuine comparabilities form a total order. Indeed, a directed triangle would require the sum of three cyclic comparison probabilities to exceed two.
+
+All comparisons below are fixed original comparisons. Conditioning serves only to partition the literal extensions contributing to their scores.
+
+---
+
+## 2. Arbitrary common follower ideal — a strict all-\(C\) theorem
+
+This is the main extraction.
+
+Let \(x,y\) be two genuine private heads. Choose an actual nonempty subset \(R\subseteq H\setminus\{x,y\}\), with \(|R|=r\), satisfying
+
+\[
+y<z \quad(z\in R),\qquad
+D_H(R)\subseteq R\cup\{x,y\}.
+\]
+
+Here \(D_H(R)\) is the union of the strict private predecessor sets. Write \(N=H\setminus(R\cup\{x,y\})\).
+
+The order inside \(R\) is arbitrary. In particular, \(R\) need not be a chain. The hypothesis allows some members of \(R\) to have only \(y\) as a head predecessor.
+
+Let \(M\) be a uniform upper bound on the number of external letters that can precede the last member of \(R\) in the restoration below. Always one may take \(M=\Delta-1\), because every such preceding external letter is incomparable with that member, which already misses \(a\).
+
+### Theorem 1
+
+The following conclusions hold.
+
+1. If \(M\le r+1\), then \(E_{xy}\le0\), with arbitrary relations between the heads and \(N\).
+
+2. Suppose every private successor of \(x\) in \(N\) is also a successor of \(y\), and
+
+   \[
+   5(M-1)\le9(r+1).
+   \tag{1}
+   \]
+
+   If additionally
+
+   \[
+   \frac{3M}{r+1}\le4+\frac r{M+1},
+   \tag{2}
+   \]
+
+   then \(E_{xy}\le0\) for every actual common upper part.
+
+3. Under the assumptions of part 2 except for (2), an original strong direction \(x\to y\) requires an actual \(C\)-minimum with private support exactly \(\{x\}\).
+
+Consequently, for private heads with identical private successor sets, one can apply the theorem in both directions whenever \(R\) is a common follower ideal.
+
+For D9 the following useful specialisations follow immediately.
+
+| Genuine private guard | Strict conclusion |
+|---|---|
+| Six followers above both heads, arbitrary internal order | \(x,y\) balanced for all \(C\) |
+| Five common followers forming the stated ideal, identical private head successor sets | \(x,y\) balanced for all \(C\) |
+| Four common followers, identical private successor sets, \(M\le7\) | \(x,y\) balanced for all \(C\) |
+| Three or four common followers, identical private successor sets, \(M\le8\) | A strong arrow requires an actual singleton-supported common minimum at its source |
+| Five or six followers satisfying the one-sided hypotheses | \(x\to y\) excluded for all \(C\) |
+
+In particular the first line covers all genuine two-head A1/B9 posets in which every follower is supported by both heads. There is no further restriction on the six-follower topology or common support system.
+
+### Proof
+
+Freeze an actual linear extension \(\tau\) of \(N\cup C\) and an internal linear extension of \(R\). Roots are omitted. Restore \(R\) by weak gap indices
+
+\[
+0\le j_1\le\cdots\le j_r\le M.
+\]
+
+The true deadlines before first external successors impose additional coordinatewise upper bounds. The genuine private lower-ideal assumption ensures there are no external lower bounds.
+
+Put
+
+\[
+t=j_1,\qquad
+L=\#\{\text{initial private letters of }\tau\text{ before its first }C\},
+\qquad
+w=\#\{k:j_k\le L\}.
+\]
+
+If \(C\) is empty, take \(L=|\tau|\).
+
+Let \(A,B\) be the external deadlines of \(x,y\) in \(\tau\). Restore the two heads before the first \(R\)-letter in gaps \(i,j\), respectively, of \(\tau\). For the terms with \(i,j\le t\) the ranges are precisely
+
+\[
+0\le i\le\min(A,t),\qquad
+0\le j\le\min(B,t).
+\]
+
+Any extra placement of \(x\) after the first \(R\)-letter necessarily follows \(y\) and has negative score. Discarding such placements gives an upper bound on \(E_{xy}\). This is why only \(y<R\) is needed in the one-sided result.
+
+For each pair of gap indices, the exact number of ways to restore the root \(a\) is
+
+\[
+W(i,j)=2+L+w+\mathbf1_{i\le L}+\mathbf1_{j\le L}.
+\]
+
+The contribution to \(E_{xy}\) is \(W(i,j)\) if \(i<j\), \(-2W(i,j)\) if \(i>j\), and \(-W(i,j)\) on the diagonal. The final expression counts both literal tie orders.
+
+#### The rank estimates
+
+Use the uniform auxiliary count of permissible \(R\)-placements for this fixed pair of internal words. The complete restoration weights are already in \(W(i,j)\).
+
+The unrestricted weak gap lattice has the uniform measure. The actual deadline constraints form a decreasing event on this lattice. Finite-lattice FKG, or equivalently positive association on the distributive lattice of weakly increasing tuples, gives
+
+\[
+\mathbb E[t\mid t\ge i]\le i+\frac{M-i}{r+1}.
+\tag{3}
+\]
+
+Indeed, after subtracting \(i\), the unrestricted \(r+1\) successive gap differences form a uniformly counted composition of \(M-i\). Their means agree.
+
+Similarly, unrestricted gap occupancy is exchangeable, so
+
+\[
+\mathbb Ew\ge
+\frac{r(\min(L,M)+1)}{M+1},
+\qquad
+\Pr(t=0)\ge\frac r{M+r}.
+\tag{4}
+\]
+
+On the actual constrained lattice, also conditional on \(t\ge i\), \(t\) is increasing and \(w\) decreasing. Hence
+
+\[
+\operatorname{Cov}(t,w\mid t\ge i)\le0.
+\tag{5}
+\]
+
+All these inequalities concern auxiliary sums of exact counts. They do not assign equal physical mass to frozen words.
+
+#### Removing the noninitial rows
+
+Denote by \(F_i\) the signed sum along row \(i\). If \(B<i\) all the terms in that row are negative. Otherwise the negative terms have weight at least the diagonal weight, and the positive terms have weight at most that weight. Consequently,
+
+\[
+F_i\le
+(2+L+w+2\mathbf1_{i\le L})(t-3i-1).
+\tag{6}
+\]
+
+For a fixed allowed external \(i\), the row exists exactly when \(t\ge i\). Equations (3) and (5) therefore show that every row \(i\ge1\) has nonpositive total whenever \(M\le3r+4\).
+
+For \(i=0\) the same argument proves part 1 under \(M\le r+1\).
+
+For the remaining claims, assume (1), which in particular implies the noninitial-row condition.
+
+#### The boundary \(L=0\)
+
+Here the initial row satisfies
+
+\[
+F_0\le3t-4-w.
+\tag{7}
+\]
+
+When \(t>0\), no \(R\)-letter occupies gap zero. The diagonal costs four and the later columns have weight three. When \(t=0\) only the diagonal remains and costs \(4+w\).
+
+By (3) and (4),
+
+\[
+\mathbb EF_0
+\le \frac{3M}{r+1}-4-\frac r{M+1}.
+\tag{8}
+\]
+
+This proves the all-\(C\) boundary estimate under (2).
+
+Even when (2) fails, if \(A,B\ge1\), combine rows zero and one. For \(t\ge1\),
+
+\[
+F_0+F_1\le5t-14.
+\]
+
+The extra negative weight in column zero of row one is included. Equation (3) with \(i=1\) and condition (1) give a nonpositive conditional total. For \(t=0\) there is only the negative diagonal. The other rows have already been removed by (6).
+
+If \(B=0\), the whole comparison is nonpositive directly. Thus the only possible exception is \(A=0<B\). The first external letter is then a member of \(C\) above \(x\) and not above \(y\). It has no predecessor in \(N\) or \(C\), since it is first in \(\tau\). It has no predecessor in \(R\), since those are above \(y\). Hence it is a genuine common minimum with private support exactly \(\{x\}\).
+
+#### The boundary \(L\ge1\)
+
+If an initial external private letter forces the \(x\) deadline before \(L\), the private successor assumption gives \(B\le A\). Swapping the tie and common rectangle proves a nonpositive score. Otherwise the only case requiring an estimate has \(A,B\ge L\).
+
+For \(L=1,t\ge1\), the first two rows satisfy
+
+\[
+F_0+F_1\le(5+w)(2t-5)-2(t-1)\le8t-23.
+\]
+
+The second inequality uses \(w=0\) for \(t>1\). At \(t=1\) its coefficient is negative. The expectation is nonpositive by (1) and (3). The \(t=0\) term is negative.
+
+For \(L\ge2\), when \(t<2\) the common square already gives a nonpositive score. When \(t\ge2\), the first three rows obey
+
+\[
+F_0+F_1+F_2\le(4+L+w)(3t-12).
+\]
+
+By (3) and (5) it suffices that
+
+\[
+2+\frac{M-2}{r+1}\le4,
+\]
+
+which is implied by (1). All later rows are nonpositive in total by (6).
+
+This completes the proof. \(\square\)
+
+### A further asymmetric all-\(C\) extension
+
+For A1/B9 suppose five followers form an actual common lower ideal \(R\), and the sole remaining private letter \(n\) has arbitrary head support. Require \(M\le7\), which holds, for example, if \(R\) has at least two maximal members.
+
+Then \(x,y\) are balanced even if \(n\) is supported exclusively by one of them.
+
+Indeed \(L\le1\). The previous \(L=0\) estimate is sufficient. For \(L=1\) the initial row alone obeys
+
+\[
+F_0\le4t-4-2\mathbf1_{t=0}.
+\]
+
+At \(t=0\) at least one follower is in the initial private segment. At \(t\ge1\) the column-one gain and diagonal cancel, and each later positive column costs at most four in the relevant case.
+
+Thus
+
+\[
+\mathbb EF_0
+\le \frac{4M}{r+1}-4-\frac{2r}{M+r}
+\le \frac{28}{6}-4-\frac{10}{12}
+=-\frac16.
+\]
+
+The other rows are removed by (6). This proof applies in both directions.
+
+**Transfer.** The theorem is width-independent. Its explicit \(r,M\) version also transfers beyond D9. For instance, \(r=6,M=10\) satisfies both (1) and (2), giving the full common-six-follower conclusion through \(\Delta=11\).
+
+---
+
+## 3. Fixed original rank prices independent of the common deadlines
+
+The next theorem uses a different feature of the actual private lower ideal. It does not need a degree cap.
+
+Let \(I\) be the set of private names preceding \(a\) in the NB total order, and let \(q=|I|\). It is a genuine private lower ideal.
+
+### Theorem 2
+
+For A1/B9 under NB,
+
+1. \(q\le2\).
+2. If \(q=2\), its two members must be genuinely incomparable.
+3. If \(q=1\), the first private name \(v\) after \(a\) in the NB order has at most three genuine private successors among the other six late private names.
+
+In particular, if \(H\) has a unique head \(x\), and every minimal member of \(H\setminus\{x\}\) has at least four strict private successors, the original poset has a balanced pair for every \(C\).
+
+This includes the whole family having two successive forced private stem names and an arbitrary six-element remainder.
+
+### Proof
+
+Delete \(a\), retaining the actual full word. Let \(T=2+e\), where \(e\) is the number of private names before the first common letter. There are exactly \(T\) insertions of \(a\), with \(2\le T\le10\).
+
+If \(\rho(u)\) is the rank of \(u\) in the projection onto \(B\), including \(b\) at rank one, precisely
+
+\[
+\min(T,\rho(u))
+\]
+
+of these insertions put \(a\) before \(u\).
+
+Suppose \(x,y,z\) are the first three private names preceding \(a\) in the NB order. For every frozen word the conditional fraction putting \(a\) before \(z\) is at least
+
+\[
+\frac{2+\mathbf1_{x<z}+\mathbf1_{y<z}}{10}.
+\]
+
+This also holds when \(z\) is after the first common letter, since the conditional fraction is then one. Averaging yields
+
+\[
+\Pr(a<z)\ge
+\frac{2+\Pr(x<z)+\Pr(y<z)}{10}>\frac13,
+\]
+
+a contradiction. This proves part 1.
+
+For part 2 suppose \(I=\{x,y\}\) with \(x<y\) genuine. Let \(v\) be the first private name after \(a\) in the NB order. Write \(d\le5\) for the number of remaining late names incomparable with \(v\), and \(L\) for the number of these preceding \(v\) in the frozen projection. Every late name preceding \(v\) in the projection is among these incomparable names.
+
+Take the three original scores
+
+\[
+X=E_{ya},\qquad A=E_{av},\qquad
+U=\sum_{\substack{w\in H\setminus(I\cup\{v\})\\w\parallel v}}E_{vw}.
+\]
+
+For \(T\ge3\) their contributions on this word satisfy
+
+\[
+X\le T-9,\qquad
+A\le3\min(T,4+L)-2T,\qquad
+U=T(d-3L).
+\]
+
+The fixed price
+
+\[
+\boxed{19X+9A+U}
+\]
+
+is therefore at most
+
+\[
+(6-3L)T+27\min(T,4+L)-171.
+\tag{9}
+\]
+
+If \(L\le2\), its maximum is attained at \(T=10\) and is at most \(-3-3L\).
+
+If \(L\ge3\), its maximum is attained at \(T=4+L\) and is at most
+
+\[
+(33-3L)(4+L)-171\le-3
+\]
+
+for integral \(L\). The case \(T=2\) is directly negative using \(X=-4\). Thus the fixed original price is negative, contrary to NB.
+
+For part 3 let \(I=\{x\}\), and define \(v,d,L,A,U\) in the same way. Suppose \(d\le2\), equivalent to at least four genuine successors. With \(X=E_{xa}\), the bounds become
+
+\[
+X\le T-6,\qquad A\le3\min(T,3+L)-2T,\qquad U=T(d-3L).
+\]
+
+The fixed price
+
+\[
+\boxed{6X+4A+U}
+\]
+
+is at most
+
+\[
+-3LT+12\min(T,3+L)-36.
+\tag{10}
+\]
+
+For \(L=0\) this is nonpositive. For \(L\ge1\), maximising at \(T=3+L\) gives \(3L(1-L)\le0\). Again the original strictly positive directions are incompatible.
+
+Finally, if \(x\) is the unique private head, every extension of \(P\setminus\{a\}\) begins with \(b\), and \(x\) is the first private name. The exact insertion count gives
+
+\[
+\Pr(a<x)=2\Pr(a<b).
+\]
+
+Under NB the root comparison forces \(b\to a\), since \(b\) is first in the deleted word and \(\Pr(a<b)\le1/2\). Thus \(x\to a\). Every additional early private name would be comparable with \(x\), violating part 2. Consequently \(q=1\), and the stated structural conclusion follows from part 3. \(\square\)
+
+The argument allows the common support system and the degree to vary freely. In particular it uses the size of the actual private part, not the width-five bound.
+
+---
+
+## 4. Genuine common zeros — when selection is necessary
+
+A genuine zero is a common minimum \(c\) with \(D(c)=\{a,b\}\).
+
+There is an exact distinction behind the previous certificate's zero-selection step.
+
+* If there is no genuine zero, every full \(C\)-word begins with a common minimum having a private predecessor. Hence at least one true private cap is zero on every such word.
+* If there is a genuine zero, there is a legal \(C\)-word beginning with it. Every private deadline on that word is positive. Thus the preceding minimum-cap assertion cannot be used universally.
+
+For A1/B9, more can be proved about the second case.
+
+### Theorem 3
+
+Suppose \(\Delta\le9\), \(|H|=8\), and \(c\) is a genuine common zero.
+
+Under NB the following conclusions hold.
+
+1. At most one private name can precede \(a\) in the original strong order.
+2. If a private head \(x\to a\), then \(c\) has exactly one incomparable common name \(d\). This \(d\) is another genuine common minimum, and \(c\to d\).
+3. If \(x\to a\), there are at most two genuine private heads. When there are two, the other head has at most one strict private successor.
+
+In particular, a unique private head and a genuine common zero force precisely two common minima under NB. A genuine zero and at least three private heads force \(q=0\).
+
+### Proof
+
+Delete \(a,c\), keeping the complete actual remaining word. Following \(b\), let \(e\) be the initial number of private names before the first retained common letter. Let \(m\) be the number of restoration gaps of \(c\) after \(b\).
+
+The zero misses all eight private names, so it has at most one incomparable common name. Consequently
+
+\[
+0\le e\le8,\qquad e+1\le m\le10.
+\]
+
+If \(c\) is restored after \(j\) letters following \(b\), there are exactly \(2+\min(e,j)\) restorations of \(a\). The total weight is
+
+\[
+W=\sum_{j=0}^{m-1}(2+\min(e,j))
+=(e+2)m-\frac{e(e+1)}2.
+\tag{11}
+\]
+
+For any private \(x\),
+
+\[
+E_{xa}\le W-6m
+=(e-4)m-\frac{e(e+1)}2=:X.
+\tag{12}
+\]
+
+This upper bound can be positive only in the two sectors
+
+\[
+(e,m)=(7,10),(8,10),
+\]
+
+where it is respectively \(2,4\). Indeed for \(m\le9\) the maximum is zero, and for \(m=10,e\le6\) the maximum is \(-1\).
+
+Thus a genuine early private name requires some actual positive sector. In particular \(c\) must miss one common name \(d\). That name is necessarily a common minimum since any common predecessor of \(d\) would also be incomparable with \(c\).
+
+For the original comparison \(d<c\) its raw contribution is
+
+\[
+D=3(e+2)(m-e-1)-2W.
+\]
+
+This formula also holds if \(d\) is after the first \(c\)-successor, when \(m=e+1\). Combining with (12) gives the fixed price
+
+\[
+2X+D
+=3\left((e-2)m-(e+2)(e+1)\right)<0.
+\tag{13}
+\]
+
+For \(e\ge2\), substitute \(m\le10\) to obtain the negative quadratic \(3(-e^2+7e-22)\). For \(e<2\) negativity is immediate. Hence \(x\to a\) excludes \(d\to c\), which forces \(c\to d\).
+
+For the bound on the early ideal, (11) gives
+
+\[
+W/m\le 32/5.
+\]
+
+Any private name has conditional probability at least \(5/16\) of following \(a\). If its private rank is at least two, then for \(e\ge1\) the number of restorations placing \(a\) first is at least \(3m-1\). Since \(m\ge2\), its conditional probability is at least \(25/64\). At \(e=0\) the probability is one.
+
+If \(x,y\) are two original early private names and \(x\to y\), the event \(x<y\) gives the stronger rank estimate for \(y\). Thus
+
+\[
+\Pr(a<y)>
+\frac13\frac5{16}+\frac23\frac{25}{64}
+=\frac{35}{96}>\frac13,
+\]
+
+contrary to \(y\to a\).
+
+For the last claim, further freeze the *set* of the \(e\) initial private names and everything after it, averaging over its genuine internal linear extensions. This initial set is a genuine private lower ideal, and \(e,m,W\) are unchanged by its internal reordering.
+
+For \(e\ge1\), if \(x\) is not its first letter, the upper bound (12) improves by at least \(3(m-1)\). In the only potentially positive sectors that improvement is 27.
+
+Every minimal name in an \(e\)-element poset is first with probability at least \(1/e\). To see this, delete the name and observe that its restoration allows at most \(e\) slots, one of which is first. If it has \(s\) strict successors in that ideal, the same argument gives \(1/(e-s)\).
+
+If the original private part has at least three heads, the seven-letter initial ideal contains at least one other head besides \(x\) whenever \(x\) is present. The eight-letter ideal contains at least two other heads. The respective averaged upper bounds in the two positive sectors are therefore
+
+\[
+2-\frac{27}{7}<0,\qquad
+4-\frac{54}{8}<0.
+\]
+
+If \(x\) is absent, its rank gives the improvement immediately.
+
+If there are exactly two private heads and the other head \(y\) has at least two successors, it must belong to every seven-letter initial ideal. Otherwise that ideal would omit \(y\) and all its successors. For the eight-letter ideal, \(y\) is first with probability at least \(1/6\). The two upper bounds now become
+
+\[
+2-\frac{27}{7}<0,\qquad
+4-\frac{27}{6}<0.
+\]
+
+The remaining sectors were nonpositive already. This excludes \(x\to a\) in both stated cases and proves the theorem. \(\square\)
+
+Two distinct genuine zeros in this D9 setting are exchangeable. Each already misses all eight private names and the other zero, so both lie below every remaining common name. Their predecessor sets also agree. Their comparison is exactly balanced.
+
+---
+
+
+Independent source/math review: genuine fixed heads, one-sided private successor inclusion, literal internal order and actual predecessor/deadline guards retained. All comparisons are on the same original law. Independent rederivation confirms conditional FKG on the weak tuple lattice, all rank-price boundary inequalities, and zero-minimum exact W and rank-sector donor. Numerical diagnostic rows are nonbearing. Separate strict analytic subdomains only; earlier full finite structured A1/B9 proof remains the whole-size grade. No claim of all 16,868 all-C exits paperized. Theorem 1's explicit r,M threshold is cross-width/degree; Theorem 2 has no degree cap; Theorem 3 is genuine D9 with eight private names. The earlier common-follower ideal mechanisms are antecedents, not new count for replay.
