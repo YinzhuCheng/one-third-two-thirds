@@ -4186,3 +4186,116 @@ Inner polynomial strictly decreasing on B∈[1,6] (derivative−315−656B+99B²
 Late slots k>p have B=T=p. Same common formula with all unmatched early j gives exact price1736−34p−(175/2)p²+(33/2)p³, positive for p≤5: on p≤3 discard positive cubic and bound negative terms; on p≥3 combine quadratic/cubic ≥−38p²≥−950 and −34p≥−170. Thus every late slot nonnegative.
 
 Complete actual f-slot sum positive, contradicting fixed original negative P. Therefore k5 remaining topology requires its sole E_F marker f NOT to be E-minimum; it has at least one actual E_R predecessor. This is a true legal lower-cut distinction, not whole k5. No finite table.
+
+
+## Edge C3 R18/R23/R30 remaining38 and R24 additional8 strict — 1595/1764
+
+Root+independent 1755+curator source PASS. Net +20 (2+5+13) then superseding +18 (3+15, contains earlier tentative +4 never double-counted), plus literal selected-d transfer8 R24, total +46. R18,R23,R30 complete strict; R24 residual4. Mathematical1764 unchanged. Whole W5 strict28/math29 unchanged.
+
+# Selected p/s-absent actual minimum e and pre-e P=0: uniform true orbit for 3E_ap+E_se
+Actual A1/B4 edge+isolated p<s, q incomparable, a private root, e true C min omits p,s and may support q. Original a→p and s→e strong incomparable. Fixed J=3E_ap+E_se=Z−9D+3N(s<e), D=N(p<a). Freeze full genuine C-minus-e word, true pre-e p cap P=0, s cap S∈[0,6] (e unsupported s), q cap Q≤5 if e omits q, ≤6 if e supports q. e true gap restores i0..K, K≤6 or7 respectively for C3. Actual p_i=1 at i0 else0; s_i=S+1[i≤S]; q_i=Q+1[i≤Q] if e misses q, or min(Q,i) if e supports q. All original a weights2+n0 retained. This is a conditional analytic ingredient, not full R18/23/30.
+
+True p0 formulas for head total, D, and s-prefix h=min(i,s):
+Z=15+4q+s(8+3q)+3 min(q,s);
+D=8+2q+s(3+q)+min(q,s);
+N(s<e)=15+4q+h(8+3q)+3min(q,h).
+Thus J_i (i≥1)=−12−2q−19s−6qs+24h+9qh−6min(q,s)+9min(q,h).
+At i0 p1,s=S+1≥1, q0 gives J0=−12−16s=−28−16S. For q≥1, Z=15+4q+s(13+5q)+5min(q,s), same D, N(s<e)=15+4q. Hence J0=−12−2q−(14+4q)s−4 min(q,s), exact.
+
+## e supports q (or comparison envelope q_i=min(Q,i))
+If S=0 all i≥1 negative. For S≥1, 1≤i≤S gives s=S+1,h=i,q≤i, score
+−31−19S+24i+q(1−6(S+1)+9i).
+For i>S: s=h=S gives −12+5S+(3S−2)q+3min(q,S).
+For fixed S,K, vary Q=0..6; as Q rises to Q+1, only i≥Q+1 increments q. For early i≤S increment slope 1−6(S+1)+9i, increasing in i; late increments positive (3S+1 while Q<S, then3S−2>0). Thus increment of entire prefix can change from negative to positive only: while removing early negative slopes it increases, if removing any early positive then all remaining increments nonnegative, late alone nonnegative. J0 independent Q. Maximum at Q0 or6 (allow Q>K, same as min(Q,K)). At Q0, i1..S values increasing linearly, first late increases by19, plateau constant. At Q6, for early i≤S≤6 use q=i, quadratic −31−19S+(19−6S)i+9i² increasing integer i≥1 (difference≥10 for S≤6). Late q=min(6,i), score increasing (S≥1); boundary i=S to S+1 also increases since early value−31+3S² and late ≥−12+8S+(3S−2)S=−12+6S+3S². Thus cumulative convex in K≥1 (i0 constant), maximum at K0 or K7. K0 negative. Exact common sums using Σi,Σi² give at K7:
+Q0 total =−112−12S(S−1);
+Q6 total =−166+96S−42 binom(S,2)−9 binom(S,3).
+The second has decreasing first differences, max at integer S3 (difference from2 to3 +3, from3 to4 −57), value−13; first negative. All actual e-supported q orbits strict.
+
+## e omits q
+Compare actual q_i=Q+1[i≤Q] with preceding algebraic envelope min(Q,i) (same p,s,i; no pretend new actual poset). At i>Q no difference. Let R=Q+1≤6. At i0 exact score difference d0=−2R−(4R−2)(S+1)−4min(R,S+1)≤−[(4R−2)S+6R−2]. For 1≤i≤Q,R−i extra q ranks. If i≤S, q envelope starts i=h; increasing q beyond h changes score by at most −2−6(S+1)+9i per slot (min(q,s) term only decreases), thus difference ≤(R−i)(9i−6S−8). If i>S with s=h=S then q envelope i>S, both q above s, extra slope=3S−2. S0 no positive. S1 early i1 negative, late positive debt ≤Σ_{i≥2}^{R−1}(R−i)≤2R for R≤6, dominated by initial loss ≥10R−4. S≥2 early positive only i≥3, and late i≥3 too, each coefficient ≤3S−2. Thus all positive differences sum ≤(3S−2)(R−3)_+(R−2)_+/2 ≤ R(3S−2) for R≤6. For R≥2 this is strictly less than initial loss by (R−2)S+8R−2; for R1 no positive. Hence actual e-omits-q orbit no larger than previously negative e-support-style envelope.
+
+Therefore all true e insertion fibres with P=0 strict, independent original other-min supports. For R18/23/30 e first p-omitted and other two actually p-supported C minima, this closes every genuine σ with k_c=0 or k_d=0 (then first retained p-successor in C-minus-e necessarily one of them). Remaining real ke=0 with both other caps positive is not covered by this note. General original fixed price and scope; no whole source count. Independent audit PASS.
+
+
+# R18/R23/R30 20 actual groups strict by selected e P0 lemma + true ke0 first-window bound
+All three original orders p→q...s→e (R18 pqcdse, R23 pqcsde, R30 pqscde) have first p-omitted min e, so BOTH actual c,d support p, e either empty or q (s absent). Fixed 3E_ap+E_se is genuine original positive combination since a,p incomparable and a→p, s∥e and s→e. This note closes: every actual e=q group; and e empty with c,d both p-only. Earlier q-supported before-s transfers excluded from counts below. True C-min restore caps k_i≤4+|S_i| with min k=0, actual full σ and all ties retained.
+
+If k_c=0 or k_d=0, delete e and restore other minima c,d first, exact full law. A mandatory initial c/d ensures every true C-minus-e word begins an actual p successor, so pre-e P=0. Apply root1328 exact same fixed J theorem (all true q caps, S≤6,K≤6/7), each actual full e insertion orbit negative. If k_c,k_d>0 then k_e=0. For any c,d weak-gap configuration with at least one initial, same P=0 proof. Otherwise both positive, actual C-minus-e begins σ first actual e successor, so K=0; e must be physically FIRST in complete W, qcap0 if e supports q. Only this last case needs scalar J0.
+
+## True literal first-e head polynomial 
+Actual head caps p≤s≤7,q≤6. Let T=p(2s−p+1)/2, r=min(s,q), m=min(p,q). Same exact head Z/D and s gap0 mass (15+4q) from previous R1/R5/NEON4-010:
+Z=15+4q+s(8+3q)+3r+(3+2q)T+2T(m,s)+m(m+1)+2p(r−m);
+D=N(p<a)=8+2q+s(3+q)+r.
+J0=Z−9D+3(15+4q). Explicit:
+q≤p: J0=−12−6q−19s−4qs+(3+2q)T;
+q>p: J0=−12−2q−19s−6qs+(2p−6)r+(5+2q)T−p(p−1).
+The formulas follow exact weak-gap tie arithmetic; J0 increases in p because D and gap0 s mass fixed and Z strictly increases.
+
+For e supports q and e first, q0 exact J0=−12−19s+3T≤−12−17.5s+1.5s²<0 (convex endpoints s0/7). No further support restriction. Thus all genuine e=q source closed.
+
+For e empty,c=d=p-only: all three C minima omit q,s, so q raw σ cap≤3 and s raw σ cap≤4. In this outstanding true e-first word with c,d positive, p cap≤min(g_c,g_d)+1. If p≥5 then both g_c,g_d≥4 and actual q≤4 (only e before raw cap). If p≥6 then both ≥5 imply actual s≤5 (only e before raw s cutoff≤4), contradiction to p≤s. Thus p≤4 with q arbitrary OR p5 and q≤4. Both uniformly negative:
+- p≤4: enlarge to min(4,s). If s≤4, p=s; q≤s derivative in q s²−3s−6<0, q≥s derivative s²−5s−2<0 (both formulas agree at q=s), so J0≤q0<0. If s≥4 p4, for q≤4 affine endpoints q0=−30−7s and q4=−102+9s≤−39. For 4≤q≤s derivative 2s−12≤2, at most two additional q slots by q≤6 give ≤−35. If q>s derivative 2s−14≤0. All negative.
+- p5,q≤4: s≥5, q≤p; exact q0 base−42−4s, q coefficient6s−26>0, maximal q4 gives20s−146≤−6.
+No actual cap sign table, common formulas and real cap coupling.
+
+## Exact source count distinct from prior q-supported before-s transfers
+R18 pqcdse first p-omitted e: after R17-derived before-s q support transfers5, remaining c=d=p and e∅/q exactly2, both now proved.
+R23 pqcsde first p-omitted e: after c=q-support transfers6, remaining Sc=p, Sd∈{p,pq,ps,pqs}, Se∅/q (8). e q all4 plus e∅,Sd=p one ⇒5 additional; residual three Sd=pq/ps/pqs,Se∅.
+R30 pqscde first p-omitted e: Sc,Sd∈{p,pq,ps,pqs}, Se∅/q, triple support intersection empty. e∅ gives16, e q gives12 (exclude both c,d q-support). All 12 e q and one e∅ c=d=p ⇒13 additional; residual15 e∅ with at least one c/d not p-only.
+Total prospective 2+5+13=20 exact new logical source pairs, fixed same original price. Earlier R18 now full after archive; R23/R30 partial. Root and independent curator PASS.
+
+
+# Remaining R23/R30 all18 true e-empty support pairs — same fixed 3E_ap+E_se column donor
+Continuation of root1328 P0 orbit and root1329 +20 source. This general theorem **supersedes** previous root1337 narrower four q-absent support pairs (do not add those four separately). Actual e empty and both c,d support p, arbitrary q/s support. Original order R23 pqcsde or R30 pqscde, a→p,s→e actual incomparable strong. Fixed J=3E_ap+E_se. Freeze true σ, min actual caps0. If k_c=0 or k_d=0 or at least one of c,d restored initially in genuine C-minus-e, exact full e insertion orbit P0 paid by root1328. Remaining both positive g_c,g_d and k_e=0, so e necessarily sole first, K=0. J0 exact polynomial root1329.
+
+Common literal envelope consequences (p≤s≤7, q≤6): J0 nondecreasing p. For max p=s≤4 all q, q0 maximum from slopes s²−3s−6<0 below q=s and s²−5s−2<0 above; diag maxima s1 −28,s2 −41,s3 −51,s4 −58, from −12−19s+1.5s(s+1). For p=s5 q≤5 affine max q5, beyond s slope−2 ⇒ max−42. For p=s6 q≤6 affine max q6 gives9. For s7,p≤5 enlarge to p5 and evaluate endpoints q0/5/6 (q≤p affine, q>p≤s affine); maximal20 at q6. For s6,p≤5 same evaluates−10. For s7,p≤6 enlarge p6 and affine q≤6 yields≤56. For s7,p7 affine q≤6 gives≤71. Therefore any possible positive source requires p≥5 and s≥p; p=s5 negative, p5/s6 negative, p5/s7 debt≤20, p6/s6 debt≤9, p6/s7≤56, p7/s7≤71. Both p-supported gaps then at least4 since e first and earliest p-support physical index≥5. Actual p/s raw σ cap at least4 (otherwise both such late restores add only e ⇒cap≤4).
+
+## I Neither c,d supports s
+Then s σ cap≤4 (all three omit s), and p≥6 forces c,d gaps≥5 so s≤5, impossible. Only potential p5,s7 (all p≤4 negative by root1329). Actual s7 requires raw S4 and both c,d gaps≤4, so both exactly4; two genuine tie orders possible with debt≤20 each. Choose fixed one of c,d (any true actual p supporter), move it to gap2 or3, keeping other at4, e first; both moves genuine since original gap4 feasible. These are two distinct actual words, still s7 since all unsupported s, both gaps now≤4. p≤4, common bound J0≤−35 each at s7 (root1329), total70 pays40. No donor reuse, both late tie words unique for σ.
+
+## II At least one c,d supports s
+Select once actual v with s support (if both choose c); t other p-supported min. Fix each actual late t gap j (only j≥4 can appear in positive words). If any positive word exists in this true σ/t-gap column, v actual cap≥4 and raw P,S≥4 by preceding guard. v0 C-minus-e word starts v, t positive; exact selected e restores i0,1 (K1, since t not before σ1 and v initial). Here P=S=0 in C-minus-e, q arbitrary. True at i0 p=s1,q=Q+1≥1 gives exact J0=−30−6q≤−36; at i1 p=s0 gives J=-12−2q_i≤−12. Thus *complete real v0 donor orbit*≤−48. This is a disjoint part of the P0 proof, allocated only to this positive column, not counted as separate reserve elsewhere.
+
+Additionally v at gaps1,2,3,4, each legal and e first, choose v physical before t at tie (only possible equality v4,t4). Because raw p/s≥4 and v supports both, each physical cap p=s=i+1 exactly (raw cutoff counts e and v before it; t cannot clip earlier). By scalar above the four donor scores ≤−41,−51,−58,−42 respectively, regardless actual q. These *five* disjoint true donor groups total≤−240. None can be a positive source. If some v rank absent, case impossible because existence positive implies v cap≥4. 
+
+Bound all other possible positive words in column using actual t gap and v before/after, caps≤7:
+- t gap4: v before t or v first tie gives p=s≤5 nonpositive. v second tie or v after t gives p≤5, debt≤20 per, at most4 (tie plus v5/6/7) ⇒80.
+- t gap5: v4 gives p=s5 negative; v first at tie p=s≤6 debt≤9; v second tie or v later6/7 gives p≤6 debt≤56 each ⇒9+3·56=177.
+- t gap6: v4 nonpositive; v5 gives p=s≤6 debt≤9; v6 two ties and v7 later all caps≤7 debt≤71 each ⇒9+3·71=222.
+- t gap7: v4 nonpositive, v5 debt≤9; v6 and v7 two ties each debt≤71 ⇒222.
+This is common monotone rank upper; no finite actual cap profiles or selected price per word. t cap≤7 follows actual k_t≤4+support size. Positive sources all within these true columns, actual v donor reserve240 strictly exceeds worst222. Distinct fixed t gaps give disjoint real donor words/orbits. Other P0 words already strict, no double count.
+
+Therefore all e-empty genuine p-supported c,d combinations strict, regardless actual q/s support pattern. Original R23 residual previously after +20: c=p, d=pq/ps/pqs, e empty (3). R30 residual e empty with at least one c/d not p-only (15). This completes exactly all18 residuals beyond root1329; includes narrower root1337 four so do NOT add four separately. Root1328/1329 and this note independently audited: R18 all7, R23 all14, R30 all28 strict when joining prior official pointwise transfer. No claim other R branches or W5 whole, no native finite grade.
+
+
+# Independent review root +20 selected p-absent e, fixed 3E_ap+E_se
+Authors W5_A1B4_edge_selected_p_absent_min_P0_orbit_fixed_3Eap_Ese_root1328.md and W5_A1B4_edge_C3_R18_R23_R30_twenty_selected_e_fixed_3Eap_Ese_root1329.md. Full math and source PASS conditional these exact 20 logical pairs. Original a→p and s→e both incomparable strong (e misses p,s by support; may q). Fixed same price throughout.
+
+P0 lemma true selected e-insertion caps: e misses s, legal e-first shifts s cap +1 hence pre-e S≤6; q pre-cap≤5 if e omits q, ≤6 if supports; true K≤6/7. With P0, p_i=1 only i0, else0. q-support min(Q,i) exactly equals true clipped cap; q-absent Q+1[i≤Q]. Original a slot 2+n0 preserved. D=N(p<a) depends only p initial, head p0 and p1 formulas independently rederived from signed rank counts. J=Z−9D+3N(s<e) exact; p0 scalar −12−2q−19s−6qs+24h+9qh−6min(q,s)+9min(q,h), first p1 score q0−12−16s, q≥1−12−2q−(14+4q)s−4min(q,s), all exact.
+
+q-support-style envelope: early i≤S coefficient in q 1−6(S+1)+9i increasing, late positive (if S≥1). As Q increases, remove early negative slopes first (sum increases), then any remaining early positive and late all positive; thus prefix max endpoints Q0/6. For Q0/Q6 actual i-score sequence increasing, including boundary i=S to first late (early−31+3S², late≥−12+6S+3S² for Q6), hence cumulative convex in K and endpoint K0/7 suffices. Independently evaluated exact sums by summing rank formulas at endpoints: Q0−112−12S(S−1), Q6−166+96S−42 binom(S,2)−9 binom(S,3), agree for all S; bearing common decreasing first difference gives max S3−13. S0 all rows negative. No native profile sign table.
+
+q-absent correction uses R=Q+1≤6. Initial loss exact as stated and lower ≥(4R−2)S+6R−2. For early positive rank additions beyond h=i, only increase term coefficient9i−6S−8, ignored min(q,s) decrement safe. Late s=h=S gives slope3S−2. S1 positive suffix sum ≤2R by R≤6; S≥2 positive only i≥3, coefficient≤3S−2, total ≤(3S−2)(R−3)_+(R−2)_+/2≤R(3S−2), dominated by initial loss by (R−2)S+8R−2 (R≥2, R1 no positive). Thus all true q-absent orbit corrections safe; same actual σ, no reweighting or extra source assumptions.
+
+Full source completion: both c,d actually p-supported, any mandatory c/d initial (or any restored c/d gap0 configuration) gives pre-e P0 because first actual retained name a p successor. If both actual gaps positive and neither mandatory then ke0 by true min0, actual e physically first and K0. Independent first-e formulas from exact Z/D verified:
+q≤p: J0=−12−6q−19s−4qs+(3+2q)T;
+q>p: −12−2q−19s−6qs+(2p−6)r+(5+2q)T−p(p−1).
+J0 increases in p as only Z changes, D and s0 mass fixed. If e=q, its first position forces actual q0, J0≤−12−17.5s+1.5s²<0 through s7. If e empty and c,d p-only, all three omit q,s, so raw q≤3,s≤4. With both c/d positive and e first, p≤min gaps+1; p≥5 forces both gaps≥4, q≤4; p≥6 forces s≤5, impossible. Thus p≤4 or p5,q≤4 exactly true. For p≤min(4,s), q derivative sign when s≤4 (s²−3s−6 or s²−5s−2), or p4 with s≥4 (q0 value−30−7s,q4−102+9s; additional q≤s increments≤2, q>s nonpositive). p5 q≤4 gives max20s−146≤−6. All symbolic slopes and endpoints valid.
+
+Exact source counts: R18 residual after five q-supported-before-s transfers c=d=p, e∅/q, 2. R23 residual after six c-q transfers Sc=p,Sd p/pq/ps/pqs,Se∅/q: four e=q + one all p-only c/d,e empty, 5. R30 no earlier before-s transfer because s precedes all mins; Sc,Sd among p,pq,ps,pqs; Se=q gives 12 (exclude both q-support), plus e∅ c=d=p-only one,13. Thus 2+5+13=20 disjoint original logical groups, strict mathematical PASS, no actual poset count or ledger change. No proof of other e∅ source guards here.
+
+# Independent audit root1339 all18 superseding previous +4
+Source W5_A1B4_edge_C3_R23_R30_all18_actual_selected_s_supporter_column_donor_root1339.md. Full strict mathematical and source PASS. Same original fixed 3E_ap+E_se; actual e empty, other min pair both p-support. Earlier P0 selected orbit PASS in root1328; outstanding true ke0, both c/d positive, e sole actual first, K0. This note includes previously signed four q-absent s-support combinations; do NOT count four again.
+
+Independently rechecked common first-e polynomial envelope from root1329: nondecreasing p because only head total Z increases; actual p≤s and q≤6. The diagonal maxima p=s1..4 from q0 derivative are−28,−41,−51,−58; p=s5 maximum−42 at q5; p=s6 max9 at q6. At s6/7 p≤5 use valid affine q endpoints0,5,6 gives−10/20; p≤6,s7 max56 at q6; p7,s7 max71. Independent literal head counts all match, but bearing proof uses shared polynomial slopes. Thus positive requires p≥5,s≥p, actual c/d weak gaps≥4 (if an earlier supporter at gap≤3, its actual index at most4 unless other earlier, still earliest support ≤4). Raw p,s σ caps≥4 necessary (if raw≤3, both late c/d absent before it, only e added ⇒cap≤4).
+
+Case I neither supports s: s raw≤4; p≥6 ⇒both c/d gaps≥5, giving s≤5 impossible. Remaining p5,s7 requires actual raw S4 and both c/d gaps≤4, hence both exactly4, the two true tie orders debt≤20 each. Move chosen actual p-support min to gaps2 and3 with other at4, both legal same σ. All mins unsupported s, raw S4 unchanged, actual s7 remains; moved min bounds p≤4. Signed common s7,p≤4 upper−35 each, two distinct real donor words pay40. No reuse.
+
+Case II choose actual v supporting s, other t, fixed by genuine support before σ/word. For each actual t gap j with a possible positive v word, j≥4, v actual cap≥4 and raw P,S≥4. Genuine C-minus-e with v initial and t positive starts v: P=S0, e cap K1 exactly (raw ke0 means first σ successor of e, only v initially before it). Its two real e restores give i0 p=s1,q≥1 J0=−30−6q≤−36; i1 both0 J=−12−2q≤−12. Thus complete real v0 orbit≤−48, allocated this column only and not reused from prior P0 budget. Further v genuine gaps1,2,3,4 with e first and v before t at v4=t4 tie have p=s=i+1 exactly: raw caps≥4 and actual v support p/s clips both; t cannot be earlier and actual raw transforms cannot clip below v. All four restores legal since a positive case requires v cap≥4. Their scores≤−41,−51,−58,−42. Total five actual donor groups≤−240, all distinct and disjoint from positive words.
+
+Positive column arithmetic: t=j4 only v second tie or later, ≤4 words each p≤5,s≤7 debt≤20 ⇒80. j5 v4 nonpositive, v-first tie p=s≤6 debt≤9, v second tie or later6/7 ≤3 words p≤6,s≤7 debt≤56 ⇒177. j6 v5 earlier p=s≤6 debt≤9, v6 ties/v7 later ≤3 words each≤71 ⇒222. j7 v5 ≤9, v6 and v7 ties ≤3 words each71 ⇒222. Earlier v≤4 nonpositive, all actual t/v gaps≤7, so exhaustive. Distinct fixed t gaps give distinct donor orbits and words, no double use. Every column strictly paid. Case I/II exhaustive with true s-support labels.
+
+Exact source +18 beyond prior +20: R23 Sc=p, Sd=pq/ps/pqs, Se empty (3); R30 e empty any of 4 p-containing supports each c/d except previously signed p,p pair (15). This SUBSUMES previous root1337 four (already signed but not additional). Thus all18 exact logical original pairs strict by same fixed global price, R18/23/30 complete when joining prior q-supported before-s and +20. Curator may map +20 and +18 (not +4 separately), no ledger update by reviewer. No native cap sign table or broader W5 claim.
+
+# R24 remaining source selected d transfer: exact8 independent
+Actual NEON4-009 R24 pqcsde, t_p=d, earlier R17 q-before-s transfer removes Sc=pq, leaving Sc=p, Sd∅/q, Se any6. Exactly12 residual logical pairs. For Se∈{p,pq,ps,pqs}, actual c,e both p-supported and selected d omits p,s (may q), original s→d true strong after s, a→p forced. Apply literal same theorem 3E_ap+E_s[selected] by renaming actual d→selected e and actual other e→other d in previously signed root1328/1329/1339: W5_A1B4_edge_C3_R18_R23_R30_twenty_independent_P0_orbit_and_first_e_audit_1755.md and W5_A1B4_edge_C3_R23_R30_all18_independent_selected_s_supporter_column_donor_audit_1755.md. These proofs only use selected min p/s absence, two actual other p supports, actual q of selected or empty and full restore caps, and fixed a→p,s→selected. They never use a strong C-min comparison, so swapping other label names doesn't alter proof. If selected d=q use previous all-q-supported-selected branch; if d empty use all18 theorem arbitrary other true p-support. Full original σ/tie/a weights unchanged. Thus 2×4=8 exact additional R24 groups strict math/source transfer, independent PASS. Remaining four Sd∅/q, Se∅/q assigned root; no overlap or count update.
