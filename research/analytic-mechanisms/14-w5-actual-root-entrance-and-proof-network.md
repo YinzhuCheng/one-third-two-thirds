@@ -16592,3 +16592,311 @@ Independent literal C++ reconstruction (explicit weak A ordered pairs, literal 3
 Independent source selection exactly 47+61+61+61 initial source profiles and 6+18+12+18 late merges, no missing/extra/duplicate. Nine final residuals all S={H}, E0 dual head-supported, E1 H-only, E0 before both F,G, hence genuinely no follower predecessor in E0.
 Actual fork from strict two-fixed K clearance (algebra and genuine monotone donor recipe checked): at most one K original low; L actual K-min because its predecessor would also be below x in fixed original strong order. Strict D(x)={a}⊂D(L); U(L)∖U(x) exactly actual K successors. Notion M1 protected least-exclusive-SLOT theorem forces this set neither empty nor with least; N3 therefore exactly two incomparable successors. For mask6 y terminal, if no K supported y, U(y)⊆U(x), and D(x)∖D(y)={a}; dual protected SLOT excludes strong y→x, giving true y-support OR. Other bases overcover optional H follower support correctly by allowing earlier cap except unsupported active E. Extra actual follower edges restrict true orders; newly comparable original forward score E=Z positive.
 First-stage true frozen retained word b,F,G,E0,E1 and full C, p/r actual first common/full cut, L cap exact earliest active E successor rank−1 or ≥r when both inactive, and degree budget ≤7+|S|. All true j_H,j_y,L rectangles and literal ties counted once, restoring a,x with actual cuts. Upper E scores for inactive E safe for fixed original positive direction. Late merge adds separate signed numerator upper/lower for each E/follower comparison: active exact; inactive E with active follower exact forward; both inactive upper Z/lower 0, no row-dependent orientation. Final stage actual H<L<E0 and y<E0; corrected all three late retained ranks compressed distinctly 10,11,12 beyond every cap≤9. L cap≤8 and E0≤9 by actual incomparable budget; E0 no retained B successor or E1 comparable, so its cap≥r. All 9 fixed global merges strictly signed. Scoped mathematical structured coverage of N3 unique-low h2 xcut2, no claim of N3 all-high or entire A2/B5; no new mechanism counting event for audit replay. M0/M1/M2/M3 checked.
+
+## A2/B5 whole stronger mathematical and immutable fork C3 R14 strict
+Root exact independent and curator source PASS. A2/B5 whole mathematical STRUCTURED with δ≥512/1533, no fixed width assumption. New total42/45=93.33%, strict28/45. Actual A chain, cross A/B incomparable, D9. Same quantitative triangle theorem, actual A first two slots give p(a,i)≥19/55>t, actual B-last-private root coupling p(b<a)≥5/14>t; b→a→H and b→α. h1 true unique second stronger bound≥10/29 (ratio ≤19/10), h≥2 no stronger quartet assumed, entire true natural H masks 33 ×5 α slots. Earlier 31 h2/h3 mask source count was incomplete (correct 32; single actual edge 0<1, h3 missing from that historical receipt), all five missing slots now directly passed. Individual previously signed receipts valid and retained, not new credit. True physical caps Lα=4, L_i=4+actual comparable degree in H, exactly actual H relation nesting. Seven residual supports 0 or2; zero mask first actual C-min support, empty C zero mask31; select one real c if exists. Actual k≤4+|S|, other C labels retained with their own constraints; genuine restore all legal gaps, fixed original strong c slot, actual support clips and true tie counts. Independent 51 bank exact203 tests/644599 exposures. Covers every K count0..4 independent of previous partial banks. No duplicate old scopes, no strict whole proof.
+
+Fork R14 immutable map exactly pq123s (1,0,1), not R15/R16 (pq12s3), original fixed J=3E12+3E23+E_qc1+2E_c3s all actual incomparable. Exact analytic common minzero OR, true raw p/q/s and C cutoff bounds. Root and independent source/math PASS, +1 strict→625/630=99.21%, mathematical630/630. Remaining R12 three plus V2 two; no whole A1/B4 strict.
+
+**A2/B5 is mathematically complete, STRUCTURED finite, at the stronger threshold**
+\[
+\boxed{\delta(P)\ge512/1533=1/3+1/1533.}
+\]
+
+The proof works without a width restriction. It uses a complete private-gap histogram, 51 shared integer prices, and at most one actual common minimum. It simultaneously covers all \(N=|K|=0,\ldots,4\), including the remaining \(N=3,4\) guards, without using prior N-specific certificates as premises.
+
+Two separate exact counting algorithms agreed on all 203 certificate tests and their maxima.
+
+**Source audit correction.** The earlier [Ch14 A2/B5 136/155 receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1edcd2208f740500857bc56f51b9344195634af2/research/analytic-mechanisms/14-w5-actual-root-entrance-and-proof-network.md) list 31 relation masks for \(h=2,3\). Their displayed generator actually admits **32**. The missing receipt is relation mask 1, the single relation \(0<1\), with secondary minima \(0,2,3\). All five \(\alpha\) slots for this mask pass in the complete replay below. I recommend correcting the earlier source description while retaining its successful individual receipts.
+
+## 1. Source and original directions
+
+Use the actual private sides \(A=\{a<\alpha\}\), \(B=\{b\}\cup H\), \(|H|=4\), and common filter C. All A/B cross-pairs are incomparable.
+
+The exact topology census follows.
+
+| Number \(h\) of actual secondary minima | Unlabeled H shapes | Naturally ordered H mask tuples |
+|---|---:|---:|
+| 1 | 5 | 7 |
+| 2 | 7 | 21 |
+| 3 | 3 | 11 |
+| 4 | 1 | 1 |
+| Total | 16 | 40 |
+
+All sixteen shapes are W5-compatible. The census generates strict predecessor masks \(P_i\subseteq\{0,\dots,i-1\}\) with \(P_j\subseteq P_i\) whenever \(j\in P_i\). The unlabeled count uses the least relabeling along all physical topological orders.
+
+Set \(\tau=512/1533\) and suppose \(\delta(P)<\tau\). Write \(u\Rightarrow v\) for \(p(u,v)>1021/1533\) in the original law.
+
+Use the quantitative directed-triangle lemma from the A2/B6 assignment. For completeness, any purported cyclic triple with a physical edge already has expected realized edge count greater than two. For three physically incomparable names, in an extension realizing two cyclic edges choose the shorter gap between consecutive marked names. The two extreme names miss the other two marks, so together the gaps contain at most fourteen unmarked names. The chosen gap has length at most seven. For its segment \(u,W,v\), split \(W\) into the subsequences \(I\) of predecessors of \(v\) and \(J\) of the rest. Replace it by \(I,v,u,J\). This is valid since \(I\parallel u\), \(J\parallel v\), and there is no order from \(J\) to \(I\). The new extension realizes one cyclic edge. The inverse multiplicity is at most \(2\sum_{s=0}^7 2^s=510\), by choosing which consecutive marked pair, gap length, and original interleaving. Thus at least \(1/511\) of extensions realize one edge, contradicting the strict expected count above \(3(1021/1533)=2-1/511\).
+
+Hence fix the transitive original strong order once, and name H in that order \(0,1,2,3\).
+
+The [1437qf actual final-private-successor theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01cdf38477b4c74000526eefdac579d39a5dd68b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12891-L12913) gives \(p(a,i)\ge19/55>\tau\) for all H names by the first two actual A insertion slots, with the cutoff at the genuine first successor of \(\alpha\). The mirror actual last-B cut has length at most nine. Its left-closed legal positions give \(p(b,a)\ge5/(5+9)=5/14>\tau\). Consequently \(b\Rightarrow a\Rightarrow H\), and \(b\Rightarrow\alpha\).
+
+For \(h=1\), the established two-candidate bound \(10/29>\tau\) closes. For every \(h=2,3,4\), insert \(\alpha\) in each of the five original H slots \(r=0,\ldots,4\). This makes \(33\cdot5=165\) full strong-order cases. The stronger-threshold proof does not presume any transfer of a four-window result proved only at \(1/3\).
+
+## 2. Literal cap domain and seven residuals
+
+Use coordinates \((\alpha,0,1,2,3)\) for private nonroots. Freeze the **complete actual C word**. Let \(d_i\) count its names before the first physical successor of \(i\), or the actual word length if absent.
+
+The degree limits are
+\[
+L_\alpha=4,\qquad L_i=4+e_i,
+\]
+where \(e_i\) counts H comparabilities of \(i\) in both directions. Indeed \(\alpha\) misses five B names, and \(i\) misses two A names and \(3-e_i\) other H names.
+
+Enumerate the full cap rectangle \(0\le d_i\le L_i\) with only \(d_i\le d_j\) for actual \(i<_Hj\). This covers all actual C filter structures and all true \(K=C\setminus\uparrow\alpha\) counts.
+
+The direct fixed-price test closes 158 of 165 cases. The seven remaining original orders are exactly
+
+| Actual H predecessor masks | \(\alpha\) slot | Required actual C-minimum support | Absent-support price |
+|---|---:|---:|---|
+| \((0,0,1,3)\) | 2 | 2 | `078aa` |
+| \((0,0,1,3)\) | 3 | 0 | `28` |
+| \((0,0,1,5)\) | 3 | 0 | `228ad` |
+| \((0,0,1,7)\) | 2 | 2 | `78a` |
+| \((0,0,1,7)\) | 3 | 0 | `228ad` |
+| \((0,0,2,7)\) | 2 | 2 | `a` |
+| \((0,0,3,7)\) | 2 | 2 | `078aa` |
+
+The support bits are respectively \(1,2,4,8,16\) on \((\alpha,0,1,2,3)\). Support 0 means only the two roots are required. Support 2 means additionally precisely H label 0.
+
+The absent-support test retains all cap rows with zero-mask different from \(m\). If no actual C-minimum has support \(m\), every actual C word belongs to this test. Empty C has zero-mask 31 and is included.
+
+Otherwise fix any one genuine C-minimum \(c\) of the required support, throughout the original proof.
+
+## 3. One-marker restoration
+
+Delete \(c\) from the true C projection and freeze the entire remaining word. Let \(U\) be the number of projected C names before the first genuine successor of \(c\), or the actual projected length. It misses \(5-|m|\) private nonroots, where \(|m|\) is the bit count, so
+\[
+0\le U\le4+|m|.
+\]
+
+For projected private caps \(g\), keep physical H nesting and require
+\[
+g_i\le
+\begin{cases}
+\min(L_i,U)& i\in m,\\
+L_i-1&i\notin m.
+\end{cases}
+\]
+The first line follows by transitivity through \(c\), and the second debits its true incomparability.
+
+Restore \(c\) at each gap \(j=0,\dots,U\) exactly once. The resulting deadlines are
+\[
+d_i=
+\begin{cases}
+\min(g_i,j)& i\in m,\\
+g_i+{\bf1}_{j\le g_i}&i\notin m.
+\end{cases}
+\]
+
+For each projected owner, sum over all legal restorations before testing a comparison price. The global strong slot of \(c\) among the five private nonroots is fixed in advance. For support 0 there are six slots. For support 2 there are five because \(c\) must follow 0. All 38 marker cases pass.
+
+Neither the selected C-minimum's uniqueness nor a zero deadline for it is required. Other common minima and their complete true weights remain in the exterior word.
+
+## 4. Exact certificate and executable verifier
+
+The original signed charge is \(1533N-1021Z\) for each nominated forward comparison. Prices are nonempty sums of those charges, with repetitions denoting multiplicity.
+
+Base-36 column indices are
+
+- 0 and 1 for \(b\Rightarrow a,b\Rightarrow\alpha\).
+- 2–5 for \(a\Rightarrow i\), \(i=0,\ldots,3\).
+- 6–9 for the \(\alpha,i\) pairs.
+- 10–15 for H pairs \(01,02,03,12,13,23\).
+- 16–20 for private nonroot versus \(c\), in \((\alpha,0,1,2,3)\) order.
+
+Orient every pair by its fixed global strong order. Physical forward comparisons are safe in the price.
+
+Here is a standalone Python/NumPy replay using all seven physical private names. No optimization solver or external certificate is needed.
+
+```python
+from itertools import permutations, combinations, combinations_with_replacement
+from collections import defaultdict
+import numpy as np
+
+prices = """
+a d f ad af 6 67 9a 06 78a 8ff 78 8a i 67d 9d 8g h 8j 89d
+df 9df 229f 8ad 29 07 gj adf 89ad 007df 2277788aaaff 289
+777888aaaff 2288899aadd aaf 078aa 7afgj 78ajk 78afk 28 89k
+228ad dgj 8gk 7gjj 7788aaj 28g 8agi 7agj 777aaggjj aaj
+""".split()
+assert len(prices) == 51
+
+mark = range(5)
+pairs = list(combinations(range(4),2))
+# Private array: alpha, H0, H1, H2, H3, a, b
+axes = ([(6,5),(6,0)] + [(5,i) for i in range(1,5)]
+        + list(combinations(mark,2)))
+
+residual = {
+    ((0,0,1,3),2):2, ((0,0,1,3),3):0,
+    ((0,0,1,5),3):0, ((0,0,1,7),2):2,
+    ((0,0,1,7),3):0, ((0,0,2,7),2):2,
+    ((0,0,3,7),2):2
+}
+
+def solve(P):
+    edges = ([(5,0)] + [(6,i) for i in range(1,5)]
+             + [(i+1,j+1) for i,j in pairs if (P[j]>>i)&1])
+    L = np.array([4] + [
+        4 + P[i].bit_count() + sum((p>>i)&1 for p in P)
+        for i in range(4)])
+    T = np.zeros(tuple(L+1)+(17,),dtype=np.int64)
+    for w in permutations(range(7)):
+        pos = np.argsort(w)
+        if any(pos[i]>=pos[j] for i,j in edges):
+            continue
+        r0 = max(pos[5],pos[6])+1
+        gaps = np.array([
+            (0,)*r0+x for x in combinations_with_replacement(
+                range(max(L)+1),7-r0)
+        ])[:,pos[:5]]
+        gaps = gaps[(gaps<=L).all(1)]
+        T[tuple(gaps.T)] += np.array(
+            [1]+[int(pos[i]<pos[j]) for i,j in axes])
+    for i in mark:
+        T.cumsum(axis=i,out=T)
+
+    D = np.indices(T.shape[:5]).reshape(5,-1).T
+    for i,j in edges:
+        if i<5:
+            D = D[D[:,i]<=D[:,j]]
+
+    def check(F,r,j=-1):
+        order = [6,5,1,2,3,4]
+        order.insert(r+2,0)
+        A = axes[:]
+        if j>=0:
+            order.insert(j+2,7)
+            A += [(i,7) for i in mark]
+        Z = F[:,0]
+        G = np.array([
+            1533*(N if order.index(i)<order.index(k) else Z-N)
+            - 1021*Z
+            for N,(i,k) in zip(F[:,1:].T,A)])
+        for w in prices:
+            ids = [int(s,36) for s in w]
+            if max(ids)>=len(G):
+                continue
+            hi = sum(G[i] for i in ids).max()
+            if hi<=0:
+                return len(Z),int(hi),w
+        return None
+
+    E = T[tuple(D.T)]
+    for r in range(5):
+        v = check(E,r)
+        if v:
+            yield r,'direct',v
+            continue
+        m = residual[(tuple(P),r)]
+        I = ((D==0)@(2**np.arange(5))) != m
+        yield r,'none',check(E[I],r)
+        b = np.array([(m>>i)&1 for i in mark])
+        rows = []
+        for U in range(5+int(sum(b))):
+            g = D[((D<L+b)&(D*b<=U)).all(1)]
+            W = 0
+            for h in range(U+1):
+                d = np.where(b,np.minimum(h,g),g+(g>=h))
+                N = []
+                for i in mark:
+                    t = d.copy()
+                    t[:,i] = np.minimum(t[:,i],h)
+                    N.append(T[tuple(t.T)][:,0])
+                W = W + np.column_stack([T[tuple(d.T)],*N])
+            rows.append(W)
+        for j in range(int(m!=0),6):
+            yield r,'marker',check(np.vstack(rows),r,j)
+
+stats = defaultdict(list)
+def visit(P):
+    if len(P)==4:
+        if P.count(0)>1:
+            for r,name,v in solve(P):
+                assert v is not None
+                n,hi,w = v
+                stats[name].append((n,hi))
+        return
+    for m in range(1<<len(P)):
+        if all(not ((m>>i)&1) or not (p&~m)
+               for i,p in enumerate(P)):
+            visit(P+[m])
+
+visit([])
+for k,v in stats.items():
+    print(k,len(v),sum(n for n,h in v),max(h for n,h in v))
+```
+
+Exact output:
+
+```text
+direct 158 415250 -2562
+none     7  13869 -1341
+marker  38 215480 -3230
+```
+
+All 203 tests pass, comprising 644,599 owner exposures. The SHA-256 of the 51 price words joined by single spaces with a terminal newline is `fe0521b7ca9b5777ecd8b96693cfbdc3e1a1205dc07a323e707b0f5e988ebd83`.
+
+The histogram counts every private permutation and its weak C gaps once. Both roots must have gap zero. The rectangular prefix sums produce exact original extension counts. For a marker at rank \(h\), clipping the queried private cap at \(h\) gives precisely its before-marker numerator. The permitted index rectangles retain the real end sentinel. The integer bounds are safely within signed 64-bit range.
+
+I also independently used the B6 two-slot calculation with four H names. In each literal H permutation with gaps \(g_i\), the exact parameters were \(k=2+\#\{g_i=0\}\), \(\ell=1+d_\alpha+\#\{g_i\le d_\alpha\}\), and \(\rho_i=2+g_i+\operatorname{index}(i)\). Restoring the two A names by their legal weak gap pairs reproduced every price, row count, and exact maximum in the seven-private-name verifier.
+
+## 5. Mechanism application record
+
+I consulted the [Notion unified mechanism map](https://app.notion.com/p/44105a5b7caa8162b07cf4806ae4fd62) and current Ch14.
+
+| Mechanism | Independent target and result |
+|---|---|
+| L0 原反设与固定方向, quantitative directed-triangle lemma | Successful transfer from A2/B6 to the complete A2/B5 comparison order at \(512/1533\). The lemma itself is prior work, with no new credit for its repeated proof. |
+| L1 阻挡容量与真实支持 / M0 入口：决定保留哪些真实关系 | Successful full source classification of A2/B5. Corrected 32 naturally ordered h2/h3 masks, all 165 non-unique-head configurations, seven actual residual supports. |
+| L2 同一原概率律、真实插位与 Gamma 矩 / M2 计数：同一余词上恢复真实重数 | Successful transfer of the complete B6 private-gap histogram to A2/B5. The full true cap domain is covered at once irrespective of K count or low/high class. |
+| T1 任意枚实名插回：一个计数公式，两个尾和层级／真隙中的带标记插回 | Successful application to seven A2/B5 residuals. One genuine support-0 or support-2 minimum is enough. No additional marker or Hall filter is needed. |
+| L5 统一付款与覆盖 / M3 符号：用同一份真实权重比较 | Successful fixed original integer-price certificate across all source guards, including previously unresolved \(N=3,4\) cases. |
+| 1437qf actual unique second and first-two-slot rank | Established entrance retained. Its original numerical bound and earlier applications are not new results. |
+
+**Credit boundary.** This is one distinct complete A2/B5 mathematical target with an improved quantitative threshold. The already proved \(N\le2\) and \(N=3\) unique-low subdivisions are subsumed, with no duplicate credit. The exact second implementation is verification only. No remaining shape, marker, K-count, or width-five source complement was found. No external changes were made.
+
+Root independent C++ direct literal A ordered weak slots, true H physical permutations and selected marker exact all gap restores, no author seven-private-name code copied. Price bank 51 SHA256 fe0521b7ca9b5777ecd8b96693cfbdc3e1a1205dc07a323e707b0f5e988ebd83 exact. All 33 non-h1 natural transitive H masks, 7 h1 omitted via established stronger unique-second. 158 direct/415250 rows max−2562, 7 absent/13869 max−1341, 38 marker/215480 max−3230. 203 fixed price tests/644599 owner exposures; all seven residual H/r exactly match. Mathematical structured PASS for full A2/B5 at δ≥512/1533, includes all N and fixed original directions. Source requires curator verify orientation, actual degree caps, support zero-mask and selected one real C-min. Source census correction old 31 h2/h3 mask receipts missing single edge 0<1 actual h3; new full direct replay includes all five original slots, so no gap now. No strict whole claim; earlier scoped N banks retained but not counted as new coverage.
+
+# 2143 — R14 single immutable fork source, strict original fixed-score prefix compensation
+Actual source pq123s, supports (p, empty, p). Actual fork b<p,q<s; a incomparable B and all C above a,b. Original fixed J=3E12+3E23+E_qc1+2E_c3s. All these comparisons are genuinely incomparable in these original directions. Freeze actual exterior Q=C minus its three minima. Raw caps P≤min(k1,k3), P≤S, Q≤S, Q≤4,S≤5,k1,k3≤5,k2≤4, min(k1,k2,k3)=0. Restore all three actual minima into weak slots with all tie permutations as in original NEON3-009 §III, then restore actual p,q,s and a with literal weight 2+#initial followers. No changed measure. For each restored C word use physical p,q,s caps, Z total, F_h(r)=N(head h before mark of zero-based rank r), and
+G=J/3=F_q(c1)−2F_s(c3)+(3I12+3I23−4)Z.
+Nonchronological words are nonpositive because F_q≤Z. Denote B(q,s)=Σ_{g=1}^s min(q,g). The true initial s gap weighs 10. At p=0, positive s gap g has Z_g=8+3min(q,g); hence Z0=10+8s+3B(q,s), Fs0(h)=10+8h+3B(q,h) with h clipped at s, Fq0=10+8s, Fq1=10+11s, Fq2=7+14s for q,s≥2. At p=1,q≥2, Z_g=13+5min(q,g), Z1=10+13s+5B(q,s), Fs1(h)=10+13h+5B(q,h), Fq1=10+18s, Fq2=5+23s. All follow from literal p/q weak-slot counts (initial p/q both zero two orders, otherwise positive entries weight2 or3). For a rank r the comparison includes head gaps 0..r.
+## Mandatory all-initial corner and c2-initial border
+Set r=Q+3,K=S+3, so 3≤r≤min(K,7), K≤8. All six permutations of initial c1,c2,c3 have same physical q=r,s=K, and p=0 or1 according to first p-supported mark's rank. With C=B(r,K), their scores in order 123,132,213,231,312,321 are respectively
+−40+24K+6C; −42−3C; −102+5K−5C; −61+10K−5C; −20+3K−3C; −53−18K−12C.
+Their sum C0=−318+24K−22C<0.
+If c3 raw cap zero, every chronological word is in that corner, so done. If c2 raw cap zero, all additional possible chronology has c1 initial and c3 raw j≥1. Pair the two c1/c2 initial orders for same j, true cap q=Q+2+[j≤Q], s=S+2+[j≤S], h=min(s,j+2), p=0 vs1. Their exact summed score
+A_j=−10+29s+B(q,s)−42h−16B(q,h).
+For j≥2 it is negative: as q increases, first difference of its B part is (s−q)_+−16(h−q)_+, initially increasing then nonnegative, so maximum at q=1 or q=s. At q=1, A=−10+30s−58h≤−2 if h≥4, otherwise h=s and negative. At q=s, A≤−10+29·8+36−42·4−8·4·5=−70 when h≥4, and negative directly for h=s≤3. At j1 same bounds yield A≤56 (q1 at s8,h3; q=s≤36). The corner C0≤−378 since r≥3 gives B(r,K)≥3K−3. Thus all c2-zero true fibers strictly negative. The same border pairs are available when c1 raw zero.
+## c1 raw zero, remaining positive rows
+For every c2 raw i≥1 and c3 raw j≥1, with i≤k2≤4, j≤n=k3≤5, c1 must be initial, physical p0. Write q0=Q+2+[i≤Q],s0=S+2+[i≤S]. The row j0 (both c1/c3 tied initial orders, c2 positive) gives exact D_i=−62+3s0−6B(q0,s0), strictly negative. At j positive actual q=q0−1+[j≤Q],s=s0−1+[j≤S]. Chronological j≥i (one tie order), exact W=10+24s−16h+6(B(q,s)−B(q,h)), h=min(s,j+2), always positive. Reverse j≤i (one tie order), exact R=−20−16h−6B(q,h)−3B(q,s), h=min(s,j+1), always negative. The tie j=i contributes both. These formulas directly use p0 Z/F above. A row prefix up to n first has only negative reverse scores, then the full tie, then only positive chronological scores. Thus for i≥3 its score is bounded by max(D_i, full row through j=5); if n<i only negative scores. This extends a numerical signed bound, not actual source weights. For i1/2 keep actual n.
+Common upper bounds, using raw r,K and monotonicity of the displayed B expressions (and s in W), are
+D*=−62+3K−6B(r−1,K−1);
+R*_j=−20−16a−6B(r−2,a)−3B(r−2,K−2), a=min(K−2,j+1);
+W*_j=10+24K−16b+6(B(r,K)−B(r,b)), b=min(K,j+2);
+A*_j=−10+29K+B(r,K)−42d−16B(r−1,d), d=min(K−1,j+2).
+Indeed positive-row q≥r−2,s≥K−2, q≤r,s≤K; D and initial-border have q≥r−1,s≥K−1. W increases in q,s since its B difference is a sum of nonnegative increments after h and 24s−16h increases. Others follow by retaining their negative terms at the true lower caps.
+Let U_i(K,r,n)=D*+Σ_{j≤min(i,n)}R*_j+Σ_{i≤j≤n}W*_j. For i3,4 show U_i(K,r,5)<0, whereas total remaining including corner and all true c2-initial border pairs is bounded by
+F_I=C0+Σ_{j=1}^n A*_j+Σ_{i∈I}U_i(K,r,n)
+for some I⊆{1,2}. Omitted rows have negative contribution; choose I to include precisely present positive rows. Every reserve (corner, border, row j0 and row positive j) is disjoint.
+## Uniform sign, no raw cap or finite coefficient table
+Increase r to r+1 with r<min(K,7). Put x=K−r≥1 and L_j=(x−max(0,K−j−3))_+. By ΔB(q,s)=(s−q)_+, increments are
+ΔC0=−22x, ΔD*=−6x, ΔA*_j=x−16L_j,
+ΔR*_j=−3x−6L_j, ΔW*_j=6min(x,(K−j−2)_+).
+For F_I and n≤3, drop L and bound W increment by 6x; total ≤(n−22+9)x<0 (largest sum of positive row coefficients at n3 is9). For n4 raw coefficient at worst 3x, paid by 16L4: if x≥2 then L4≥x−1≥x/2, if x=1 then K≤7 since r≤6, so L4=x. For n5 raw coefficient at worst16x, paid by 16L5=16x. Thus F_I nonincreasing in r. For U4 full row raw increment≤−6x. For U3 raw increment≤3x; W5 deficit from 6x is at least6(x−1) if x≥2, enough, and x1 entails K≤7 so W5 increment zero, deficit6x. Thus U3,U4 nonincreasing in r. Reduce algebraically to r3, without changing actual source counts.
+At r3 and K≥3, B(3,K), B(2,K−1), B(1,K−2) are linear. Each R*,A*,W* is convex in K: since a≥1,d≥2,b≥3, the clipped linear terms respectively have negative slopes −22,−74,−34 before they plateau, while the remaining terms are linear. Therefore each F_I and U_i attains maximum over K∈[3,8] at K3 or8.
+At K3: C0=−378,D*=−71,A*=-49,R*=-45,W*=34 for every j. U3(5)=−104, U4(5)=−183. For any I and n≤5, F_I≤−378−49n+68n=−378+19n<0.
+At K8: C0=−588,D*=−116,A*_j=111−74j,R*_j=−60−22j,W*_j=278−34j. U3(5)=−2,U4(5)=−326 by arithmetic progression sums. For n=0 all negative, and n=1 A1*=37, U1=46, U2=−198, so F≤−505. For n≥2 the base C0+ΣA*=−588+74n−37n²<0. U1=−198+261n−17n², U2=U1−348. For one active row use the larger U1, yielding F≤−786+335n−54n²<0 by negative discriminant. For both, F=−1332+596n−71n²<0 (negative discriminant). This proves every F_I<0 and all i≥3 full rows negative, with the same original fixed J and all actual source caps.
+The genuine min(k1,k2,k3)=0 yields exhaustive c3-zero/c2-zero/c1-zero OR; overlaps may be assigned in this order. Thus exact one immutable R14 support/order group strictly proven with no per-cap sign table. Prospective use: Ch13 actual marked restoration and signed rank-donor capacity, Ch14 fork-up literal head histogram. New structural common-cap increment theorem using r differences and convexity in K; successful on actual R14 group, pending root/independent audit.
+
+
+# R14 immutable C3 fork-up source — independently accepted strict
+Scope exactly source pq123s, true B fork b<p,q<s, actual C minima supports (p,∅,p), a incomparable B, all C above both roots. Fixed J=3E12+3E23+E_qc1+2E_c3s from original direction; no per-fiber choice. Independently verified G=J/3=F_q(c1)-2F_s(c3)+(3I12+3I23−4)Z. All four component comparisons genuinely incomparable.
+Actual source gates: true q misses a,p,three C minima, so raw Q≤4; s misses a,three C minima, so raw S≤5. c1,c3 miss q,s and the other two minima, giving k1,k3≤5; c2 misses p,q,s and both other minima, giving k2≤4. p cap≤min(k1,k3,S), q cap≤S since actual relations pass through p-supported minima and p/q<s. Earliest retained exterior C name must have actual C-min predecessor, so min(k1,k2,k3)=0; if none retained then all terminal raw caps zero. Literal minima weak gaps and tie permutations, followed by p,q,s and a, give true weight 2+#initial followers. At s gap0 two p/q orders weight5 each, total10; positive s gap weights derived as 8+3min(q,g) at p0 and 13+5min(q,g) at p1. All stated Z and Fq/Fs formulas independently derived.
+All six corner scores, C0 sum, border A_j pair, j0 D_i and positive row R/W formulas recomputed exactly. Nonchronological G≤0 from Fq≤Z. A_j B-term first difference is (s−q)_+−16(h−q)_+, negative then nonnegative, so max at q1 or q=s; all endpoint −2/−70 and j1≤56 bounds valid; C0≤−378 covers positive border. True correlated bounds r−2≤q≤r,K−2≤s≤K and border lower r−1,K−1 justify D*,R*,W*,A*, using genuine monotonicity. After the tie, W*>0, allowing full numerical upper row extension to n5 without creating source words. Corner, border, row j0 and row scores disjoint. 
+Exact ΔB(q,s)=(s−q)_+ proves all stated ΔC0,ΔD*,ΔR*,ΔA*,ΔW*. For F_I, n≤3 raw coefficient≤n−22+9; n4 max3 paid by16L4 (x≥2→L4≥x/2, x1→K≤7); n5 max16 paid by16L5=16x. U4 raw increment≤−6x, U3≤3x paid by W5 deficit≥6(x−1) for x≥2 or6x for x1. Therefore all reduce to r3. At r3, B sources linear; clipped ranges a≥1,d≥2,b≥3 give negative slopes −22,−74,−34, thus convex K. All endpoints, U3/U4 and one/two-row quadratics independently checked: at K3 U3−104,U4−183,F_I≤−378+19n<0; at K8 U3−2,U4−326, n1 F≤−505; n≥2 empty-row F<0, one-row ≤−786+335n−54n², both −1332+596n−71n², both negative discriminants and negative leading terms. Exhaustive raw min-zero disjoint OR c3,c2,c1. Strict analytic theorem; no finite table bears sign. Optional independent literal integer enumeration over 2,518 raw cap tuples gave max G=−378 at all-zero caps, supplement only.
+No mismatch found. One immutable R14 source only; no extra source or new mechanism usage credit for replay. Notion mechanisms L0 fixed original direction, L2 genuine labeled insertion/weights, L5 prefix compensation; prospective original author Ch13/Ch14 usage not duplicated.
