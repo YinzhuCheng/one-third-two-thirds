@@ -5013,3 +5013,223 @@ For donor P0, i0,i1 both before t, q0=Q_d+1,s7. Exact i0=−207−56Q_d (as abov
 Every t-first debt≤30Q_d−60, at most6 genuine retained word positions, total≤180Q_d−360. True one donor≤−333−54Q_d pays since total≤126Q_d−693≤−63 (Q_d≤5). Other retained words with T0≥1 already strict, donor distinct T0=1; no reuse across actual σ. If no debt, all full orbits nonpositive with at least one strict (e.g. retained v before t initial exists even if not needed). Therefore actual σ strict.
 
 This single fixed original t→u→s price closes exact R17 (∅,p,∅) and (p,∅,p) groups (v empty or p). Genuine all weights and actual count multiplicities retained; bounds use common head rank polynomials, no native profile sign table. Combined prior 45 gives 47/49 prospective R17; remaining (∅,∅,p),(∅,p,p) only. Root and curator independent source approval PASS.
+
+
+## NEON1-010 actual fork-up C5 Hall D0 all8795 mathematical STRUCTURED
+Root, full independent arithmetic 1205qw, independent curator source/arrow checks and A+C envelope replay PASS. 8795 genuine logical support/order overcover, fixed source prices all exact, finite extrema bearing proof so no strict grade. Other C counts previously signed, entire fork mathematical now. A1/B4 only actual C5 edge remains mathematically. W5 sizes strict28/math29 unchanged; C3 edge1599/1764 strict unchanged.
+
+NEON-1-010 COMPLETE
+
+已核验原任务附件和回复身份（私有传输信息略）。
+证明等级：STRUCTURED（逐词精确不等式 + 有限精确整数算术 5D 前缀和证明 + 逐纤维独立暴力复核）
+范围声明：本证明严格限定于宽度 5、Delta <= 9、两全局极小元 a, b、A = {a}、B = {b, p, q, s}（真双头汇合 fork-up：b < p, q < s 且 p || q）、A || B、C 位于 a, b 之上且无 C -> B、C 恰有 5 个两两不可比极小元 c_1, ..., c_5 且满足头反链 Hall 守卫（D = 0：|N({p})| >= 1, |N({q})| >= 1, |N({s})| >= 1, |N({p,q})| >= 2）的源守卫情形。不对 C_3/C_4、星型、孤立边型或整个宽 5 情形作任何越界宣称。
+
+一、精确数学模型与真实守卫（逻辑配对与真实偏序的区分）
+
+1. 强序与规范重标：
+在无平衡（no-balance）假设下，原偏序可比关系与强不可比弧（P(u < v) > 2/3，即 E_{uv} = 3 N(u < v) - 2 Z > 0）构成传递全序。一次性重标使 p -> q（由 p, q < s 自动强制 p -> q -> s）以及 c_1 -> c_2 -> c_3 -> c_4 -> c_5；由 a-插入结构得 b -> a 且 a -> p, q, s。所有计价边均在外部条件化前固定，且经审计均为对应分支中严格不可比的原强弧，严格保留原始 a-权重 w = 2 + n_0。
+
+2. 固定 C-词 W 下的双头汇合恢复表 FORK[u_p, u_q, u_s]：
+合法上界三元组满足 0 <= u_p, u_q <= u_s <= 8 且 u_p, u_q <= 7，共 268 个。
+对每个合法三元组，枚举弱空位 g_s in {0..u_s}，g_p in {0..min(u_p, g_s)}，g_q in {0..min(u_q, g_s)}。若 g_p = g_q，则同空位内 (p, q) 与 (q, p) 两种排列均计入（若同时 g_s = g_p，则由 p, q < s 强制 s 位于二者之后）；若 g_p != g_q，则唯一确定顺序。
+记 n_0 = #{h in {p, q, s} : g_h = 0}，原始权重 w = 2 + n_0：
+- Z 累加 w；
+- E_{ba} 累加 3(w - 1) - 2w = w - 3；
+- 对 h in {p, q, s}，若 g_h > 0 则 E_{ah} 累加 w，若 g_h = 0 则记 idx(h) in {0..n_0-1} 为 h 在 0-空位头元排列中的 0-基序号，E_{ah} 累加 3(idx(h) + 2) - 2w；
+- E_{pq} 在 p 先于 q 时累加 w，否则累加 -2w；
+- 对位置 r = pos_W(c_t) >= 1（1-基），E_{h c_t} 在 g_h < r 时累加 w 否则 -2w；E_{c_t h} 在 g_h >= r 时累加 w 否则 -2w。
+
+3. 冻结后缀 sigma = C \ {c_1, ..., c_5} 的精确恢复模型：
+记支撑下理想 S_t = {h in {p, q, s} : h < c_t} in {empty, {p}, {q}, {p,q}, {p,q,s}}（因 p, q < s，s in S_t 必蕴含 p, q in S_t）。
+在任意固定后缀线性扩张 sigma 上，c_t 的可插入空位上限 k_t 满足 0 <= k_t <= 2 + |S_t|（<= 5；且只要 s not in S_t 就有 k_t <= 4），且因 c_1..c_5 是 C 的全部极小元必有 min(k_1, ..., k_5) = 0。
+在 {0..k_1} x ... x {0..k_5} 中枚举 (i_1, ..., i_5) 及同值空位的全部排列（在最大盒 {0..5}^5 上总状态数恰为 30,240），每个状态确定 1-基位置 pos_W(t) = i_t + 1 + #{先前恢复的极小元}。
+后缀头元空位上限满足 0 <= v_p, v_q <= v_s <= 5，v_p <= 2 + |N(p)|，v_q <= 2 + |N(q)|，v_s <= 3 + |N(s)|，且只要 h in S_t 必有 v_h <= k_t。
+还原全词 W 后精确上界为：
+u_h(W) = min(cap_h, v_h + sum_{m=1}^5 1[i_m <= v_h], min_{m : h in S_m} (pos_W(m) - 1))，其中 cap_p = cap_q = 7，cap_s = 8。
+
+4. 逻辑配对精确计数（严格区分逻辑配对与真实偏序）：
+扩展 p -> q -> s 与 c_1 -> c_2 -> c_3 -> c_4 -> c_5 的全局全序共 C(8,3) = 56 个。
+合法支撑五元组共 5^5 = 3,125 个，其中满足 Hall 守卫（|N(p)| >= 1, |N(q)| >= 1, |N(s)| >= 1, |N({p,q})| >= 2）的共 2,096 个。
+在所有 56 个全局序与 2,096 个 Hall 支撑五元组中，与偏序相容（h in S_t => h 在序中先于 c_t）的逻辑配对 (support, order) 共计 8,795 对。任何真实偏序必落入这 8,795 个逻辑配对之一（并非所有逻辑配对都必由真实宽 5 偏序实现，但闭合全部 8,795 个逻辑配对即严格闭合全部真实偏序）。
+
+二、全部分支闭合证明（共 8,795 = 3,425 + 0 + 3,393 + 1,977）
+
+步骤 A：所有满足 c_1 -> q 的 50 个全局序（3,425 个逻辑配对）——固定 W 逐词闭合
+在任意含 c_1 -> q 的全局序中，必有 q not in S_1，且无 C -> B，故 c_1 || q 必为真实不可比强弧。由于 c_1 在任意词 W 中的位置 r = pos_W(c_1) >= 1，且 E_{c_1 q}(r) 关于 r 单调非增（r 越大，g_q >= r 的放置越少），对一切固定 C-词 W 均有：
+5 E_{ba}(W) + E_{pq}(W) + 6 E_{c_1 q}(W) <= 5 E_{ba} + E_{pq} + 6 E_{c_1 q}(r=1)。
+在全部 268 个合法三元组 (u_p, u_q, u_s) 上用精确整数算术遍历求最大值，得：
+max_{(u_p, u_q, u_s)} [5 E_{ba} + E_{pq} + 6 E_{c_1 q}(r=1)] = -87 < 0（唯一极大值点 (1, 7, 8)）。
+对所有 W 求和立得 5 E_{ba} + E_{pq} + 6 E_{c_1 q} < 0，与 b -> a, p -> q, c_1 -> q 为强弧矛盾。从而一次性逐词排除 50 个全局序及全部 3,425 个逻辑配对。
+
+步骤 B：序 O_5（p -> q -> c_1 -> c_2 -> c_3 -> c_4 -> c_5 -> s，0 个逻辑配对）——Hall 守卫直接排除
+由 Hall 守卫 |N({s})| >= 1，必存在 t_s in {1..5} 使得 s in S_{t_s}，从而 s < c_{t_s}，强制 s -> c_{t_s}，与 c_5 -> s 矛盾。
+
+经步骤 A、B 后，仅余 5 个可行全局序 O_j（j = 0, 1, 2, 3, 4），形如：
+O_j：p -> q -> c_1 -> ... -> c_j -> s -> c_{j+1} -> ... -> c_5。
+按 s 的首个受支撑极小元 t_s = min{t : s in S_t} in {j+1, ..., 5} 将这 5 个序精确划分为 15 个互不相交的桶 (O_j, t_s)（共计 5,370 个逻辑配对）。
+在桶 (O_j, t_s) 内，下列所有被计价边均经审计为跨整个桶严格不可比的真实强弧：
+- b -> a, a -> p, a -> q, a -> s, p -> q（恒不可比）；
+- c_m -> s（1 <= m <= j：因 m <= j < t_s 故 s not in S_m，且无 C -> B）；
+- s -> c_m（j < m < t_s：因 m < t_s 故 s not in S_m，且无 C -> B）；
+- c_a -> c_b（1 <= a < b <= 5：c_1..c_5 两两不可比）。
+同时对 m < t_s 必有 s not in S_m，故 k_m <= 4；而 s in S_{t_s} 蕴含 p, q, s in S_{t_s}，故对一切 W 必有 u_p(W), u_q(W) <= u_s(W) <= min(8, pos_W(t_s) - 1)。
+
+步骤 C：8 个包络闭合桶（覆盖 3,393 个逻辑配对）
+在这 8 个桶中，甚至无需枚举支撑五元组 (S_1..S_5) 或后缀上界 (v_p, v_q, v_s)：对每个固定价向量 w，直接对每个恢复状态取所有满足 u_s <= min(8, pos_W(t_s) - 1) 的合法三元组上计价线性组合的精确最大值 M_w(pos_W(t_s)-1; state)，无需任何单调性假设即构成真实值的严格上界。在全部满足 min(k)=0、k_m <= 4（m < t_s）及 k_m <= 5（m >= t_s）的 k-元组上经精确 int64 5D 前缀和求和，并对其最差纤维作独立纯 Python 暴力复核（逐比特一致），结果如下：
+
+1. (O_0, t_s=1)（624 对；4,651 个 k-元组）：
+价向量：8 E_{pq} + 2 E_{c1 c2} + 3 E_{c1 c4} + 2 E_{c4 c5}
+精确最大值 = -8,559（最差 k=(0,0,0,0,0)，独立复核 = -8,559）
+
+2. (O_0, t_s=2)（499 对；3,980 个 k-元组）：
+价向量：6 E_{pq} + 2 E_{c2 c3} + 2 E_{c3 c4}
+精确最大值 = -5,560（最差 k=(0,0,0,0,0)，独立复核 = -5,560）
+
+3. (O_0, t_s=3)（399 对；3,400 个 k-元组）：
+价向量：6 E_{pq} + E_{s c1} + E_{c1 c2} + 2 E_{c3 c4} + E_{c4 c5}
+精确最大值 = -4,525（最差 k=(0,0,0,0,0)，独立复核 = -4,525）
+
+4. (O_0, t_s=4)（319 对；2,900 个 k-元组）：
+价向量：7 E_{ap} + 12 E_{pq} + 2 E_{s c1} + E_{s c2} + E_{c1 c3} + 2 E_{c4 c5}
+精确最大值 = -9,297（最差 k=(0,0,0,0,0)，独立复核 = -9,297）
+
+5. (O_0, t_s=5)（255 对；2,470 个 k-元组）：
+价向量：10 E_{ap} + 16 E_{pq} + 4 E_{s c1} + 3 E_{s c2} + E_{c1 c2} + 2 E_{c1 c3} + 2 E_{c2 c3} + 2 E_{c3 c4}
+精确最大值 = -10,898（最差 k=(0,0,0,0,0)，独立复核 = -10,898）
+
+6. (O_1, t_s=2)（499 对；3,980 个 k-元组）：
+价向量：2 E_{pq} + E_{c1 s} + 4 E_{c2 c3} + 4 E_{c3 c4} + 3 E_{c4 c5}
+精确最大值 = -9,726（最差 k=(0,0,0,0,0)，独立复核 = -9,726）
+
+7. (O_1, t_s=3)（399 对；3,400 个 k-元组）：
+价向量：5 E_{pq} + E_{c1 s} + 3 E_{c3 c4} + 3 E_{c4 c5}
+精确最大值 = -7,884（最差 k=(0,0,0,1,5)，独立复核 = -7,884）
+
+8. (O_2, t_s=3)（399 对；3,400 个 k-元组）：
+价向量：4 E_{pq} + E_{c2 s} + 2 E_{c3 c4} + E_{c3 c5} + E_{c4 c5}
+精确最大值 = -336（最差 k=(3,0,3,5,5)，独立复核 = -336）
+
+步骤 D：其余 7 个精确支撑桶闭合（覆盖全部余下 1,977 个逻辑配对）
+对余下 7 个桶，逐状态对 (u_p, u_q) 独立取极大值会引入跨状态伪相关性，因此我们直接保留精确的耦合后缀恢复模型：对桶内每一个 Hall 合法支撑五元组 (S_1..S_5)、每一个满足 0 <= v_p, v_q <= v_s <= 5 与 v_p <= 2+|N(p)|, v_q <= 2+|N(q)|, v_s <= 3+|N(s)| 的 (v_p, v_q, v_s)、以及每一个满足 min(k)=0、k_m <= 2+|S_m| 且 h in S_m => k_m >= v_h 的 k-元组，使用单一统一小整数价向量进行精确 int64 5D 前缀和遍历，并对每个桶的全局最差纤维作独立纯 Python 暴力复核（逐比特一致），结果如下：
+
+9. (O_1, t_s=4)（319 个支撑元组；2,409,924 个精确纤维）：
+价向量：5 E_{pq} + 3 E_{c1 s} + 4 E_{s c2} + 2 E_{c2 c3}
+精确最大值 = -12,330（最差纤维 S=(p,pq,p,pqs,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -12,330）
+
+10. (O_1, t_s=5)（255 个支撑元组；1,934,018 个精确纤维）：
+价向量：E_{pq} + 2 E_{c1 s} + 2 E_{s c2} + 4 E_{c2 c3} + 3 E_{c3 c4}
+精确最大值 = -18,720（最差纤维 S=(pq,pq,pq,pq,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -18,720）
+
+11. (O_2, t_s=4)（319 个支撑元组；2,409,924 个精确纤维）：
+价向量：5 E_{pq} + 2 E_{c2 s} + 2 E_{c1 c2} + 2 E_{c4 c5}
+精确最大值 = -14,076（最差纤维 S=(p,p,p,pqs,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -14,076）
+
+12. (O_2, t_s=5)（255 个支撑元组；1,934,018 个精确纤维）：
+价向量：E_{pq} + 5 E_{c2 s} + 3 E_{s c3} + 2 E_{c1 c2} + 3 E_{c3 c4}
+精确最大值 = -25,350（最差纤维 S=(pq,p,pq,pq,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -25,350）
+
+13. (O_3, t_s=4)（319 个支撑元组；2,409,924 个精确纤维）：
+价向量：4 E_{c3 s} + E_{c1 c3} + E_{c2 c3} + 3 E_{c4 c5}
+精确最大值 = -5,304（最差纤维 S=(0,0,0,pqs,pqs), v=(3,3,3), k=(0,0,0,3,5)，独立复核 = -5,304）
+
+14. (O_3, t_s=5)（255 个支撑元组；1,934,018 个精确纤维）：
+价向量：3 E_{c3 s} + 3 E_{s c4} + 2 E_{c1 c2} + 4 E_{c2 c3}
+精确最大值 = -18,720（最差纤维 S=(pq,pq,pq,pq,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -18,720）
+
+15. (O_4, t_s=5)（255 个支撑元组；1,934,018 个精确纤维）：
+价向量：4 E_{c4 s} + E_{c1 c2} + 2 E_{c2 c3} + 3 E_{c3 c4}
+精确最大值 = -22,800（最差纤维 S=(pq,pq,pq,pq,pqs), v=(0,0,0), k=(0,0,0,0,0)，独立复核 = -22,800）
+
+由于每个桶内任一冻结后缀 sigma 的纤维加权和均严格小于 0，对全部后缀线性扩张 sigma 求和后，所对应强不可比弧的正整数线性组合严格小于 0，与各强弧均大于 0 矛盾。至此，全部 56 个全局序与全部 8,795 个 Hall 合法相容逻辑配对（从而全部真实双头汇合 C_5 Hall 偏序）100% 闭合。
+
+三、可复现核心验证伪代码
+
+1. 预计算 FORK[u_p, u_q, u_s]（268 个三元组，int64）：
+   for us in 0..8, up in 0..min(us,7), uq in 0..min(us,7):
+     for gs in 0..us, gp in 0..min(up,gs), gq in 0..min(uq,gs):
+       orders = [True, False] if gp == gq else [gp < gq]
+       n0 = (gp==0) + (gq==0) + (gs==0); w = 2 + n0
+       for p_lt_q in orders:
+         累加 Z += w, E_ba += w-3, E_ap/aq/as, E_pq, E_s_lt[1..10], E_gt_s[1..10], E_gt_q[1..10]
+
+2. 验证步骤 A：
+   assert max_{268 triples}(5*E_ba + E_pq + 6*E_gt_q[1]) == -87 < 0
+
+3. 构建全部 30,240 个 5D 恢复状态 (i_1..i_5, pos_1..pos_5)（枚举 i in {0..5}^5 及其同值全排列）。
+
+4. 验证步骤 C（8 个包络桶）：
+   对给定桶 (O_j, t_s) 与整数价向量 prices，先审计全部计价边在 (O_j, t_s) 内严格不可比；
+   对每个状态 s，计算 U = min(8, pos_s[t_s-1] - 1) 及 val[s] = max_{triple: us <= U} L_prices(triple, pos_s)；
+   将 val[s] 按 (i_1..i_5) 累加到 6^5 网格并做 5D 前缀和 psum；
+   assert max_{k in prod_{m<t_s}{0..4} x prod_{m>=t_s}{0..5}, min(k)=0} psum[k] < 0，并对 argmax k 做独立逐状态重算比对。
+
+5. 验证步骤 D（7 个精确支撑桶）：
+   枚举该桶内全部 Hall 合法支撑五元组 S = (S_1..S_5)；
+   对每个合法 (v_p, v_q, v_s)，由精确公式计算每状态三元组 idx = lut[up, uq, us] 与 val[s] = L_prices(idx, pos_s)；
+   做 5D 前缀和 psum，在全部满足 min(k)=0、k_m <= 2+|S_m|、h in S_m => k_m >= v_h 的 k 上取最大值；
+   assert 全局最大值 < 0，并对全局 argmax 纤维 (S, v, k) 做独立逐状态重算比对。
+
+四、诚实说明与残余说明
+
+本证明为完整的 STRUCTURED 有限精确整数算术闭合证明（全部计算均使用精确 64 位整数、零浮点误差、并经独立纯 Python 暴力复核），而非全人类手算的单一共同秩窗解析证明。若后续需要进一步压缩为纯人工手算的统一共同秩窗解析证明，可从步骤 D 中 (O_3, t_s=4)/(O_3, t_s=5)/(O_4, t_s=5) 仅使用 {c_j -> s, s -> c_{j+1}, c_a -> c_b}（零权重于 ba/ap/aq/as/pq）的简洁结构切入。本轮无未闭合分支，真实 C_5 双头汇合头反链 Hall 源守卫（D = 0）已完全关闭。
+
+### Independent full exact arithmetic
+# NEON-1-010 independent full exact mathematical audit (1205qw)
+Verified reply; full mathematical PASS, STRUCTURED.
+
+## True source and actual guard
+Finite true width5, max incomparability degree≤9, exactly two actual minima a,b, A={a}, B={b,p,q,s} true fork-up b<p,q<s and p∥q; A incomparable B; C above both and no C below B; exactly five genuine pairwise incomparable C-minima. Actual supports S_t are downideals of p,q<s, masks p1 q2 s4 in {0,1,2,3,7}. Real width5 implies |N(J)|≥|J| for J any actual B-head antichain (J plus the five unsupported C minima actual antichain): singleton p/q/s and pair pq. Thus the Hall guard D=0 as written is necessary. In particular at least one s-support S=7, and ≥2 nonempty supports, equivalent to full listed Hall here because s-support includes p,q. No claim outside actual C5 fork-up.
+
+Actual a-insertion gives w=2+#head initial gap0, N(b<a)=w−1≥w/2 and N(a<h)≥2w/5, so NB forces both b→a and a→all heads. Original strong tournament with truthful comparable edges transitive by cyclic triangle forward expected count≤2. Relabel p→q (only incomparable head pair) and original true C minima once. p,q<s gives fixed p,q,s head order in global strong order. All 56 possible merges of pqs and 12345 enumerated, compatible supports require supported head before c. Actual W-restoration cap p,q≤7 (miss a and opposite head), s≤8 (miss a), p,q≤s by real transitivity. Exact restoration gp,gq≤gs and two p/q tie permutations when equal, s last if tied. Count all head slots and literal tie order for a; NO normalization per W.
+
+Actual sigma after deleting all five C-mins: k_t≤2+|S_t| by 4 other incomparable C-mins and unsupported heads; min k=0 because first actual remaining name above some true minimum (empty sigma all0). v_p≤2+|N(p)|,v_q analogous,v_s≤3+|N(s)| because omitted minima subtract from real cap allotment. v_p,v_q≤v_s by p,q<s. **v_s≤5 follows robustly from actual Hall s-support:** choose t with s<c_t, all c_t successors above s imply v_s≤k_t≤5. This is the additional genuine explanation for the reply's v_s≤5. Thus actual admissible all v constraints correct. Restore all weak gaps i_t≤k_t with all tie permutations; true pos_t=i_t+1+#earlier restored minima and u_h=min(v_h+#{i_t≤v_h}, actual supporter positions−1); optional degree-cap clipping is equality for any actual word since degree already bounds u. Overcovered hypothetical fibers safely upper bounded; all actual weights preserved. Every actual sigma covered once (delete unique five actual minima).
+
+## Independent exact head and envelope replay
+Separate direct JS literal head restoration for all 268 cap triples; each gs∈[0,us], gp≤min(up,gs), gq≤min(uq,gs), two p/q orders if tied. Add w, w−3, signed E_ap using actual initial index+2, signed E_pq, q/s gap histograms. E_hc(position)=3*sum gap<position−2Z, reverse −E_hc−Z. Max A score 5E_ba+E_pq+6E_c1q(1)=−87, witness(1,7,8), matches reply; actual c1 position≥1 only decreases this reverse score.
+
+Independent source: 2096 Hall support tuples, 8795 compatible pairs, A 50 strong orders and3425 pairs (c1→q). Remaining global orders O_j: p q c1..cj s c_{j+1}..c5; j5 impossible because Hall s-support. For first actual s-support t≥j+1, bucket sizes by t are [624,499,399,319,255] identical across allowable j. Thus envelope8 covers3393, seven coupled covers1977, total3425+3393+1977=8795 abstract logical pairs, not actual poset counts.
+
+All prices true active: b→a,a→p,p→q genuine; reverse c_m→s if m≤j, forward s→c_m if j<m<t; these imply unsupported by actual first t, no C below B; c_i→c_j when i<j true incomparable. This covers every priced edge in all 15 rows. Head/coordinate price fixed by actual strong order and actual first supporter before all exterior words.
+
+Envelope: for each bucket first t, relax k_i max4 for i<t else5, min k=0. Build grid dimension5 for earlier cells and6 otherwise. For each gap tuple i and all 120 literal min permutations retaining sorted gaps, calculate pos. For actual each head cap ≤u_s≤min(8,pos_t−1) because s<c_t and p,q<s. Maximize raw fixed price over all 268 precomputed head cap rows satisfying that u_s bound, keeping c order terms exactly ±Z. Memo by c-score coefficient, u_s upper and any priced s/c positions. Add pointwise max to grid cell and prefix along all five axes; actual fiber sum ≤this envelope with actual weights. Independent exact results (j,t, fibers,max,witness):
+0,1 4651 −8559 (0,0,0,0,0);
+0,2 3980 −5560 (0,0,0,0,0);
+0,3 3400 −4525 (0,0,0,0,0);
+0,4 2900 −9297 (0,0,0,0,0);
+0,5 2470 −10898 (0,0,0,0,0);
+1,2 3980 −9726 (0,0,0,0,0);
+1,3 3400 −7884 (0,0,0,1,5);
+2,3 3400 −336 (3,0,3,5,5).
+All exact maxima and witnesses match. No false monotonicity in optimizing head cap; only pointwise upper relaxation.
+
+## Independent full coupled replay
+Remaining 574 distinct support tuples (first s-support t4=319,t5=255), prices shared by 3 or4 allowable strong orders. Rebuilt exact independently with typed integer-safe arrays. Reproducible algorithm:
+1. For each S, dimensions d_i=3+|S_i|, row-major strides products of later dimensions; for each gap tuple g enumerate 120 literal sorted permutations, record cell index, pos and actual gap vector. Store all cells min(g)=0 separately. At largest box 6^5, number of tie-resolved words is rising factorial 6·7·8·9·10=30240, not equalized.
+2. Precompute for every head h, base cap v=0..5, every literal restoration w the resulting u_h=min(real degree cap,v+#{g_i≤v}, all actual supporter pos−1). Index head row by p*81+q*9+s. For each price compute signed C order coefficient B(w)=sum c-price coefficients (+1/−2 by true order), also subtract reverse s/c coefficients' Z contribution; store priced s/c clipped positions (positions≥9 identical), pq coefficient. This avoids recomputing head slot votes.
+3. Iterate all vs=0..min(5,3+|N(s)|), vp=0..min(vs,2+|N(p)|), vq analogous. Put k0_i=max(0, v_h for supporters h∈S_i). Skip if any k0_i≥d_i or all k0_i>0 (min k=0 impossible). For each literal restoration w look up actual cap row, accumulate raw score a_pq E_pq+B(w)Z+Σ a_sci E_sci into its gap grid cell; negative coefficient for reverse direction as above. No head cap maximum in this coupled stage; all words for same v share the genuine original support/caps.
+4. For each axis i, row-major block scan: for each cell with i_i>0 add previous-stride cell to score array. Scan precisely cells min(k)=0 and k_i≥k0_i for global maximum. Evaluated all three t4 prices simultaneously and four t5 prices simultaneously, not changing any original price within actual branch.
+All raw arithmetic uses exact safe JS integer representation: even crude head row mass ≤9*8*8*2*5=5760, max 30240 restoration words and sum price≤50 give absolute integer max <2e10 well below 2^53. All comparisons exact raw integers; no floating ratio.
+
+Independent exact coupled result:
+t4:319 support tuples, 2,409,924 fibers per price.
+(O1,t4) −12330, witness S=(1,3,1,7,7),v0,k0;
+(O2,t4) −14076, S=(1,1,1,7,7),v0,k0;
+(O3,t4) −5304, S=(0,0,0,7,7),v=(3,3,3),k=(0,0,0,3,5).
+t5:255 support tuples,1,934,018 fibers per price.
+(O1,t5) −18720, S=(3,3,3,3,7),v0,k0;
+(O2,t5) −25350, S=(3,1,3,3,7),v0,k0;
+(O3,t5) −18720, S=(3,3,3,3,7),v0,k0;
+(O4,t5) −22800, S=(3,3,3,3,7),v0,k0.
+Every maximum and witness exactly independently reproduced. Total price-profile evaluations 3*2,409,924+4*1,934,018=14,965,844 after shared computation. Source support count 1977 for coupled branches (319*3+255*4).
+
+## Disposition
+All fixed price certificates strictly negative in every overcovered actual suffix fiber; each actual original price sum thus negative, contradicting NB. Full exact genuine C5 fork Hall domain covered, no mathematical residual here. Still STRUCTURED because envelope/coupled finite extrema and A head cap loop bear proof; do not call pure paper. No other C counts or full-W5 grade. Root/curator only for net and lane release.
+
+### Curator independent source and envelope replay
+# NEON1-010 fork-up C5 curator independent actual source audit
+Actual width5, D9, A1 singleton a, B genuine fork b<p,q<s p∥q, C above roots all exactly5 actual minima. Hall deficiency D=0 required by true maximum antichain: every actual head antichain J and all C-mins not above J are mutually incomparable. J∈{∅,p,q,s,pq}, hence all singleton N nonempty, union N(pq)≥2. Because support ideal masks {0,1,2,3,7}, s-supported implies p,q supported. Hall counts directly enumerated over 5^5=3125 mask tuples, 2096 admissible. Under original NB strong tournament transitive, label p→q once and C1→…→C5. Root b→a and a→heads via actual W count w=2+n0, P(b<a)≥1/2 and P(a<head)≥2/5. True p,q<s and original p→q give three ordered head labels p,q,s in global strong order (not forced in physical W). Head/C original compatibility by each support before its c. Fresh exact source enumeration 56 shuffles choose8,3; 8795 compatible logical pairs (not actual posets).
+Actual c1 before q branch50 orders,3425 pairs; c1 unsupported q truly incomparable, fixed 5E_ba+E_pq+6E_c1q direction valid. Hall N(s) nonempty rules out O5 exactly, zero pairs. Remaining 5370 split by j=number C mins before s and t=first s-supported min, j<t. Exact source independent bucket counts:
+(0,1)=624; (0,2),(1,2)=499 each; (0,3),(1,3),(2,3)=399 each; (0,4),(1,4),(2,4),(3,4)=319 each; (0,5),(1,5),(2,5),(3,5),(4,5)=255 each. First eight envelope C buckets 3393, last seven exact D buckets1977. Verified 34,721 score-arrow occurrences across all8795 actual compatible logical pairs against original order/support incomparability, all valid. In a t bucket, all earlier mins lack s, so true cap k_t'≤4 for earlier minima; actual s-supported at t implies all three supported, actual head caps up,uq≤us≤pos(t)-1. C envelope take maximum over legal cap triples before summing actual raw values; conservative pointwise upper, never assumes independent achievable caps. D exact suffix v and support clipping preserves actual coupling.
+True W cap p/q≤7 by missing a and opposite head, s≤8 by missing a; up,uq≤us from p,q<s. 268 valid cap triples; physical head order only pqs/qps according to gaps; p/q ties both, s literally last when shared tie. w=2+n0 exact a slots. C-min restoration kt≤2+|S_t| by other four min incomparables and unsupported heads; min k=0 holds because first suffix has true min predecessor (empty suffix all0). Crucial v_s≤5 is NOT a bare degree bound: Hall N(s) nonempty gives v_s≤k_{t_s}≤5 since actual s supports the min and all min successors actual s successors. vp,vq≤vs from true fork containment. Additional caps vp≤2+|N(p)| and vq similarly, vs≤3+|N(s)| from actual unsupported C-min count. Actual all minima weak insertion slots and tie permutations produce every W exactly once; actual u_h=min(v_h+#min gaps≤v_h, earliest supported physical min index−1), cap_h redundant safety min. Actual sigma fixed, its raw restored score summed without equalization. Max grid dimensions 6^5 with 30,240 literal weak-gap/tie states (120*C(10,5)), exact prefix sum. Any overcover still includes genuine actual fibres. Source complete mathematical after whole finite arithmetic replay PASS; STRUCTURED not strict. No whole A1/B4 until edge C5 accepted, no whole W5 claim.
+
+Additional independent arithmetic: fresh actual 268 head cap literal gap/permutation table; A maximum 5E_ba+E_pq+6E_c1q(r1)=−87 exactly. For C eight envelope buckets, separately construct row-major grid with d_t=5 before earliest s-support t_s and 6 from t_s onwards; each weak gap state all 120 permutations with nondecreasing assigned gaps. Compute C-only coefficient B=sum positive weight×(1 or−2 by physical order); memo max head weighted numerator by (U=min(8,pos(t_s)−1),B,actual s/min positions clipped9), iterate 268 actual cap triples with us≤U. Add exact max to grid, prefix sum along five axes, scan min k=0. Independent exact outputs maxima −8559,−5560,−4525,−9297,−10898,−9726,−7884,−336; worst k first six allzero, seventh(0,0,0,1,5), eighth(3,0,3,5,5); fibre counts4651,3980,3400,2900,2470,3980,3400,3400 exactly original reply. No float division; raw integers exact within 2^53. D seven full actual coupled prefix checks independently 1205 PASS. This is mathematical STRUCTURED.
