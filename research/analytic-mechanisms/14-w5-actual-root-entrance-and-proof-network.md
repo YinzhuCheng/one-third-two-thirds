@@ -19005,7 +19005,7 @@ Use exactly true source 1950, original fixed signed margins, same literal restor
 
 ## 1. Two heads: uniform fixed J=15H+9F+5H_xy
 For literal x/y order, J=90−2T−27N if x<y physically; J=90+13T−27N if y<x. e−1: T=N=2, J≥32. e0: both heads weak gap0 T5, literal tie pair J=−1,+47; x gap0,y positive gives T4,N3,J1; y gap0,x positive gives T4,N4,J34; both positive T3,N3 give J3 or48 (ties count both). All groups nonnegative, tie group strictly positive.
-e≥1, e≤4, min head cap0. If x cap0, y cap D≤7, tie pair exact J=12e+46. For positive y slot j, x before y,T=e+4+[j≤e],N3, J=1−2e−2[j≤e]. Total ≥12e+46+7(1−2e)−2e=53−4e≥37. If y cap0, x cap A≤7, tie same. x positive i≤e yields y before x, T=e+5,N=i+4,J=47+13e−27i; each initial partial sum through a≤e equals a[47+13e−27(a+1)/2]≥a(33.5−0.5e)>0. For i>e J=34−14e; e1/2 nonnegative; e3/4 worst total late debt respectively8·4=32 or22·3=66, paid by tie reserve82/94. No finite cap signs.
+e≥1, e≤4, min head cap0. If x cap0, y cap D≤7, tie pair exact J=11e+46. For positive y slot j, x before y,T=e+4+[j≤e],N3, J=1−2e−2[j≤e]. Total ≥11e+46+7(1−2e)−2e=53−5e≥33. If y cap0, x cap A≤7, tie same. x positive i≤e yields y before x, T=e+5,N=i+4,J=47+13e−27i; each initial partial sum through a≤e equals a[47+13e−27(a+1)/2]≥a(33.5−0.5e)>0. For i>e J=34−14e; e1/2 nonnegative; e3/4 worst total late debt respectively8·4=32 or22·3=66, paid by tie reserve79/90. No finite cap signs.
 
 ## 2. Three heads: uniform J=4H+3F+2H_xy+H_yz
 At each literal order J=24−9N+T(−1+6I(y<x)+3I(z<y)), N=N(a<x). e−1 T=N=2, J≥4. 
@@ -20183,3 +20183,990 @@ The raw cap being positive does not require its actual restored gap to be positi
 
 
 Independent source readback of original NEON3-009 first legal and successful selector V2 exact residual pq12s3 (1,0,3),(1,0,7), p=1,q=2,s=4. The actual empty initial block clarification is part of the proof and replaces the earlier overly terse raw-cap wording. Actual minimal y has only C predecessor d and optional p among nonroot B predecessors, same original structural guard; true q/s and d/y restore laws, monotone H/G bounds, extreme t rank6/7 move and at most two inverse s-orbits reviewed. The analytic donor −212 covers at most184, distinct literal exterior fibers; all other groups negative. Both rows disjoint from R1–16. **Fork-up C3 now 630/630 strict (100%)**, 630/630 math; R1–16 and V2 genuine source OR complete. C3 edge+isolated already1764/1764 strict, star205/205 strict; no whole A1/B4 size-grade upgrade because larger C shell and other structured guards remain. 
+
+
+### 2036/37 — actual A1/B9 early private ideal, distinct strict and structured exits
+
+## 1. Conventions
+
+As before, \(A=\{a\}\), \(B=\{b\}\cup H\), \(|H|=8\), and \(C\) is the actual common upper part. The roots are \(a,b\), and \(b<H\).
+
+Under NB let the original strong total order be fixed, with genuine comparabilities included. Write
+
+\[
+I=\{u\in H:u\to a\},\qquad q=|I|,
+\qquad E_{uv}=3N(u<v)-2Z.
+\]
+
+A score evaluated on a collection of restored extensions denotes its raw, unnormalised contribution there. Every price below uses comparisons fixed in the original poset before any conditioning.
+
+---
+
+## 2. Two incomparable early private names
+
+**Theorem 4.** In A1/B9, \(q=2\) with incomparable early names is impossible under NB. No width or degree hypothesis is needed.
+
+### Proof
+
+Let the two early heads be \(x\to y\), and let \(v\) be the first private name after \(a\) in the original strong order. Put
+
+\[
+X=E_{ya},\quad D=E_{xy},\quad A=E_{av},
+\quad
+U=\sum_{\substack{u\in H\setminus\{x,y,v\}\\u\parallel v}}E_{vu}.
+\]
+
+There are \(d\le5\) summands in \(U\).
+
+The fixed original price is
+
+\[
+\boxed{18X+8D+9A+U.}
+\tag{1}
+\]
+
+Delete \(a\). Freeze the actual set of the \(e\) private names before the first common letter and the entire remaining suffix. Put \(T=e+2\). Each literal initial private extension has exactly \(T\) restorations of \(a\).
+
+### The early-head estimate
+
+If \(y\) belongs to the initial private ideal, delete \(y\) from its internal word. Its genuine restoration positions are precisely ranks \(1,\ldots,j\) for some \(j\ge1\), because it is a private head.
+
+Averaging over those \(j\) literal positions gives
+
+\[
+X=T-6-\frac32(j-1).
+\]
+
+Moreover, at least the first position puts \(y\) before \(x\), whether or not \(x\) belongs to the initial ideal. Hence
+
+\[
+D\le T(1-3/j).
+\]
+
+Consequently
+
+\[
+18X+8D\le (26-24/j)T-81-27j.
+\]
+
+For \(3\le T\le10\), this last expression is maximised at \(j=2\) or \(j=3\). Indeed its increment from \(j\) to \(j+1\) is
+
+\[
+\frac{24T}{j(j+1)}-27.
+\]
+
+The increment is positive from \(1\) to \(2\) and negative from \(3\) onward. Thus
+
+\[
+18X+8D\le\max(14T-135,\ 18T-162).
+\tag{2}
+\]
+
+If \(y\) is absent from the initial ideal, the simpler bound \(18X+8D\le-28T\) holds directly.
+
+### The late-head estimate
+
+Let \(L\) count the other late private names preceding \(v\) in the actual private projection. They are all incomparable with \(v\). Therefore, on every individual word,
+
+\[
+A\le3\min(T,4+L)-2T,\qquad U=T(d-3L).
+\]
+
+For \(T\le9\),
+
+\[
+9A+U\le26T-3T^2.
+\tag{3}
+\]
+
+To see this, the function
+
+\[
+27\min(T,4+L)-13T-3TL
+\]
+
+is increasing up to \(L=T-4\) and decreasing thereafter. Even when that breakpoint is outside the allowed interval, its unrestricted value gives the stated upper bound.
+
+For \(T=10\) the maximum is attained at \(L=0\), giving
+
+\[
+9A+U\le108-13T=-22.
+\]
+
+Combining (2) and (3), the price for \(T\le9\) is at most
+
+\[
+\max(40T-3T^2-135,\ 44T-3T^2-162).
+\]
+
+The two quadratics have respective real maxima \(-5/3\) and \(-2/3\). For \(T=10\) the upper bound is \(18-22=-4\).
+
+If \(y\) is absent, use \(9A+U\le14T\) against \(-28T\).
+
+All these estimates are on the same original restoration law. The total fixed price is strictly negative, contrary to NB. \(\square\)
+
+Combining this with the previous comparable-pair price and \(q\le2\) gives
+
+\[
+\boxed{q\le1\text{ for every A1/B9 poset under NB}.}
+\]
+
+---
+
+## 3. One early name and a genuine common zero
+
+**Theorem 5.** Suppose \(\Delta\le9\), the width is at most five, and \(c\) is a genuine common zero. Then \(q=1\) is impossible under NB.
+
+The proof uses the genuine zero restoration law of the earlier Theorem 3, strengthened by new rank prices and a restoration argument for missing private heads.
+
+### 3.1. Common setup
+
+Suppose \(I=\{x\}\). Set \(K=H\setminus\{x\}\), and let \(v\) be the first member of \(K\) in the original strong order. It is a genuine minimum of \(K\). Denote by \(s\) the number of its strict successors in \(K\).
+
+The actual width bound gives
+
+\[
+\operatorname{width}(K)\le4,
+\tag{4}
+\]
+
+since \(a\) is incomparable with every private name.
+
+Delete \(a,c\), retaining the actual complete word. Following \(b\), let \(e\) be the initial private length before the first retained common letter. Let \(m\) be the number of restoration gaps of \(c\) after \(b\). The genuine zero misses all eight private names, so
+
+\[
+e+1\le m\le10.
+\]
+
+There are exactly
+
+\[
+W=W_e=(e+2)m-\frac{e(e+1)}2
+\tag{5}
+\]
+
+restorations of \(a,c\). Write
+
+\[
+W_k=(k+2)m-\frac{k(k+1)}2,\qquad
+X=E_{xa}.
+\]
+
+We have
+
+\[
+X\le W-6m.
+\tag{6}
+\]
+
+If \(e\ge1\) and \(x\) is not the first letter of the initial private ideal, the stronger bound
+
+\[
+X\le W-9m+3
+\tag{7}
+\]
+
+holds, because at least one extra restoration of \(a\) precedes \(x\) in each of the \(m-1\) noninitial gaps.
+
+The ratios \(W/m\) are bounded by the increasing function on integral \(0\le e\le8\)
+
+\[
+f(e)=2+e-\frac{e(e+1)}{20},
+\qquad f(8)=\frac{32}{5}.
+\tag{8}
+\]
+
+The upper bound in (6) is positive only at \((e,m)=(7,10),(8,10)\), with values \(2,4\).
+
+For subsequent averaging, freeze the actual initial private set and full suffix. When \(x\) is first, the remaining \(e-1\) letters are a uniformly counted linear extension of their induced private ideal after \(x\). Their order does not affect \(W,e,m\).
+
+### 3.2. At least two successors
+
+Assume \(s\ge2\). Define
+
+\[
+A=E_{av},\qquad U=\sum_{u\in K\setminus\{v\},\,u\parallel v}E_{vu}.
+\]
+
+The fixed price is
+
+\[
+\boxed{20X+9A+U.}
+\tag{9}
+\]
+
+Let \(L\) count the members of \(K\setminus\{v\}\) before \(v\) in the private projection. These are exactly the preceding incomparable late names. Since \(s\ge2\),
+
+\[
+U\le(4-3L)W,\qquad
+A\le3W_{\min(e,L+1)}-2W.
+\]
+
+Consequently (9) is at most
+
+\[
+(6-3L)W+27W_{\min(e,L+1)}-120m.
+\tag{10}
+\]
+
+For \(L=0,1,2\), divide by \(m\) and use (8). The respective upper bounds before subtracting \(120\) are
+
+\[
+6(6.4)+27(2.9)=116.7,
+\]
+\[
+3(6.4)+27(3.7)=119.1,
+\]
+\[
+27(4.4)=118.8.
+\]
+
+These are terminating rational values.
+
+For \(L\ge3\), the coefficient \(6-3L\) is negative. Use \(W\ge W_{\min(e,L+1)}\). As \(L\le4\), the two resulting bounds before subtracting \(120m\) are
+
+\[
+24f(4)m=120m,\qquad 21f(5)m=\frac{231}{2}m.
+\]
+
+Thus the original price is nonpositive everywhere. This contradicts NB.
+
+### 3.3. An isolated first late head
+
+Assume \(s=0\). Here use the fixed price
+
+\[
+\boxed{24X+U.}
+\tag{11}
+\]
+
+If \(x\) is first and \(v\) is present in the initial ideal, its rank among the remaining \(e-1\) private names is uniform, because it is isolated in \(K\). Thus
+
+\[
+\mathbb EL=(e-2)/2.
+\]
+
+If it is absent, \(L\ge e-1\). For \(e\ge2\), either case gives
+
+\[
+\mathbb EU\le(9-\tfrac32e)W.
+\]
+
+The price is therefore at most
+
+\[
+(33-\tfrac32e)W-144m.
+\]
+
+For \(2\le e\le8\), the product
+
+\[
+(33-\tfrac32e)f(e)
+\]
+
+has maximum \(708/5<144\) on the integers. This follows directly by its first differences, which change sign between \(e=5\) and \(e=6\) and remain negative thereafter. The cases \(e=0,1\) use \(U\le6W\).
+
+If \(x\) is not first, use (7) and \(U\le6W\). For \(m\ge4\),
+
+\[
+24X+U\le30W-216m+72\le-24m+72<0.
+\]
+
+For \(m\le3\), \(W/m\le4\) suffices. This proves the isolated case.
+
+### 3.4. A useful comparison lemma for a single successor
+
+We need the following elementary lemma for the remaining case.
+
+**Lemma.** In a uniformly counted \(n\)-letter ideal let \(v,w\) be incomparable minimal names. Suppose \(v\) has at most one successor.
+
+Then
+
+\[
+\Pr(v<w)\le\frac23.
+\tag{12}
+\]
+
+If \(v\) has a unique successor \(z\), \(w\not<z\), and \(w\) has at least \(k\) successors, put \(B=n-2-k\). When \(B\ge1\),
+
+\[
+\Pr(w<v)\ge
+\frac{\displaystyle\sum_{\ell=0}^{B-1}\binom{n-1-\ell}{2}}
+{B\binom n2}.
+\tag{13}
+\]
+
+If \(v\) is isolated or \(w<z\), the stronger \(\Pr(w<v)\ge1/2\) holds in the respective cases by exchange/injection.
+
+**Proof.** In the remaining case delete \(v,z,w\), fixing the other internal word. The sole successor \(z\) is maximal. Restore \(w\) after \(\ell\) fixed letters, for \(\ell=0,\ldots,b-1\), where \(b\le B\). Temporarily ignore the additional predecessor constraints of \(z\).
+
+For each \(\ell\) the chain \(v<z\) has \(\binom n2\) placements, of which \(\binom{n-1-\ell}{2}\) put \(w\) first.
+
+In the one-successor lemma, let \(p\) be the **one-based** index of the last required predecessor of \(z\) in the retained word, with \(p=0\) when there is none. Restore \(w\) at gap \(\ell\), where \(0\le\ell<b\).
+
+For \(p>0\), the number of forbidden placements of the chain \(v<z\), arising from \(z\) before its required predecessor, is
+
+\[
+\binom{p+1}{2}+\mathbf1_{\ell<p}(p+1).
+\]
+
+The total forbidden count is
+
+\[
+b\binom{p+1}{2}+\min(b,p)(p+1).
+\]
+
+Among them the number satisfying \(w<v\) is
+
+\[
+\sum_{\ell=0}^{b-1}
+\binom{\max(p-\ell+1,1)}{2}.
+\]
+
+When \(p\ge b\), compare each ratio
+
+\[
+\frac{\binom{p+1-\ell}{2}}{\binom{p+2}{2}}
+\]
+
+with its value at \(p+2=n\), using monotonicity. When \(p<b\), the forbidden fraction satisfying \(w<v\) is
+
+\[
+\frac{p+2}{3(b+2)}\le\frac13.
+\]
+
+When \(p=0\) nothing is forbidden.
+
+Thus imposing the true predecessor constraint cannot reduce the stated lower bound for \(\Pr(w<v)\). The conclusion of that earlier lemma is unchanged. The present \(q=1\) proof is independent of that helper lemma.
+
+---
+
+
+Finally the average of the decreasing summands is minimised at \(b=B\). This proves (13), and taking the unrestricted maximum \(B=n-2\) gives (12). \(\square\)
+
+### 3.5. One successor, with another late head having at least two successors
+
+Suppose \(s=1\) and some minimal member \(w\) of \(K\) has at least two successors. Necessarily \(v\to w\). Use
+
+\[
+\boxed{6X+E_{vw}.}
+\tag{14}
+\]
+
+Words where \(x\) is not first have negative score by (7), (8) or the small-\(m\) bound. Hence consider \(x\)-first sectors.
+
+If \(e\ge6\), \(w\) must be present in the initial ideal. Otherwise it and its two successors would all be missing. If \(v\) is absent then \(E_{vw}=-2W\). When both are present apply the lemma to the remaining \(e-1\) letters.
+
+At \(e=6\) the lemma gives \(E_{vw}\le0\) in expectation. At \(e=7\) at least one successor of \(w\) is present, and at \(e=8\) at least two are present. Formula (13) gives respectively
+
+\[
+E_{vw}/W\le-\frac4{15},\qquad
+E_{vw}/W\le-\frac{10}{21}.
+\]
+
+These bounds pay for \(6X\), including the positive sectors \(e=7,8\). For \(e\le4\), already \(6X+W\le0\).
+
+It remains to account for \(e=5\) when \(w\) is absent. Positive contributions are possible only at \(m=9,10\). Their respective upper bounds are \(12,25\).
+
+In such a word the three missing private names are \(w\) and two of its successors. Therefore \(w\) is the first private letter after the first retained common letter \(d\). For either value of \(m\), that \(d\) is the unique common name incomparable with \(c\).
+
+Move the actual \(w\) to each of the five positions following \(x\) within the initial private segment. This is legal because \(w\) is minimal in \(K\), and there is no common predecessor of a private name. The new sectors have \(e=6\) and the same \(m\). The map is injective after including the choice of position, since the original word is recovered by restoring \(w\) immediately after \(d\).
+
+The \(e=6\) ideal average is at most \(6X\), hence at most \(-6\) per word. The five images pay at least \(30\) against a source contribution of at most \(25\).
+
+To be precise about the averaging, aggregate the source and image sectors by initial set and fixed suffix. The negative bound is on the complete image sector, whose cardinality is at least five times the source cardinality. No conditional comparison is selected according to the restored order.
+
+This closes (14).
+
+### 3.6. One successor, with all late heads having at most one successor
+
+If every minimal name of \(K\) has at most one successor, every name of \(K\) has at most one successor. In particular \(K\) has height at most two.
+
+By (4) there are at least three nonmaximal names in \(K\). They are all minimal, with one successor each.
+
+There are now two genuine possibilities.
+
+#### A. Two nonmaximal names share their successor
+
+Choose such a pair \(u,w\), oriented \(u\to w\) in the original strong order. Use
+
+\[
+\boxed{5X+E_{uw}.}
+\tag{15}
+\]
+
+On an \(x\)-first ideal containing both, their induced private predecessor and successor sets agree, so their order is equiprobable.
+
+If \(w\) is present and \(u\) absent, the comparison is strictly more negative. If \(e\ge7\), both are present because omitting either omits its successor as well.
+
+Consequently the only possible positive sectors have \(w\) absent and \(e=5,6\). For \(e\le4\), \(5X+W\le0\). Using \(m\le10\), the upper bounds for \(e=5,6\) are \(30,54\), respectively.
+
+Restore the missing \(w\) into the initial private segment in any of the \(e\) positions following \(x\). The new sector has \(e+1\) initial private names, and the new common-zero gap count is \(m\) or \(m+1\). This move gives \(e\) distinct images.
+
+For any fixed image the number of inverse placements is at most \(8-e\). Indeed, \(w\) has a genuine private successor and misses \(a\), the other private names except a possible predecessor \(x\), and the zero \(c\). It has at most two further incomparable common names. After the first retained common letter the inverse placement can pass at most \(6-e\) additional incomparable private names and at most one further incomparable common name. Including the first available position gives \(8-e\).
+
+For \(e=5\), the image sector has \(e'=6\), \(w\) present and conditional score at most
+
+\[
+5X-W/2\le-69/2.
+\]
+
+For \(e=6\), the image sector has \(e'=7\) and score at most
+
+\[
+5X-W/2\le-21.
+\]
+
+Thus the respective available negative totals per source word are at least
+
+\[
+\frac53\frac{69}2>30,\qquad
+\frac62\,21>54.
+\]
+
+The image sectors have \(w\) present and the source sectors have \(w\) absent, so the two charges are disjoint.
+
+#### B. All nonmaximal names have distinct successors
+
+There are exactly three nonmaximal names, with three distinct successors, and one isolated name. Thus \(K\) consists of three disjoint two-element chains and an isolated letter.
+
+Choose the first of the three chain heads in the original strong order, denoted \(u\), and denote the other two by \(w_1,w_2\). Use
+
+\[
+\boxed{10X+E_{uw_1}+E_{uw_2}.}
+\tag{16}
+\]
+
+When all three heads are present, each comparison has conditional score at most zero by the lemma. When two of the corresponding chains are both complete, their head comparison has score \(-W/2\) by exchange symmetry. A missing \(u\) only improves its comparisons against present heads.
+
+For \(e\le4\), \(10X+2W\le0\). At \(e=8\), all three chains are complete, giving at most \(10X-W\). At \(e=7\), at least two chains are complete. If it is the chain of \(u\) that is incomplete, \(u\) is an isolated head against two complete chains and both comparisons are negative. In all cases the combined comparison score is at most \(-W/2\). Hence the \(e=7\) sector has score at most \(-11\).
+
+At \(e=6\), a missing target head forces its follower to be missing too. The other two chains are complete. Thus the combined comparison score is at most \(W/2\). A positive contribution is possible only at \(m=10\), with upper bound
+
+\[
+-10+59/2=39/2.
+\]
+
+Move that missing target head into any of the six initial positions after \(x\). Each image has \(e'=7\). The absent follower identifies which target moved, and the inverse multiplicity is at most two by the previous counting argument. Consequently the available negative contribution is at least
+
+\[
+(6/2)\cdot11=33>39/2.
+\]
+
+At \(e=5\), at most one target head can be missing. The other comparison is nonpositive when its two heads are present. Hence the total is at most \(10X+W\), which can be positive only at \(m=10\), with upper bound \(5\).
+
+Move the missing target to each of the five initial positions after \(x\). The image has \(e'=6\) with both target heads present. Its conditional price is at most \(10X\le-10\). Allowing both choices of restored target gives at most six inverse placements per image. Thus the available negative total per source is at least
+
+\[
+(5/6)\cdot10>5.
+\]
+
+The \(e=6\) image sectors for this charge have both targets present. The positive \(e=6\) source sectors for the earlier charge have one missing. There is no double use.
+
+In each of these arguments the counting concerns full sets of literal initial orders, grouped by initial ideal and suffix. The uniform rank or exchange bound is applied to the complete group. All price coefficients are fixed in advance.
+
+The cases \(s=0,\ s=1,\ s\ge2\) are exhaustive, completing Theorem 5. \(\square\)
+
+### Consequence
+
+Together with the previous root comparison for a unique private head, which forces \(q\ge1\), Theorem 5 gives the following genuine all-topology closure.
+
+\[
+\boxed{\text{A1/B9 with a unique private head and a genuine common zero is impossible under NB.}}
+\]
+
+For multiple private heads and a genuine zero the only remaining early-ideal value is \(q=0\).
+
+---
+
+## 4. A separate universal-support theorem for one early private name
+
+This result needs neither the genuine zero nor the degree or width restrictions.
+
+**Theorem 6.** Suppose \(q=1\), with early name \(x\) and first late private name \(v\). If \(v\) lies below every common minimum, then NB is impossible.
+
+### Proof
+
+Delete \(a\), and freeze the initial private ideal, its size \(e\), and its suffix. The support hypothesis guarantees that \(v\) is in the initial ideal. Put \(T=e+2\).
+
+Use the fixed price
+
+\[
+\boxed{E_{xa}+2E_{av}.}
+\tag{17}
+\]
+
+If \(x\) is absent from the initial ideal, then \(E_{xa}=-2T\) and \(E_{av}\le T\), which suffices.
+
+Otherwise write \(r_x,r_v\) for the actual ranks within the \(e\)-letter initial private ideal. The conditional score is
+
+\[
+3(2r_v-r_x-e-1).
+\tag{18}
+\]
+
+If \(x<v\) genuinely, delete \(v\) while retaining \(x\) and the other letters. Its legal ranks are consecutive, beginning immediately after \(x\), and ending no later than \(e\). Its only possible private predecessor in the initial ideal is \(x\). The rank of \(x\) is fixed in this restoration, and therefore
+
+\[
+2\mathbb E r_v\le r_x+1+e.
+\]
+
+If \(x\parallel v\), then \(v\) is minimal in the entire private ideal, so its expected rank is at most \((e+1)/2\), which also makes (18) nonpositive.
+
+Summing the actual weights gives (17) nonpositive, a contradiction. \(\square\)
+
+Equivalently, in any surviving \(q=1\) configuration there must be a genuine common minimum whose support omits the first late private name.
+
+This is a direct support obstruction, independent of any finite cap catalogue.
+
+---
+
+
+
+
+
+#### Mixed predecessors in q=1, h1/h2 strict and h3/h4 structured
+
+## 1. Genuine source and restoration
+
+Write \(A=\{a\}\), \(B=\{b\}\cup H\), \(|H|=8\), with the actual two roots and actual common upper part \(C\).
+
+Suppose NB and exactly one private name \(x\) preceding \(a\) in the original strong order. Let
+
+\[
+K=H\setminus\{x\},\qquad h=|\min K|.
+\]
+
+The name \(x\) is a genuine private minimum. Each minimum of \(K\) has private predecessor set either empty or exactly \(\{x\}\). Both kinds are allowed in this proof.
+
+Since \(a\) is incomparable with every private name, adjoining \(a\) to the antichain \(\min K\) proves \(h\le4\).
+
+Use the reversed original raw scores
+
+\[
+H_0=3N(a<x)-Z,\qquad
+F_u=2Z-3N(a<u),\qquad
+D_{uv}=2Z-3N(u<v).
+\]
+
+Thus \(H_0<0\), \(F_u<0\) for all \(u\in K\), and \(D_{uv}<0\) whenever \(u\to v\) in the original strong order.
+
+Delete \(a\). A literal remaining word with \(e_0\) initial private letters before its first common letter has exactly \(T=2+e_0\) restorations. The empty common part uses the terminal sentinel.
+
+If a private name \(u\) has rank \(r_u\) in the private projection, its exact number of restorations with \(a<u\) is
+
+\[
+N_u=\min(T,r_u+1).
+\]
+
+If \(x\) is before the first common letter and has private rank \(r\), then \(H_0=3(r+1)-T\). Otherwise \(H_0=2T\).
+
+The branches \(h=1\) and \(h=2\) admit short direct proofs. The remaining two values share a single original price and continuous polynomial inequality.
+
+---
+
+## 2. One or two late heads
+
+### 2.1. One late head
+
+The unique genuine minimum of \(K\) has six genuine successors. This is already excluded by the degree-independent \(6X+4A+U\) price of 2014-2.
+
+### 2.2. Two late heads
+
+Let \(u\to v\) be the two genuine minima of \(K\) in their original order. Use
+
+\[
+\boxed{J=15H_0+9F_u+5D_{uv}.}
+\tag{1}
+\]
+
+If \(x\) is after the first common letter, \(J\ge(30-9-5)T>0\).
+
+Suppose \(x\) is before that letter and \(r\ge2\). When \(u\) precedes \(v\) physically, \(u\) is necessarily the first private name. Thus \(N_u=2\) and
+
+\[
+J=45(r+1)-2T-54\ge61.
+\]
+
+When \(v\) physically precedes \(u\),
+
+\[
+J=45(r+1)+13T-27N_u
+\ge45(r+1)-14T.
+\]
+
+This is nonnegative except possibly when \(r=2,T=10\). In that case all private letters precede \(C\), and the initial private prefix is \(v,x\). Delete \(u\) from the remaining suffix. Its admissible ranks are an initial interval beginning at rank three and ending no later than eight. Its mean rank is at most \(11/2\), hence \(\mathbb EN_u\le13/2\). The averaged score is strictly positive.
+
+It remains to treat \(x\) physically first. Freeze the exterior after deleting \(u,v\), and let \(e\) be the initial number of retained private followers after \(x\) and before \(C\). Then \(0\le e\le5\). Both heads restore after \(x\) into weak gaps with individual caps at most seven. If \(e>0\), the first retained follower has a genuine private head predecessor, so at least one of these caps is zero.
+
+For \(e=0\), the literal zero-gap tie orders contribute \(-1,47\), while the other orders contribute \(1,34,3\) or \(48\). All grouped totals are positive.
+
+For \(e\ge1\), the zero-gap tie pair contributes exactly
+
+\[
+46+11e.
+\]
+
+If \(u\) has cap zero, each positive \(v\)-gap \(j\) contributes \(1-2e-2\mathbf1_{j\le e}\). The total is bounded below by
+
+\[
+46+11e+7(1-2e)-2e=53-5e\ge28.
+\]
+
+If \(v\) has cap zero, the contribution of a positive \(u\)-gap \(i\le e\) is \(47+13e-27i\). Every initial partial sum through \(k\le e\) is at least
+
+\[
+k(33.5-0.5e)>0.
+\]
+
+The remaining gaps contribute \(34-14e\) apiece. Their total negative part is at most \((7-e)(14e-34)_+\), which is at most \(72\) for the relevant integers. For \(e\ge3\) the tie reserve alone is at least \(79\). The smaller values have no negative remaining gaps.
+
+This excludes \(h=2\).
+
+**Source arithmetic correction.** In the supplied 2010 text, the displayed zero-gap tie sum \(46+12e\) should be \(46+11e\). The stated literal formula itself gives \(9-2(e+5)\) and \(13(e+5)-18\). The corrected estimate above proves the old range and its new \(e=5\) endpoint.
+
+---
+
+## 3. Three and four late heads
+
+Order the genuine minima of \(K\) by their original strong directions as \(u_0,u_1,u_2\), and also \(u_3\) when \(h=4\).
+
+Use the fixed original price
+
+\[
+\boxed{
+J=40H_0+25F_{u_0}
++18D_{u_0u_1}+17D_{u_1u_2}
++\mathbf1_{h=4}D_{u_2u_3}.
+}
+\tag{2}
+\]
+
+When \(h=3\) it is convenient to subtract an additional \(T\) from the conditional score. Proving nonnegativity of this smaller expression suffices.
+
+Write \(I_{10}\) for the indicator of physical \(u_1<u_0\), and similarly \(I_{21},I_{32}\). For \(h=3\) set \(I_{32}=0\). If \(x\) is before \(C\), the score to be bounded below is exactly
+
+\[
+120(r+1)-75N_{u_0}
++T(-26+54I_{10}+51I_{21}+3I_{32}).
+\tag{3}
+\]
+
+For \(h=3\), this is the smaller expression just described.
+
+If \(x\) is after the first common letter, the original score is at least
+
+\[
+(80-25-18-17-1)T=19T>0.
+\]
+
+Henceforth assume \(x\) precedes that letter.
+
+### 3.1. Partition by the actual prefix through \(x\)
+
+Freeze the actual prefix through \(x\). Denote by \(P\) the ordered list of marked heads among \(u_0,u_1,u_2\) already present in this prefix. Remove the remaining marked heads and freeze the entire remaining exterior word.
+
+This is a disjoint partition of literal extensions. In particular, a head incomparable with \(x\) may have appeared before \(x\). Such a head is retained in \(P\).
+
+Every removed head has an admissible initial interval of weak gaps after \(x\). The other two marked heads and \(a\) already spend three incomparability units, so its upper gap cap is at most six. Let its number of available slots be \(A_i\in[1,7]\).
+
+Let \(e\) be the number of retained private letters after \(x\) and before the first common letter. Put \(d=e+1\). A restored gap \(g_i\) is early exactly when \(g_i<d\).
+
+If the physical order of the remaining marked heads is the permutation \(u\), its concatenation with \(P\) is the full marked order \(p\). If \(u_0\notin P\) has index \(i\), starting at zero in \(u\), the exact formulas are
+
+\[
+T=r+1+d+\#\{j:g_j<d\},
+\]
+
+\[
+N_{u_0}=
+\begin{cases}
+r+2+i+g_{u_0},&g_{u_0}<d,\\
+T,&g_{u_0}\ge d.
+\end{cases}
+\]
+
+If \(u_0\in P\), then
+
+\[
+N_{u_0}\le r-|P|+1+\operatorname{index}_P(0).
+\]
+
+Increasing \(r\) by one increases the lower bound in (3) by at least
+
+\[
+120-75-26=19.
+\]
+
+Thus in this lower bound we may put
+
+\[
+r=1+|P|,\qquad
+N_{u_0}=2+\operatorname{index}_P(0)
+\quad\text{if }u_0\in P.
+\tag{4}
+\]
+
+This algebraic relaxation does not change the actual prefix or its measure.
+
+### 3.2. The genuine fourth-head correction
+
+Suppose \(P\) is empty, \(d\ge2\), and all three available-slot counts are at least two.
+
+When \(h=3\), this situation is impossible. If a retained private letter preceded \(x\), it would already have required a marked head. Otherwise the first retained private follower after \(x\) requires a marked predecessor, forcing a zero cap.
+
+When \(h=4\), the same reasoning forces the actual fourth head \(u_3\) either to precede \(x\), or to be the very first exterior letter after \(x\). Consequently the true inversion satisfies
+
+\[
+I_{32}\ge\mathbf1_{g_{u_2}>0}.
+\tag{5}
+\]
+
+Indeed \(u_2\) in a positive gap must then follow \(u_3\).
+
+This is the structural step that allows a single three-mark calculation to handle the fourth head. No conditional fourth head is chosen.
+
+### 3.3. A short exceptional-prefix estimate
+
+If \(P=(0)\), use \(r\ge2\) and \(N_{u_0}\le r\). Equation (3) gives
+
+\[
+J\ge210-26T+51T I_{21}.
+\]
+
+Condition on the remaining marked head \(u_1\)'s gap. The head \(u_2\) has at most seven available gaps, with one extra order when the two tie. At least one of these at most eight orders puts \(u_2\) before \(u_1\). Every such earlier order has restoration weight \(T\) at least as large as a corresponding later order.
+
+Thus the actual \(T\)-weighted fraction with \(I_{21}=1\) is at least \(1/8\). Hence
+
+\[
+\mathbb EJ\ge210-(26-51/8)\mathbb ET
+\ge210-\frac{157}{8}\,10>0.
+\]
+
+The remaining prefixes are covered by the continuous inequality below.
+
+---
+
+## 4. The continuous weak-gap inequality
+
+This is the algebraic core of the proof.
+
+There are three interval domains.
+
+| Domain | Conditions | Lower bound used for \(I_{32}\) |
+|---|---|---|
+| 0 | \(P=\varnothing\), \(\min(d,A_0,A_1,A_2)=1\) | \(0\) |
+| 1 | \(P=\varnothing\), all four endpoints at least \(2\) | \(\mathbf1_{g_{u_2}>0}\) |
+| 2 | \(P\ne\varnothing,\ P\ne(0)\) | \(0\) |
+
+For each domain order the remaining endpoints \(A_i\) and \(d\) increasingly. Ties can be resolved in any order. The chambers are symbolic endpoint orderings, independent of all private shapes.
+
+Use nonnegative variables \(v_i\) and \(S=\sum v_i\), eventually setting \(S=1\).
+
+In domain 0 the successive interval lengths are
+
+\[
+S,\ 6v_0,\ 6v_1,\ 6v_2.
+\]
+
+The unused variable supplies the slack to endpoint seven. These intervals represent every real ordered endpoint system with minimum one.
+
+In domain 1 split off slot zero. The interval lengths are
+
+\[
+S,\ S+5v_0,\ 5v_1,\ 5v_2,\ 5v_3.
+\]
+
+In domain 2, with \(n=3-|P|\) unplaced marked heads, the lengths are
+
+\[
+S+6v_0,\ 6v_1,\ldots,6v_n.
+\]
+
+Again there is one unused slack variable. The endpoint indicators constant on each interval determine the value of \(T\), and in domain 1 also the genuine fourth-head bonus (5).
+
+Fix a physical order of the remaining heads and their weakly increasing sequence of interval indices. If \(k\) of the heads occur in an interval of length \(g\), their literal weak-gap multiplicity is exactly
+
+\[
+\binom{g+k-1}{k}
+=\frac{g(g+1)\cdots(g+k-1)}{k!}.
+\tag{6}
+\]
+
+With the homogeneous parameter \(S\), replace \(g+j\) by \(g+jS\).
+
+For the \(j\)-th head within that interval, indexed from one, its mean gap is the left interval endpoint plus
+
+\[
+\frac{j(g-1)}{k+1}.
+\tag{7}
+\]
+
+This follows by the uniform-composition representation of weakly increasing gaps. Formula (7) is used only in the affine \(N_{u_0}\) term of (3), and the actual multiplicity (6) multiplies it.
+
+Summing over the actual head orders and their interval assignments gives a homogeneous polynomial \(F\), defined as 24 times the total score. The factor 24 clears all denominators in (6) and (7).
+
+The following coefficient identities hold.
+
+\[
+\begin{array}{c|c}
+\text{Domain}&\text{Polynomial with strictly positive coefficients}\\ \hline
+0&S^9F\\
+1&S^6F\\
+2&F
+\end{array}
+\]
+
+Since the variables are nonnegative and \(S=1\), these identities prove the desired inequality on the entire corresponding continuous chambers. The integer weak-gap laws are contained in them.
+
+### Exact reproducible verifier
+
+The implementation below constructs the three symbolic families directly from (3)–(7). Its loops concern permutations of at most four endpoints, literal marked orders, and monomial multiplication. There is no loop over poset types, support tuples or integer values of the caps.
+
+```python
+from itertools import permutations, combinations_with_replacement
+from collections import Counter, defaultdict
+from math import factorial
+
+def add(A, B, c=1):
+    C = A.copy()
+    for i, b in B.items():
+        C[i] = C.get(i, 0) + c*b
+    return C
+
+def mul(A, B):
+    C = defaultdict(int)
+    for i, a in A.items():
+        for j, b in B.items():
+            C[tuple(x+y for x,y in zip(i,j))] += a*b
+    return C
+
+def scale(A, c):
+    return {i:a*c for i,a in A.items()}
+
+def check(mode, P, o):
+    n = 3-len(P)
+    m = n+2-(mode == 0)
+    V = [
+        {tuple(int(i == j) for i in range(m)):1}
+        for j in range(m)
+    ]
+    S = {next(iter(v)):1 for v in V}
+
+    if mode == 0:
+        g = [S]+[scale(v,6) for v in V[:-1]]
+    if mode == 1:
+        g = [S,add(S,V[0],5)]+[
+            scale(v,5) for v in V[1:-1]
+        ]
+    if mode == 2:
+        g = [add(S,V[0],6)]+[
+            scale(v,6) for v in V[1:-1]
+        ]
+
+    # Endpoint 3 denotes d. Endpoints 0,1,2 denote marked heads.
+    end = {h:i+(mode == 1) for i,h in enumerate(o)}
+    d = end[3]
+    left = [{}]
+    for G in g:
+        left.append(add(left[-1],G))
+    D = left[d+1]
+
+    r = len(P)+1
+    F = {}
+
+    for u in permutations([i for i in range(3) if i not in P]):
+        p = P+u
+
+        for b in combinations_with_replacement(range(len(g)), n):
+            if any(t > end[i] for i,t in zip(u,b)):
+                continue
+
+            counts = Counter(b)
+            M = {(0,)*m:1}
+            den = 1
+
+            for t,k in counts.items():
+                for j in range(k):
+                    M = mul(M,add(g[t],S,j))
+                den *= factorial(k)
+
+            T = add(D,S,r+1+sum(t <= d for t in b))
+
+            c = -26
+            c += 54*(p.index(1) < p.index(0))
+            c += 51*(p.index(2) < p.index(1))
+
+            if mode == 1 and b[u.index(2)] > 0:
+                c += 3
+
+            J = add(scale(S,120*(r+1)),T,c)
+
+            if 0 in P:
+                J = add(J,S,-75*(2+P.index(0)))
+            else:
+                i = u.index(0)
+                t = b[i]
+
+                if t > d:
+                    J = add(J,T,-75)
+                else:
+                    J = add(
+                        add(J,S,-75*(r+2+i)),
+                        left[t],-75
+                    )
+                    J = scale(J,counts[t]+1)
+                    J = add(
+                        J,add(g[t],S,-1),
+                        -75*(i-b.index(t)+1)
+                    )
+                    den *= counts[t]+1
+
+            assert 24 % den == 0
+            F = add(F,mul(M,J),24//den)
+
+    for j in range((9,6,0)[mode]):
+        F = mul(F,S)
+
+    assert min(F.values()) > 0
+    return len(F), min(F.values()), sum(F.values())
+
+for mode in range(3):
+    C = []
+
+    for k in (range(1,4) if mode == 2 else (0,)):
+        for P in permutations(range(3),k):
+            if P == (0,):
+                continue
+
+            for o in permutations([t for t in range(4) if t not in P]):
+                C.append(check(mode,P,o))
+
+    print(
+        mode,
+        len(C),
+        sum(v[0] for v in C),
+        min(v[1] for v in C),
+        sum(v[2] for v in C)
+    )
+```
+
+I ran this verifier using exact integer arithmetic. Its output was
+
+```text
+0 24 13440 9216 170771657785344
+1 24 24024 30816 69744375000000
+2 30 324 432 94670640
+```
+
+The columns give the domain, number of symbolic chamber polynomials, number of expanded coefficients, smallest coefficient, and coefficient sum.
+
+There are no numerical tolerances or fitted probability inputs. The positive real-simplex extension is stronger than the needed integer-cap statement.
+
+Equations (1) and (2), the already established single-head exit, and the genuine width bound exhaust \(h=1,2,3,4\). This proves the claimed full exclusion of \(q=1\). \(\square\)
+
+---
+
+
+
+Independent grade decision: Theorems 4–6 (q2 incomparable, q1 genuine zero with corrected helper, and q1 first late universal common support) are strict analytic, and the actual q1 h1/h2 entrance is also strict. Theorem5's 3.4 helper now explicitly includes the corrected one-based last-required-predecessor index and removed counts from the continuation; supersedes the preliminary off-by-one formula. Theorem5 real missing-head donor group multiplicities verified. In remaining actual h3/h4 all-support q1 guard, the continuous simplex formal coefficient verifier remains STRUCTURED: its 37,788 coefficient signs bear the conclusion, not a hand-readable positive identity. Thus this is the full mathematical q1 OR, not a full strict q1 OR nor a whole A1/B9 strict upgrade. The special unique private head forces q=1 but can leave h3/4 structured. No source credit for q0.
