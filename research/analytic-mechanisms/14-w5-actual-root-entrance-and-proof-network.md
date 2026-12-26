@@ -12019,3 +12019,48 @@ This proves all M5 m_min=0 (regardless other true U supports, early U0 allowed),
 ### W5_A1B3_h0_M5_M6_U1_root_independent_exact_1857.md
 # Root exact independent h0 Y chain2 single genuine e zero-V-predecessor donor
 Author W5_D9_A1B3_h0_M5_full_mmin0_single_minimum_donor_and_M6_U1_guard_1905.md. Independently enumerated actual cap overcover c≤m≤n, K bound, all e weak slots, true nested Y caps updated by actual U1/U2 support; exact T,U,V and fixed Q=7T−3U−3V. M5 U2 1550 min1, U1 1044 min5; M6 U1 1071 min5; M7 U1 1080 min5. M6 U2 1610, exactly two negatives (6,7,8,9)−23,(6,8,8,9)−45. Root arithmetic exact PASS structured finite conditional; curator to check actual m_min=0 selects true U1/U2 V-min and full original prior M5 m_min≥1 OR. No whole A1/B3; M6 U2 separate true thin residual.
+
+## A1/B3 h0 M7 m_min0 U0 three-U PARTIAL structured
+
+Root exact independent math and curator true source PASS PARTIAL only. Initial actual two negative scalar tuples force true V prefix X7+d before first U2 f and actual e cap9, e bare min misses all X,d,f and every other U succeeds e; actual f may only have X predecessors or also d. True d and f cutoffs kd<=13,kf<=15 from actual degree/ancestor bounds. Restore both actual weak intervals with literal ties if incomparable or k<=l if d<f, true e cap through all d/f before first remaining U, Y caps earliest e/f, original raw weights. Original fixed X/e cut g gives actual reverse count >=|n-g| where n physical X before e. Exactly 10+7 original named orders;14 complete, remaining3 only g=0..3 signed; g>=4 residual OPEN. Overlap with earlier d<=1 guard, no additive count or whole M7/h0/size.
+
+
+### W5_D9_A1B3_h0_M7_U0_mmin0_true_three_U_orbit_partial_1855.md
+# M7 h0, singleton actual U0 and m_min=0: exact true three-U orbit PARTIAL, 14/17 original orders and 12 more g guards
+Inherit actual nozero A1/B3 fork source qh. X true pure ideal size7, Y={y1<y2} losing pure chain; U0 actual U missing y1, U1 waits y1 not y2, U2 waits y2. y2 misses x and X, so at most one actual U not above y2; in this scope it is actual U0 d, genuinely U-minimum. m_min=0 means there is actual U2-minimum e with zero strict X or U0 ancestors in V=C\Y; e∥all X,d, genuine U-min. (No U1 since degree saturation.) 
+Delete e from V and freeze true entire literal remaining word. b true #labels before first actual U2 or sentinel ≤8, m true initial X run ≤7, m≤b. e genuine bare minimum, cap K≤9; insert at weak i0..K. Actual Y caps both a=min(b,i), actual X run cutoff c=min(m,i). Restore y1,y2 weak p≤q both0..a. Exact T=(a+1)(a+2)/2, U=a+2, V=Σ_{p=0}^a min(p,c)(a+1−p). Original no-balance qh requires A=T−3U<0, F=6T−3V<0, S=F−2A=4T+6U−3V<0 after full actual sums. Fixed Q=F+A=7T−3U−3V. Exact 440 rows (b0..8,m0..min(7,b),K0..9) Σ_i Q; only negative (m,b,K)=(6,8,9) −45, (7,8,9) −66. If no such actual word, proof done. If a negative word exists, all seven X and d before true first U2 f, e misses all X,d,f (degree9), every remaining actual U must be strict successor of e. Thus f true fixed unique additional incomparable U, f actual U-min or only U predecessor d. Actual f∥d or d<f (f<d impossible by true support). This true structural reduction applies globally, not per-word.
+Delete e,d,f,Y, freeze entire genuine remaining word W=X∪(U\{e,d,f}). Let a count initial X before first remaining U, or sentinel; 0≤a≤7. Every remaining U waits e. Actual d,f in W have strict predecessors only in X; restore each in a genuine weak interval [ld,kd],[lf,kf] before first actual successor (terminal allowed), kd≤13 (d misses y1,y2,e, at most 6 additional actual incomparable and ≤7 X predecessors), kf≤15 (f misses e, ≤8 additional incomparable and ≤7 X predecessors). Since no U below X, true kd,kf≥a. If d<f, actual X ideal nesting and successor-filter nesting imply ld≤lf,kd≤kf; restore weak k≤l and tie actual d<f. If incomparable, all k,l independent and two literal orders if tied. These bounds deliberately widened; true scalar box (a0..7,kd=a..13,kf=a..15,ld0..kd,lf0..kf, with nesting if comparable) gives exactly95,592/43,078 nonempty tuples, respectively. No actual lower/upper deadline omitted in actual restoration; all rows are overcovers of possible true caps.
+For each k,l choice and actual tie order let D0=k+1+[l<k or equal and f first], F0=l+1+[k<l or equal and d first] physical bare positions. e cap K=a+[k≤a]+[l≤a], restore t=0..K, then E=t+1,D=D0+[t<D0],Fpos=F0+[t<F0]. Actual Y cap p≤q≤min(E,Fpos)−1; initial X cutoff c=min(a,k,l,t), so u=[p=0]+[q=0], v=min(c,p), original four-name raw Z=8+3(u+v). Every restore distinct and correct; same fixed original comparison counts. Exact coordinates per row: F=Σ(6−3v), A=Σ(1−3u), then signed H for original d/e,d/y1,d/y2,e/f,d/f (last omitted if comparable), H=2Z−3N_forward. Compute physical event d<e iff D<E, d<y1 iff D≤p, d<y2 iff D≤q, e<f iff E<Fpos,d<f iff D<Fpos; reverse events complement. Original strong Q transitive on named marks (includes true comparabilities y1<y2<e,f and d<f when true; all comparisons chosen once from actual original Q). The only 17 logical name orders are insertion of d in y1,y2,e,f or y1,y2,f,e, restricted by d<f if comparable. All H used are genuine incomparables. 
+Exact integer fixed vector and replay minimum (coordinate F,A,H_de,H_dy1,H_dy2,H_ef,H_df [omit final if comparable]); comp=0 incomparable, comp=1 d<f. Sum all k,l,t,p,q using formula above. Prefix rectangles speed arithmetic only, LP merely proposed integer prices.
+0 d,y1,y2,e,f |0,0,6,4,0,0,0|250
+0 y1,d,y2,e,f |0,0,2,0,8,0,0|280
+0 y1,y2,d,e,f |12,0,7,0,1,0,0|254
+0 y1,y2,e,f,d |49,0,0,0,0,0,1|280
+0 d,y1,y2,f,e |0,0,6,0,0,4,0|268
+0 y1,d,y2,f,e |0,0,6,0,0,4,0|268
+0 y1,y2,d,f,e |0,0,6,0,0,4,0|268
+0 y1,y2,f,d,e |0,0,6,0,0,4,0|268
+0 y1,y2,f,e,d |0,0,0,0,0,10,0|140
+1 d,y1,y2,e,f |0,0,2,0,8,0|280
+1 y1,d,y2,e,f |0,0,2,0,8,0|280
+1 d,y1,y2,f,e |0,0,2,0,8,0|280
+1 y1,d,y2,f,e |0,0,2,0,8,0|280
+1 y1,y2,d,f,e |0,0,3,0,0,7|280
+Additional fixed true guard g=# X labels before e in original strong order. All seven X incomparable e. For each actual complete literal C word, physical X before e is n=t−[D<E]−[Fpos<E]; original reversal count in seven comparisons≥|n−g|. Lower bound G=(3|n−g|−7)Z for actual sum original 3reverse−Z margins. Add this fixed aggregate as final coordinate; replace F by S=F−2A. Fixed prices and exact minima for remaining3 original orders with g0..3:
+0 y1,y2,e,d,f g0|4989,0,0,0,0,0,0,11|71421
+same g1|199,0,0,0,0,0,0,1|3128
+same g2|199,0,0,0,0,0,0,1|3170
+same g3|29,0,0,0,0,0,0,1|492
+1 y1,y2,d,e,f g0|28,0,21,0,0,0,1|770
+same g1|18,0,12,0,0,0,1|298
+same g2|337,0,152,0,0,0,11|9494
+same g3|1582,0,367,0,0,0,51|30301
+1 y1,y2,e,d,f g0|199,0,0,0,0,0,1|3086
+same g1|199,0,0,0,0,0,1|3128
+same g2|99,0,0,0,0,0,1|1570
+same g3|29,0,0,0,0,0,1|492
+All exact integer minima over widened boxes, fixed actual comparisons and literal count; all STRUCTURED FINITE pending independent root/curator replay. Remaining 3 original orders with g≥4 open; extra exploratory aggregates of Y1/Y2 against X close some refinements but not frozen, no full M7 m_min0. Other actual M7 m_min≤1 with U0 and M5/6 not claimed. No size or actual poset counts.
+
+### W5_A1B3_h0_M7_U0_mmin0_threeU_root_independent_exact_1856.md
+# Root independent exact partial M7 actual U0, m_min0 three-U orbit
+Author W5_D9_A1B3_h0_M7_U0_mmin0_true_three_U_orbit_partial_1855.md. Independently generated 440 single e weak slot rows: exactly two negatives (m,b,K)=(6,8,9)−45,(7,8,9)−66. For actual thin residual fixed d,e,f and comparison orientation, primitive literal d/f restores with both ties only if incomparable, e restore, y1/y2 restores, exact raw Z/F/A and physical named forward counts, X before e aggregate fixed g. Used 2D exact prefix sums of primitive fixed k,l vectors under independent real cap intervals only, retaining true comp k≤l. All 95,592 incomparable and43,078 comparable scalar tuples exact; all 14 exact fixed-name order margins and twelve extra original g0..3 minima reproduced, no mismatch. Mathematical structured PASS partial, curator independent source (true thin degree and actual named order) pending. Three named original orders g≥4 open; no whole M7/h0 or size claim. Separate d≤1 full conditional supersedes overlapping actual subset.
