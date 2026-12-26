@@ -4520,3 +4520,33 @@ c0,d/e positive grid: swap actual d/e weak gap cells in common square l=min(m,n)
 d0,e positive border b: two true initial orders c,d or d,c, p cap0/1 respectively, q/s same ≥2. Pair 2L−(L+A1)≤5L/8. e0,d positive border a: c,e or e,c both one descent, pcap0/1, sum−2L_a−A1≤−19L_a/8. For same a=b (in common positive gap range) q/s identical, so pay d0 border with e0 donor and retain at least7L_a/4. Distinct donors, no reuse. 
 When n>m, matched square and excess grid per a≤m after this reserve gives [m−a+1+2(n−m)−7/4]L_a, coefficient positive. Unmatched d0 borders cost≤(5/8)(n−m)L_*. Sum upper [m(m+1)/2+2m(n−m)−7m/4+5(n−m)/8]L_*; increase n≤4 to4 gives−1.5m²+(49/8)m+5/2, continuous max<9, so debt<9L_*. If m≥n, simply use gross matched square ≤10L_*, ignore remaining donor after entire d0 border paid, extra e0 negative. Hence gross residual≤10L_* in all.
 True all-initial corner: c first two orders net +L_*; c middle two −(L_*+A1); c last one one descent and one two ⇒−5(L_*+A1+A2). Total−6L_*−7A1−5A2≤−(6+28/9+10/7)L_*<−10L_*. It strictly pays residual. All original mass and true ties retained. Thus entire actual σ strict, fixed E_cd+E_de. One exact p-only leading R17 support group, no finite signs.
+
+
+## Exact2 h1 E6/Gempty high F lower-cut and comparable F-chain first-min restrictions ui/uk
+Root and curator PASS actual signed tx/ty and prior tz–uh prerequisites. Remaining k4/5 has a genuine F-min with at most three E_R predecessors; k4 comparable F pair cannot have first F E-min, later arbitrary real lower cut included. uk subsumes uj. No whole h1.
+
+# 1437ui — high actual F-to-R predecessor cut excludes k4/5 residual
+Root and curator PASS exact conditional. Actual remaining e6 topology NB, Y empty, sole actual bare minima r,s only incomparable X_R, fixed r→z→s, G empty, E size6 and all E globally after s. Let k=|E_R|=4 or5. Suppose every actual F label has at least FOUR actual E_R strict predecessors. After deleting r,s,z, each actual retained word then has T≥4 initial R labels before first F; T≤5. True r cap0, s cap B≤6 exact initial E-run. Use sole fixed P=20(H'_r(z)+H'_z(s))+sum_E H'_s(u)+sum_{E_R}H'_s(u), all negative under NB.
+
+For each s slot j, true E-before count j and E_R-before count n≥min(j,T). Matched rank0 pair each Z=62+14T (m2,K=T+2), aggregate P=(28−2k)Z≥18(62+14T). Unmatched j≤T, raw Z=48+11T, two-edge price6+11T−33j; aggregate H_E+H_ER coefficient≥6j−6−k≥6j−11. Thus P_j≥−408+99T+(66T−372)j. For T4 this becomes−12−108j, total early debt at most120+228+336+444=1128. T5 becomes87−42j, at most39+81+123=243. Unmatched j>T raw Z=37+11T, two-edge price−5−22T, coefficient≥3(j+T)−11. At T4 j5,6 debts≤564,321; total early+late≤2013 < matched2124. At T5 sole possible j6 debt≤276, total≤519 < matched2376. Any shorter actual B truncates debts. Thus every true original orbit positive under exactly fixed P, contradiction.
+
+Consequently the remaining k4/5 topology must have at least one actual F label with at most THREE actual E_R strict predecessors. There exists such label minimal in induced F: descend along F predecessors, which cannot increase actual E_R predecessor set. It may be exclusive E_F or common C_F; this is a real shallow lower-cut target, not automatically bare minimum or single predecessor. No whole h1.
+
+# 1437uk — all comparable E_F pair with an actual F E-min excluded, arbitrary later R lower cut
+Root and curator PASS exact conditional. Same k4 actual scope as uj, now E_F={f,g}, true f<g, f actual induced E-min so no E_R predecessor, but g may have arbitrary other true E_R predecessors. All such lower constraints retained. Fixed original P=19(H'_r(z)+H'_z(s))+sum_E H'_s(u), negative original. Delete r,s,z,f,g, freeze actual residual W''. First E_R run p≤4 before first C. Restore g at ANY of its actual legal weak slots j, respecting actual R predecessors and upper bounds (do not assume slot0 legal). Then restore f in its true weak interval0..min(cap_f,j), literal f before g; cap_f≥p relative to base W'' because f incomparable every E_R. This covers every actual literal restore exactly once. Original actual r cap0 and s cap B_E initial E run as before.
+
+For T≤B_E retained first R U (or T0, q0 U baseline), the shared two-edge and H_E raw rank formula now sums under coefficient19 to
+ P19(B,T)=C0+C1 T+330T²,
+ C0=1612−(523/2)B+(111/2)B²,
+ C1=210−(935/2)B+(33/2)B².
+Derivation from uj/uh: matched credit (2·19−12)(62+14T); early s slot j≤T term6·19−288+(11·19−66)T+(144−33·19+33T)j; late −5·19−222−(22·19+66)T+(111+33T)j; sum early replacement difference11·19−66+33·19 T+(33−33·19)j yields polynomial. At T0 first pure F_X run q≥1, matched q correction286q, unmatched m=q+1+1[j≤q] vs U baseline m1 changes by24j−67 per m unit. Total improvement≥286q−64q−62=222q−62>0 (first sum12B²−55B≥−64; second only j1/2 negative, sum≥−62). Thus q0 baseline valid.
+
+If g true restored slot j≤p, then full f slots k0..j legal regardless g additional lower. Both F before first C, B_E=p+2=B (2..6), T=k. Sum divided by number j+1 is
+ C0+[(160−(935/4)B+(33/4)B²)]j+110j².
+This uses Σk,Σk² exact. On 0≤j≤B−2 the derivative in j maximal at endpoint, value (33/4)B²−(55/4)B−280<0 on2..6 by convex endpoints. Thus minimum at j=B−2 gives bracket
+ 1732−74B−(339/4)B²+(33/4)B³.
+Derivative (99/4)B²−(339/2)B−74 convex negative both endpoints2,6, hence decreasing; endpoint B6=19>0. So every individually legal g slot j≤p has positive entire true f orbit (never moves g earlier than any R predecessor).
+
+If g after first C (j>p), f full early ranks k0..p legal, B=p+1, T=k. Same bracket at j=B−1 evaluates 1562−(351/4)B−(153/2)B²+(33/4)B³, decreasing on1..5/6 (derivative convex negative endpoints), at B6=63.5>0. For f also after first C, B=T0base prefix p (actual T≥p if C_R occurs first); price monotone increasing T for B≤T, at T=B gives1612−51.5B−82B²+16.5B³>0 on B≤5 (B≤3 drop positive cubic, B≥3 combine cubic/quadratic≥−32.5B²). B0 matched positive. No assumption on g slot legal before its R lower cutoff.
+
+Every complete original f/g rank orbit positive, contradiction. Thus k4 E_F comparable f<g with earlier f an actual E-minimum impossible, even if later g has arbitrary R lower cut. Remaining k4: comparable chain whose earlier F has R predecessor, OR incomparable F labels with one/no E-minimum. No full k4/h1, no finite sign table.
