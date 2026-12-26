@@ -5839,3 +5839,87 @@ B5f 163 supports,1,272,148 fibers, max−5388 witness S=(0,3,7,7,7),v0,k0;
 B5g 50 supports,389,112 fibers, max−7361 witness S=(0,1,3,7,7),v0,k0.
 All match reply claimed maxima exactly; total2,084,184 coupled fibers with zero nonnegative.
 Thus source coverage 26,017 fixed-W +18,122 B1 +17,857 Box +264 exact coupled=62,260/62,260. Positive original fixed strong-arc price contradicted by strictly negative actual fiber sums. Entire exact C5 edge+isolated Hall mathematical family complete, STRUCTURED finite; no new strict claim based on this audit. Whole A1/B4 and width5 accounting belongs root/curator only.
+
+### h1 unique actual winning R minimum entire conditional exclusion (uv/uw/va strict)
+Independent source review: tc ensures X_R nonempty and ta at least two actual induced X minima. A unique actual X_R minimum r then forces another X minimum f in F, because every X_R descends r; any bare predecessor of pure X is X, so f genuine bare minimum. f and r incomparable (r below f violates bare minimality; f below r would force z<r). True degree gives r A≤6 and f B≤7, actual retained R cutoff≤6. sz forces only X_R can precede z in strong order. uw fixes r→z contradiction by actual f-slot prefix, 93q−15>0; U/Y retained-first nonincreasing endpoints follow signed uv exact sums. Thus z→r, all X_R globally after z; globally z first. va original fixed three-edge upper-clearance price with actual r/f double restore: first X_R r price min−9 only m3,4 and K7; first F_X=15; losing Y nonnegative. U-first exact affine sequence and extra tie, P(m)=3(4m−11)(m−4), sole negative m3 −3; A6 b0 eight true orders≥120 pays ≤21. All raw counts and ties retained, no native extrema. Whole unique actual X_R minimum conditional strict, irrespective cardinality, alongside prior exact2 incomparable branch. Multiple actual X_R minima with descendants or ≥3 minima remain; not whole h1, no size tally.
+# 1437uv — pure-F donor with true shared 2H_rz+H_yr price
+
+Author conditional theorem. Actual D9 h1 A1/B3, X winning, singleton zero z. X_R has exactly one actual minimal label r, so every X_R name descends from r (or is r). Assume fixed original r→z (early) and signed y→r. Assume an actual pure F bare minimum f (pure X or Y, above z, no other bare predecessors), and structural guard: every non-X label of R is above some actual X_R name other than r. This includes R=X_R. Prove contradiction. If X_R consists of r only and R=X_R, guard holds too, though older theorem stronger. No assertion r→z automatic. The proof also identifies exact residual if this structural guard fails.
+
+Use exact original C-word restoration Z_i=8+5r0+3M+2r0M, r0=1[i=0], M=m+1[i≤m] as in tc. Delete z,f; retain any actual bare word W′ containing r. Restore actual f weak slot k=0,…,B (full consecutive range because actual bare minimum; B≤8 from f missing its opposite waist). Let T be original first F cutoff of W′, T≤7; restored z cutoff K=min(T,k). All original full orbits distinct, true slot weights; k0 gives actual f first and K0. Fix H_uv=2Z−3N(u<v), and price 2H_rz+H_yr (both negative globally under stated original directions).
+
+If K0, z before r physically in restored full C word, H_rz=2Z and H_yr≥−Z, so score≥3Z>0. In particular all T0 words direct; k0 gives ≥69 because f first is pure (Z0=18+5m≥23). For conservative U-first bound below, ≥54 is enough.
+
+A. If r is first physical bare, initial pure winning run m≥1. r C rank is two when z slot0, one otherwise. Exact N(y<r) is 18 for z slot0, 8 otherwise. To see this, restore root/waist weak slots: both waists in slot0 gives 8 true orders of a,b,x,y (b<x,y, a free); one waist positive gives 3 orders; both positive gives 2 per different slots and 4 at equal slot. x shortened cap is 1 at z0, 0 otherwise. For z0 y before r iff y slot0/1, with masses 8+3+3+4=18; otherwise y slot0 gives8. Consequently H_yr sum over all z slots is
+10m−18+K(6m−8)+6 min(K,m),
+while H_rz sum is
+36+10m−K(8+3m)−3 min(K,m).
+The fixed weighted total is exactly
+2H_rz+H_yr=54+30m−24K.
+If W′ starts r and its initial pure X run q≥2, for k≥1 actual m≥min(q,k) (f pure X can only extend; f pure Y cuts at k). Thus k1≥60, k≥2 score ≥114−24 min(7,k). This decreasing sequence has partial sum through B≥2 minimized at an endpoint B=2 or8; total k2..8=−18, and k1 plus k0≥129 pays this. B0/1 positive. If W′ starts r, q=1 and T≤1, all K≤1 and scores positive. Finally q=1,T≥2 would mean the second retained name belongs R but is non-X, yet lacks an earlier non-root X_R ancestor, contradiction of structural guard. This proves all r-first retained words.
+
+B. W′ starts a U label, r later. If T0 handled above. For k≥1 the physical first U unchanged, m0. Let p≥1 be physical bare zero-based rank of r. y actual before first U and r after it, hence H_yr=−Z. With A_p=sum Z_i over i0..min(p,K), H_rz=3A_p−Z. Thus score 6A_p−3Z =54+48 min(p,K)−24K. For k1 (K1) ≥78. For k≥2 use ≥102−24 min(7,k) since p≥1, K≥1. Decreasing sequence k2..8 has sum −102, paid by k0≥54 and k1≥78, strict ≥30. For any truncated B use concavity prefix endpoint (if B=2 term positive; B=0/1 direct).
+
+C. W′ starts losing Y, r later. If T0 direct. For k≥1 initial losing run m≥1 (f may lengthen or cut it), r rank p≥m. y actual before r so H_yr=−Z. Again score 6A_p−3Z. If K≤p, it is 3Z≥69+42K≥144−33K for K≥1. If K>p≥m, exact score is
+54+48p−24K + m(24+18p−9K).
+For coefficient nonnegative minimize at m=1, then increases with p≥1, giving ≥144−33K. If coefficient negative, K≤7 forces p≤2; p1 m1 gives equality, p2 has coefficient ≥−3 and m≤2, and difference from p1 bound ≥63. Thus uniformly ≥144−33K. k1 K1 yields≥111. k≥2 decreasing sequence 144−33min(7,k), sum through B8=−114, paid by k0≥69+k1≥111, strict ≥66. Truncated B endpoint as before.
+
+D. Other first retained possibilities: if physical W′ first X not r, it is F_X because r actual ancestor of every other X_R (cannot precede r), so T0. Empty not possible as r retained. Therefore complete actual OR under stated guard. All sums over physical consecutive slots and actual positive mass, no finite cap sign table; f insertion never uses an illegal predecessor slot.
+
+Without structural guard, only W′ first r, q1,T≥2 is not covered by this proof; this is an actual R non-X label immediately following r before a second X_R. This residual is not itself a counterexample. Even on structural guard, conclusion merely excludes fixed early r, not all-z-first. No source count.
+
+# 1437uw — unique actual winning R minimum forces z first, unrestricted pure F_X donor
+
+Use setup of 1437uv, but drop the extra non-X-R ancestry guard and require f true PURE X bare minimum in F. In actual unique-min X_R this f exists: signed ta says X has ≥2 actual minima; only one can lie R; any minimal pure F_X has no bare predecessor (any bare predecessor of pure X must itself be X). Fix r the unique actual X_R minimum, every X_R name above r. Under NB if r→z, use fixed price 8H_rz+H_yr, where original y→r signed. The actual slot weights and individual H identities are precisely uv.
+
+Delete z,f, freeze W′ retaining r, restore true f slots k0..B, B≤8, z cutoff K=min(T,k)≤7. If physical W′ first r with initial pure winning run length q (1≤q≤5 since f another X and total X≤6), k0 f-first gives K0, H_rz=2Z, H_yr≥−Z, so price≥15Z=15(23+5q). For k≥1 r-first, exact uv gives
+8H_rz+H_yr=270+90m−K(72+18m)−18 min(K,m).
+Here m=q+1 if k≤q, else m=q; this holds whether W′ initial pure X contains any other F_X or not. Formula decreases with K, so substitute upper K=min(7,k). For k≤q obtain sequence 360+90q−(108+18q)k; for k>q obtain 270+72q−(72+18q)min(7,k). Both decrease; at k=q→q+1 drop exactly162. Hence prefix total in B concave, min B0 or8. At B8 common expansion using Σ_{k1..q}k=q(q+1)/2, Σ_{k1..8}min(7,k)=35 yields
+15(23+5q)+q(360+90q)−(108+18q)q(q+1)/2+(8−q)(270+72q)−(72+18q)[35−q(q+1)/2]
+=93q−15>0.
+B0 positive.
+
+If W′ starts U or losing Y and r later, use 1437uv B/C on k≥1: actual H_yr=−Z≤0, so 8H_rz+H_yr=4(2H_rz+H_yr)−3H_yr≥4(2H_rz+H_yr). At k0 direct ≥15Z, enough for 4× uv conservative credit (uv k0 used 3Z or lower). Their actual sums positive. If W′ starts pure X other than r it must be F (r ancestor of all other X_R), then T0 and K0 all slots, direct positive. Thus every actual complete orbit has positive price, contradicting original r→z and y→r both strong. This uses no additional R structure.
+
+Therefore NB with unique actual X_R minimum implies z→r. For every other X_R ancestor r gives event z<r⊂z<descendant, hence z→all X_R. Signed sz implies every other bare name globally after z. Thus z is globally first C. This is a structural necessity, not full unique-minimum exclusion; 1437ux handles exactly one pure F_X label, multiple F_X continue. No counts.
+
+# 1437va — entire unique actual X_R minimum topology, one fixed joint bare-rank price
+
+Root and independent source audit PASS (conditional). Actual D9 W5 A1/B3 h1 setup as tc/sz/ta. X_R has unique ACTUAL minimum r, so every X_R descends r. By ta pure X has ≥2 actual minima, hence there exists a genuine pure F_X bare minimum f (minimal pure X in F, no bare predecessor). It is incomparable to r and all X_R. Signed 1437uw forces original fixed z→r under no-balance, regardless other F_X labels. Also original strong x→y and y→z. Fix
+J=3F_w+2H_yz+H_zr
+(all original directions fixed and H_uv=2Z−3N(u<v)). This will be strictly positive on original full same-weight restoration for every genuine orbit, contradiction. No restriction number of X_R or F_X, beyond actual unique X_R minimum and D9.
+
+Delete actual r,f,z, retain any genuine bare word W0. Both r and f actual bare minima on deletion of z, so their weak insertion slots a=0,…,A and b=0,…,B are full true consecutive ranges before first retained actual successor (or terminal). r misses y,z,f, all outside W0, so A≤6. f misses y,r, outside W0, so B≤7. At equal weak slots a=b both physical orders are legal (r∥f) and count separately, each with exact root restoration. Let T be first F cutoff of W0; T≤6 because R misses z and |R|≤7 and r∈R removed. For each restored r/f physical word restore z before first F, all actual slots i=0..K with K≤7 and exact root/waist raw counts tc. Disjoint restoration orbits, no independently reweighted root sets.
+
+A. Physical first pure X bare cases. If first belongs F, then K0, actual z before r, initial pure winning run m≥1. At z0 F_w=9−5m,H_yz=3+10m,H_zr=−(18+5m), so exactly J=15, independent m,r's later rank, and identity of first F_X. If first pure X lies R, it must be r, since unique actual X_R minimum descends to every other X_R. Then at z0 H_zr=−Z0, later slots H_zr=2Z_i. Substitute tc exact root/waist formulas, giving total over z slots
+J=15+K(12+9m)+9min(K,m)−18Σ_{i=1}^K min(i,m).
+For K≤m, this equals 15+K(12+9m−9K)>0. For K>m it equals 15+9m²+(12−9m)K. If m=1 slope positive. If m≥2, minimize at K7; expression lower bound 99+9m²−63m = 9[(m−3)(m−4)−1], for integer m≥2. Thus ≥−9 with equality only m3/4,K7; for K≤6 the same m3/4 increases by ≥15, and other m already positive (m≤6 actual total X bound). In particular m1/2 all K strictly positive, K1 all m positive J=18+9m≥27.
+
+B. Physical first losing Y or U. Losing Y initial run m≥1. At z0 J=15+27m. For later i use H_zr≥−Z_i and tc losing F_w=4+6M,H_yz=−Z_i, giving per-slot lower −12+9M≥−3. K≤7; total≥42−21>0. Good regardless r rank.
+Physical first U has m0. Let p be physical zero-based bare rank of r. With Z0=18,Z_i=8, N(z<r) includes exactly i≤min(p,K); hence exact total
+J=15+12K−24min(p,K).
+Only this last U-first form needs full r/f rank averaging.
+
+C. W0 first not U.
+* If W0 first belongs X_R (actual descendant r), then A=0. At b0 there are two literal orders f,r or r,f, f-first price15, r-first K1 and m≥2 price≥36, total≥51. For b≥1 r-first; K=min(T,b)+1, so K7 requires T6 and b≥6. At most b6,b7 have possible debt−9 by A; b0 credit covers. (Any truncated B only lowers debts.)
+* If W0 first belongs F_X (not removed f), then physical first is F_X unless r restored before that label; in latter case K≤1, so A entirely positive. If f first, also F_X positive. This works even if the first retained F_X is another actual bare minimum unrelated to r/f.
+* If W0 first losing Y, then when a,b>0 the physical first type stays Y, positive by B. If a0/b0, either f first (K0), or r first with initial winning run m≤2 (only r or r,f before W0 first Y), positive by A. These OR cover all non-U first retained types; W0 empty also direct two tie orders (actual r/f only).
+
+D. W0 first U.
+At b0 f is first physical bare except the literal r-before-f tie a=b=0, in which r first K1. All these A+2 actual orders positive with price≥15 each. Reserve b0 kept for possible small later debts.
+
+Fix actual f slot b≥1. Write m=min(T,b), 0≤m≤6 (NOT physical initial pure run; just actual initial R cutoff before inserting r).
+At r slot a0, physical first r, initial pure run length1 (W0 first U, f after it), K=m+1. A gives price24+3K=27+3m.
+At positive r slot a, physical first U. If r before first F (including a=m insertion before retained first F, and r-before-f literal tie if a=b=m), K=m+1,p=a. Formula B gives J=27+12m−24a. If r after first F, K=m and p≥m so J=15−12m. The base one order per slot a=1..A therefore has sequence 27+12m−24a for a≤m followed by constant 15−12m for a>m. At transition a=m→m+1 drops12; decreasing throughout. At equal a=b (if b≤A), extra literal order is a second valid insertion, and has value at least 15−12m (if b=m, the other order is r after f; if b>m both after first F; b<m impossible since m≤b).
+
+If m≤1, all values positive. For m≥2:
+Without extra tie, prefix sum through A of decreasing sequence is concave; min A0 or6. A0 credit positive. A6 lower incorporating even one additional worst debt is
+P(m)=27+3m+Σ_{a1..m}(27+12m−24a)+(7−m)(15−12m)
+=132−81m+12m².
+This is ≥0 for integer m2..6 except m3 gives −3: P(m)=3(4m−11)(m−4), so m2 positive, m3 −3, m4 zero, m5/6 positive. Without extra tie at A6, add back −(15−12m)>0, hence strict.
+If extra tie exists, A≥b≥m, so use prefix concavity on A∈[m,6] retaining that conservative extra debt. At A=m lower
+27+18m+(15−12m)=42+6m>0.
+At A6 lower P(m) above. Thus only possible negative is m3 with extra tie and A6 (A≤5 adds ≥21 relative endpoint at6 for m3, hence positive); each such actual b group debt≤3. (If no extra tie A0..6 as above.) This analytic quadratic and integer interval do not rely on finite profile checks.
+There are at most B≤7 positive b slots; total possible debt ≤21. The b0 group when A6 contains A+2=8 literal orders each ≥15, covers all these debts; if A<6 no debt. Thus every complete W0 orbit strictly positive.
+
+All categories exhaust actual physical first bare types. Prices remain 3F+2H_yz+H_zr and exact original root weights throughout. Therefore no-balance contradictory. Combined with 1437uw, this closes ENTIRE actual unique X_R minimum h1 topology, irrespective actual number or ancestry of F_X or other R labels. Still multiple actual X_R minima with comparable descendants / ≥3 minima remain outside this theorem. No whole h1 or source count until independent audit.
