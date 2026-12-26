@@ -21462,3 +21462,45 @@ F1 all1250 strictly transfer from previously signed 2136 fork R2. The actual c1�
 F2 strong-winner containment: among 255 true masks with N(s) empty and union nonempty, restrict S1⊇∪S_i. There are 4^3=64 tuples with S1=pq, 2^3=8 with S1=p and all others ∅/p, and8 with S1=q analog, total80. Each allows all five original F2 head/min shuffles (p,q before c1, s in any five positions), so400 logical pairs. Actual four true C minima incomparable, each complete strict lower exactly {a,b}∪S_i, original winning c1's lower set contains all others. Apply the signed true four-window stopping/lower containment qg/1961 §A at degree≤9 to the SAME original strong path; no arbitrary maximum lower label or local path change. Strict theorem, no finite signs.
 
 These disjoint transfers are **1650/2535 strict (65.09%)** for active shell-width5 fork C4; full math 2535/2535 unchanged. They do not upgrade shell≤4, C5, or whole A1/B4. A further all-nonempty-support donor for F2 (405 total, 145 overlap, 260 new claimed) is not included until separately approved. Source independently enumerated actual support/order pairs only, not proof sign profiles.
+
+
+### 2016/17/42 — true A1/B8 h3 selected-C late and early first follower: eight 1940 guards strict
+
+# 1940 six genuine early first-follower guards, strict analytic
+Actual source 1940: A1/B8, p,q,r genuine secondary heads with complete D={b}, a actual root, true selected critical C-min c with D={a,b} or {a,b,p}, fixed p→q→r→c. Choose actual first original B follower s, nonempty support mask. Here masks 1 pos1, 2 pos2, 3 pos2, both sup0/1. No finite sign bearing or whole h3 claim. All proofs require genuine s predecessor and original fixed named comparisons, not induced or per-word directions.
+
+Common prefix-rectangle factor: freeze actual W=P minus {a,u,v}, where u,v are two actual secondary heads with complete D={b}; b first, actual a prefix base slots T=t+1 (first retained C rank t after b, sentinel if empty). Each head actual prefix after b lengths n,m≤8 because it misses a and the other removed head. Independent actual weak gaps g_u,g_v with two literal orders when tied. Actual a count T+[g_u<t]+[g_v<t] splits into whole rectangle and two truncated true prefix rectangles. Applies whenever retained labels do not include extra actual predecessor of u/v (their complete lower set is {b}), and a actual singleton root incomparable all B, comparable all C. In any such rectangle each marginal gap distribution nonincreasing: weight on gap g for one head is other cap length plus 1_{g below other cap}, due exactly to tie order. Consequently probability of landing in tail after retained rank j is ≤(length−j)_+/length. True original conditional law is positive mixture of these rectangle laws, so any common inequality is preserved.
+
+## mask1 pos1, both sup0/1
+Actual s waits p only, original s→q→r. Freeze a,q,r, retain p,s, s rank j≥2 after b. In each prefix rectangle n,m≤8, fixed J=4H_qr+6H_sq>0 by exact strict two-prefix theorem 2014 §2 for M=8,j≥2 (same complete lower sets, same tie collision and count Z,Nqr,Nsq). That theorem established pointwise sign by one quadratic with negative discriminant and the complementary n>m inequality. No requirement a<s comparable or c first needed, because a restoration decomposition preserves same window bounds. All full original weighted fibers positive.
+
+## mask2 pos2, both sup0/1
+Actual q<s, original p→q and s→r; s waits q only. Freeze a,q,r, retain p,s. Let j be s rank after b. In each prefix rectangle q cap n≤j because q<s actual, r cap m≤8. Since p has rank≥1 after b, P(p<q)≤(1−1/j). Also P(s<r)≤max(0,1−j/8). If j≤8 their sum ≤2−1/j−j/8<4/3, as 3j²−16j+24>0 by negative discriminant. If j>8 sum≤1. Same strict inequality under full original a multiplicity mixture and original exterior law, contradicts both original strong directions. Fixed composite H_pq+H_sr>0. Reusable true relay: actual u<w, two removed same-root heads u,v, retained x after their root; original x→u and w→v. If cap of v≤8 and actual u deadline at w, then both arrows impossible. Width-free actual root-prefix factor; if no root deleted, analogous threshold cap≤9 gives non-strict sum≤4/3.
+
+## mask3 pos2, both sup0/1
+Actual p,q<s and r∥p,q,s. Original s→r. Freeze a,r and apply signed 2146 genuine window blocker theorem: three fixed names p,q,s forced after the only r predecessor b and before/equal s, all actually incomparable r. With Δ≤9, P(s<r)≤1−3/9=2/3, contradiction. The theorem explicitly allows fixed blockers not forming a chain; p,q are incomparable. Also compatible with mask2 true relay, but no need additional argument.
+
+The six guards are distinct actual source cases in 1940, no new whole-size math count, all later original s positions and 1946 separate. Mechanisms L1 actual degree/ancestor capacities, L2/T1 actual prefix restoration and tie collision, L5 fixed original comparison, §07 真根、私名与公共零的秩与固定比较补偿; 2146 true chain/blocker; new two-window relay for mask2 genuinely additional strict theorem. Transfer B6/B7 with same actual support and original order is degree-only. Independent root/source review passed.
+
+# 1940 mask1 pos2 both sup, strict complementary root relay
+True source actual first B follower s waits p only; original p→q→s→r→c and a→all B nonroots. Both sup0/1. Freeze W=P minus {a,p,r}, b first. Retain q,s with ranks k,j after b, and first actual retained C rank t≠j,k (sentinel if needed). p,r share genuine prefix lower {b}; literal weak gap lengths n,m≤8 by removing a and peer head. Actual p<s gives n≤j. a true prefix restoration weight t+1+[g_p<t]+[g_r<t] on both literal tie orders. Use same fixed original alternative J=2F_ap+7H_sr+H_qs. Set K=17 if q<s in W, 20 otherwise. Then J=KZ−6Nap−21Nsr, where Z true full count and Nap,Nsr original forward events. No numerical signs, no per-word directions. K is only fixed q→s event evaluation.
+
+If m≤j, Nsr=0, J≥(K−6)Z>0. Assume m>j≥n, thus m>n.
+
+I. First C after s (t>j). Every p gap is before t, so a-before-p count for each literal arrangement is exactly g_p+2+[r<p], since a cutoff not yet reached. Summing ties:
+Z/n=(t+2)(m+1)+min(m,t)+1;
+Nap/n=((m+1)(n+3)+(n+1))/2;
+Nsr/n=(t+2)(m−j)+min(m,t)−j.
+Here m,t>j and r gap≥j has no p tie. Thus J/n decreases in n, set n=j algebraically. Its coefficient of t+2 is K(m+1)−21(m−j)≥27 for K17,j≥2,m≤8, or ≥33 for K20,j≥1. The min(m,t) coefficient is K−21, at worst −4. Therefore expression increases with t, set t=j+1. Now min(m,t)=j+1, coefficient of m is (j+3)(K−24)<0, set m=8. The resulting lower bounds are
+K17, j≥2: (j+3)(21j−42)+14j+10>0;
+K20, j≥1: (j+3)(21j−15)+17j+16>0.
+
+II. First C before s (t<j). Ordinary true prefix marginal yields P(s<r)≤1−j/8 (split a multiplicity into whole & two truncated prefix rectangles, each gap marginal nonincreasing, signed 2016). Nap≤Z. Thus J/Z≥K−6−21(1−j/8)>0 when K17,j≥4 or K20,j≥3. Because t,k,j distinct and if q<s then k<j, remaining K17 j3 has t=1 or2; K20 j2 has t1. No K17 j2 or K20 j1 possible with t<j.
+Let d=min(n,t), S=dt−d(d−1)/2. Exact
+Z=n[(t+1)(m+1)+t]+d(m+2);
+Nsr=(m−j)[(t+1)n+d];
+N(p<a)=(m+2)S.
+Last identity: for each p gap i<t, among m+1 literal pair arrangements (m>n), a-after-p slots equal t−i, plus one extra exactly when r follows p in a common early gap or strictly between p gap and t (t−i additional arrangements). Summing gives (m+2)S. For i≥t a after p impossible. Hence J=(K−6)Z−21Nsr+6(m+2)S. Its m coefficient is (K−27)[(t+1)n+d]+6S<0 in residual t≤2, since S≤td≤2d, K−27≤−7 and d≤n. Set m=8 analytically. For K17,j3, lower J=(5t−6)n+5d+60S>0 (t1 n≤3, d,S≥1; t2 nonnegative first term). For K20,j2,t1, J=14n+14d+60S>0. Exhausts true exterior guards.
+
+Therefore both true mask1 pos2 1940 cases strict by common complementary root relay: if the root cutoff follows follower s, p's actual deadline at s forces root clearance debt; if cutoff precedes s, an additional genuine blocker limits r tail, with two exact early-strip collision gains. All original named comparisons retained. Mechanisms L2/T1, §07 true root/private actual rank, L5 fixed signed price, degree blocker complement to 2016 relay. Cross-size B6/B7 if actual same source. No claim other 1940 positions or whole h3. Strict, independent review passed.
+Exact original 1940 source readback: selected genuine c has actual complete lower {a,b} or {a,b,p}, no follower ancestor and original p⇒q⇒r⇒c. Fixed actual first B follower s in original strong order is a true follower-min, nonempty head support mask. Only mask1 pos1, mask1/2/3 pos2, each with sup0/1, are in this analytic conversion: eight disjoint original guard boxes. All other 28 original later guards remain structured in the current source. Genuine shared p/q/r full lower {b}, singleton a original root, actual f/gap ties and true root restoration weights kept; original p/q/s incomparable to r in the mask3 relay as required by signed 2146. Genuine same-degree transfers to smaller B if all original guard conditions hold. No whole h3 or size-grade upgrade.
